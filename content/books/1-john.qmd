@@ -10,12 +10,39 @@ title: "1 John"
 1 John provides assurance of salvation while teaching that genuine faith is evidenced by obedience, love, and confidence in Christ.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 John 1:9</div>
+::: {.key-verse}
+**1 John 1:9 (KJV)**
+:::
 
-<div class="identifier">If we confess our sins</div>
+::: {.scripture-text}
+> If we confess our sins, he is faithful and just to forgive us \[our\] sins, and to cleanse us from all unrighteousness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 John 1:8</strong> — If we say that we have no sin, we deceive ourselves, and the truth is not in us.</p>
+<p><strong>1 John 1:10</strong> — If we say that we have not sinned, we make him a liar, and his word is not in us.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 John 1:9 (WEB)</strong> — If we confess our sins, he is faithful and righteous to forgive us the sins and to cleanse us from all unrighteousness.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 John 1:8</strong> — If we say that we have no sin, we deceive ourselves, and the truth is not in us.</p>
+<p><strong>1 John 1:10</strong> — If we say that we haven’t sinned, we make him a liar, and his word is not in us.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If we confess our sins
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ One of the most quoted verses on forgiveness
 ### Chapter Insight
 
 This chapter emphasizes fellowship with God through walking in the light. The key verse teaches that confession of sin brings forgiveness and cleansing through Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 John 2:15</div>
+::: {.key-verse}
+**1 John 2:15 (KJV)**
+:::
 
-<div class="identifier">Love not the world</div>
+::: {.scripture-text}
+> Love not the world, neither the things \[that are\] in the world. If any man love the world, the love of the Father is not in him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 John 2:14</strong> — I have written unto you, fathers, because ye have known him [that is] from the beginning. I have written unto you, young men, because ye are strong, and the word of God abideth in you, and ye have overcome the wicked one.</p>
+<p><strong>1 John 2:16</strong> — For all that [is] in the world, the lust of the flesh, and the lust of the eyes, and the pride of life, is not of the Father, but is of the world.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 John 2:15 (WEB)</strong> — Don’t love the world or the things that are in the world. If anyone loves the world, the Father’s love isn’t in him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 John 2:14</strong> — I have written to you, fathers, because you know him who is from the beginning. I have written to you, young men, because you are strong, and the word of God remains in you, and you have overcome the evil one.</p>
+<p><strong>1 John 2:16</strong> — For all that is in the world—the lust of the flesh, the lust of the eyes, and the pride of life—isn’t the Father’s, but is the world’s.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Love not the world
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Christian separation
 ### Chapter Insight
 
 This chapter encourages obedience, love, and faithfulness to Christ. The key verse highlights Jesus as the advocate for believers and warns against loving the world.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 John 3:1</div>
+::: {.key-verse}
+**1 John 3:1 (KJV)**
+:::
 
-<div class="identifier">Behold, what manner of love</div>
+::: {.scripture-text}
+> Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God: therefore the world knoweth us not, because it knew him not.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 John 2:29</strong> — If ye know that he is righteous, ye know that every one that doeth righteousness is born of him.</p>
+<p><strong>1 John 3:2</strong> — Beloved, now are we the sons of God, and it doth not yet appear what we shall be: but we know that, when he shall appear, we shall be like him; for we shall see him as he is.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 John 3:1 (WEB)</strong> — See how great a love the Father has given to us, that we should be called children of God! For this cause the world doesn’t know us, because it didn’t know him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 John 2:29</strong> — If you know that he is righteous, you know that everyone who practices righteousness has been born of him.</p>
+<p><strong>1 John 3:2</strong> — Beloved, now we are children of God. It is not yet revealed what we will be; but we know that when he is revealed, we will be like him, for we will see him just as he is.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold, what manner of love
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Identity as children of God
 ### Chapter Insight
 
 This chapter celebrates believers' identity as children of God. The key verse emphasizes that genuine faith produces righteous living and love for others.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 John 4:8</div>
+::: {.key-verse}
+**1 John 4:8 (KJV)**
+:::
 
-<div class="identifier">God is love</div>
+::: {.scripture-text}
+> He that loveth not knoweth not God; for God is love.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 John 4:7</strong> — Beloved, let us love one another: for love is of God; and every one that loveth is born of God, and knoweth God.</p>
+<p><strong>1 John 4:9</strong> — In this was manifested the love of God toward us, because that God sent his only begotten Son into the world, that we might live through him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 John 4:8 (WEB)</strong> — He who doesn’t love doesn’t know God, for God is love.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 John 4:7</strong> — Beloved, let’s love one another, for love is of God; and everyone who loves has been born of God and knows God.</p>
+<p><strong>1 John 4:9</strong> — By this God’s love was revealed in us, that God has sent his only born Son into the world that we might live through him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is love
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ One of the most famous statements in Scripture
 ### Chapter Insight
 
 This chapter teaches discernment and the nature of God's love. The key verse declares that God is love and that His love should be reflected in believers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 John 5:13</div>
+::: {.key-verse}
+**1 John 5:13 (KJV)**
+:::
 
-<div class="identifier">That ye may know that ye have eternal life</div>
+::: {.scripture-text}
+> These things have I written unto you that believe on the name of the Son of God; that ye may know that ye have eternal life, and that ye may believe on the name of the Son of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 John 5:12</strong> — He that hath the Son hath life; [and] he that hath not the Son of God hath not life.</p>
+<p><strong>1 John 5:14</strong> — And this is the confidence that we have in him, that, if we ask any thing according to his will, he heareth us:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 John 5:13 (WEB)</strong> — These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 John 5:12</strong> — He who has the Son has the life. He who doesn’t have God’s Son doesn’t have the life.</p>
+<p><strong>1 John 5:14</strong> — This is the boldness which we have toward him, that if we ask anything according to his will, he listens to us.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* That ye may know that ye have eternal life
 
 ### Why This Verse
 
@@ -88,5 +223,5 @@ Assurance of salvation
 ### Chapter Insight
 
 This chapter affirms assurance of salvation through faith in Christ. The key verse emphasizes that eternal life is found in God's Son.
-:::
+::::
 

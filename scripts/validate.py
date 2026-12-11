@@ -1,5 +1,6 @@
 import re, sys
 from collections import Counter, defaultdict
+from scripture import load, passage, TRANSLATIONS
 from common import load_data, CANONICAL_COUNTS, CANONICAL_ORDER, ROOT
 
 def validate(write_report=True):
@@ -22,8 +23,23 @@ def validate(write_report=True):
         for field in ['verse','identifier','why','insight']:
             if not c[field]: errors.append(f"Blank {field}: {c['book']} {c['chapter']}.")
         if c['verse'] and not pattern.match(c['verse']): warnings.append(f"Review verse format: {c['verse']}.")
+    # Independently validate translation coverage and each selected reference.
+    stats=[]
+    for translation in TRANSLATIONS:
+        try:
+            data=load(translation)
+            stats.append(f"{translation}: {sum(len(v) for v in data.values()):,} numbered records across {len(data)} books")
+            for c in chapters:
+                p=passage(c, translation)
+                for v in p['key']:
+                    if not v['text'].strip():
+                        msg=f"{translation}: {v['reference']} has no verse text in this edition."
+                        (errors if translation=='KJV' else warnings).append(msg)
+        except (ValueError, OSError, KeyError) as exc:
+            errors.append(f"{translation}: {exc}")
     status='PASS' if not errors else 'FAIL'
     report=['# Validation Report','',f'**Status:** {status}','',f'- Books: {len(books)} / 66',f'- Chapters: {len(chapters)} / 1,189',f'- Errors: {len(errors)}',f'- Warnings: {len(warnings)}','']
+    report += ['## Scripture datasets',''] + [f'- {x}' for x in stats] + ['']
     if errors:
         report += ['## Errors',''] + [f'- {x}' for x in errors] + ['']
     if warnings:

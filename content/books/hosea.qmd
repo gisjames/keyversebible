@@ -10,12 +10,39 @@ title: "Hosea"
 Hosea portrays God's faithful covenant love despite Israel's spiritual unfaithfulness. The book teaches that God's redeeming love pursues His people even after repeated rebellion.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Hosea 1:2</div>
+::: {.key-verse}
+**Hosea 1:2 (KJV)**
+:::
 
-<div class="identifier">Go, take unto thee a wife of whoredoms</div>
+::: {.scripture-text}
+> The beginning of the word of the LORD by Hosea. And the LORD said to Hosea, Go, take unto thee a wife of whoredoms and children of whoredoms: for the land hath committed great whoredom, \[departing\] from the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 1:1</strong> — The word of the LORD that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, [and] Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.</p>
+<p><strong>Hosea 1:3</strong> — So he went and took Gomer the daughter of Diblaim; which conceived, and bare him a son.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 1:2 (WEB)</strong> — When Yahweh spoke at first by Hosea, Yahweh said to Hosea, “Go, take for yourself a wife of prostitution and children of unfaithfulness; for the land commits great adultery, forsaking Yahweh.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 1:1</strong> — Yahweh’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.</p>
+<p><strong>Hosea 1:3</strong> — So he went and took Gomer the daughter of Diblaim; and she conceived, and bore him a son.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Go, take unto thee a wife of whoredoms
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Symbolic beginning of Hosea's ministry
 ### Chapter Insight
 
 This chapter introduces Hosea's marriage as a symbol of Israel's unfaithfulness. The key verse demonstrates God's continuing covenant purposes despite His people's rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Hosea 2:23</div>
+::: {.key-verse}
+**Hosea 2:23 (KJV)**
+:::
 
-<div class="identifier">I will have mercy upon her that had not obtained mercy</div>
+::: {.scripture-text}
+> And I will sow her unto me in the earth; and I will have mercy upon her that had not obtained mercy; and I will say to \[them which were\] not my people, Thou \[art\] my people; and they shall say, \[Thou art\] my God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 2:22</strong> — And the earth shall hear the corn, and the wine, and the oil; and they shall hear Jezreel.</p>
+<p><strong>Hosea 3:1</strong> — Then said the LORD unto me, Go yet, love a woman beloved of [her] friend, yet an adulteress, according to the love of the LORD toward the children of Israel, who look to other gods, and love flagons of wine.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 2:23 (WEB)</strong> — I will sow her to me in the earth; and I will have mercy on her who had not obtained mercy; and I will tell those who were not my people, ‘You are my people;’ and they will say, ‘You are My God!’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 2:22</strong> — and the earth will respond to the grain, and the new wine, and the oil; and they will respond to Jezreel.</p>
+<p><strong>Hosea 3:1</strong> — Yahweh said to me, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods, and love cakes of raisins.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will have mercy upon her that had not obtained mercy
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Quoted in Romans and 1 Peter
 ### Chapter Insight
 
 This chapter portrays God's judgment and future restoration of Israel. The key verse reveals God's desire to draw His people back into loving relationship with Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Hosea 3:1</div>
+::: {.key-verse}
+**Hosea 3:1 (KJV)**
+:::
 
-<div class="identifier">Love a woman beloved of her friend</div>
+::: {.scripture-text}
+> Then said the LORD unto me, Go yet, love a woman beloved of \[her\] friend, yet an adulteress, according to the love of the LORD toward the children of Israel, who look to other gods, and love flagons of wine.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 2:23</strong> — And I will sow her unto me in the earth; and I will have mercy upon her that had not obtained mercy; and I will say to [them which were] not my people, Thou [art] my people; and they shall say, [Thou art] my God.</p>
+<p><strong>Hosea 3:2</strong> — So I bought her to me for fifteen [pieces] of silver, and [for] an homer of barley, and an half homer of barley:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 3:1 (WEB)</strong> — Yahweh said to me, “Go again, love a woman loved by another, and an adulteress, even as Yahweh loves the children of Israel, though they turn to other gods, and love cakes of raisins.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 2:23</strong> — I will sow her to me in the earth; and I will have mercy on her who had not obtained mercy; and I will tell those who were not my people, ‘You are my people;’ and they will say, ‘You are My God!’”</p>
+<p><strong>Hosea 3:2</strong> — So I bought her for myself for fifteen pieces of silver and a homer and a half of barley.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Love a woman beloved of her friend
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Picture of redeeming love
 ### Chapter Insight
 
 This chapter records Hosea's redemption of his unfaithful wife. The key verse illustrates God's redeeming love toward His wayward people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Hosea 4:6</div>
+::: {.key-verse}
+**Hosea 4:6 (KJV)**
+:::
 
-<div class="identifier">My people are destroyed for lack of knowledge</div>
+::: {.scripture-text}
+> ¶ My people are destroyed for lack of knowledge: because thou hast rejected knowledge, I will also reject thee, that thou shalt be no priest to me: seeing thou hast forgotten the law of thy God, I will also forget thy children.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 4:5</strong> — Therefore shalt thou fall in the day, and the prophet also shall fall with thee in the night, and I will destroy thy mother.</p>
+<p><strong>Hosea 4:7</strong> — As they were increased, so they sinned against me: [therefore] will I change their glory into shame.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 4:6 (WEB)</strong> — My people are destroyed for lack of knowledge. Because you have rejected knowledge, I will also reject you, that you may be no priest to me. Because you have forgotten your God’s law, I will also forget your children.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 4:5</strong> — You will stumble in the day, and the prophet will also stumble with you in the night; and I will destroy your mother.</p>
+<p><strong>Hosea 4:7</strong> — As they were multiplied, so they sinned against me. I will change their glory into shame.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My people are destroyed for lack of knowledge
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ One of Hosea's most quoted verses
 ### Chapter Insight
 
 This chapter accuses Israel of lacking knowledge of God. The key verse warns that spiritual destruction results from rejecting God's truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Hosea 5:15</div>
+::: {.key-verse}
+**Hosea 5:15 (KJV)**
+:::
 
-<div class="identifier">In their affliction they will seek Me early</div>
+::: {.scripture-text}
+> ¶ I will go \[and\] return to my place, till they acknowledge their offence, and seek my face: in their affliction they will seek me early.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 5:14</strong> — For I [will be] unto Ephraim as a lion, and as a young lion to the house of Judah: I, [even] I, will tear and go away; I will take away, and none shall rescue [him].</p>
+<p><strong>Hosea 6:1</strong> — Come, and let us return unto the LORD: for he hath torn, and he will heal us; he hath smitten, and he will bind us up.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 5:15 (WEB)</strong> — I will go and return to my place, until they acknowledge their offense, and seek my face. In their affliction they will seek me earnestly.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 5:14</strong> — For I will be to Ephraim like a lion, and like a young lion to the house of Judah. I myself will tear in pieces and go away. I will carry off, and there will be no one to deliver.</p>
+<p><strong>Hosea 6:1</strong> — “Come! Let’s return to Yahweh; for he has torn us to pieces, and he will heal us; he has injured us, and he will bind up our wounds.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In their affliction they will seek Me early
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Repentance theme
 ### Chapter Insight
 
 This chapter announces judgment upon Israel and Judah. The key verse emphasizes that God disciplines His people to bring them to repentance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Hosea 6:6</div>
+::: {.key-verse}
+**Hosea 6:6 (KJV)**
+:::
 
-<div class="identifier">I desired mercy, and not sacrifice</div>
+::: {.scripture-text}
+> For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 6:5</strong> — Therefore have I hewed [them] by the prophets; I have slain them by the words of my mouth: and thy judgments [are as] the light [that] goeth forth.</p>
+<p><strong>Hosea 6:7</strong> — But they like men have transgressed the covenant: there have they dealt treacherously against me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 6:6 (WEB)</strong> — For I desire mercy, and not sacrifice; and the knowledge of God more than burnt offerings.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 6:5</strong> — Therefore I have cut them to pieces with the prophets; I killed them with the words of my mouth. Your judgments are like a flash of lightning.</p>
+<p><strong>Hosea 6:7</strong> — But they, like Adam, have broken the covenant. They were unfaithful to me there.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I desired mercy, and not sacrifice
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Quoted by Jesus twice in Matthew
 ### Chapter Insight
 
 This chapter calls for sincere repentance and covenant faithfulness. The key verse highlights God's desire for mercy and knowledge of Him rather than empty ritual.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Hosea 7:8</div>
+::: {.key-verse}
+**Hosea 7:8 (KJV)**
+:::
 
-<div class="identifier">Ephraim is a cake not turned</div>
+::: {.scripture-text}
+> Ephraim, he hath mixed himself among the people; Ephraim is a cake not turned.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 7:7</strong> — They are all hot as an oven, and have devoured their judges; all their kings are fallen: [there is] none among them that calleth unto me.</p>
+<p><strong>Hosea 7:9</strong> — Strangers have devoured his strength, and he knoweth [it] not: yea, gray hairs are here and there upon him, yet he knoweth not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 7:8 (WEB)</strong> — Ephraim mixes himself among the nations. Ephraim is a pancake not turned over.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 7:7</strong> — They are all hot as an oven, and devour their judges. All their kings have fallen. There is no one among them who calls to me.</p>
+<p><strong>Hosea 7:9</strong> — Strangers have devoured his strength, and he doesn’t realize it. Indeed, gray hairs are here and there on him, and he doesn’t realize it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ephraim is a cake not turned
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Memorable image of compromise
 ### Chapter Insight
 
 This chapter exposes Israel's hypocrisy and political compromises. The key verse illustrates the instability that comes from divided loyalties.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Hosea 8:7</div>
+::: {.key-verse}
+**Hosea 8:7 (KJV)**
+:::
 
-<div class="identifier">They have sown the wind, and they shall reap the whirlwind</div>
+::: {.scripture-text}
+> For they have sown the wind, and they shall reap the whirlwind: it hath no stalk: the bud shall yield no meal: if so be it yield, the strangers shall swallow it up.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 8:6</strong> — For from Israel [was] it also: the workman made it; therefore it [is] not God: but the calf of Samaria shall be broken in pieces.</p>
+<p><strong>Hosea 8:8</strong> — Israel is swallowed up: now shall they be among the Gentiles as a vessel wherein [is] no pleasure.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 8:7 (WEB)</strong> — For they sow the wind, and they will reap the whirlwind. He has no standing grain. The stalk will yield no head. If it does yield, strangers will swallow it up.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 8:6</strong> — For this is even from Israel! The workman made it, and it is no God; indeed, the calf of Samaria shall be broken in pieces.</p>
+<p><strong>Hosea 8:8</strong> — Israel is swallowed up. Now they are among the nations like a worthless thing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They have sown the wind, and they shall reap the whirlwind
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Frequently quoted principle
 ### Chapter Insight
 
 This chapter warns of the consequences of sowing rebellion. The key verse teaches that people reap the results of their actions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Hosea 9:17</div>
+::: {.key-verse}
+**Hosea 9:17 (KJV)**
+:::
 
-<div class="identifier">They shall be wanderers among the nations</div>
+::: {.scripture-text}
+> My God will cast them away, because they did not hearken unto him: and they shall be wanderers among the nations.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 9:16</strong> — Ephraim is smitten, their root is dried up, they shall bear no fruit: yea, though they bring forth, yet will I slay [even] the beloved [fruit] of their womb.</p>
+<p><strong>Hosea 10:1</strong> — Israel [is] an empty vine, he bringeth forth fruit unto himself: according to the multitude of his fruit he hath increased the altars; according to the goodness of his land they have made goodly images.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 9:17 (WEB)</strong> — My God will cast them away, because they didn’t listen to him; and they will be wanderers among the nations.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 9:16</strong> — Ephraim is struck. Their root has dried up. They will bear no fruit. Even though they give birth, yet I will kill the beloved ones of their womb.”</p>
+<p><strong>Hosea 10:1</strong> — Israel is a luxuriant vine that produces his fruit. According to the abundance of his fruit he has multiplied his altars. As their land has prospered, they have adorned their sacred stones.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall be wanderers among the nations
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Consequence of rebellion
 ### Chapter Insight
 
 This chapter announces coming judgment and exile. The key verse emphasizes the consequences of persistent unfaithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Hosea 10:12</div>
+::: {.key-verse}
+**Hosea 10:12 (KJV)**
+:::
 
-<div class="identifier">Sow to yourselves in righteousness</div>
+::: {.scripture-text}
+> Sow to yourselves in righteousness, reap in mercy; break up your fallow ground: for \[it is\] time to seek the LORD, till he come and rain righteousness upon you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 10:11</strong> — And Ephraim [is as] an heifer [that is] taught, [and] loveth to tread out [the corn;] but I passed over upon her fair neck: I will make Ephraim to ride; Judah shall plow, [and] Jacob shall break his clods.</p>
+<p><strong>Hosea 10:13</strong> — Ye have plowed wickedness, ye have reaped iniquity; ye have eaten the fruit of lies: because thou didst trust in thy way, in the multitude of thy mighty men.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 10:12 (WEB)</strong> — Sow to yourselves in righteousness, reap according to kindness. Break up your fallow ground, for it is time to seek Yahweh, until he comes and rains righteousness on you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 10:11</strong> — Ephraim is a trained heifer that loves to thresh, so I will put a yoke on her beautiful neck. I will set a rider on Ephraim. Judah will plow. Jacob will break his clods.</p>
+<p><strong>Hosea 10:13</strong> — You have plowed wickedness. You have reaped iniquity. You have eaten the fruit of lies, for you trusted in your way, in the multitude of your mighty men.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Sow to yourselves in righteousness
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Call to spiritual renewal
 ### Chapter Insight
 
 This chapter condemns Israel's prosperity without devotion. The key verse calls God's people to seek the Lord and pursue righteousness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Hosea 11:1</div>
+::: {.key-verse}
+**Hosea 11:1 (KJV)**
+:::
 
-<div class="identifier">Out of Egypt have I called My son</div>
+::: {.scripture-text}
+> When Israel \[was\] a child, then I loved him, and called my son out of Egypt.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 10:15</strong> — So shall Beth-el do unto you because of your great wickedness: in a morning shall the king of Israel utterly be cut off.</p>
+<p><strong>Hosea 11:2</strong> — [As] they called them, so they went from them: they sacrificed unto Baalim, and burned incense to graven images.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 11:1 (WEB)</strong> — “When Israel was a child, then I loved him, and called my son out of Egypt.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 10:15</strong> — So Bethel will do to you because of your great wickedness. At daybreak the king of Israel will be destroyed.</p>
+<p><strong>Hosea 11:2</strong> — They called to them, so they went from them. They sacrificed to the Baals, and burned incense to engraved images.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Out of Egypt have I called My son
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Quoted in Matthew regarding Christ
 ### Chapter Insight
 
 This chapter reveals God's fatherly love for Israel. The key verse expresses God's compassion even toward a rebellious people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Hosea 12:6</div>
+::: {.key-verse}
+**Hosea 12:6 (KJV)**
+:::
 
-<div class="identifier">Turn thou to thy God</div>
+::: {.scripture-text}
+> Therefore turn thou to thy God: keep mercy and judgment, and wait on thy God continually.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 12:5</strong> — Even the LORD God of hosts; the LORD [is] his memorial.</p>
+<p><strong>Hosea 12:7</strong> — ¶ [He is] a merchant, the balances of deceit [are] in his hand: he loveth to oppress.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 12:6 (WEB)</strong> — Therefore turn to your God. Keep kindness and justice, and wait continually for your God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 12:5</strong> — even Yahweh, the God of Armies. Yahweh is his name of renown!</p>
+<p><strong>Hosea 12:7</strong> — A merchant has dishonest scales in his hand. He loves to defraud.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Turn thou to thy God
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Call to covenant faithfulness
 ### Chapter Insight
 
 This chapter reviews Israel's history and continued need for repentance. The key verse calls for steadfast love, justice, and dependence upon God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Hosea 13:14</div>
+::: {.key-verse}
+**Hosea 13:14 (KJV)**
+:::
 
-<div class="identifier">O death, I will be thy plagues</div>
+::: {.scripture-text}
+> I will ransom them from the power of the grave; I will redeem them from death: O death, I will be thy plagues; O grave, I will be thy destruction: repentance shall be hid from mine eyes.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 13:13</strong> — The sorrows of a travailing woman shall come upon him: he [is] an unwise son; for he should not stay long in [the place of] the breaking forth of children.</p>
+<p><strong>Hosea 13:15</strong> — ¶ Though he be fruitful among [his] brethren, an east wind shall come, the wind of the LORD shall come up from the wilderness, and his spring shall become dry, and his fountain shall be dried up: he shall spoil the treasure of all pleasant vessels.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 13:14 (WEB)</strong> — I will ransom them from the power of Sheol. I will redeem them from death! Death, where are your plagues? Sheol, where is your destruction? “Compassion will be hidden from my eyes.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 13:13</strong> — The sorrows of a travailing woman will come on him. He is an unwise son, for when it is time, he doesn’t come to the opening of the womb.</p>
+<p><strong>Hosea 13:15</strong> — Though he is fruitful among his brothers, an east wind will come, the breath of Yahweh coming up from the wilderness; and his spring will become dry, and his fountain will be dried up. He will plunder the storehouse of treasure.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* O death, I will be thy plagues
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Quoted in 1 Corinthians 15
 ### Chapter Insight
 
 This chapter warns of judgment resulting from idolatry. The key verse reminds Israel that God alone is their Savior.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Hosea 14:9</div>
+::: {.key-verse}
+**Hosea 14:9 (KJV)**
+:::
 
-<div class="identifier">Who is wise, and he shall understand these things?</div>
+::: {.scripture-text}
+> Who \[is\] wise, and he shall understand these \[things\]? prudent, and he shall know them? for the ways of the LORD \[are\] right, and the just shall walk in them: but the transgressors shall fall therein.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hosea 14:8</strong> — Ephraim [shall say], What have I to do any more with idols? I have heard [him], and observed him: I [am] like a green fir tree. From me is thy fruit found.</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hosea 14:9 (WEB)</strong> — Who is wise, that he may understand these things? Who is prudent, that he may know them? For the ways of Yahweh are right, and the righteous walk in them, but the rebellious stumble in them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hosea 14:8</strong> — Ephraim, what have I to do any more with idols? I answer, and will take care of him. I am like a green cypress tree; from me your fruit is found.”</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Who is wise, and he shall understand these things?
 
 ### Why This Verse
 
@@ -232,5 +610,5 @@ Book's concluding wisdom statement
 ### Chapter Insight
 
 This chapter concludes with a call to repentance and a promise of restoration. The key verse reveals God's willingness to heal and restore those who return to Him.
-:::
+::::
 

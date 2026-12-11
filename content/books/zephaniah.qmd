@@ -10,12 +10,39 @@ title: "Zephaniah"
 Zephaniah proclaims the coming Day of the Lord while promising restoration for the faithful remnant. The book teaches that judgment and hope coexist in God's redemptive plan.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Zephaniah 1:12</div>
+::: {.key-verse}
+**Zephaniah 1:12 (KJV)**
+:::
 
-<div class="identifier">I will search Jerusalem with lamps</div>
+::: {.scripture-text}
+> And it shall come to pass at that time, \[that\] I will search Jerusalem with candles, and punish the men that are settled on their lees: that say in their heart, The LORD will not do good, neither will he do evil.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zephaniah 1:11</strong> — Howl, ye inhabitants of Maktesh, for all the merchant people are cut down; all they that bear silver are cut off.</p>
+<p><strong>Zephaniah 1:13</strong> — Therefore their goods shall become a booty, and their houses a desolation: they shall also build houses, but not inhabit [them;] and they shall plant vineyards, but not drink the wine thereof.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zephaniah 1:12 (WEB)</strong> — It will happen at that time, that I will search Jerusalem with lamps, and I will punish the men who are settled on their dregs, who say in their heart, “Yahweh will not do good, neither will he do evil.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zephaniah 1:11</strong> — Wail, you inhabitants of Maktesh, for all the people of Canaan are undone! All those who were loaded with silver are cut off.</p>
+<p><strong>Zephaniah 1:13</strong> — Their wealth will become a plunder, and their houses a desolation. Yes, they will build houses, but won’t inhabit them. They will plant vineyards, but won’t drink their wine.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will search Jerusalem with lamps
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Divine judgment
 ### Chapter Insight
 
 This chapter announces the coming Day of the Lord and judgment upon Judah's sin. The key verse emphasizes that complacency and spiritual indifference will not escape God's scrutiny.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Zephaniah 2:3</div>
+::: {.key-verse}
+**Zephaniah 2:3 (KJV)**
+:::
 
-<div class="identifier">Seek ye the LORD</div>
+::: {.scripture-text}
+> Seek ye the LORD, all ye meek of the earth, which have wrought his judgment; seek righteousness, seek meekness: it may be ye shall be hid in the day of the LORD’s anger.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zephaniah 2:2</strong> — Before the decree bring forth, [before] the day pass as the chaff, before the fierce anger of the LORD come upon you, before the day of the LORD’s anger come upon you.</p>
+<p><strong>Zephaniah 2:4</strong> — ¶ For Gaza shall be forsaken, and Ashkelon a desolation: they shall drive out Ashdod at the noon day, and Ekron shall be rooted up.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zephaniah 2:3 (WEB)</strong> — Seek Yahweh, all you humble of the land, who have kept his ordinances. Seek righteousness. Seek humility. It may be that you will be hidden in the day of Yahweh’s anger.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zephaniah 2:2</strong> — before the appointed time when the day passes as the chaff, before the fierce anger of Yahweh comes on you, before the day of Yahweh’s anger comes on you.</p>
+<p><strong>Zephaniah 2:4</strong> — For Gaza will be forsaken, and Ashkelon a desolation. They will drive out Ashdod at noonday, and Ekron will be rooted up.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seek ye the LORD
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Call to repentance
 ### Chapter Insight
 
 This chapter calls for repentance and warns surrounding nations of coming judgment. The key verse encourages humility and seeking the Lord before judgment falls.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Zephaniah 3:17</div>
+::: {.key-verse}
+**Zephaniah 3:17 (KJV)**
+:::
 
-<div class="identifier">The LORD thy God in the midst of thee is mighty</div>
+::: {.scripture-text}
+> The LORD thy God in the midst of thee \[is\] mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zephaniah 3:16</strong> — In that day it shall be said to Jerusalem, Fear thou not: [and to] Zion, Let not thine hands be slack.</p>
+<p><strong>Zephaniah 3:18</strong> — I will gather [them that are] sorrowful for the solemn assembly, [who] are of thee, [to whom] the reproach of it [was] a burden.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zephaniah 3:17 (WEB)</strong> — Yahweh, your God, is among you, a mighty one who will save. He will rejoice over you with joy. He will calm you in his love. He will rejoice over you with singing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zephaniah 3:16</strong> — In that day, it will be said to Jerusalem, “Don’t be afraid, Zion. Don’t let your hands be weak.”</p>
+<p><strong>Zephaniah 3:18</strong> — I will remove those who grieve about the appointed feasts from you. They are a burden and a reproach to you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD thy God in the midst of thee is mighty
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ One of the most beloved prophetic promises
 ### Chapter Insight
 
 This chapter moves from judgment to restoration and joy. The key verse reveals God's delight in redeeming and rejoicing over His restored people.
-:::
+::::
 

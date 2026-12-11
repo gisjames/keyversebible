@@ -10,12 +10,39 @@ title: "Nehemiah"
 Nehemiah recounts the rebuilding of Jerusalem's walls and the spiritual renewal of God's people. The book teaches that prayerful leadership and faithful obedience accomplish God's work.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Nehemiah 1:4</div>
+::: {.key-verse}
+**Nehemiah 1:4 (KJV)**
+:::
 
-<div class="identifier">I sat down and wept</div>
+::: {.scripture-text}
+> ¶ And it came to pass, when I heard these words, that I sat down and wept, and mourned \[certain\] days, and fasted, and prayed before the God of heaven,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 1:3</strong> — And they said unto me, The remnant that are left of the captivity there in the province [are] in great affliction and reproach: the wall of Jerusalem also [is] broken down, and the gates thereof are burned with fire.</p>
+<p><strong>Nehemiah 1:5</strong> — And said, I beseech thee, O LORD God of heaven, the great and terrible God, that keepeth covenant and mercy for them that love him and observe his commandments:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 1:4 (WEB)</strong> — When I heard these words, I sat down and wept, and mourned several days; and I fasted and prayed before the God of heaven,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 1:3</strong> — They said to me, “The remnant who are left of the captivity there in the province are in great affliction and reproach. The wall of Jerusalem is also broken down, and its gates are burned with fire.”</p>
+<p><strong>Nehemiah 1:5</strong> — and said, “I beg you, Yahweh, the God of heaven, the great and awesome God who keeps covenant and loving kindness with those who love him and keep his commandments,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I sat down and wept
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Nehemiah's burden begins
 ### Chapter Insight
 
 This chapter records Nehemiah's grief and prayer concerning Jerusalem's condition. The key verse demonstrates how godly leadership begins with prayer and burden for God's people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Nehemiah 2:18</div>
+::: {.key-verse}
+**Nehemiah 2:18 (KJV)**
+:::
 
-<div class="identifier">Let us rise up and build</div>
+::: {.scripture-text}
+> Then I told them of the hand of my God which was good upon me; as also the king’s words that he had spoken unto me. And they said, Let us rise up and build. So they strengthened their hands for \[this\] good \[work\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 2:17</strong> — ¶ Then said I unto them, Ye see the distress that we [are] in, how Jerusalem [lieth] waste, and the gates thereof are burned with fire: come, and let us build up the wall of Jerusalem, that we be no more a reproach.</p>
+<p><strong>Nehemiah 2:19</strong> — But when Sanballat the Horonite, and Tobiah the servant, the Ammonite, and Geshem the Arabian, heard [it], they laughed us to scorn, and despised us, and said, What [is] this thing that ye do? will ye rebel against the king?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 2:18 (WEB)</strong> — I told them about the hand of my God which was good on me, and also about the king’s words that he had spoken to me. They said, “Let’s rise up and build.” So they strengthened their hands for the good work.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 2:17</strong> — Then I said to them, “You see the bad situation that we are in, how Jerusalem lies waste, and its gates are burned with fire. Come, let’s build up the wall of Jerusalem, that we won’t be disgraced.”</p>
+<p><strong>Nehemiah 2:19</strong> — But when Sanballat the Horonite, Tobiah the Ammonite servant, and Geshem the Arabian, heard it, they ridiculed us and despised us, and said, “What is this thing that you are doing? Will you rebel against the king?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let us rise up and build
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Vision casting and leadership
 ### Chapter Insight
 
 This chapter recounts Nehemiah's commission by the king and arrival in Jerusalem. The key verse highlights God's favor in opening doors for His work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Nehemiah 3:5</div>
+::: {.key-verse}
+**Nehemiah 3:5 (KJV)**
+:::
 
-<div class="identifier">Their nobles put not their necks to the work</div>
+::: {.scripture-text}
+> And next unto them the Tekoites repaired; but their nobles put not their necks to the work of their Lord.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 3:4</strong> — And next unto them repaired Meremoth the son of Urijah, the son of Koz. And next unto them repaired Meshullam the son of Berechiah, the son of Meshezabeel. And next unto them repaired Zadok the son of Baana.</p>
+<p><strong>Nehemiah 3:6</strong> — Moreover the old gate repaired Jehoiada the son of Paseah, and Meshullam the son of Besodeiah; they laid the beams thereof, and set up the doors thereof, and the locks thereof, and the bars thereof.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 3:5 (WEB)</strong> — Next to them, the Tekoites made repairs; but their nobles didn’t put their necks to the Lord’s work.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 3:4</strong> — Next to them, Meremoth the son of Uriah, the son of Hakkoz made repairs. Next to them, Meshullam the son of Berechiah, the son of Meshezabel made repairs. Next to them, Zadok the son of Baana made repairs.</p>
+<p><strong>Nehemiah 3:6</strong> — Joiada the son of Paseah and Meshullam the son of Besodeiah repaired the old gate. They laid its beams and set up its doors, its bolts, and its bars.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Their nobles put not their necks to the work
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Memorable note on unwillingness
 ### Chapter Insight
 
 This chapter lists those rebuilding Jerusalem's walls. The key verse emphasizes unity and shared responsibility in accomplishing God's purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Nehemiah 4:14</div>
+::: {.key-verse}
+**Nehemiah 4:14 (KJV)**
+:::
 
-<div class="identifier">Be not afraid of them</div>
+::: {.scripture-text}
+> And I looked, and rose up, and said unto the nobles, and to the rulers, and to the rest of the people, Be not ye afraid of them: remember the Lord, \[which is\] great and terrible, and fight for your brethren, your sons, and your daughters, your wives, and your houses.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 4:13</strong> — ¶ Therefore set I in the lower places behind the wall, [and] on the higher places, I even set the people after their families with their swords, their spears, and their bows.</p>
+<p><strong>Nehemiah 4:15</strong> — And it came to pass, when our enemies heard that it was known unto us, and God had brought their counsel to nought, that we returned all of us to the wall, every one unto his work.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 4:14 (WEB)</strong> — I looked, and rose up, and said to the nobles, to the rulers, and to the rest of the people, “Don’t be afraid of them! Remember the Lord, who is great and awesome, and fight for your brothers, your sons, your daughters, your wives, and your houses.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 4:13</strong> — Therefore I set guards in the lowest parts of the space behind the wall, in the open places. I set the people by family groups with their swords, their spears, and their bows.</p>
+<p><strong>Nehemiah 4:15</strong> — When our enemies heard that it was known to us, and God had brought their counsel to nothing, all of us returned to the wall, everyone to his work.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be not afraid of them
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Encouragement during opposition
 ### Chapter Insight
 
 This chapter records opposition to the rebuilding effort. The key verse demonstrates perseverance through prayer and vigilance amid opposition.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Nehemiah 5:19</div>
+::: {.key-verse}
+**Nehemiah 5:19 (KJV)**
+:::
 
-<div class="identifier">Remember me, O my God, for good</div>
+::: {.scripture-text}
+> Think upon me, my God, for good, \[according\] to all that I have done for this people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 5:18</strong> — Now [that] which was prepared [for me] daily [was] one ox [and] six choice sheep; also fowls were prepared for me, and once in ten days store of all sorts of wine: yet for all this required not I the bread of the governor, because the bondage was heavy upon this people.</p>
+<p><strong>Nehemiah 6:1</strong> — Now it came to pass, when Sanballat, and Tobiah, and Geshem the Arabian, and the rest of our enemies, heard that I had builded the wall, and [that] there was no breach left therein; (though at that time I had not set up the doors upon the gates;)</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 5:19 (WEB)</strong> — Remember me, my God, for all the good that I have done for this people.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 5:18</strong> — Now that which was prepared for one day was one ox and six choice sheep. Also fowls were prepared for me, and once in ten days a store of all sorts of wine. Yet for all this, I didn’t demand the governor’s pay, because the bondage was heavy on this people.</p>
+<p><strong>Nehemiah 6:1</strong> — Now when it was reported to Sanballat, Tobiah, Geshem the Arabian, and to the rest of our enemies that I had built the wall, and that there was no breach left in it (though even to that time I had not set up the doors in the gates),</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Remember me, O my God, for good
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Nehemiah's recurring prayer
 ### Chapter Insight
 
 This chapter addresses injustice among God's people. The key verse emphasizes compassion and integrity within the covenant community.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Nehemiah 6:3</div>
+::: {.key-verse}
+**Nehemiah 6:3 (KJV)**
+:::
 
-<div class="identifier">I am doing a great work</div>
+::: {.scripture-text}
+> And I sent messengers unto them, saying, I \[am\] doing a great work, so that I cannot come down: why should the work cease, whilst I leave it, and come down to you?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 6:2</strong> — That Sanballat and Geshem sent unto me, saying, Come, let us meet together in [some one of] the villages in the plain of Ono. But they thought to do me mischief.</p>
+<p><strong>Nehemiah 6:4</strong> — Yet they sent unto me four times after this sort; and I answered them after the same manner.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 6:3 (WEB)</strong> — I sent messengers to them, saying, “I am doing a great work, so that I can’t come down. Why should the work cease while I leave it and come down to you?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 6:2</strong> — Sanballat and Geshem sent to me, saying, “Come! Let’s meet together in the villages in the plain of Ono.” But they intended to harm me.</p>
+<p><strong>Nehemiah 6:4</strong> — They sent to me four times like this; and I answered them the same way.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am doing a great work
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of Nehemiah's most quoted verses
 ### Chapter Insight
 
 This chapter recounts attempts to stop Nehemiah through intimidation and deception. The key verse highlights steadfast commitment to God's calling.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Nehemiah 7:2</div>
+::: {.key-verse}
+**Nehemiah 7:2 (KJV)**
+:::
 
-<div class="identifier">He was a faithful man and feared God</div>
+::: {.scripture-text}
+> That I gave my brother Hanani, and Hananiah the ruler of the palace, charge over Jerusalem: for he \[was\] a faithful man, and feared God above many.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 7:1</strong> — Now it came to pass, when the wall was built, and I had set up the doors, and the porters and the singers and the Levites were appointed,</p>
+<p><strong>Nehemiah 7:3</strong> — And I said unto them, Let not the gates of Jerusalem be opened until the sun be hot; and while they stand by, let them shut the doors, and bar [them:] and appoint watches of the inhabitants of Jerusalem, every one in his watch, and every one [to be] over against his house.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 7:2 (WEB)</strong> — I put my brother Hanani, and Hananiah the governor of the fortress, in charge of Jerusalem; for he was a faithful man and feared God above many.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 7:1</strong> — Now when the wall was built and I had set up the doors, and the gatekeepers and the singers and the Levites were appointed,</p>
+<p><strong>Nehemiah 7:3</strong> — I said to them, “Don’t let the gates of Jerusalem be opened until the sun is hot; and while they stand guard, let them shut the doors, and you bar them; and appoint watches of the inhabitants of Jerusalem, everyone in his watch, with everyone near his house.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He was a faithful man and feared God
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Leadership qualification
 ### Chapter Insight
 
 This chapter records the completion of the wall and the registration of the people. The key verse emphasizes faithful stewardship and organization.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Nehemiah 8:10</div>
+::: {.key-verse}
+**Nehemiah 8:10 (KJV)**
+:::
 
-<div class="identifier">The joy of the LORD is your strength</div>
+::: {.scripture-text}
+> Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for \[this\] day \[is\] holy unto our Lord: neither be ye sorry; for the joy of the LORD is your strength.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 8:9</strong> — ¶ And Nehemiah, which [is] the Tirshatha, and Ezra the priest the scribe, and the Levites that taught the people, said unto all the people, This day [is] holy unto the LORD your God; mourn not, nor weep. For all the people wept, when they heard the words of the law.</p>
+<p><strong>Nehemiah 8:11</strong> — So the Levites stilled all the people, saying, Hold your peace, for the day [is] holy; neither be ye grieved.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 8:10 (WEB)</strong> — Then he said to them, “Go your way. Eat the fat, drink the sweet, and send portions to him for whom nothing is prepared, for today is holy to our Lord. Don’t be grieved, for the joy of Yahweh is your strength.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 8:9</strong> — Nehemiah, who was the governor, Ezra the priest and scribe, and the Levites who taught the people said to all the people, “Today is holy to Yahweh your God. Don’t mourn, nor weep.” For all the people wept when they heard the words of the law.</p>
+<p><strong>Nehemiah 8:11</strong> — So the Levites calmed all the people, saying, “Hold your peace, for the day is holy. Don’t be grieved.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The joy of the LORD is your strength
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Most famous verse in Nehemiah
 ### Chapter Insight
 
 This chapter describes the public reading of God's Law. The key verse reveals the transforming power of God's Word and the joy found in Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Nehemiah 9:17</div>
+::: {.key-verse}
+**Nehemiah 9:17 (KJV)**
+:::
 
-<div class="identifier">Thou art a God ready to pardon</div>
+::: {.scripture-text}
+> And refused to obey, neither were mindful of thy wonders that thou didst among them; but hardened their necks, and in their rebellion appointed a captain to return to their bondage: but thou \[art\] a God ready to pardon, gracious and merciful, slow to anger, and of great kindness, and forsookest them not.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 9:16</strong> — But they and our fathers dealt proudly, and hardened their necks, and hearkened not to thy commandments,</p>
+<p><strong>Nehemiah 9:18</strong> — Yea, when they had made them a molten calf, and said, This [is] thy God that brought thee up out of Egypt, and had wrought great provocations;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 9:17 (WEB)</strong> — and refused to obey. They weren’t mindful of your wonders that you did among them, but hardened their neck, and in their rebellion appointed a captain to return to their bondage. But you are a God ready to pardon, gracious and merciful, slow to anger, and abundant in loving kindness, and didn’t forsake them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 9:16</strong> — “But they and our fathers behaved proudly, hardened their neck, didn’t listen to your commandments,</p>
+<p><strong>Nehemiah 9:18</strong> — Yes, when they had made themselves a molded calf, and said, ‘This is your God who brought you up out of Egypt,’ and had committed awful blasphemies,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou art a God ready to pardon
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Great prayer of confession
 ### Chapter Insight
 
 This chapter records Israel's confession and review of God's faithfulness. The key verse highlights God's mercy despite repeated human failure.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Nehemiah 10:39</div>
+::: {.key-verse}
+**Nehemiah 10:39 (KJV)**
+:::
 
-<div class="identifier">We will not forsake the house of our God</div>
+::: {.scripture-text}
+> For the children of Israel and the children of Levi shall bring the offering of the corn, of the new wine, and the oil, unto the chambers, where \[are\] the vessels of the sanctuary, and the priests that minister, and the porters, and the singers: and we will not forsake the house of our God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 10:38</strong> — And the priest the son of Aaron shall be with the Levites, when the Levites take tithes: and the Levites shall bring up the tithe of the tithes unto the house of our God, to the chambers, into the treasure house.</p>
+<p><strong>Nehemiah 11:1</strong> — And the rulers of the people dwelt at Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts [to dwell] in [other] cities.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 10:39 (WEB)</strong> — For the children of Israel and the children of Levi shall bring the wave offering of the grain, of the new wine, and of the oil, to the rooms where the vessels of the sanctuary are, and the priests who minister, with the gatekeepers and the singers. We will not forsake the house of our God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 10:38</strong> — The priest, the descendant of Aaron, shall be with the Levites when the Levites take tithes. The Levites shall bring up the tithe of the tithes to the house of our God, to the rooms, into the treasure house.</p>
+<p><strong>Nehemiah 11:1</strong> — The princes of the people lived in Jerusalem. The rest of the people also cast lots to bring one of ten to dwell in Jerusalem, the holy city, and nine parts in the other cities.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We will not forsake the house of our God
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Covenant commitment
 ### Chapter Insight
 
 This chapter contains the people's covenant commitment. The key verse emphasizes renewed dedication to obey God's commands.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Nehemiah 11:2</div>
+::: {.key-verse}
+**Nehemiah 11:2 (KJV)**
+:::
 
-<div class="identifier">The people blessed the volunteers</div>
+::: {.scripture-text}
+> And the people blessed all the men, that willingly offered themselves to dwell at Jerusalem.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 11:1</strong> — And the rulers of the people dwelt at Jerusalem: the rest of the people also cast lots, to bring one of ten to dwell in Jerusalem the holy city, and nine parts [to dwell] in [other] cities.</p>
+<p><strong>Nehemiah 11:3</strong> — ¶ Now these [are] the chief of the province that dwelt in Jerusalem: but in the cities of Judah dwelt every one in his possession in their cities, [to wit], Israel, the priests, and the Levites, and the Nethinims, and the children of Solomon’s servants.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 11:2 (WEB)</strong> — The people blessed all the men who willingly offered themselves to dwell in Jerusalem.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 11:1</strong> — The princes of the people lived in Jerusalem. The rest of the people also cast lots to bring one of ten to dwell in Jerusalem, the holy city, and nine parts in the other cities.</p>
+<p><strong>Nehemiah 11:3</strong> — Now these are the chiefs of the province who lived in Jerusalem; but in the cities of Judah, everyone lived in his possession in their cities—Israel, the priests, the Levites, the temple servants, and the children of Solomon’s servants.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The people blessed the volunteers
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Sacrificial service
 ### Chapter Insight
 
 This chapter records the repopulation of Jerusalem. The key verse demonstrates willingness to sacrifice personal comfort for God's purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Nehemiah 12:43</div>
+::: {.key-verse}
+**Nehemiah 12:43 (KJV)**
+:::
 
-<div class="identifier">The joy of Jerusalem was heard afar off</div>
+::: {.scripture-text}
+> Also that day they offered great sacrifices, and rejoiced: for God had made them rejoice with great joy: the wives also and the children rejoiced: so that the joy of Jerusalem was heard even afar off.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 12:42</strong> — And Maaseiah, and Shemaiah, and Eleazar, and Uzzi, and Jehohanan, and Malchijah, and Elam, and Ezer. And the singers sang loud, with Jezrahiah [their] overseer.</p>
+<p><strong>Nehemiah 12:44</strong> — ¶ And at that time were some appointed over the chambers for the treasures, for the offerings, for the firstfruits, and for the tithes, to gather into them out of the fields of the cities the portions of the law for the priests and Levites: for Judah rejoiced for the priests and for the Levites that waited.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 12:43 (WEB)</strong> — They offered great sacrifices that day, and rejoiced, for God had made them rejoice with great joy; and the women and the children also rejoiced, so that the joy of Jerusalem was heard even far away.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 12:42</strong> — and Maaseiah, Shemaiah, Eleazar, Uzzi, Jehohanan, Malchijah, Elam, and Ezer. The singers sang loud, with Jezrahiah their overseer.</p>
+<p><strong>Nehemiah 12:44</strong> — On that day, men were appointed over the rooms for the treasures, for the wave offerings, for the first fruits, and for the tithes, to gather into them according to the fields of the cities the portions appointed by the law for the priests and Levites; for Judah rejoiced for the priests and for the Levites who served.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The joy of Jerusalem was heard afar off
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Dedication celebration
 ### Chapter Insight
 
 This chapter celebrates the dedication of Jerusalem's wall. The key verse highlights joyful worship in response to God's faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Nehemiah 13:31</div>
+::: {.key-verse}
+**Nehemiah 13:31 (KJV)**
+:::
 
-<div class="identifier">Remember me, O my God, for good</div>
+::: {.scripture-text}
+> And for the wood offering, at times appointed, and for the firstfruits. Remember me, O my God, for good.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nehemiah 13:30</strong> — Thus cleansed I them from all strangers, and appointed the wards of the priests and the Levites, every one in his business;</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nehemiah 13:31 (WEB)</strong> — and for the wood offering, at appointed times, and for the first fruits. Remember me, my God, for good.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nehemiah 13:30</strong> — Thus I cleansed them from all foreigners and appointed duties for the priests and for the Levites, everyone in his work;</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Remember me, O my God, for good
 
 ### Why This Verse
 
@@ -216,5 +567,5 @@ Closing prayer
 ### Chapter Insight
 
 This chapter recounts Nehemiah's final reforms. The key verse emphasizes the ongoing need for spiritual vigilance and obedience.
-:::
+::::
 

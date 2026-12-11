@@ -10,12 +10,39 @@ title: "Galatians"
 Galatians passionately defends the truth that salvation comes by grace alone through faith alone in Christ alone.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Galatians 1:10</div>
+::: {.key-verse}
+**Galatians 1:10 (KJV)**
+:::
 
-<div class="identifier">If I yet pleased men, I should not be the servant of Christ</div>
+::: {.scripture-text}
+> For do I now persuade men, or God? or do I seek to please men? for if I yet pleased men, I should not be the servant of Christ.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Galatians 1:9</strong> — As we said before, so say I now again, If any [man] preach any other gospel unto you than that ye have received, let him be accursed.</p>
+<p><strong>Galatians 1:11</strong> — But I certify you, brethren, that the gospel which was preached of me is not after man.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Galatians 1:10 (WEB)</strong> — For am I now seeking the favor of men, or of God? Or am I striving to please men? For if I were still pleasing men, I wouldn’t be a servant of Christ.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Galatians 1:9</strong> — As we have said before, so I now say again: if any man preaches to you any “good news” other than that which you received, let him be cursed.</p>
+<p><strong>Galatians 1:11</strong> — But I make known to you, brothers, concerning the Good News which was preached by me, that it is not according to man.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If I yet pleased men, I should not be the servant of Christ
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Independence of the gospel
 ### Chapter Insight
 
 This chapter defends the divine origin of the gospel Paul preached. The key verse emphasizes that the gospel comes from Jesus Christ, not human invention.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Galatians 2:20</div>
+::: {.key-verse}
+**Galatians 2:20 (KJV)**
+:::
 
-<div class="identifier">I am crucified with Christ</div>
+::: {.scripture-text}
+> I am crucified with Christ: nevertheless I live; yet not I, but Christ liveth in me: and the life which I now live in the flesh I live by the faith of the Son of God, who loved me, and gave himself for me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Galatians 2:19</strong> — For I through the law am dead to the law, that I might live unto God.</p>
+<p><strong>Galatians 2:21</strong> — I do not frustrate the grace of God: for if righteousness [come] by the law, then Christ is dead in vain.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Galatians 2:20 (WEB)</strong> — I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Galatians 2:19</strong> — For I through the law died to the law, that I might live to God.</p>
+<p><strong>Galatians 2:21</strong> — I don’t reject the grace of God. For if righteousness is through the law, then Christ died for nothing!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am crucified with Christ
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ One of Paul's most quoted verses
 ### Chapter Insight
 
 This chapter defends justification by faith and recounts Paul's confrontation with Peter. The key verse teaches that a person is justified by faith in Christ rather than works of the law.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Galatians 3:28</div>
+::: {.key-verse}
+**Galatians 3:28 (KJV)**
+:::
 
-<div class="identifier">Neither Jew nor Greek</div>
+::: {.scripture-text}
+> There is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female: for ye are all one in Christ Jesus.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Galatians 3:27</strong> — For as many of you as have been baptized into Christ have put on Christ.</p>
+<p><strong>Galatians 3:29</strong> — And if ye [be] Christ’s, then are ye Abraham’s seed, and heirs according to the promise.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Galatians 3:28 (WEB)</strong> — There is neither Jew nor Greek, there is neither slave nor free man, there is neither male nor female; for you are all one in Christ Jesus.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Galatians 3:27</strong> — For as many of you as were baptized into Christ have put on Christ.</p>
+<p><strong>Galatians 3:29</strong> — If you are Christ’s, then you are Abraham’s offspring and heirs according to promise.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Neither Jew nor Greek
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Unity in Christ
 ### Chapter Insight
 
 This chapter explains that salvation comes through faith, using Abraham as the example. The key verse emphasizes that believers are children of God through faith in Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Galatians 4:6</div>
+::: {.key-verse}
+**Galatians 4:6 (KJV)**
+:::
 
-<div class="identifier">God hath sent forth the Spirit of His Son into your hearts</div>
+::: {.scripture-text}
+> And because ye are sons, God hath sent forth the Spirit of his Son into your hearts, crying, Abba, Father.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Galatians 4:5</strong> — To redeem them that were under the law, that we might receive the adoption of sons.</p>
+<p><strong>Galatians 4:7</strong> — Wherefore thou art no more a servant, but a son; and if a son, then an heir of God through Christ.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Galatians 4:6 (WEB)</strong> — And because you are children, God sent out the Spirit of his Son into your hearts, crying, “Abba, Father!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Galatians 4:5</strong> — that he might redeem those who were under the law, that we might receive the adoption as children.</p>
+<p><strong>Galatians 4:7</strong> — So you are no longer a bondservant, but a son; and if a son, then an heir of God through Christ.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God hath sent forth the Spirit of His Son into your hearts
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Adoption
 ### Chapter Insight
 
 This chapter contrasts slavery under the law with adoption as God's children. The key verse highlights the privilege of sonship and intimacy with God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Galatians 5:22</div>
+::: {.key-verse}
+**Galatians 5:22 (KJV)**
+:::
 
-<div class="identifier">The fruit of the Spirit is love</div>
+::: {.scripture-text}
+> But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Galatians 5:21</strong> — Envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told [you] in time past, that they which do such things shall not inherit the kingdom of God.</p>
+<p><strong>Galatians 5:23</strong> — Meekness, temperance: against such there is no law.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Galatians 5:22 (WEB)</strong> — But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faith,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Galatians 5:21</strong> — envy, murders, drunkenness, orgies, and things like these; of which I forewarn you, even as I also forewarned you, that those who practice such things will not inherit God’s Kingdom.</p>
+<p><strong>Galatians 5:23</strong> — gentleness, and self-control. Against such things there is no law.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The fruit of the Spirit is love
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ One of the most memorized passages in the NT
 ### Chapter Insight
 
 This chapter calls believers to stand firm in Christian freedom. The key verse teaches that faith expresses itself through love and the Spirit produces godly character.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Galatians 6:7</div>
+::: {.key-verse}
+**Galatians 6:7 (KJV)**
+:::
 
-<div class="identifier">Whatsoever a man soweth, that shall he also reap</div>
+::: {.scripture-text}
+> Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Galatians 6:6</strong> — Let him that is taught in the word communicate unto him that teacheth in all good things.</p>
+<p><strong>Galatians 6:8</strong> — For he that soweth to his flesh shall of the flesh reap corruption; but he that soweth to the Spirit shall of the Spirit reap life everlasting.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Galatians 6:7 (WEB)</strong> — Don’t be deceived. God is not mocked, for whatever a man sows, that he will also reap.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Galatians 6:6</strong> — But let him who is taught in the word share all good things with him who teaches.</p>
+<p><strong>Galatians 6:8</strong> — For he who sows to his own flesh will from the flesh reap corruption. But he who sows to the Spirit will from the Spirit reap eternal life.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Whatsoever a man soweth, that shall he also reap
 
 ### Why This Verse
 
@@ -104,5 +266,5 @@ Universal spiritual principle
 ### Chapter Insight
 
 This chapter provides practical instruction for Christian living and service. The key verse encourages perseverance in doing good while trusting God's timing.
-:::
+::::
 

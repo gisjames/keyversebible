@@ -10,12 +10,39 @@ title: "Romans"
 Romans provides the Bible's most comprehensive explanation of the gospel. Paul demonstrates that all people are sinners in need of grace, that salvation comes through faith in Jesus Christ alone, and that believers are called to live transformed lives empowered by the Holy Spirit for the glory of God.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Romans 1:16</div>
+::: {.key-verse}
+**Romans 1:16 (KJV)**
+:::
 
-<div class="identifier">I am not ashamed of the gospel</div>
+::: {.scripture-text}
+> For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 1:15</strong> — So, as much as in me is, I am ready to preach the gospel to you that are at Rome also.</p>
+<p><strong>Romans 1:17</strong> — For therein is the righteousness of God revealed from faith to faith: as it is written, The just shall live by faith.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 1:16 (WEB)</strong> — For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 1:15</strong> — So as much as is in me, I am eager to preach the Good News to you also who are in Rome.</p>
+<p><strong>Romans 1:17</strong> — For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am not ashamed of the gospel
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Theme statement of Romans
 ### Chapter Insight
 
 This chapter reveals humanity's rejection of God and resulting moral decline. The key verse declares the gospel as God's power for salvation to all who believe.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Romans 2:11</div>
+::: {.key-verse}
+**Romans 2:11 (KJV)**
+:::
 
-<div class="identifier">There is no respect of persons with God</div>
+::: {.scripture-text}
+> For there is no respect of persons with God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 2:10</strong> — But glory, honour, and peace, to every man that worketh good, to the Jew first, and also to the Gentile:</p>
+<p><strong>Romans 2:12</strong> — For as many as have sinned without law shall also perish without law: and as many as have sinned in the law shall be judged by the law;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 2:11 (WEB)</strong> — For there is no partiality with God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 2:10</strong> — But glory, honor, and peace go to every man who does good, to the Jew first, and also to the Greek.</p>
+<p><strong>Romans 2:12</strong> — For as many as have sinned without the law will also perish without the law. As many as have sinned under the law will be judged by the law.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is no respect of persons with God
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Divine impartiality
 ### Chapter Insight
 
 This chapter warns against self-righteous judgment. The key verse teaches that God's judgment is impartial and based on truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Romans 3:23</div>
+::: {.key-verse}
+**Romans 3:23 (KJV)**
+:::
 
-<div class="identifier">All have sinned and fallen short</div>
+::: {.scripture-text}
+> For all have sinned, and come short of the glory of God;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 3:22</strong> — Even the righteousness of God [which is] by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:</p>
+<p><strong>Romans 3:24</strong> — Being justified freely by his grace through the redemption that is in Christ Jesus:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 3:23 (WEB)</strong> — for all have sinned, and fall short of the glory of God;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 3:22</strong> — even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction,</p>
+<p><strong>Romans 3:24</strong> — being justified freely by his grace through the redemption that is in Christ Jesus,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All have sinned and fallen short
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ One of the most quoted verses in Christianity
 ### Chapter Insight
 
 This chapter establishes universal human sinfulness and God's provision of justification through faith. The key verse summarizes that all have sinned and fall short of God's glory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Romans 4:3</div>
+::: {.key-verse}
+**Romans 4:3 (KJV)**
+:::
 
-<div class="identifier">Abraham believed God</div>
+::: {.scripture-text}
+> For what saith the scripture? Abraham believed God, and it was counted unto him for righteousness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 4:2</strong> — For if Abraham were justified by works, he hath [whereof] to glory; but not before God.</p>
+<p><strong>Romans 4:4</strong> — Now to him that worketh is the reward not reckoned of grace, but of debt.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 4:3 (WEB)</strong> — For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 4:2</strong> — For if Abraham was justified by works, he has something to boast about, but not toward God.</p>
+<p><strong>Romans 4:4</strong> — Now to him who works, the reward is not counted as grace, but as something owed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Abraham believed God
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Justification by faith
 ### Chapter Insight
 
 This chapter uses Abraham as an example of justification by faith. The key verse emphasizes righteousness credited through faith rather than works.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Romans 5:8</div>
+::: {.key-verse}
+**Romans 5:8 (KJV)**
+:::
 
-<div class="identifier">God demonstrates His love toward us</div>
+::: {.scripture-text}
+> But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 5:7</strong> — For scarcely for a righteous man will one die: yet peradventure for a good man some would even dare to die.</p>
+<p><strong>Romans 5:9</strong> — Much more then, being now justified by his blood, we shall be saved from wrath through him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 5:8 (WEB)</strong> — But God commends his own love toward us, in that while we were yet sinners, Christ died for us.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 5:7</strong> — For one will hardly die for a righteous man. Yet perhaps for a good person someone would even dare to die.</p>
+<p><strong>Romans 5:9</strong> — Much more then, being now justified by his blood, we will be saved from God’s wrath through him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God demonstrates His love toward us
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Classic salvation verse
 ### Chapter Insight
 
 This chapter explains the blessings of justification and contrasts Adam with Christ. The key verse highlights God's love demonstrated through Christ's death for sinners.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Romans 6:23</div>
+::: {.key-verse}
+**Romans 6:23 (KJV)**
+:::
 
-<div class="identifier">The wages of sin is death</div>
+::: {.scripture-text}
+> For the wages of sin \[is\] death; but the gift of God \[is\] eternal life through Jesus Christ our Lord.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 6:22</strong> — But now being made free from sin, and become servants to God, ye have your fruit unto holiness, and the end everlasting life.</p>
+<p><strong>Romans 7:1</strong> — Know ye not, brethren, (for I speak to them that know the law,) how that the law hath dominion over a man as long as he liveth?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 6:23 (WEB)</strong> — For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 6:22</strong> — But now, being made free from sin and having become servants of God, you have your fruit of sanctification and the result of eternal life.</p>
+<p><strong>Romans 7:1</strong> — Or don’t you know, brothers (for I speak to men who know the law), that the law has dominion over a man for as long as he lives?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The wages of sin is death
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of the most memorized verses in Scripture
 ### Chapter Insight
 
 This chapter teaches freedom from sin through union with Christ. The key verse calls believers to present themselves to God as instruments of righteousness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Romans 7:19</div>
+::: {.key-verse}
+**Romans 7:19 (KJV)**
+:::
 
-<div class="identifier">The good that I would I do not</div>
+::: {.scripture-text}
+> For the good that I would I do not: but the evil which I would not, that I do.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 7:18</strong> — For I know that in me (that is, in my flesh,) dwelleth no good thing: for to will is present with me; but [how] to perform that which is good I find not.</p>
+<p><strong>Romans 7:20</strong> — Now if I do that I would not, it is no more I that do it, but sin that dwelleth in me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 7:19 (WEB)</strong> — For the good which I desire, I don’t do; but the evil which I don’t desire, that I practice.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 7:18</strong> — For I know that in me, that is, in my flesh, dwells no good thing. For desire is present with me, but I don’t find it doing that which is good.</p>
+<p><strong>Romans 7:20</strong> — But if what I don’t desire, that I do, it is no more I that do it, but sin which dwells in me.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The good that I would I do not
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Struggle with sin
 ### Chapter Insight
 
 This chapter describes the struggle between the law, sin, and human weakness. The key verse expresses the need for deliverance from the power of sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Romans 8:28</div>
+::: {.key-verse}
+**Romans 8:28 (KJV)**
+:::
 
-<div class="identifier">All things work together for good</div>
+::: {.scripture-text}
+> And we know that all things work together for good to them that love God, to them who are the called according to \[his\] purpose.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 8:27</strong> — And he that searcheth the hearts knoweth what [is] the mind of the Spirit, because he maketh intercession for the saints according to [the will of] God.</p>
+<p><strong>Romans 8:29</strong> — For whom he did foreknow, he also did predestinate [to be] conformed to the image of his Son, that he might be the firstborn among many brethren.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 8:28 (WEB)</strong> — We know that all things work together for good for those who love God, for those who are called according to his purpose.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 8:27</strong> — He who searches the hearts knows what is on the Spirit’s mind, because he makes intercession for the saints according to God.</p>
+<p><strong>Romans 8:29</strong> — For whom he foreknew, he also predestined to be conformed to the image of his Son, that he might be the firstborn among many brothers.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All things work together for good
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ One of the most beloved promises in the Bible
 ### Chapter Insight
 
 This chapter celebrates life in the Spirit and the assurance of salvation. The key verse proclaims that nothing can separate believers from the love of God in Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Romans 9:15</div>
+::: {.key-verse}
+**Romans 9:15 (KJV)**
+:::
 
-<div class="identifier">I will have mercy on whom I will have mercy</div>
+::: {.scripture-text}
+> For he saith to Moses, I will have mercy on whom I will have mercy, and I will have compassion on whom I will have compassion.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 9:14</strong> — What shall we say then? [Is there] unrighteousness with God? God forbid.</p>
+<p><strong>Romans 9:16</strong> — So then [it is] not of him that willeth, nor of him that runneth, but of God that sheweth mercy.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 9:15 (WEB)</strong> — For he said to Moses, “I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 9:14</strong> — What shall we say then? Is there unrighteousness with God? May it never be!</p>
+<p><strong>Romans 9:16</strong> — So then it is not of him who wills, nor of him who runs, but of God who has mercy.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will have mercy on whom I will have mercy
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Divine sovereignty
 ### Chapter Insight
 
 This chapter explores God's sovereignty in salvation and His dealings with Israel. The key verse emphasizes God's freedom and mercy in accomplishing His purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Romans 10:9</div>
+::: {.key-verse}
+**Romans 10:9 (KJV)**
+:::
 
-<div class="identifier">If thou shalt confess with thy mouth</div>
+::: {.scripture-text}
+> That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 10:8</strong> — But what saith it? The word is nigh thee, [even] in thy mouth, and in thy heart: that is, the word of faith, which we preach;</p>
+<p><strong>Romans 10:10</strong> — For with the heart man believeth unto righteousness; and with the mouth confession is made unto salvation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 10:9 (WEB)</strong> — that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 10:8</strong> — But what does it say? “The word is near you, in your mouth and in your heart;” that is, the word of faith which we preach:</p>
+<p><strong>Romans 10:10</strong> — For with the heart one believes resulting in righteousness; and with the mouth confession is made resulting in salvation.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If thou shalt confess with thy mouth
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Core salvation passage
 ### Chapter Insight
 
 This chapter explains Israel's need for faith in Christ. The key verse declares that salvation is available to everyone who calls upon the name of the Lord.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Romans 11:29</div>
+::: {.key-verse}
+**Romans 11:29 (KJV)**
+:::
 
-<div class="identifier">The gifts and calling of God are without repentance</div>
+::: {.scripture-text}
+> For the gifts and calling of God \[are\] without repentance.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 11:28</strong> — As concerning the gospel, [they are] enemies for your sakes: but as touching the election, [they are] beloved for the fathers’ sakes.</p>
+<p><strong>Romans 11:30</strong> — For as ye in times past have not believed God, yet have now obtained mercy through their unbelief:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 11:29 (WEB)</strong> — For the gifts and the calling of God are irrevocable.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 11:28</strong> — Concerning the Good News, they are enemies for your sake. But concerning the election, they are beloved for the fathers’ sake.</p>
+<p><strong>Romans 11:30</strong> — For as you in time past were disobedient to God, but now have obtained mercy by their disobedience,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The gifts and calling of God are without repentance
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Frequently quoted doctrine
 ### Chapter Insight
 
 This chapter describes God's continuing plan for Israel and the Gentiles. The key verse highlights God's wisdom and faithfulness in redemption history.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Romans 12:2</div>
+::: {.key-verse}
+**Romans 12:2 (KJV)**
+:::
 
-<div class="identifier">Be transformed by the renewing of your mind</div>
+::: {.scripture-text}
+> And be not conformed to this world: but be ye transformed by the renewing of your mind, that ye may prove what \[is\] that good, and acceptable, and perfect, will of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 12:1</strong> — I beseech you therefore, brethren, by the mercies of God, that ye present your bodies a living sacrifice, holy, acceptable unto God, [which is] your reasonable service.</p>
+<p><strong>Romans 12:3</strong> — For I say, through the grace given unto me, to every man that is among you, not to think [of himself] more highly than he ought to think; but to think soberly, according as God hath dealt to every man the measure of faith.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 12:2 (WEB)</strong> — Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 12:1</strong> — Therefore I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.</p>
+<p><strong>Romans 12:3</strong> — For I say through the grace that was given me, to everyone who is among you, not to think of yourself more highly than you ought to think; but to think reasonably, as God has apportioned to each person a measure of faith.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be transformed by the renewing of your mind
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Christian living
 ### Chapter Insight
 
 This chapter begins practical instruction for Christian living. The key verse calls believers to present themselves as living sacrifices to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Romans 13:1</div>
+::: {.key-verse}
+**Romans 13:1 (KJV)**
+:::
 
-<div class="identifier">Let every soul be subject unto higher powers</div>
+::: {.scripture-text}
+> Let every soul be subject unto the higher powers. For there is no power but of God: the powers that be are ordained of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 12:21</strong> — Be not overcome of evil, but overcome evil with good.</p>
+<p><strong>Romans 13:2</strong> — Whosoever therefore resisteth the power, resisteth the ordinance of God: and they that resist shall receive to themselves damnation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 13:1 (WEB)</strong> — Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 12:21</strong> — Don’t be overcome by evil, but overcome evil with good.</p>
+<p><strong>Romans 13:2</strong> — Therefore he who resists the authority withstands the ordinance of God; and those who withstand will receive to themselves judgment.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let every soul be subject unto higher powers
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Government and authority
 ### Chapter Insight
 
 This chapter addresses submission to governing authorities and the law of love. The key verse teaches that love fulfills God's moral law.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Romans 14:11</div>
+::: {.key-verse}
+**Romans 14:11 (KJV)**
+:::
 
-<div class="identifier">Every knee shall bow to Me</div>
+::: {.scripture-text}
+> For it is written, \[As\] I live, saith the Lord, every knee shall bow to me, and every tongue shall confess to God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 14:10</strong> — But why dost thou judge thy brother? or why dost thou set at nought thy brother? for we shall all stand before the judgment seat of Christ.</p>
+<p><strong>Romans 14:12</strong> — So then every one of us shall give account of himself to God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 14:11 (WEB)</strong> — For it is written, “‘As I live,’ says the Lord, ‘to me every knee will bow. Every tongue will confess to God.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 14:10</strong> — But you, why do you judge your brother? Or you again, why do you despise your brother? For we will all stand before the judgment seat of Christ.</p>
+<p><strong>Romans 14:12</strong> — So then each one of us will give account of himself to God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Every knee shall bow to Me
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Accountability before God
 ### Chapter Insight
 
 This chapter discusses Christian liberty and consideration for others. The key verse emphasizes pursuing peace and mutual edification.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Romans 15:13</div>
+::: {.key-verse}
+**Romans 15:13 (KJV)**
+:::
 
-<div class="identifier">The God of hope fill you with all joy and peace</div>
+::: {.scripture-text}
+> Now the God of hope fill you with all joy and peace in believing, that ye may abound in hope, through the power of the Holy Ghost.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 15:12</strong> — And again, Esaias saith, There shall be a root of Jesse, and he that shall rise to reign over the Gentiles; in him shall the Gentiles trust.</p>
+<p><strong>Romans 15:14</strong> — And I myself also am persuaded of you, my brethren, that ye also are full of goodness, filled with all knowledge, able also to admonish one another.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 15:13 (WEB)</strong> — Now may the God of hope fill you with all joy and peace in believing, that you may abound in hope in the power of the Holy Spirit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 15:12</strong> — Again, Isaiah says, “There will be the root of Jesse, he who arises to rule over the Gentiles; in him the Gentiles will hope.”</p>
+<p><strong>Romans 15:14</strong> — I myself am also persuaded about you, my brothers, that you yourselves are full of goodness, filled with all knowledge, able also to admonish others.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The God of hope fill you with all joy and peace
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Famous benediction
 ### Chapter Insight
 
 This chapter encourages unity among believers and highlights Paul's ministry. The key verse presents Christ as the model of selfless service.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Romans 16:17</div>
+::: {.key-verse}
+**Romans 16:17 (KJV)**
+:::
 
-<div class="identifier">Mark them which cause divisions</div>
+::: {.scripture-text}
+> Now I beseech you, brethren, mark them which cause divisions and offences contrary to the doctrine which ye have learned; and avoid them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Romans 16:16</strong> — Salute one another with an holy kiss. The churches of Christ salute you.</p>
+<p><strong>Romans 16:18</strong> — For they that are such serve not our Lord Jesus Christ, but their own belly; and by good words and fair speeches deceive the hearts of the simple.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Romans 16:17 (WEB)</strong> — Now I beg you, brothers, look out for those who are causing the divisions and occasions of stumbling, contrary to the doctrine which you learned, and turn away from them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Romans 16:16</strong> — Greet one another with a holy kiss. The assemblies of Christ greet you.</p>
+<p><strong>Romans 16:18</strong> — For those who are such don’t serve our Lord Jesus Christ, but their own belly; and by their smooth and flattering speech they deceive the hearts of the innocent.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Mark them which cause divisions
 
 ### Why This Verse
 
@@ -264,5 +696,5 @@ Final exhortation
 ### Chapter Insight
 
 This chapter contains greetings, commendations, and final exhortations. The key verse celebrates God's power to establish believers through the gospel.
-:::
+::::
 

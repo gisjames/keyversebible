@@ -10,12 +10,39 @@ title: "Esther"
 Esther reveals God's providential protection of His people even when His name is not explicitly mentioned. The book teaches that God sovereignly works through ordinary events to preserve His covenant people.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Esther 1:19</div>
+::: {.key-verse}
+**Esther 1:19 (KJV)**
+:::
 
-<div class="identifier">Let the decree go forth</div>
+::: {.scripture-text}
+> If it please the king, let there go a royal commandment from him, and let it be written among the laws of the Persians and the Medes, that it be not altered, That Vashti come no more before king Ahasuerus; and let the king give her royal estate unto another that is better than she.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 1:18</strong> — [Likewise] shall the ladies of Persia and Media say this day unto all the king’s princes, which have heard of the deed of the queen. Thus [shall there arise] too much contempt and wrath.</p>
+<p><strong>Esther 1:20</strong> — And when the king’s decree which he shall make shall be published throughout all his empire, (for it is great,) all the wives shall give to their husbands honour, both to great and small.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 1:19 (WEB)</strong> — “If it pleases the king, let a royal commandment go from him, and let it be written among the laws of the Persians and the Medes, so that it cannot be altered, that Vashti may never again come before King Ahasuerus; and let the king give her royal estate to another who is better than she.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 1:18</strong> — Today, the princesses of Persia and Media who have heard of the queen’s deed will tell all the king’s princes. This will cause much contempt and wrath.</p>
+<p><strong>Esther 1:20</strong> — When the king’s decree which he shall make is published throughout all his kingdom (for it is great), all the wives will give their husbands honor, both great and small.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let the decree go forth
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Establishes the crisis
 ### Chapter Insight
 
 This chapter records Queen Vashti's removal from her position. The key verse sets the stage for God's providential placement of Esther in the royal court.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Esther 2:17</div>
+::: {.key-verse}
+**Esther 2:17 (KJV)**
+:::
 
-<div class="identifier">Esther obtained favor</div>
+::: {.scripture-text}
+> And the king loved Esther above all the women, and she obtained grace and favour in his sight more than all the virgins; so that he set the royal crown upon her head, and made her queen instead of Vashti.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 2:16</strong> — So Esther was taken unto king Ahasuerus into his house royal in the tenth month, which [is] the month Tebeth, in the seventh year of his reign.</p>
+<p><strong>Esther 2:18</strong> — Then the king made a great feast unto all his princes and his servants, [even] Esther’s feast; and he made a release to the provinces, and gave gifts, according to the state of the king.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 2:17 (WEB)</strong> — The king loved Esther more than all the women, and she obtained favor and kindness in his sight more than all the virgins; so that he set the royal crown on her head, and made her queen instead of Vashti.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 2:16</strong> — So Esther was taken to King Ahasuerus into his royal house in the tenth month, which is the month Tebeth, in the seventh year of his reign.</p>
+<p><strong>Esther 2:18</strong> — Then the king made a great feast for all his princes and his servants, even Esther’s feast; and he proclaimed a holiday in the provinces, and gave gifts according to the king’s bounty.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Esther obtained favor
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Her rise to queenship
 ### Chapter Insight
 
 This chapter recounts Esther's rise to become queen and Mordecai's discovery of a plot against the king. The key verse demonstrates God's unseen guidance in preparing for future deliverance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Esther 3:8</div>
+::: {.key-verse}
+**Esther 3:8 (KJV)**
+:::
 
-<div class="identifier">There is a certain people scattered abroad</div>
+::: {.scripture-text}
+> ¶ And Haman said unto king Ahasuerus, There is a certain people scattered abroad and dispersed among the people in all the provinces of thy kingdom; and their laws \[are\] diverse from all people; neither keep they the king’s laws: therefore it \[is\] not for the king’s profit to suffer them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 3:7</strong> — ¶ In the first month, that [is], the month Nisan, in the twelfth year of king Ahasuerus, they cast Pur, that [is], the lot, before Haman from day to day, and from month to month, [to] the twelfth [month], that [is], the month Adar.</p>
+<p><strong>Esther 3:9</strong> — If it please the king, let it be written that they may be destroyed: and I will pay ten thousand talents of silver to the hands of those that have the charge of the business, to bring [it] into the king’s treasuries.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 3:8 (WEB)</strong> — Haman said to King Ahasuerus, “There is a certain people scattered abroad and dispersed among the peoples in all the provinces of your kingdom, and their laws are different from other people’s. They don’t keep the king’s laws. Therefore it is not for the king’s profit to allow them to remain.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 3:7</strong> — In the first month, which is the month Nisan, in the twelfth year of King Ahasuerus, they cast Pur, that is, the lot, before Haman from day to day, and from month to month, and chose the twelfth month, which is the month Adar.</p>
+<p><strong>Esther 3:9</strong> — If it pleases the king, let it be written that they be destroyed; and I will pay ten thousand talents of silver into the hands of those who are in charge of the king’s business, to bring it into the king’s treasuries.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is a certain people scattered abroad
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Haman's accusation
 ### Chapter Insight
 
 This chapter introduces Haman's plot to destroy the Jews. The key verse reveals the growing threat against God's covenant people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Esther 4:14</div>
+::: {.key-verse}
+**Esther 4:14 (KJV)**
+:::
 
-<div class="identifier">For such a time as this</div>
+::: {.scripture-text}
+> For if thou altogether holdest thy peace at this time, \[then\] shall there enlargement and deliverance arise to the Jews from another place; but thou and thy father’s house shall be destroyed: and who knoweth whether thou art come to the kingdom for \[such\] a time as this?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 4:13</strong> — Then Mordecai commanded to answer Esther, Think not with thyself that thou shalt escape in the king’s house, more than all the Jews.</p>
+<p><strong>Esther 4:15</strong> — ¶ Then Esther bade [them] return Mordecai [this answer],</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 4:14 (WEB)</strong> — For if you remain silent now, then relief and deliverance will come to the Jews from another place, but you and your father’s house will perish. Who knows if you haven’t come to the kingdom for such a time as this?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 4:13</strong> — Then Mordecai asked them to return this answer to Esther: “Don’t think to yourself that you will escape in the king’s house any more than all the Jews.</p>
+<p><strong>Esther 4:15</strong> — Then Esther asked them to answer Mordecai,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For such a time as this
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Most famous verse in Esther
 ### Chapter Insight
 
 This chapter records Mordecai's appeal to Esther and her decision to act. The key verse emphasizes God's providential placement of individuals for His purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Esther 5:2</div>
+::: {.key-verse}
+**Esther 5:2 (KJV)**
+:::
 
-<div class="identifier">Esther obtained favor in the king's sight</div>
+::: {.scripture-text}
+> And it was so, when the king saw Esther the queen standing in the court, \[that\] she obtained favour in his sight: and the king held out to Esther the golden sceptre that \[was\] in his hand. So Esther drew near, and touched the top of the sceptre.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 5:1</strong> — Now it came to pass on the third day, that Esther put on [her] royal [apparel], and stood in the inner court of the king’s house, over against the king’s house: and the king sat upon his royal throne in the royal house, over against the gate of the house.</p>
+<p><strong>Esther 5:3</strong> — Then said the king unto her, What wilt thou, queen Esther? and what [is] thy request? it shall be even given thee to the half of the kingdom.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 5:2 (WEB)</strong> — When the king saw Esther the queen standing in the court, she obtained favor in his sight; and the king held out to Esther the golden scepter that was in his hand. So Esther came near and touched the top of the scepter.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 5:1</strong> — Now on the third day, Esther put on her royal clothing and stood in the inner court of the king’s house, next to the king’s house. The king sat on his royal throne in the royal house, next to the entrance of the house.</p>
+<p><strong>Esther 5:3</strong> — Then the king asked her, “What would you like, queen Esther? What is your request? It shall be given you even to the half of the kingdom.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Esther obtained favor in the king's sight
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Courage rewarded
 ### Chapter Insight
 
 This chapter recounts Esther's courageous appearance before the king and invitation to a banquet. The key verse highlights wisdom, patience, and courage in fulfilling God's plan.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Esther 6:3</div>
+::: {.key-verse}
+**Esther 6:3 (KJV)**
+:::
 
-<div class="identifier">What honor has been done for Mordecai?</div>
+::: {.scripture-text}
+> And the king said, What honour and dignity hath been done to Mordecai for this? Then said the king’s servants that ministered unto him, There is nothing done for him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 6:2</strong> — And it was found written, that Mordecai had told of Bigthana and Teresh, two of the king’s chamberlains, the keepers of the door, who sought to lay hand on the king Ahasuerus.</p>
+<p><strong>Esther 6:4</strong> — ¶ And the king said, Who [is] in the court? Now Haman was come into the outward court of the king’s house, to speak unto the king to hang Mordecai on the gallows that he had prepared for him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 6:3 (WEB)</strong> — The king said, “What honor and dignity has been given to Mordecai for this?” Then the king’s servants who attended him said, “Nothing has been done for him.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 6:2</strong> — It was found written that Mordecai had told of Bigthana and Teresh, two of the king’s eunuchs, who were doorkeepers, who had tried to lay hands on the King Ahasuerus.</p>
+<p><strong>Esther 6:4</strong> — The king said, “Who is in the court?” Now Haman had come into the outer court of the king’s house, to speak to the king about hanging Mordecai on the gallows that he had prepared for him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What honor has been done for Mordecai?
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Providence turns the story
 ### Chapter Insight
 
 This chapter records the king's discovery of Mordecai's unrewarded loyalty. The key verse demonstrates God's providence in reversing human expectations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Esther 7:3</div>
+::: {.key-verse}
+**Esther 7:3 (KJV)**
+:::
 
-<div class="identifier">Let my life be given me</div>
+::: {.scripture-text}
+> Then Esther the queen answered and said, If I have found favour in thy sight, O king, and if it please the king, let my life be given me at my petition, and my people at my request:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 7:2</strong> — And the king said again unto Esther on the second day at the banquet of wine, What [is] thy petition, queen Esther? and it shall be granted thee: and what [is] thy request? and it shall be performed, [even] to the half of the kingdom.</p>
+<p><strong>Esther 7:4</strong> — For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for bondmen and bondwomen, I had held my tongue, although the enemy could not countervail the king’s damage.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 7:3 (WEB)</strong> — Then Esther the queen answered, “If I have found favor in your sight, O king, and if it pleases the king, let my life be given me at my petition, and my people at my request.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 7:2</strong> — The king said again to Esther on the second day at the banquet of wine, “What is your petition, queen Esther? It shall be granted you. What is your request? Even to the half of the kingdom it shall be performed.”</p>
+<p><strong>Esther 7:4</strong> — For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for male and female slaves, I would have held my peace, although the adversary could not have compensated for the king’s loss.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let my life be given me
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Esther's appeal
 ### Chapter Insight
 
 This chapter reveals Haman's downfall and Esther's appeal for her people. The key verse highlights divine justice and the exposure of evil.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Esther 8:16</div>
+::: {.key-verse}
+**Esther 8:16 (KJV)**
+:::
 
-<div class="identifier">The Jews had light and gladness</div>
+::: {.scripture-text}
+> The Jews had light, and gladness, and joy, and honour.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 8:15</strong> — ¶ And Mordecai went out from the presence of the king in royal apparel of blue and white, and with a great crown of gold, and with a garment of fine linen and purple: and the city of Shushan rejoiced and was glad.</p>
+<p><strong>Esther 8:17</strong> — And in every province, and in every city, whithersoever the king’s commandment and his decree came, the Jews had joy and gladness, a feast and a good day. And many of the people of the land became Jews; for the fear of the Jews fell upon them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 8:16 (WEB)</strong> — The Jews had light, gladness, joy, and honor.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 8:15</strong> — Mordecai went out of the presence of the king in royal clothing of blue and white, and with a great crown of gold, and with a robe of fine linen and purple; and the city of Susa shouted and was glad.</p>
+<p><strong>Esther 8:17</strong> — In every province and in every city, wherever the king’s commandment and his decree came, the Jews had gladness, joy, a feast and a holiday. Many from among the peoples of the land became Jews, for the fear of the Jews had fallen on them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Jews had light and gladness
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Deliverance celebrated
 ### Chapter Insight
 
 This chapter records the king's decree protecting the Jews. The key verse demonstrates God's provision of deliverance through unexpected means.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Esther 9:22</div>
+::: {.key-verse}
+**Esther 9:22 (KJV)**
+:::
 
-<div class="identifier">Days of feasting and gladness</div>
+::: {.scripture-text}
+> As the days wherein the Jews rested from their enemies, and the month which was turned unto them from sorrow to joy, and from mourning into a good day: that they should make them days of feasting and joy, and of sending portions one to another, and gifts to the poor.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 9:21</strong> — To stablish [this] among them, that they should keep the fourteenth day of the month Adar, and the fifteenth day of the same, yearly,</p>
+<p><strong>Esther 9:23</strong> — And the Jews undertook to do as they had begun, and as Mordecai had written unto them;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 9:22 (WEB)</strong> — as the days in which the Jews had rest from their enemies, and the month which was turned to them from sorrow to gladness, and from mourning into a holiday; that they should make them days of feasting and gladness, and of sending presents of food to one another, and gifts to the needy.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 9:21</strong> — to enjoin them that they should keep the fourteenth and fifteenth days of the month Adar yearly,</p>
+<p><strong>Esther 9:23</strong> — The Jews accepted the custom that they had begun, as Mordecai had written to them,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Days of feasting and gladness
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Foundation of Purim
 ### Chapter Insight
 
 This chapter recounts the Jews' victory over their enemies and the establishment of Purim. The key verse celebrates God's faithfulness in preserving His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Esther 10:3</div>
+::: {.key-verse}
+**Esther 10:3 (KJV)**
+:::
 
-<div class="identifier">Mordecai was great among the Jews</div>
+::: {.scripture-text}
+> For Mordecai the Jew \[was\] next unto king Ahasuerus, and great among the Jews, and accepted of the multitude of his brethren, seeking the wealth of his people, and speaking peace to all his seed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Esther 10:2</strong> — And all the acts of his power and of his might, and the declaration of the greatness of Mordecai, whereunto the king advanced him, [are] they not written in the book of the chronicles of the kings of Media and Persia?</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Esther 10:3 (WEB)</strong> — For Mordecai the Jew was next to King Ahasuerus, and great among the Jews and accepted by the multitude of his brothers, seeking the good of his people and speaking peace to all his descendants.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Esther 10:2</strong> — Aren’t all the acts of his power and of his might, and the full account of the greatness of Mordecai, to which the king advanced him, written in the book of the chronicles of the kings of Media and Persia?</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Mordecai was great among the Jews
 
 ### Why This Verse
 
@@ -168,5 +438,5 @@ Conclusion of the book
 ### Chapter Insight
 
 This chapter concludes with Mordecai's influence and leadership. The key verse highlights faithful service for the good of God's people.
-:::
+::::
 

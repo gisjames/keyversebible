@@ -10,12 +10,39 @@ title: "Lamentations"
 Lamentations mourns the destruction of Jerusalem while affirming God's compassion and faithfulness. The book teaches that hope remains even in profound suffering because of God's steadfast love.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Lamentations 1:12</div>
+::: {.key-verse}
+**Lamentations 1:12 (KJV)**
+:::
 
-<div class="identifier">Is it nothing to you, all ye that pass by?</div>
+::: {.scripture-text}
+> ¶ \[Is it\] nothing to you, all ye that pass by? behold, and see if there be any sorrow like unto my sorrow, which is done unto me, wherewith the LORD hath afflicted \[me\] in the day of his fierce anger.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Lamentations 1:11</strong> — All her people sigh, they seek bread; they have given their pleasant things for meat to relieve the soul: see, O LORD, and consider; for I am become vile.</p>
+<p><strong>Lamentations 1:13</strong> — From above hath he sent fire into my bones, and it prevaileth against them: he hath spread a net for my feet, he hath turned me back: he hath made me desolate [and] faint all the day.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Lamentations 1:12 (WEB)</strong> — “Is it nothing to you, all you who pass by? Look, and see if there is any sorrow like my sorrow, which is brought on me, with which Yahweh has afflicted me in the day of his fierce anger.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Lamentations 1:11</strong> — All her people sigh. They seek bread. They have given their pleasant things for food to refresh their soul. “Look, Yahweh, and see, for I have become despised.”</p>
+<p><strong>Lamentations 1:13</strong> — “From on high has he sent fire into my bones, and it prevails against them. He has spread a net for my feet. He has turned me back. He has made me desolate and I faint all day long.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Is it nothing to you, all ye that pass by?
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Central lament
 ### Chapter Insight
 
 This chapter mourns the destruction and desolation of Jerusalem. The key verse expresses the depth of the city's suffering as a consequence of sin and judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Lamentations 2:19</div>
+::: {.key-verse}
+**Lamentations 2:19 (KJV)**
+:::
 
-<div class="identifier">Arise, cry out in the night</div>
+::: {.scripture-text}
+> Arise, cry out in the night: in the beginning of the watches pour out thine heart like water before the face of the Lord: lift up thy hands toward him for the life of thy young children, that faint for hunger in the top of every street.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Lamentations 2:18</strong> — Their heart cried unto the Lord, O wall of the daughter of Zion, let tears run down like a river day and night: give thyself no rest; let not the apple of thine eye cease.</p>
+<p><strong>Lamentations 2:20</strong> — ¶ Behold, O LORD, and consider to whom thou hast done this. Shall the women eat their fruit, [and] children of a span long? shall the priest and the prophet be slain in the sanctuary of the Lord?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Lamentations 2:19 (WEB)</strong> — Arise, cry out in the night, at the beginning of the watches! Pour out your heart like water before the face of the Lord. Lift up your hands toward him for the life of your young children, who faint for hunger at the head of every street.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Lamentations 2:18</strong> — Their heart cried to the Lord. O wall of the daughter of Zion, let tears run down like a river day and night. Give yourself no relief. Don’t let your eyes rest.</p>
+<p><strong>Lamentations 2:20</strong> — “Look, Yahweh, and see to whom you have done thus! Should the women eat their offspring, the children that they held and bounced on their knees? Should the priest and the prophet be killed in the sanctuary of the Lord?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Arise, cry out in the night
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Call to prayer
 ### Chapter Insight
 
 This chapter focuses on God's judgment against Jerusalem. The key verse acknowledges that the Lord has fulfilled His warnings because of persistent rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Lamentations 3:22</div>
+::: {.key-verse}
+**Lamentations 3:22 (KJV)**
+:::
 
-<div class="identifier">It is of the LORD's mercies that we are not consumed</div>
+::: {.scripture-text}
+> ¶ \[It is of\] the LORD’s mercies that we are not consumed, because his compassions fail not.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Lamentations 3:21</strong> — This I recall to my mind, therefore have I hope.</p>
+<p><strong>Lamentations 3:23</strong> — [They are] new every morning: great [is] thy faithfulness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Lamentations 3:22 (WEB)</strong> — It is because of Yahweh’s loving kindnesses that we are not consumed, because his mercies don’t fail.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Lamentations 3:21</strong> — This I recall to my mind; therefore I have hope.</p>
+<p><strong>Lamentations 3:23</strong> — They are new every morning. Great is your faithfulness.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* It is of the LORD's mercies that we are not consumed
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Most famous verse in Lamentations
 ### Chapter Insight
 
 This chapter moves from despair to hope in the midst of suffering. The key verse celebrates God's unfailing mercies and faithfulness despite judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Lamentations 4:8</div>
+::: {.key-verse}
+**Lamentations 4:8 (KJV)**
+:::
 
-<div class="identifier">Their visage is blacker than a coal</div>
+::: {.scripture-text}
+> Their visage is blacker than a coal; they are not known in the streets: their skin cleaveth to their bones; it is withered, it is become like a stick.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Lamentations 4:7</strong> — Her Nazarites were purer than snow, they were whiter than milk, they were more ruddy in body than rubies, their polishing [was] of sapphire:</p>
+<p><strong>Lamentations 4:9</strong> — [They that be] slain with the sword are better than [they that be] slain with hunger: for these pine away, stricken through for [want of] the fruits of the field.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Lamentations 4:8 (WEB)</strong> — Their appearance is blacker than a coal. They are not known in the streets. Their skin clings to their bones. It is withered. It has become like wood.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Lamentations 4:7</strong> — Her nobles were purer than snow. They were whiter than milk. They were more ruddy in body than rubies. Their polishing was like sapphire.</p>
+<p><strong>Lamentations 4:9</strong> — Those who are killed with the sword are better than those who are killed with hunger; for these pine away, stricken through, for lack of the fruits of the field.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Their visage is blacker than a coal
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Graphic description of suffering
 ### Chapter Insight
 
 This chapter contrasts Jerusalem's former glory with its present ruin. The key verse highlights the devastating consequences of sin and covenant unfaithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Lamentations 5:21</div>
+::: {.key-verse}
+**Lamentations 5:21 (KJV)**
+:::
 
-<div class="identifier">Turn Thou us unto Thee, O LORD</div>
+::: {.scripture-text}
+> Turn thou us unto thee, O LORD, and we shall be turned; renew our days as of old.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Lamentations 5:20</strong> — Wherefore dost thou forget us for ever, [and] forsake us so long time?</p>
+<p><strong>Lamentations 5:22</strong> — But thou hast utterly rejected us; thou art very wroth against us.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Lamentations 5:21 (WEB)</strong> — Turn us to yourself, Yahweh, and we will be turned. Renew our days as of old.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Lamentations 5:20</strong> — Why do you forget us forever, and forsake us for so long a time?</p>
+<p><strong>Lamentations 5:22</strong> — But you have utterly rejected us. You are very angry against us.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Turn Thou us unto Thee, O LORD
 
 ### Why This Verse
 
@@ -88,5 +223,5 @@ Closing prayer for restoration
 ### Chapter Insight
 
 This chapter is a communal prayer for restoration. The key verse appeals to God's enduring reign as the basis for hope and renewal.
-:::
+::::
 

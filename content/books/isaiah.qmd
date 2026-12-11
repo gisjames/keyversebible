@@ -10,12 +10,39 @@ title: "Isaiah"
 Isaiah proclaims God's holiness, judgment, and salvation while pointing repeatedly to the coming Messiah. The book teaches that hope is found in trusting the Holy One of Israel.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Isaiah 1:18</div>
+::: {.key-verse}
+**Isaiah 1:18 (KJV)**
+:::
 
-<div class="identifier">Come now, let us reason together</div>
+::: {.scripture-text}
+> Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 1:17</strong> — Learn to do well; seek judgment, relieve the oppressed, judge the fatherless, plead for the widow.</p>
+<p><strong>Isaiah 1:19</strong> — If ye be willing and obedient, ye shall eat the good of the land:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 1:18 (WEB)</strong> — “Come now, and let’s reason together,” says Yahweh: “Though your sins are as scarlet, they shall be as white as snow. Though they are red like crimson, they shall be as wool.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 1:17</strong> — Learn to do well. Seek justice. Relieve the oppressed. Defend the fatherless. Plead for the widow.”</p>
+<p><strong>Isaiah 1:19</strong> — If you are willing and obedient, you will eat the good of the land;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Come now, let us reason together
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ One of Isaiah's most famous invitations
 ### Chapter Insight
 
 This chapter calls Judah to repentance despite widespread rebellion. The key verse reveals God's willingness to forgive and restore those who turn to Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Isaiah 2:4</div>
+::: {.key-verse}
+**Isaiah 2:4 (KJV)**
+:::
 
-<div class="identifier">They shall beat their swords into plowshares</div>
+::: {.scripture-text}
+> And he shall judge among the nations, and shall rebuke many people: and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 2:3</strong> — And many people shall go and say, Come ye, and let us go up to the mountain of the LORD, to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for out of Zion shall go forth the law, and the word of the LORD from Jerusalem.</p>
+<p><strong>Isaiah 2:5</strong> — O house of Jacob, come ye, and let us walk in the light of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 2:4 (WEB)</strong> — He will judge between the nations, and will decide concerning many peoples. They shall beat their swords into plowshares, and their spears into pruning hooks. Nation shall not lift up sword against nation, neither shall they learn war any more.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 2:3</strong> — Many peoples shall go and say, “Come, let’s go up to the mountain of Yahweh, to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths.” For the law shall go out of Zion, and Yahweh’s word from Jerusalem.</p>
+<p><strong>Isaiah 2:5</strong> — House of Jacob, come, and let’s walk in the light of Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall beat their swords into plowshares
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Iconic peace prophecy
 ### Chapter Insight
 
 This chapter looks forward to the future reign of the Lord. The key verse envisions all nations coming to God's mountain for instruction and peace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Isaiah 3:10</div>
+::: {.key-verse}
+**Isaiah 3:10 (KJV)**
+:::
 
-<div class="identifier">Say ye to the righteous, it shall be well</div>
+::: {.scripture-text}
+> Say ye to the righteous, that \[it shall be\] well \[with him:\] for they shall eat the fruit of their doings.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 3:9</strong> — ¶ The shew of their countenance doth witness against them; and they declare their sin as Sodom, they hide [it] not. Woe unto their soul! for they have rewarded evil unto themselves.</p>
+<p><strong>Isaiah 3:11</strong> — Woe unto the wicked! [it shall be] ill [with him:] for the reward of his hands shall be given him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 3:10 (WEB)</strong> — Tell the righteous that it will be well with them, for they will eat the fruit of their deeds.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 3:9</strong> — The look of their faces testify against them. They parade their sin like Sodom. They don’t hide it. Woe to their soul! For they have brought disaster upon themselves.</p>
+<p><strong>Isaiah 3:11</strong> — Woe to the wicked! Disaster is upon them, for the deeds of their hands will be paid back to them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Say ye to the righteous, it shall be well
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Encouragement amid judgment
 ### Chapter Insight
 
 This chapter announces judgment upon Judah's leaders and society. The key verse highlights the consequences of abandoning God's ways.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Isaiah 4:2</div>
+::: {.key-verse}
+**Isaiah 4:2 (KJV)**
+:::
 
-<div class="identifier">The Branch of the LORD shall be beautiful</div>
+::: {.scripture-text}
+> In that day shall the branch of the LORD be beautiful and glorious, and the fruit of the earth \[shall be\] excellent and comely for them that are escaped of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 4:1</strong> — And in that day seven women shall take hold of one man, saying, We will eat our own bread, and wear our own apparel: only let us be called by thy name, to take away our reproach.</p>
+<p><strong>Isaiah 4:3</strong> — And it shall come to pass, [that he that is] left in Zion, and [he that] remaineth in Jerusalem, shall be called holy, [even] every one that is written among the living in Jerusalem:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 4:2 (WEB)</strong> — In that day, Yahweh’s branch will be beautiful and glorious, and the fruit of the land will be the beauty and glory of the survivors of Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 4:1</strong> — Seven women shall take hold of one man in that day, saying, “We will eat our own bread, and wear our own clothing. Just let us be called by your name. Take away our reproach.”</p>
+<p><strong>Isaiah 4:3</strong> — It will happen that he who is left in Zion and he who remains in Jerusalem shall be called holy, even everyone who is written among the living in Jerusalem,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Branch of the LORD shall be beautiful
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Early messianic prophecy
 ### Chapter Insight
 
 This chapter promises future cleansing and restoration. The key verse points to the Branch of the Lord and God's redeeming work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Isaiah 5:20</div>
+::: {.key-verse}
+**Isaiah 5:20 (KJV)**
+:::
 
-<div class="identifier">Woe unto them that call evil good</div>
+::: {.scripture-text}
+> ¶ Woe unto them that call evil good, and good evil; that put darkness for light, and light for darkness; that put bitter for sweet, and sweet for bitter!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 5:19</strong> — That say, Let him make speed, [and] hasten his work, that we may see [it:] and let the counsel of the Holy One of Israel draw nigh and come, that we may know [it]!</p>
+<p><strong>Isaiah 5:21</strong> — Woe unto [them that are] wise in their own eyes, and prudent in their own sight!</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 5:20 (WEB)</strong> — Woe to those who call evil good, and good evil; who put darkness for light, and light for darkness; who put bitter for sweet, and sweet for bitter!</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 5:19</strong> — who say, “Let him make haste, let him hasten his work, that we may see it; let the counsel of the Holy One of Israel draw near and come, that we may know it!”</p>
+<p><strong>Isaiah 5:21</strong> — Woe to those who are wise in their own eyes, and prudent in their own sight!</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Woe unto them that call evil good
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Frequently quoted moral warning
 ### Chapter Insight
 
 This chapter presents the song of the vineyard. The key verse reveals God's disappointment with His people's failure to produce righteousness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Isaiah 6:8</div>
+::: {.key-verse}
+**Isaiah 6:8 (KJV)**
+:::
 
-<div class="identifier">Here am I; send me</div>
+::: {.scripture-text}
+> Also I heard the voice of the Lord, saying, Whom shall I send, and who will go for us? Then said I, Here \[am\] I; send me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 6:7</strong> — And he laid [it] upon my mouth, and said, Lo, this hath touched thy lips; and thine iniquity is taken away, and thy sin purged.</p>
+<p><strong>Isaiah 6:9</strong> — ¶ And he said, Go, and tell this people, Hear ye indeed, but understand not; and see ye indeed, but perceive not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 6:8 (WEB)</strong> — I heard the Lord’s voice, saying, “Whom shall I send, and who will go for us?” Then I said, “Here I am. Send me!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 6:7</strong> — He touched my mouth with it, and said, “Behold, this has touched your lips; and your iniquity is taken away, and your sin forgiven.”</p>
+<p><strong>Isaiah 6:9</strong> — He said, “Go, and tell this people, ‘You hear indeed, but don’t understand. You see indeed, but don’t perceive.’</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Here am I; send me
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of the Bible's most famous calls to service
 ### Chapter Insight
 
 This chapter records Isaiah's vision and calling. The key verse expresses Isaiah's willingness to serve after encountering God's holiness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Isaiah 7:14</div>
+::: {.key-verse}
+**Isaiah 7:14 (KJV)**
+:::
 
-<div class="identifier">A virgin shall conceive</div>
+::: {.scripture-text}
+> Therefore the Lord himself shall give you a sign; Behold, a virgin shall conceive, and bear a son, and shall call his name Immanuel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 7:13</strong> — And he said, Hear ye now, O house of David; [Is it] a small thing for you to weary men, but will ye weary my God also?</p>
+<p><strong>Isaiah 7:15</strong> — Butter and honey shall he eat, that he may know to refuse the evil, and choose the good.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 7:14 (WEB)</strong> — Therefore the Lord himself will give you a sign. Behold, the virgin will conceive, and bear a son, and shall call his name Immanuel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 7:13</strong> — He said, “Listen now, house of David. Is it not enough for you to try the patience of men, that you will try the patience of my God also?</p>
+<p><strong>Isaiah 7:15</strong> — He shall eat butter and honey when he knows to refuse the evil and choose the good.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A virgin shall conceive
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Major messianic prophecy quoted in Matthew
 ### Chapter Insight
 
 This chapter offers King Ahaz a sign of God's faithfulness. The key verse contains the prophecy of Immanuel, pointing to God's presence with His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Isaiah 8:12</div>
+::: {.key-verse}
+**Isaiah 8:12 (KJV)**
+:::
 
-<div class="identifier">Fear not their fear</div>
+::: {.scripture-text}
+> Say ye not, A confederacy, to all \[them to\] whom this people shall say, A confederacy; neither fear ye their fear, nor be afraid.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 8:11</strong> — ¶ For the LORD spake thus to me with a strong hand, and instructed me that I should not walk in the way of this people, saying,</p>
+<p><strong>Isaiah 8:13</strong> — Sanctify the LORD of hosts himself; and [let] him [be] your fear, and [let] him [be] your dread.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 8:12 (WEB)</strong> — “Don’t call a conspiracy all that this people call a conspiracy. Don’t fear their threats or be terrorized.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 8:11</strong> — For Yahweh spoke this to me with a strong hand, and instructed me not to walk in the way of this people, saying,</p>
+<p><strong>Isaiah 8:13</strong> — Yahweh of Armies is who you must respect as holy. He is the one you must fear. He is the one you must dread.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear not their fear
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Trust God rather than men
 ### Chapter Insight
 
 This chapter warns of coming judgment while encouraging trust in God. The key verse emphasizes revering the Lord rather than fearing people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Isaiah 9:6</div>
+::: {.key-verse}
+**Isaiah 9:6 (KJV)**
+:::
 
-<div class="identifier">Unto us a child is born</div>
+::: {.scripture-text}
+> For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 9:5</strong> — For every battle of the warrior [is] with confused noise, and garments rolled in blood; but [this] shall be with burning [and] fuel of fire.</p>
+<p><strong>Isaiah 9:7</strong> — Of the increase of [his] government and peace [there shall be] no end, upon the throne of David, and upon his kingdom, to order it, and to establish it with judgment and with justice from henceforth even for ever. The zeal of the LORD of hosts will perform this.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 9:6 (WEB)</strong> — For a child is born to us. A son is given to us; and the government will be on his shoulders. His name will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 9:5</strong> — For all the armor of the armed man in the noisy battle, and the garments rolled in blood, will be for burning, fuel for the fire.</p>
+<p><strong>Isaiah 9:7</strong> — Of the increase of his government and of peace there shall be no end, on David’s throne, and on his kingdom, to establish it, and to uphold it with justice and with righteousness from that time on, even forever. The zeal of Yahweh of Armies will perform this.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Unto us a child is born
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ One of the greatest messianic prophecies
 ### Chapter Insight
 
 This chapter promises hope through the coming Messiah. The key verse describes the child who will reign with justice and peace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Isaiah 10:27</div>
+::: {.key-verse}
+**Isaiah 10:27 (KJV)**
+:::
 
-<div class="identifier">His yoke shall be destroyed because of the anointing</div>
+::: {.scripture-text}
+> And it shall come to pass in that day, \[that\] his burden shall be taken away from off thy shoulder, and his yoke from off thy neck, and the yoke shall be destroyed because of the anointing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 10:26</strong> — And the LORD of hosts shall stir up a scourge for him according to the slaughter of Midian at the rock of Oreb: and [as] his rod [was] upon the sea, so shall he lift it up after the manner of Egypt.</p>
+<p><strong>Isaiah 10:28</strong> — He is come to Aiath, he is passed to Migron; at Michmash he hath laid up his carriages:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 10:27 (WEB)</strong> — It will happen in that day that his burden will depart from off your shoulder, and his yoke from off your neck, and the yoke shall be destroyed because of the anointing oil.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 10:26</strong> — Yahweh of Armies will stir up a scourge against him, as in the slaughter of Midian at the rock of Oreb. His rod will be over the sea, and he will lift it up like he did against Egypt.</p>
+<p><strong>Isaiah 10:28</strong> — He has come to Aiath. He has passed through Migron. At Michmash he stores his baggage.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* His yoke shall be destroyed because of the anointing
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Frequently cited deliverance verse
 ### Chapter Insight
 
 This chapter announces judgment on Assyria despite its role in God's purposes. The key verse highlights God's sovereignty over nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Isaiah 11:6</div>
+::: {.key-verse}
+**Isaiah 11:6 (KJV)**
+:::
 
-<div class="identifier">The wolf also shall dwell with the lamb</div>
+::: {.scripture-text}
+> The wolf also shall dwell with the lamb, and the leopard shall lie down with the kid; and the calf and the young lion and the fatling together; and a little child shall lead them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 11:5</strong> — And righteousness shall be the girdle of his loins, and faithfulness the girdle of his reins.</p>
+<p><strong>Isaiah 11:7</strong> — And the cow and the bear shall feed; their young ones shall lie down together: and the lion shall eat straw like the ox.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 11:6 (WEB)</strong> — The wolf will live with the lamb, and the leopard will lie down with the young goat, the calf, the young lion, and the fattened calf together; and a little child will lead them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 11:5</strong> — Righteousness will be the belt around his waist, and faithfulness the belt around his waist.</p>
+<p><strong>Isaiah 11:7</strong> — The cow and the bear will graze. Their young ones will lie down together. The lion will eat straw like the ox.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The wolf also shall dwell with the lamb
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Famous kingdom peace imagery
 ### Chapter Insight
 
 This chapter foretells the reign of the Messiah. The key verse presents the Spirit-filled descendant of Jesse who will rule righteously.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Isaiah 12:2</div>
+::: {.key-verse}
+**Isaiah 12:2 (KJV)**
+:::
 
-<div class="identifier">God is my salvation</div>
+::: {.scripture-text}
+> Behold, God \[is\] my salvation; I will trust, and not be afraid: for the LORD JEHOVAH \[is\] my strength and \[my\] song; he also is become my salvation.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 12:1</strong> — And in that day thou shalt say, O LORD, I will praise thee: though thou wast angry with me, thine anger is turned away, and thou comfortedst me.</p>
+<p><strong>Isaiah 12:3</strong> — Therefore with joy shall ye draw water out of the wells of salvation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 12:2 (WEB)</strong> — Behold, God is my salvation. I will trust, and will not be afraid; for Yah, Yahweh, is my strength and song; and he has become my salvation.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 12:1</strong> — In that day you will say, “I will give thanks to you, Yahweh; for though you were angry with me, your anger has turned away and you comfort me.</p>
+<p><strong>Isaiah 12:3</strong> — Therefore with joy you will draw water out of the wells of salvation.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is my salvation
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Song of trust
 ### Chapter Insight
 
 This chapter is a song of praise for God's salvation. The key verse celebrates trust in God without fear.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Isaiah 13:11</div>
+::: {.key-verse}
+**Isaiah 13:11 (KJV)**
+:::
 
-<div class="identifier">I will punish the world for its evil</div>
+::: {.scripture-text}
+> And I will punish the world for \[their\] evil, and the wicked for their iniquity; and I will cause the arrogancy of the proud to cease, and will lay low the haughtiness of the terrible.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 13:10</strong> — For the stars of heaven and the constellations thereof shall not give their light: the sun shall be darkened in his going forth, and the moon shall not cause her light to shine.</p>
+<p><strong>Isaiah 13:12</strong> — I will make a man more precious than fine gold; even a man than the golden wedge of Ophir.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 13:11 (WEB)</strong> — I will punish the world for their evil, and the wicked for their iniquity. I will cause the arrogance of the proud to cease, and will humble the arrogance of the terrible.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 13:10</strong> — For the stars of the sky and its constellations will not give their light. The sun will be darkened in its going out, and the moon will not cause its light to shine.</p>
+<p><strong>Isaiah 13:12</strong> — I will make people more rare than fine gold, even a person than the pure gold of Ophir.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will punish the world for its evil
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Judgment theme
 ### Chapter Insight
 
 This chapter prophesies Babylon's downfall. The key verse demonstrates God's authority over kingdoms and history.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Isaiah 14:12</div>
+::: {.key-verse}
+**Isaiah 14:12 (KJV)**
+:::
 
-<div class="identifier">How art thou fallen from heaven, O Lucifer</div>
+::: {.scripture-text}
+> How art thou fallen from heaven, O Lucifer, son of the morning! \[how\] art thou cut down to the ground, which didst weaken the nations!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 14:11</strong> — Thy pomp is brought down to the grave, [and] the noise of thy viols: the worm is spread under thee, and the worms cover thee.</p>
+<p><strong>Isaiah 14:13</strong> — For thou hast said in thine heart, I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 14:12 (WEB)</strong> — How you have fallen from heaven, shining one, son of the dawn! How you are cut down to the ground, who laid the nations low!</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 14:11</strong> — Your pomp is brought down to Sheol, with the sound of your stringed instruments. Maggots are spread out under you, and worms cover you.</p>
+<p><strong>Isaiah 14:13</strong> — You said in your heart, “I will ascend into heaven! I will exalt my throne above the stars of God! I will sit on the mountain of assembly, in the far north!</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* How art thou fallen from heaven, O Lucifer
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ One of the most discussed prophetic verses
 ### Chapter Insight
 
 This chapter continues judgment against Babylon and prideful rulers. The key verse warns against self-exaltation before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Isaiah 15:5</div>
+::: {.key-verse}
+**Isaiah 15:5 (KJV)**
+:::
 
-<div class="identifier">My heart shall cry out for Moab</div>
+::: {.scripture-text}
+> My heart shall cry out for Moab; his fugitives \[shall flee\] unto Zoar, an heifer of three years old: for by the mounting up of Luhith with weeping shall they go it up; for in the way of Horonaim they shall raise up a cry of destruction.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 15:4</strong> — And Heshbon shall cry, and Elealeh: their voice shall be heard [even] unto Jahaz: therefore the armed soldiers of Moab shall cry out; his life shall be grievous unto him.</p>
+<p><strong>Isaiah 15:6</strong> — For the waters of Nimrim shall be desolate: for the hay is withered away, the grass faileth, there is no green thing.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 15:5 (WEB)</strong> — My heart cries out for Moab! Her nobles flee to Zoar, to Eglath Shelishiyah; for they go up by the ascent of Luhith with weeping; for on the way to Horonaim, they raise up a cry of destruction.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 15:4</strong> — Heshbon cries out with Elealeh. Their voice is heard even to Jahaz. Therefore the armed men of Moab cry aloud. Their souls tremble within them.</p>
+<p><strong>Isaiah 15:6</strong> — For the waters of Nimrim will be desolate; for the grass has withered away, the tender grass fails, there is no green thing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My heart shall cry out for Moab
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Compassion in judgment
 ### Chapter Insight
 
 This chapter laments the coming judgment upon Moab. The key verse reflects sorrow over the consequences of national rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Isaiah 16:5</div>
+::: {.key-verse}
+**Isaiah 16:5 (KJV)**
+:::
 
-<div class="identifier">A throne shall be established in mercy</div>
+::: {.scripture-text}
+> And in mercy shall the throne be established: and he shall sit upon it in truth in the tabernacle of David, judging, and seeking judgment, and hasting righteousness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 16:4</strong> — Let mine outcasts dwell with thee, Moab; be thou a covert to them from the face of the spoiler: for the extortioner is at an end, the spoiler ceaseth, the oppressors are consumed out of the land.</p>
+<p><strong>Isaiah 16:6</strong> — ¶ We have heard of the pride of Moab; [he is] very proud: [even] of his haughtiness, and his pride, and his wrath: [but] his lies [shall] not [be] so.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 16:5 (WEB)</strong> — A throne will be established in loving kindness. One will sit on it in truth, in the tent of David, judging, seeking justice, and swift to do righteousness.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 16:4</strong> — Let my outcasts dwell with you! As for Moab, be a hiding place for him from the face of the destroyer. For the extortionist is brought to nothing. Destruction ceases. The oppressors are consumed out of the land.</p>
+<p><strong>Isaiah 16:6</strong> — We have heard of the pride of Moab, that he is very proud; even of his arrogance, his pride, and his wrath. His boastings are nothing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A throne shall be established in mercy
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Messianic kingdom theme
 ### Chapter Insight
 
 This chapter continues the prophecy against Moab. The key verse points to mercy and righteous rule as humanity's true hope.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Isaiah 17:7</div>
+::: {.key-verse}
+**Isaiah 17:7 (KJV)**
+:::
 
-<div class="identifier">At that day shall a man look to his Maker</div>
+::: {.scripture-text}
+> At that day shall a man look to his Maker, and his eyes shall have respect to the Holy One of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 17:6</strong> — ¶ Yet gleaning grapes shall be left in it, as the shaking of an olive tree, two [or] three berries in the top of the uppermost bough, four [or] five in the outmost fruitful branches thereof, saith the LORD God of Israel.</p>
+<p><strong>Isaiah 17:8</strong> — And he shall not look to the altars, the work of his hands, neither shall respect [that] which his fingers have made, either the groves, or the images.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 17:7 (WEB)</strong> — In that day, people will look to their Maker, and their eyes will have respect for the Holy One of Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 17:6</strong> — Yet gleanings will be left there, like the shaking of an olive tree, two or three olives in the top of the uppermost bough, four or five in the outermost branches of a fruitful tree,” says Yahweh, the God of Israel.</p>
+<p><strong>Isaiah 17:8</strong> — They will not look to the altars, the work of their hands; neither shall they respect that which their fingers have made, either the Asherah poles or the incense altars.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* At that day shall a man look to his Maker
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Turning back to God
 ### Chapter Insight
 
 This chapter prophesies judgment on Damascus and Israel. The key verse calls people to remember their Creator rather than trust earthly securities.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Isaiah 18:7</div>
+::: {.key-verse}
+**Isaiah 18:7 (KJV)**
+:::
 
-<div class="identifier">A present shall be brought unto the LORD</div>
+::: {.scripture-text}
+> ¶ In that time shall the present be brought unto the LORD of hosts of a people scattered and peeled, and from a people terrible from their beginning hitherto; a nation meted out and trodden under foot, whose land the rivers have spoiled, to the place of the name of the LORD of hosts, the mount Zion.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 18:6</strong> — They shall be left together unto the fowls of the mountains, and to the beasts of the earth: and the fowls shall summer upon them, and all the beasts of the earth shall winter upon them.</p>
+<p><strong>Isaiah 19:1</strong> — The burden of Egypt. Behold, the LORD rideth upon a swift cloud, and shall come into Egypt: and the idols of Egypt shall be moved at his presence, and the heart of Egypt shall melt in the midst of it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 18:7 (WEB)</strong> — In that time, a present will be brought to Yahweh of Armies from a people tall and smooth, even from a people awesome from their beginning onward, a nation that measures out and treads down, whose land the rivers divide, to the place of the name of Yahweh of Armies, Mount Zion.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 18:6</strong> — They will be left together for the ravenous birds of the mountains, and for the animals of the earth. The ravenous birds will eat them in the summer, and all the animals of the earth will eat them in the winter.</p>
+<p><strong>Isaiah 19:1</strong> — The burden of Egypt. “Behold, Yahweh rides on a swift cloud, and comes to Egypt. The idols of Egypt will tremble at his presence; and the heart of Egypt will melt within it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A present shall be brought unto the LORD
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Nations acknowledging God
 ### Chapter Insight
 
 This chapter addresses distant nations and God's sovereign purposes. The key verse emphasizes waiting upon God's timing.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Isaiah 19:25</div>
+::: {.key-verse}
+**Isaiah 19:25 (KJV)**
+:::
 
-<div class="identifier">Blessed be Egypt My people</div>
+::: {.scripture-text}
+> Whom the LORD of hosts shall bless, saying, Blessed \[be\] Egypt my people, and Assyria the work of my hands, and Israel mine inheritance.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 19:24</strong> — In that day shall Israel be the third with Egypt and with Assyria, [even] a blessing in the midst of the land:</p>
+<p><strong>Isaiah 20:1</strong> — In the year that Tartan came unto Ashdod, (when Sargon the king of Assyria sent him,) and fought against Ashdod, and took it;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 19:25 (WEB)</strong> — because Yahweh of Armies has blessed them, saying, “Blessed be Egypt my people, Assyria the work of my hands, and Israel my inheritance.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 19:24</strong> — In that day, Israel will be the third with Egypt and with Assyria, a blessing within the earth;</p>
+<p><strong>Isaiah 20:1</strong> — In the year that Tartan came to Ashdod, when Sargon the king of Assyria sent him, and he fought against Ashdod and took it;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blessed be Egypt My people
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Remarkable inclusion of the nations
 ### Chapter Insight
 
 This chapter foretells judgment and eventual restoration for Egypt. The key verse reveals God's desire to bring even foreign nations into His blessing.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Isaiah 20:3</div>
+::: {.key-verse}
+**Isaiah 20:3 (KJV)**
+:::
 
-<div class="identifier">Isaiah walked naked and barefoot</div>
+::: {.scripture-text}
+> And the LORD said, Like as my servant Isaiah hath walked naked and barefoot three years \[for\] a sign and wonder upon Egypt and upon Ethiopia;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 20:2</strong> — At the same time spake the LORD by Isaiah the son of Amoz, saying, Go and loose the sackcloth from off thy loins, and put off thy shoe from thy foot. And he did so, walking naked and barefoot.</p>
+<p><strong>Isaiah 20:4</strong> — So shall the king of Assyria lead away the Egyptians prisoners, and the Ethiopians captives, young and old, naked and barefoot, even with [their] buttocks uncovered, to the shame of Egypt.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 20:3 (WEB)</strong> — Yahweh said, “As my servant Isaiah has walked naked and barefoot three years for a sign and a wonder concerning Egypt and concerning Ethiopia,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 20:2</strong> — at that time Yahweh spoke by Isaiah the son of Amoz, saying, “Go, and loosen the sackcloth from off your waist, and take your sandals from off your feet.” He did so, walking naked and barefoot.</p>
+<p><strong>Isaiah 20:4</strong> — so the king of Assyria will lead away the captives of Egypt and the exiles of Ethiopia, young and old, naked and barefoot, and with buttocks uncovered, to the shame of Egypt.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Isaiah walked naked and barefoot
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Pr
 ### Chapter Insight
 
 This chapter uses Isaiah's actions as a sign against misplaced trust in alliances. The key verse warns against relying on human powers instead of God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Isaiah 21:11</div>
+::: {.key-verse}
+**Isaiah 21:11 (KJV)**
+:::
 
-<div class="identifier">Watchman, what of the night?</div>
+::: {.scripture-text}
+> ¶ The burden of Dumah. He calleth to me out of Seir, Watchman, what of the night? Watchman, what of the night?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 21:10</strong> — O my threshing, and the corn of my floor: that which I have heard of the LORD of hosts, the God of Israel, have I declared unto you.</p>
+<p><strong>Isaiah 21:12</strong> — The watchman said, The morning cometh, and also the night: if ye will enquire, enquire ye: return, come.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 21:11 (WEB)</strong> — The burden of Dumah. One calls to me out of Seir, “Watchman, what of the night? Watchman, what of the night?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 21:10</strong> — You are my threshing, and the grain of my floor!” That which I have heard from Yahweh of Armies, the God of Israel, I have declared to you.</p>
+<p><strong>Isaiah 21:12</strong> — The watchman said, “The morning comes, and also the night. If you will inquire, inquire. Come back again.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Watchman, what of the night?
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Famous prophetic question
 ### Chapter Insight
 
 This chapter announces judgment on Babylon and other nations. The key verse captures the watchman's urgent message concerning coming events.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Isaiah 22:22</div>
+::: {.key-verse}
+**Isaiah 22:22 (KJV)**
+:::
 
-<div class="identifier">The key of the house of David</div>
+::: {.scripture-text}
+> And the key of the house of David will I lay upon his shoulder; so he shall open, and none shall shut; and he shall shut, and none shall open.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 22:21</strong> — And I will clothe him with thy robe, and strengthen him with thy girdle, and I will commit thy government into his hand: and he shall be a father to the inhabitants of Jerusalem, and to the house of Judah.</p>
+<p><strong>Isaiah 22:23</strong> — And I will fasten him [as] a nail in a sure place; and he shall be for a glorious throne to his father’s house.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 22:22 (WEB)</strong> — I will lay the key of David’s house on his shoulder. He will open, and no one will shut. He will shut, and no one will open.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 22:21</strong> — and I will clothe him with your robe, and strengthen him with your belt. I will commit your government into his hand; and he will be a father to the inhabitants of Jerusalem, and to the house of Judah.</p>
+<p><strong>Isaiah 22:23</strong> — I will fasten him like a nail in a sure place. He will be for a throne of glory to his father’s house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The key of the house of David
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Quoted in Revelation
 ### Chapter Insight
 
 This chapter addresses Jerusalem's false confidence. The key verse points to God's authority and ultimately foreshadows the Messianic King who holds the key of David.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Isaiah 23:18</div>
+::: {.key-verse}
+**Isaiah 23:18 (KJV)**
+:::
 
-<div class="identifier">Her merchandise shall be holiness to the LORD</div>
+::: {.scripture-text}
+> And her merchandise and her hire shall be holiness to the LORD: it shall not be treasured nor laid up; for her merchandise shall be for them that dwell before the LORD, to eat sufficiently, and for durable clothing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 23:17</strong> — ¶ And it shall come to pass after the end of seventy years, that the LORD will visit Tyre, and she shall turn to her hire, and shall commit fornication with all the kingdoms of the world upon the face of the earth.</p>
+<p><strong>Isaiah 24:1</strong> — Behold, the LORD maketh the earth empty, and maketh it waste, and turneth it upside down, and scattereth abroad the inhabitants thereof.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 23:18 (WEB)</strong> — Her merchandise and her wages will be holiness to Yahweh. It will not be treasured nor laid up; for her merchandise will be for those who dwell before Yahweh, to eat sufficiently, and for durable clothing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 23:17</strong> — It will happen after the end of seventy years that Yahweh will visit Tyre. She will return to her wages, and will play the prostitute with all the kingdoms of the world on the surface of the earth.</p>
+<p><strong>Isaiah 24:1</strong> — Behold, Yahweh makes the earth empty, makes it waste, turns it upside down, and scatters its inhabitants.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Her merchandise shall be holiness to the LORD
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Tyre ultimately redeemed
 ### Chapter Insight
 
 This chapter prophesies judgment against Tyre. The key verse highlights the temporary nature of earthly wealth and commercial power.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Isaiah 24:5</div>
+::: {.key-verse}
+**Isaiah 24:5 (KJV)**
+:::
 
-<div class="identifier">The earth is defiled under its inhabitants</div>
+::: {.scripture-text}
+> The earth also is defiled under the inhabitants thereof; because they have transgressed the laws, changed the ordinance, broken the everlasting covenant.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 24:4</strong> — The earth mourneth [and] fadeth away, the world languisheth [and] fadeth away, the haughty people of the earth do languish.</p>
+<p><strong>Isaiah 24:6</strong> — Therefore hath the curse devoured the earth, and they that dwell therein are desolate: therefore the inhabitants of the earth are burned, and few men left.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 24:5 (WEB)</strong> — The earth also is polluted under its inhabitants, because they have transgressed the laws, violated the statutes, and broken the everlasting covenant.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 24:4</strong> — The earth mourns and fades away. The world languishes and fades away. The lofty people of the earth languish.</p>
+<p><strong>Isaiah 24:6</strong> — Therefore the curse has devoured the earth, and those who dwell therein are found guilty. Therefore the inhabitants of the earth are burned, and few men are left.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The earth is defiled under its inhabitants
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Universal judgment theme
 ### Chapter Insight
 
 This chapter describes worldwide judgment. The key verse reveals God's sovereignty over all the earth and its inhabitants.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Isaiah 25:8</div>
+::: {.key-verse}
+**Isaiah 25:8 (KJV)**
+:::
 
-<div class="identifier">He will swallow up death in victory</div>
+::: {.scripture-text}
+> He will swallow up death in victory; and the Lord GOD will wipe away tears from off all faces; and the rebuke of his people shall he take away from off all the earth: for the LORD hath spoken \[it\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 25:7</strong> — And he will destroy in this mountain the face of the covering cast over all people, and the vail that is spread over all nations.</p>
+<p><strong>Isaiah 25:9</strong> — ¶ And it shall be said in that day, Lo, this [is] our God; we have waited for him, and he will save us: this [is] the LORD; we have waited for him, we will be glad and rejoice in his salvation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 25:8 (WEB)</strong> — He has swallowed up death forever! The Lord Yahweh will wipe away tears from off all faces. He will take the reproach of his people away from off all the earth, for Yahweh has spoken it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 25:7</strong> — He will destroy in this mountain the surface of the covering that covers all peoples, and the veil that is spread over all nations.</p>
+<p><strong>Isaiah 25:9</strong> — It shall be said in that day, “Behold, this is our God! We have waited for him, and he will save us! This is Yahweh! We have waited for him. We will be glad and rejoice in his salvation!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He will swallow up death in victory
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Quoted in 1 Corinthians 15
 ### Chapter Insight
 
 This chapter offers praise for God's future victory and salvation. The key verse celebrates God's ultimate defeat of death and suffering.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Isaiah 26:3</div>
+::: {.key-verse}
+**Isaiah 26:3 (KJV)**
+:::
 
-<div class="identifier">Thou wilt keep him in perfect peace</div>
+::: {.scripture-text}
+> Thou wilt keep \[him\] in perfect peace, \[whose\] mind \[is\] stayed \[on thee:\] because he trusteth in thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 26:2</strong> — Open ye the gates, that the righteous nation which keepeth the truth may enter in.</p>
+<p><strong>Isaiah 26:4</strong> — Trust ye in the LORD for ever: for in the LORD JEHOVAH [is] everlasting strength:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 26:3 (WEB)</strong> — You will keep whoever’s mind is steadfast in perfect peace, because he trusts in you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 26:2</strong> — Open the gates, that the righteous nation may enter: the one which keeps faith.</p>
+<p><strong>Isaiah 26:4</strong> — Trust in Yahweh forever; for in Yah, Yahweh, is an everlasting Rock.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou wilt keep him in perfect peace
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ One of Isaiah's most beloved promises
 ### Chapter Insight
 
 This chapter is a song of trust and hope. The key verse emphasizes perfect peace for those whose minds are fixed on God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Isaiah 27:6</div>
+::: {.key-verse}
+**Isaiah 27:6 (KJV)**
+:::
 
-<div class="identifier">Israel shall blossom and bud</div>
+::: {.scripture-text}
+> He shall cause them that come of Jacob to take root: Israel shall blossom and bud, and fill the face of the world with fruit.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 27:5</strong> — Or let him take hold of my strength, [that] he may make peace with me; [and] he shall make peace with me.</p>
+<p><strong>Isaiah 27:7</strong> — ¶ Hath he smitten him, as he smote those that smote him? [or] is he slain according to the slaughter of them that are slain by him?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 27:6 (WEB)</strong> — In days to come, Jacob will take root. Israel will blossom and bud. They will fill the surface of the world with fruit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 27:5</strong> — Or else let him take hold of my strength, that he may make peace with me. Let him make peace with me.”</p>
+<p><strong>Isaiah 27:7</strong> — Has he struck them as he struck those who struck them? Or are they killed like those who killed them were killed?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Israel shall blossom and bud
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Restoration promise
 ### Chapter Insight
 
 This chapter promises God's future restoration of Israel. The key verse depicts God's victory over evil and His care for His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Isaiah 28:16</div>
+::: {.key-verse}
+**Isaiah 28:16 (KJV)**
+:::
 
-<div class="identifier">Behold, I lay in Zion a cornerstone</div>
+::: {.scripture-text}
+> ¶ Therefore thus saith the Lord GOD, Behold, I lay in Zion for a foundation a stone, a tried stone, a precious corner \[stone\], a sure foundation: he that believeth shall not make haste.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 28:15</strong> — Because ye have said, We have made a covenant with death, and with hell are we at agreement; when the overflowing scourge shall pass through, it shall not come unto us: for we have made lies our refuge, and under falsehood have we hid ourselves:</p>
+<p><strong>Isaiah 28:17</strong> — Judgment also will I lay to the line, and righteousness to the plummet: and the hail shall sweep away the refuge of lies, and the waters shall overflow the hiding place.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 28:16 (WEB)</strong> — Therefore the Lord Yahweh says, “Behold, I lay in Zion for a foundation a stone, a tried stone, a precious cornerstone of a sure foundation. He who believes shall not act hastily.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 28:15</strong> — “Because you have said, ‘We have made a covenant with death, and we are in agreement with Sheol. When the overflowing scourge passes through, it won’t come to us; for we have made lies our refuge, and we have hidden ourselves under falsehood.’”</p>
+<p><strong>Isaiah 28:17</strong> — I will make justice the measuring line, and righteousness the plumb line. The hail will sweep away the refuge of lies, and the waters will overflow the hiding place.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold, I lay in Zion a cornerstone
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Major messianic prophecy
 ### Chapter Insight
 
 This chapter warns against pride and false security. The key verse introduces the cornerstone that provides a sure foundation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Isaiah 29:13</div>
+::: {.key-verse}
+**Isaiah 29:13 (KJV)**
+:::
 
-<div class="identifier">This people draw near with their mouth</div>
+::: {.scripture-text}
+> ¶ Wherefore the Lord said, Forasmuch as this people draw near \[me\] with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 29:12</strong> — And the book is delivered to him that is not learned, saying, Read this, I pray thee: and he saith, I am not learned.</p>
+<p><strong>Isaiah 29:14</strong> — Therefore, behold, I will proceed to do a marvellous work among this people, [even] a marvellous work and a wonder: for the wisdom of their wise [men] shall perish, and the understanding of their prudent [men] shall be hid.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 29:13 (WEB)</strong> — The Lord said, “Because this people draws near with their mouth and honors me with their lips, but they have removed their heart far from me, and their fear of me is a commandment of men which has been taught;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 29:12</strong> — and the book is delivered to one who is not educated, saying, “Read this, please;” and he says, “I can’t read.”</p>
+<p><strong>Isaiah 29:14</strong> — therefore, behold, I will proceed to do a marvelous work among this people, even a marvelous work and a wonder; and the wisdom of their wise men will perish, and the understanding of their prudent men will be hidden.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* This people draw near with their mouth
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Quoted by Jesus
 ### Chapter Insight
 
 This chapter addresses Jerusalem's spiritual blindness. The key verse warns against outward religion without heartfelt devotion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Isaiah 30:21</div>
+::: {.key-verse}
+**Isaiah 30:21 (KJV)**
+:::
 
-<div class="identifier">This is the way, walk ye in it</div>
+::: {.scripture-text}
+> And thine ears shall hear a word behind thee, saying, This \[is\] the way, walk ye in it, when ye turn to the right hand, and when ye turn to the left.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 30:20</strong> — And [though] the Lord give you the bread of adversity, and the water of affliction, yet shall not thy teachers be removed into a corner any more, but thine eyes shall see thy teachers:</p>
+<p><strong>Isaiah 30:22</strong> — Ye shall defile also the covering of thy graven images of silver, and the ornament of thy molten images of gold: thou shalt cast them away as a menstruous cloth; thou shalt say unto it, Get thee hence.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 30:21 (WEB)</strong> — and when you turn to the right hand, and when you turn to the left, your ears will hear a voice behind you, saying, “This is the way. Walk in it.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 30:20</strong> — Though the Lord may give you the bread of adversity and the water of affliction, yet your teachers won’t be hidden any more, but your eyes will see your teachers;</p>
+<p><strong>Isaiah 30:22</strong> — You shall defile the overlaying of your engraved images of silver, and the plating of your molten images of gold. You shall cast them away as an unclean thing. You shall tell it, “Go away!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* This is the way, walk ye in it
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Guidance verse
 ### Chapter Insight
 
 This chapter rebukes reliance upon foreign alliances. The key verse reveals that strength is found in repentance and trust.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Isaiah 31:1</div>
+::: {.key-verse}
+**Isaiah 31:1 (KJV)**
+:::
 
-<div class="identifier">Woe to them that go down to Egypt for help</div>
+::: {.scripture-text}
+> Woe to them that go down to Egypt for help; and stay on horses, and trust in chariots, because \[they are\] many; and in horsemen, because they are very strong; but they look not unto the Holy One of Israel, neither seek the LORD!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 30:33</strong> — For Tophet [is] ordained of old; yea, for the king it is prepared; he hath made [it] deep [and] large: the pile thereof [is] fire and much wood; the breath of the LORD, like a stream of brimstone, doth kindle it.</p>
+<p><strong>Isaiah 31:2</strong> — Yet he also [is] wise, and will bring evil, and will not call back his words: but will arise against the house of the evildoers, and against the help of them that work iniquity.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 31:1 (WEB)</strong> — Woe to those who go down to Egypt for help, and rely on horses, and trust in chariots because they are many, and in horsemen because they are very strong, but they don’t look to the Holy One of Israel, and they don’t seek Yahweh!</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 30:33</strong> — For his burning place has long been ready. Yes, it is prepared for the king. He has made its pyre deep and large with fire and much wood. Yahweh’s breath, like a stream of sulfur, kindles it.</p>
+<p><strong>Isaiah 31:2</strong> — Yet he also is wise, and will bring disaster, and will not call back his words, but will arise against the house of the evildoers, and against the help of those who work iniquity.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Woe to them that go down to Egypt for help
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Trust in God, not human strength
 ### Chapter Insight
 
 This chapter continues the warning against trusting Egypt. The key verse emphasizes dependence upon God rather than military power.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">Isaiah 32:17</div>
+::: {.key-verse}
+**Isaiah 32:17 (KJV)**
+:::
 
-<div class="identifier">The work of righteousness shall be peace</div>
+::: {.scripture-text}
+> And the work of righteousness shall be peace; and the effect of righteousness quietness and assurance for ever.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 32:16</strong> — Then judgment shall dwell in the wilderness, and righteousness remain in the fruitful field.</p>
+<p><strong>Isaiah 32:18</strong> — And my people shall dwell in a peaceable habitation, and in sure dwellings, and in quiet resting places;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 32:17 (WEB)</strong> — The work of righteousness will be peace, and the effect of righteousness, quietness and confidence forever.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 32:16</strong> — Then justice will dwell in the wilderness; and righteousness will remain in the fruitful field.</p>
+<p><strong>Isaiah 32:18</strong> — My people will live in a peaceful habitation, in safe dwellings, and in quiet resting places,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The work of righteousness shall be peace
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ Kingdom blessing
 ### Chapter Insight
 
 This chapter foretells a righteous king and restored kingdom. The key verse points to the transforming work of God's Spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">Isaiah 33:6</div>
+::: {.key-verse}
+**Isaiah 33:6 (KJV)**
+:::
 
-<div class="identifier">Wisdom and knowledge shall be the stability of thy times</div>
+::: {.scripture-text}
+> And wisdom and knowledge shall be the stability of thy times, \[and\] strength of salvation: the fear of the LORD \[is\] his treasure.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 33:5</strong> — The LORD is exalted; for he dwelleth on high: he hath filled Zion with judgment and righteousness.</p>
+<p><strong>Isaiah 33:7</strong> — Behold, their valiant ones shall cry without: the ambassadors of peace shall weep bitterly.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 33:6 (WEB)</strong> — There will be stability in your times, abundance of salvation, wisdom, and knowledge. The fear of Yahweh is your treasure.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 33:5</strong> — Yahweh is exalted, for he dwells on high. He has filled Zion with justice and righteousness.</p>
+<p><strong>Isaiah 33:7</strong> — Behold, their valiant ones cry outside; the ambassadors of peace weep bitterly.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Wisdom and knowledge shall be the stability of thy times
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ Frequently quoted verse
 ### Chapter Insight
 
 This chapter contrasts judgment with future glory. The key verse celebrates God as Judge, Lawgiver, and King.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">Isaiah 34:16</div>
+::: {.key-verse}
+**Isaiah 34:16 (KJV)**
+:::
 
-<div class="identifier">Seek ye out of the book of the LORD</div>
+::: {.scripture-text}
+> ¶ Seek ye out of the book of the LORD, and read: no one of these shall fail, none shall want her mate: for my mouth it hath commanded, and his spirit it hath gathered them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 34:15</strong> — There shall the great owl make her nest, and lay, and hatch, and gather under her shadow: there shall the vultures also be gathered, every one with her mate.</p>
+<p><strong>Isaiah 34:17</strong> — And he hath cast the lot for them, and his hand hath divided it unto them by line: they shall possess it for ever, from generation to generation shall they dwell therein.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 34:16 (WEB)</strong> — Search in the book of Yahweh, and read: not one of these will be missing. None will lack her mate. For my mouth has commanded, and his Spirit has gathered them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 34:15</strong> — The arrow snake will make her nest there, and lay, hatch, and gather under her shade. Yes, the kites will be gathered there, every one with her mate.</p>
+<p><strong>Isaiah 34:17</strong> — He has cast the lot for them, and his hand has divided it to them with a measuring line. They shall possess it forever. From generation to generation they will dwell in it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seek ye out of the book of the LORD
 
 ### Why This Verse
 
@@ -552,14 +1470,41 @@ Appeal to God's word
 ### Chapter Insight
 
 This chapter announces judgment upon the nations. The key verse highlights God's justice against persistent rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 35
 
-<div class="key-verse">Isaiah 35:10</div>
+::: {.key-verse}
+**Isaiah 35:10 (KJV)**
+:::
 
-<div class="identifier">The redeemed of the LORD shall return</div>
+::: {.scripture-text}
+> And the ransomed of the LORD shall return, and come to Zion with songs and everlasting joy upon their heads: they shall obtain joy and gladness, and sorrow and sighing shall flee away.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 35:9</strong> — No lion shall be there, nor [any] ravenous beast shall go up thereon, it shall not be found there; but the redeemed shall walk [there:]</p>
+<p><strong>Isaiah 36:1</strong> — Now it came to pass in the fourteenth year of king Hezekiah, [that] Sennacherib king of Assyria came up against all the defenced cities of Judah, and took them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 35:10 (WEB)</strong> — Then Yahweh’s ransomed ones will return, and come with singing to Zion; and everlasting joy will be on their heads. They will obtain gladness and joy, and sorrow and sighing will flee away.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 35:9</strong> — No lion will be there, nor will any ravenous animal go up on it. They will not be found there; but the redeemed will walk there.</p>
+<p><strong>Isaiah 36:1</strong> — Now in the fourteenth year of King Hezekiah, Sennacherib king of Assyria attacked all of the fortified cities of Judah and captured them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The redeemed of the LORD shall return
 
 ### Why This Verse
 
@@ -568,14 +1513,41 @@ Restoration and joy
 ### Chapter Insight
 
 This chapter promises restoration and joy for God's redeemed people. The key verse describes the highway of holiness leading to Zion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 36
 
-<div class="key-verse">Isaiah 36:4</div>
+::: {.key-verse}
+**Isaiah 36:4 (KJV)**
+:::
 
-<div class="identifier">Thus saith the great king</div>
+::: {.scripture-text}
+> ¶ And Rabshakeh said unto them, Say ye now to Hezekiah, Thus saith the great king, the king of Assyria, What confidence \[is\] this wherein thou trustest?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 36:3</strong> — Then came forth unto him Eliakim, Hilkiah’s son, which was over the house, and Shebna the scribe, and Joah, Asaph’s son, the recorder.</p>
+<p><strong>Isaiah 36:5</strong> — I say, [sayest thou], (but [they are but] vain words) [I have] counsel and strength for war: now on whom dost thou trust, that thou rebellest against me?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 36:4 (WEB)</strong> — Rabshakeh said to them, “Now tell Hezekiah, ‘The great king, the king of Assyria, says, “What confidence is this in which you trust?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 36:3</strong> — Then Eliakim the son of Hilkiah, who was over the household, and Shebna the scribe, and Joah, the son of Asaph the recorder came out to him.</p>
+<p><strong>Isaiah 36:5</strong> — I say that your counsel and strength for the war are only vain words. Now in whom do you trust, that you have rebelled against me?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thus saith the great king
 
 ### Why This Verse
 
@@ -584,14 +1556,41 @@ Rabshakeh's challenge
 ### Chapter Insight
 
 This chapter records Assyria's challenge to Judah. The key verse exposes the futility of trusting human power over God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 37
 
-<div class="key-verse">Isaiah 37:14</div>
+::: {.key-verse}
+**Isaiah 37:14 (KJV)**
+:::
 
-<div class="identifier">Hezekiah spread it before the LORD</div>
+::: {.scripture-text}
+> ¶ And Hezekiah received the letter from the hand of the messengers, and read it: and Hezekiah went up unto the house of the LORD, and spread it before the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 37:13</strong> — Where [is] the king of Hamath, and the king of Arphad, and the king of the city of Sepharvaim, Hena, and Ivah?</p>
+<p><strong>Isaiah 37:15</strong> — And Hezekiah prayed unto the LORD, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 37:14 (WEB)</strong> — Hezekiah received the letter from the hand of the messengers and read it. Then Hezekiah went up to Yahweh’s house, and spread it before Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 37:13</strong> — Where is the king of Hamath, and the king of Arpad, and the king of the city of Sepharvaim, of Hena, and Ivvah?’”</p>
+<p><strong>Isaiah 37:15</strong> — Hezekiah prayed to Yahweh, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Hezekiah spread it before the LORD
 
 ### Why This Verse
 
@@ -600,14 +1599,41 @@ Model of prayer in crisis
 ### Chapter Insight
 
 This chapter recounts Hezekiah's prayer and God's deliverance. The key verse demonstrates God's power to save those who trust Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 38
 
-<div class="key-verse">Isaiah 38:17</div>
+::: {.key-verse}
+**Isaiah 38:17 (KJV)**
+:::
 
-<div class="identifier">Thou hast cast all my sins behind Thy back</div>
+::: {.scripture-text}
+> Behold, for peace I had great bitterness: but thou hast in love to my soul \[delivered it\] from the pit of corruption: for thou hast cast all my sins behind thy back.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 38:16</strong> — O Lord, by these [things men] live, and in all these [things is] the life of my spirit: so wilt thou recover me, and make me to live.</p>
+<p><strong>Isaiah 38:18</strong> — For the grave cannot praise thee, death can [not] celebrate thee: they that go down into the pit cannot hope for thy truth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 38:17 (WEB)</strong> — Behold, for peace I had great anguish, but you have in love for my soul delivered it from the pit of corruption; for you have cast all my sins behind your back.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 38:16</strong> — Lord, men live by these things; and my spirit finds life in all of them. You restore me, and cause me to live.</p>
+<p><strong>Isaiah 38:18</strong> — For Sheol can’t praise you. Death can’t celebrate you. Those who go down into the pit can’t hope for your truth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou hast cast all my sins behind Thy back
 
 ### Why This Verse
 
@@ -616,14 +1642,41 @@ Hezekiah's testimony
 ### Chapter Insight
 
 This chapter records Hezekiah's illness and healing. The key verse highlights God's mercy and responsiveness to prayer.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 39
 
-<div class="key-verse">Isaiah 39:6</div>
+::: {.key-verse}
+**Isaiah 39:6 (KJV)**
+:::
 
-<div class="identifier">The days come that all shall be carried to Babylon</div>
+::: {.scripture-text}
+> Behold, the days come, that all that \[is\] in thine house, and \[that\] which thy fathers have laid up in store until this day, shall be carried to Babylon: nothing shall be left, saith the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 39:5</strong> — Then said Isaiah to Hezekiah, Hear the word of the LORD of hosts:</p>
+<p><strong>Isaiah 39:7</strong> — And of thy sons that shall issue from thee, which thou shalt beget, shall they take away; and they shall be eunuchs in the palace of the king of Babylon.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 39:6 (WEB)</strong> — ‘Behold, the days are coming when all that is in your house, and that which your fathers have stored up until today, will be carried to Babylon. Nothing will be left,’ says Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 39:5</strong> — Then Isaiah said to Hezekiah, “Hear the word of Yahweh of Armies:</p>
+<p><strong>Isaiah 39:7</strong> — ‘They will take away your sons who will issue from you, whom you shall father, and they will be eunuchs in the king of Babylon’s palace.’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The days come that all shall be carried to Babylon
 
 ### Why This Verse
 
@@ -632,14 +1685,41 @@ Babylonian exile foretold
 ### Chapter Insight
 
 This chapter reveals Hezekiah's pride before Babylonian envoys. The key verse foreshadows Judah's future exile.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 40
 
-<div class="key-verse">Isaiah 40:31</div>
+::: {.key-verse}
+**Isaiah 40:31 (KJV)**
+:::
 
-<div class="identifier">They that wait upon the LORD shall renew their strength</div>
+::: {.scripture-text}
+> But they that wait upon the LORD shall renew \[their\] strength; they shall mount up with wings as eagles; they shall run, and not be weary; \[and\] they shall walk, and not faint.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 40:30</strong> — Even the youths shall faint and be weary, and the young men shall utterly fall:</p>
+<p><strong>Isaiah 41:1</strong> — Keep silence before me, O islands; and let the people renew [their] strength: let them come near; then let them speak: let us come near together to judgment.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 40:31 (WEB)</strong> — but those who wait for Yahweh will renew their strength. They will mount up with wings like eagles. They will run, and not be weary. They will walk, and not faint.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 40:30</strong> — Even the youths faint and get weary, and the young men utterly fall;</p>
+<p><strong>Isaiah 41:1</strong> — “Keep silent before me, islands, and let the peoples renew their strength. Let them come near, then let them speak. Let’s meet together for judgment.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They that wait upon the LORD shall renew their strength
 
 ### Why This Verse
 
@@ -648,14 +1728,41 @@ One of the most quoted OT verses
 ### Chapter Insight
 
 This chapter begins Isaiah's message of comfort and hope. The key verse proclaims renewed strength for those who wait upon the Lord.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 41
 
-<div class="key-verse">Isaiah 41:10</div>
+::: {.key-verse}
+**Isaiah 41:10 (KJV)**
+:::
 
-<div class="identifier">Fear thou not; for I am with thee</div>
+::: {.scripture-text}
+> ¶ Fear thou not; for I \[am\] with thee: be not dismayed; for I \[am\] thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 41:9</strong> — [Thou] whom I have taken from the ends of the earth, and called thee from the chief men thereof, and said unto thee, Thou [art] my servant; I have chosen thee, and not cast thee away.</p>
+<p><strong>Isaiah 41:11</strong> — Behold, all they that were incensed against thee shall be ashamed and confounded: they shall be as nothing; and they that strive with thee shall perish.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 41:10 (WEB)</strong> — Don’t you be afraid, for I am with you. Don’t be dismayed, for I am your God. I will strengthen you. Yes, I will help you. Yes, I will uphold you with the right hand of my righteousness.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 41:9</strong> — you whom I have taken hold of from the ends of the earth, and called from its corners, and said to you, ‘You are my servant. I have chosen you and have not cast you away.’</p>
+<p><strong>Isaiah 41:11</strong> — Behold, all those who are incensed against you will be disappointed and confounded. Those who strive with you will be like nothing, and shall perish.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear thou not; for I am with thee
 
 ### Why This Verse
 
@@ -664,14 +1771,41 @@ One of Scripture's greatest comfort verses
 ### Chapter Insight
 
 This chapter reassures Israel of God's presence and help. The key verse emphasizes God's sustaining power for His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 42
 
-<div class="key-verse">Isaiah 42:3</div>
+::: {.key-verse}
+**Isaiah 42:3 (KJV)**
+:::
 
-<div class="identifier">A bruised reed shall He not break</div>
+::: {.scripture-text}
+> A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 42:2</strong> — He shall not cry, nor lift up, nor cause his voice to be heard in the street.</p>
+<p><strong>Isaiah 42:4</strong> — He shall not fail nor be discouraged, till he have set judgment in the earth: and the isles shall wait for his law.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 42:3 (WEB)</strong> — He won’t break a bruised reed. He won’t quench a dimly burning wick. He will faithfully bring justice.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 42:2</strong> — He will not shout, nor raise his voice, nor cause it to be heard in the street.</p>
+<p><strong>Isaiah 42:4</strong> — He will not fail nor be discouraged, until he has set justice on the earth, and the islands wait for his law.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A bruised reed shall He not break
 
 ### Why This Verse
 
@@ -680,14 +1814,41 @@ Messianic prophecy quoted in Matthew
 ### Chapter Insight
 
 This chapter introduces the Servant of the Lord. The key verse points to the Messiah who brings justice to the nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 43
 
-<div class="key-verse">Isaiah 43:1</div>
+::: {.key-verse}
+**Isaiah 43:1 (KJV)**
+:::
 
-<div class="identifier">Fear not, for I have redeemed thee</div>
+::: {.scripture-text}
+> But now thus saith the LORD that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called \[thee\] by thy name; thou \[art\] mine.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 42:25</strong> — Therefore he hath poured upon him the fury of his anger, and the strength of battle: and it hath set him on fire round about, yet he knew not; and it burned him, yet he laid [it] not to heart.</p>
+<p><strong>Isaiah 43:2</strong> — When thou passest through the waters, I [will be] with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 43:1 (WEB)</strong> — But now Yahweh who created you, Jacob, and he who formed you, Israel, says: “Don’t be afraid, for I have redeemed you. I have called you by your name. You are mine.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 42:25</strong> — Therefore he poured the fierceness of his anger on him, and the strength of battle. It set him on fire all around, but he didn’t know. It burned him, but he didn’t take it to heart.”</p>
+<p><strong>Isaiah 43:2</strong> — When you pass through the waters, I will be with you, and through the rivers, they will not overflow you. When you walk through the fire, you will not be burned, and flame will not scorch you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear not, for I have redeemed thee
 
 ### Why This Verse
 
@@ -696,14 +1857,41 @@ Redemption and belonging
 ### Chapter Insight
 
 This chapter celebrates God's redemption and covenant love. The key verse emphasizes God's presence through every trial.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 44
 
-<div class="key-verse">Isaiah 44:22</div>
+::: {.key-verse}
+**Isaiah 44:22 (KJV)**
+:::
 
-<div class="identifier">I have blotted out thy transgressions</div>
+::: {.scripture-text}
+> I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy sins: return unto me; for I have redeemed thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 44:21</strong> — ¶ Remember these, O Jacob and Israel; for thou [art] my servant: I have formed thee; thou [art] my servant: O Israel, thou shalt not be forgotten of me.</p>
+<p><strong>Isaiah 44:23</strong> — Sing, O ye heavens; for the LORD hath done [it:] shout, ye lower parts of the earth: break forth into singing, ye mountains, O forest, and every tree therein: for the LORD hath redeemed Jacob, and glorified himself in Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 44:22 (WEB)</strong> — I have blotted out, as a thick cloud, your transgressions, and, as a cloud, your sins. Return to me, for I have redeemed you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 44:21</strong> — Remember these things, Jacob and Israel, for you are my servant. I have formed you. You are my servant. Israel, you will not be forgotten by me.</p>
+<p><strong>Isaiah 44:23</strong> — Sing, you heavens, for Yahweh has done it! Shout, you lower parts of the earth! Break out into singing, you mountains, O forest, all of your trees, for Yahweh has redeemed Jacob, and will glorify himself in Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have blotted out thy transgressions
 
 ### Why This Verse
 
@@ -712,14 +1900,41 @@ Powerful forgiveness imagery
 ### Chapter Insight
 
 This chapter contrasts the living God with idols. The key verse declares God's uniqueness as the first and the last.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 45
 
-<div class="key-verse">Isaiah 45:22</div>
+::: {.key-verse}
+**Isaiah 45:22 (KJV)**
+:::
 
-<div class="identifier">Look unto Me, and be ye saved</div>
+::: {.scripture-text}
+> Look unto me, and be ye saved, all the ends of the earth: for I \[am\] God, and \[there is\] none else.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 45:21</strong> — Tell ye, and bring [them] near; yea, let them take counsel together: who hath declared this from ancient time? [who] hath told it from that time? [have] not I the LORD? and [there is] no God else beside me; a just God and a Saviour; [there is] none beside me.</p>
+<p><strong>Isaiah 45:23</strong> — I have sworn by myself, the word is gone out of my mouth [in] righteousness, and shall not return, That unto me every knee shall bow, every tongue shall swear.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 45:22 (WEB)</strong> — “Look to me, and be saved, all the ends of the earth; for I am God, and there is no other.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 45:21</strong> — Declare and present it. Yes, let them take counsel together. Who has shown this from ancient time? Who has declared it of old? Haven’t I, Yahweh? There is no other God besides me, a just God and a Savior. There is no one besides me.</p>
+<p><strong>Isaiah 45:23</strong> — I have sworn by myself. The word has gone out of my mouth in righteousness, and will not be revoked, that to me every knee shall bow, every tongue shall take an oath.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Look unto Me, and be ye saved
 
 ### Why This Verse
 
@@ -728,14 +1943,41 @@ One of Isaiah's greatest invitations
 ### Chapter Insight
 
 This chapter reveals God's sovereignty through Cyrus and His plan for Israel. The key verse declares that the Lord alone is God and there is no other.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 46
 
-<div class="key-verse">Isaiah 46:4</div>
+::: {.key-verse}
+**Isaiah 46:4 (KJV)**
+:::
 
-<div class="identifier">Even to your old age I am He</div>
+::: {.scripture-text}
+> And \[even\] to \[your\] old age I \[am\] he; and \[even\] to hoar hairs will I carry \[you:\] I have made, and I will bear; even I will carry, and will deliver \[you\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 46:3</strong> — ¶ Hearken unto me, O house of Jacob, and all the remnant of the house of Israel, which are borne [by me] from the belly, which are carried from the womb:</p>
+<p><strong>Isaiah 46:5</strong> — ¶ To whom will ye liken me, and make [me] equal, and compare me, that we may be like?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 46:4 (WEB)</strong> — Even to old age I am he, and even to gray hairs I will carry you. I have made, and I will bear. Yes, I will carry, and will deliver.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 46:3</strong> — “Listen to me, house of Jacob, and all the remnant of the house of Israel, that have been carried from their birth, that have been carried from the womb.</p>
+<p><strong>Isaiah 46:5</strong> — “To whom will you compare me, and consider my equal, and compare me, as if we were the same?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Even to your old age I am He
 
 ### Why This Verse
 
@@ -744,14 +1986,41 @@ Promise of lifelong care
 ### Chapter Insight
 
 This chapter contrasts God with powerless idols. The key verse emphasizes God's ability to carry and sustain His people throughout life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 47
 
-<div class="key-verse">Isaiah 47:10</div>
+::: {.key-verse}
+**Isaiah 47:10 (KJV)**
+:::
 
-<div class="identifier">Thy wisdom and thy knowledge have perverted thee</div>
+::: {.scripture-text}
+> ¶ For thou hast trusted in thy wickedness: thou hast said, None seeth me. Thy wisdom and thy knowledge, it hath perverted thee; and thou hast said in thine heart, I \[am\], and none else beside me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 47:9</strong> — But these two [things] shall come to thee in a moment in one day, the loss of children, and widowhood: they shall come upon thee in their perfection for the multitude of thy sorceries, [and] for the great abundance of thine enchantments.</p>
+<p><strong>Isaiah 47:11</strong> — ¶ Therefore shall evil come upon thee; thou shalt not know from whence it riseth: and mischief shall fall upon thee; thou shalt not be able to put it off: and desolation shall come upon thee suddenly, [which] thou shalt not know.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 47:10 (WEB)</strong> — For you have trusted in your wickedness. You have said, ‘No one sees me.’ Your wisdom and your knowledge has perverted you. You have said in your heart, ‘I am, and there is no one else besides me.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 47:9</strong> — But these two things will come to you in a moment in one day: the loss of children and widowhood. They will come on you in their full measure, in the multitude of your sorceries, and the great abundance of your enchantments.</p>
+<p><strong>Isaiah 47:11</strong> — Therefore disaster will come on you. You won’t know when it dawns. Mischief will fall on you. You won’t be able to put it away. Desolation will come on you suddenly, which you don’t understand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thy wisdom and thy knowledge have perverted thee
 
 ### Why This Verse
 
@@ -760,14 +2029,41 @@ Warning against pride
 ### Chapter Insight
 
 This chapter announces judgment upon Babylon. The key verse reveals the downfall of pride and self-sufficiency.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 48
 
-<div class="key-verse">Isaiah 48:17</div>
+::: {.key-verse}
+**Isaiah 48:17 (KJV)**
+:::
 
-<div class="identifier">I am the LORD thy God who teaches thee to profit</div>
+::: {.scripture-text}
+> Thus saith the LORD, thy Redeemer, the Holy One of Israel; I \[am\] the LORD thy God which teacheth thee to profit, which leadeth thee by the way \[that\] thou shouldest go.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 48:16</strong> — ¶ Come ye near unto me, hear ye this; I have not spoken in secret from the beginning; from the time that it was, there [am] I: and now the Lord GOD, and his Spirit, hath sent me.</p>
+<p><strong>Isaiah 48:18</strong> — O that thou hadst hearkened to my commandments! then had thy peace been as a river, and thy righteousness as the waves of the sea:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 48:17 (WEB)</strong> — Yahweh, your Redeemer, the Holy One of Israel, says: “I am Yahweh your God, who teaches you to profit, who leads you by the way that you should go.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 48:16</strong> — “Come near to me and hear this: “From the beginning I have not spoken in secret; from the time that it happened, I was there.” Now the Lord Yahweh has sent me with his Spirit.</p>
+<p><strong>Isaiah 48:18</strong> — Oh that you had listened to my commandments! Then your peace would have been like a river and your righteousness like the waves of the sea.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am the LORD thy God who teaches thee to profit
 
 ### Why This Verse
 
@@ -776,14 +2072,41 @@ Divine guidance
 ### Chapter Insight
 
 This chapter rebukes Israel's stubbornness while affirming God's faithfulness. The key verse highlights God's refining work through adversity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 49
 
-<div class="key-verse">Isaiah 49:16</div>
+::: {.key-verse}
+**Isaiah 49:16 (KJV)**
+:::
 
-<div class="identifier">I have graven thee upon the palms of My hands</div>
+::: {.scripture-text}
+> Behold, I have graven thee upon the palms of \[my\] hands; thy walls \[are\] continually before me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 49:15</strong> — Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee.</p>
+<p><strong>Isaiah 49:17</strong> — Thy children shall make haste; thy destroyers and they that made thee waste shall go forth of thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 49:16 (WEB)</strong> — Behold, I have engraved you on the palms of my hands. Your walls are continually before me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 49:15</strong> — “Can a woman forget her nursing child, that she should not have compassion on the son of her womb? Yes, these may forget, yet I will not forget you!</p>
+<p><strong>Isaiah 49:17</strong> — Your children hurry. Your destroyers and those who devastated you will leave you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have graven thee upon the palms of My hands
 
 ### Why This Verse
 
@@ -792,14 +2115,41 @@ Powerful image of God's remembrance
 ### Chapter Insight
 
 This chapter presents the Servant of the Lord as a light to the nations. The key verse expands God's salvation beyond Israel to all peoples.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 50
 
-<div class="key-verse">Isaiah 50:7</div>
+::: {.key-verse}
+**Isaiah 50:7 (KJV)**
+:::
 
-<div class="identifier">I have set my face like a flint</div>
+::: {.scripture-text}
+> ¶ For the Lord GOD will help me; therefore shall I not be confounded: therefore have I set my face like a flint, and I know that I shall not be ashamed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 50:6</strong> — I gave my back to the smiters, and my cheeks to them that plucked off the hair: I hid not my face from shame and spitting.</p>
+<p><strong>Isaiah 50:8</strong> — [He is] near that justifieth me; who will contend with me? let us stand together: who [is] mine adversary? let him come near to me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 50:7 (WEB)</strong> — For the Lord Yahweh will help me. Therefore I have not been confounded. Therefore I have set my face like a flint, and I know that I won’t be disappointed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 50:6</strong> — I gave my back to those who beat me, and my cheeks to those who plucked off the hair. I didn’t hide my face from shame and spitting.</p>
+<p><strong>Isaiah 50:8</strong> — He who justifies me is near. Who will bring charges against me? Let us stand up together. Who is my adversary? Let him come near to me.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have set my face like a flint
 
 ### Why This Verse
 
@@ -808,14 +2158,41 @@ Messianic determination
 ### Chapter Insight
 
 This chapter emphasizes the Servant's obedience amid suffering. The key verse demonstrates steadfast trust in God despite opposition.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 51
 
-<div class="key-verse">Isaiah 51:11</div>
+::: {.key-verse}
+**Isaiah 51:11 (KJV)**
+:::
 
-<div class="identifier">The redeemed of the LORD shall return</div>
+::: {.scripture-text}
+> Therefore the redeemed of the LORD shall return, and come with singing unto Zion; and everlasting joy \[shall be\] upon their head: they shall obtain gladness and joy; \[and\] sorrow and mourning shall flee away.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 51:10</strong> — [Art] thou not it which hath dried the sea, the waters of the great deep; that hath made the depths of the sea a way for the ransomed to pass over?</p>
+<p><strong>Isaiah 51:12</strong> — I, [even] I, [am] he that comforteth you: who [art] thou, that thou shouldest be afraid of a man [that] shall die, and of the son of man [which] shall be made [as] grass;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 51:11 (WEB)</strong> — Those ransomed by Yahweh will return, and come with singing to Zion. Everlasting joy shall be on their heads. They will obtain gladness and joy. Sorrow and sighing shall flee away.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 51:10</strong> — Isn’t it you who dried up the sea, the waters of the great deep; who made the depths of the sea a way for the redeemed to pass over?</p>
+<p><strong>Isaiah 51:12</strong> — “I, even I, am he who comforts you. Who are you, that you are afraid of man who shall die, and of the son of man who will be made as grass?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The redeemed of the LORD shall return
 
 ### Why This Verse
 
@@ -824,14 +2201,41 @@ Restoration promise
 ### Chapter Insight
 
 This chapter calls God's people to remember His faithfulness. The key verse encourages confidence in God's everlasting salvation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 52
 
-<div class="key-verse">Isaiah 52:7</div>
+::: {.key-verse}
+**Isaiah 52:7 (KJV)**
+:::
 
-<div class="identifier">How beautiful upon the mountains are the feet</div>
+::: {.scripture-text}
+> ¶ How beautiful upon the mountains are the feet of him that bringeth good tidings, that publisheth peace; that bringeth good tidings of good, that publisheth salvation; that saith unto Zion, Thy God reigneth!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 52:6</strong> — Therefore my people shall know my name: therefore [they shall know] in that day that I [am] he that doth speak: behold, [it is] I.</p>
+<p><strong>Isaiah 52:8</strong> — Thy watchmen shall lift up the voice; with the voice together shall they sing: for they shall see eye to eye, when the LORD shall bring again Zion.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 52:7 (WEB)</strong> — How beautiful on the mountains are the feet of him who brings good news, who publishes peace, who brings good news, who proclaims salvation, who says to Zion, “Your God reigns!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 52:6</strong> — Therefore my people shall know my name. Therefore they shall know in that day that I am he who speaks. Behold, it is I.”</p>
+<p><strong>Isaiah 52:8</strong> — Your watchmen lift up their voice. Together they sing; for they shall see eye to eye when Yahweh returns to Zion.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* How beautiful upon the mountains are the feet
 
 ### Why This Verse
 
@@ -840,14 +2244,41 @@ Quoted in Romans 10
 ### Chapter Insight
 
 This chapter announces redemption and introduces the suffering Servant. The key verse proclaims the beauty of those who bring good news.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 53
 
-<div class="key-verse">Isaiah 53:5</div>
+::: {.key-verse}
+**Isaiah 53:5 (KJV)**
+:::
 
-<div class="identifier">He was wounded for our transgressions</div>
+::: {.scripture-text}
+> But he \[was\] wounded for our transgressions, \[he was\] bruised for our iniquities: the chastisement of our peace \[was\] upon him; and with his stripes we are healed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 53:4</strong> — ¶ Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted.</p>
+<p><strong>Isaiah 53:6</strong> — All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 53:5 (WEB)</strong> — But he was pierced for our transgressions. He was crushed for our iniquities. The punishment that brought our peace was on him; and by his wounds we are healed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 53:4</strong> — Surely he has borne our sickness and carried our suffering; yet we considered him plagued, struck by God, and afflicted.</p>
+<p><strong>Isaiah 53:6</strong> — All we like sheep have gone astray. Everyone has turned to his own way; and Yahweh has laid on him the iniquity of us all.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He was wounded for our transgressions
 
 ### Why This Verse
 
@@ -856,14 +2287,41 @@ Perhaps the most important messianic prophecy
 ### Chapter Insight
 
 This chapter describes the suffering and sacrifice of the Servant. The key verse reveals that the Servant bears the sins of others to bring healing and redemption.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 54
 
-<div class="key-verse">Isaiah 54:17</div>
+::: {.key-verse}
+**Isaiah 54:17 (KJV)**
+:::
 
-<div class="identifier">No weapon formed against thee shall prosper</div>
+::: {.scripture-text}
+> ¶ No weapon that is formed against thee shall prosper; and every tongue \[that\] shall rise against thee in judgment thou shalt condemn. This \[is\] the heritage of the servants of the LORD, and their righteousness \[is\] of me, saith the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 54:16</strong> — Behold, I have created the smith that bloweth the coals in the fire, and that bringeth forth an instrument for his work; and I have created the waster to destroy.</p>
+<p><strong>Isaiah 55:1</strong> — Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 54:17 (WEB)</strong> — No weapon that is formed against you will prevail; and you will condemn every tongue that rises against you in judgment. This is the heritage of Yahweh’s servants, and their righteousness is of me,” says Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 54:16</strong> — “Behold, I have created the blacksmith who fans the coals into flame, and forges a weapon for his work; and I have created the destroyer to destroy.</p>
+<p><strong>Isaiah 55:1</strong> — “Hey! Come, everyone who thirsts, to the waters! Come, he who has no money, buy, and eat! Yes, come, buy wine and milk without money and without price.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* No weapon formed against thee shall prosper
 
 ### Why This Verse
 
@@ -872,14 +2330,41 @@ One of the most quoted promises in Scripture
 ### Chapter Insight
 
 This chapter promises restoration and covenant blessing. The key verse assures God's enduring love despite past affliction.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 55
 
-<div class="key-verse">Isaiah 55:8</div>
+::: {.key-verse}
+**Isaiah 55:8 (KJV)**
+:::
 
-<div class="identifier">My thoughts are not your thoughts</div>
+::: {.scripture-text}
+> ¶ For my thoughts \[are\] not your thoughts, neither \[are\] your ways my ways, saith the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 55:7</strong> — Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD, and he will have mercy upon him; and to our God, for he will abundantly pardon.</p>
+<p><strong>Isaiah 55:9</strong> — For [as] the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 55:8 (WEB)</strong> — “For my thoughts are not your thoughts, and your ways are not my ways,” says Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 55:7</strong> — Let the wicked forsake his way, and the unrighteous man his thoughts. Let him return to Yahweh, and he will have mercy on him, to our God, for he will freely pardon.</p>
+<p><strong>Isaiah 55:9</strong> — “For as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My thoughts are not your thoughts
 
 ### Why This Verse
 
@@ -888,14 +2373,41 @@ Widely quoted statement of God's transcendence
 ### Chapter Insight
 
 This chapter invites all people to receive God's grace freely. The key verse calls the thirsty to come and receive God's provision.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 56
 
-<div class="key-verse">Isaiah 56:7</div>
+::: {.key-verse}
+**Isaiah 56:7 (KJV)**
+:::
 
-<div class="identifier">My house shall be called a house of prayer</div>
+::: {.scripture-text}
+> Even them will I bring to my holy mountain, and make them joyful in my house of prayer: their burnt offerings and their sacrifices \[shall be\] accepted upon mine altar; for mine house shall be called an house of prayer for all people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 56:6</strong> — Also the sons of the stranger, that join themselves to the LORD, to serve him, and to love the name of the LORD, to be his servants, every one that keepeth the sabbath from polluting it, and taketh hold of my covenant;</p>
+<p><strong>Isaiah 56:8</strong> — The Lord GOD which gathereth the outcasts of Israel saith, Yet will I gather [others] to him, beside those that are gathered unto him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 56:7 (WEB)</strong> — I will bring these to my holy mountain, and make them joyful in my house of prayer. Their burnt offerings and their sacrifices will be accepted on my altar; for my house will be called a house of prayer for all peoples.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 56:6</strong> — Also the foreigners who join themselves to Yahweh to serve him, and to love Yahweh’s name, to be his servants, everyone who keeps the Sabbath from profaning it, and holds fast my covenant,</p>
+<p><strong>Isaiah 56:8</strong> — The Lord Yahweh, who gathers the outcasts of Israel, says, “I will yet gather others to him, in addition to his own who are gathered.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My house shall be called a house of prayer
 
 ### Why This Verse
 
@@ -904,14 +2416,41 @@ Quoted by Jesus
 ### Chapter Insight
 
 This chapter extends God's welcome to foreigners and outcasts. The key verse reveals God's desire for His house to be a house of prayer for all nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 57
 
-<div class="key-verse">Isaiah 57:15</div>
+::: {.key-verse}
+**Isaiah 57:15 (KJV)**
+:::
 
-<div class="identifier">I dwell with him that is of a contrite spirit</div>
+::: {.scripture-text}
+> For thus saith the high and lofty One that inhabiteth eternity, whose name \[is\] Holy; I dwell in the high and holy \[place\], with him also \[that is\] of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite ones.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 57:14</strong> — And shall say, Cast ye up, cast ye up, prepare the way, take up the stumblingblock out of the way of my people.</p>
+<p><strong>Isaiah 57:16</strong> — For I will not contend for ever, neither will I be always wroth: for the spirit should fail before me, and the souls [which] I have made.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 57:15 (WEB)</strong> — For the high and lofty One who inhabits eternity, whose name is Holy, says: “I dwell in the high and holy place, with him also who is of a contrite and humble spirit, to revive the spirit of the humble, and to revive the heart of the contrite.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 57:14</strong> — He will say, “Build up, build up, prepare the way! Remove the stumbling-block out of the way of my people.”</p>
+<p><strong>Isaiah 57:16</strong> — For I will not contend forever, neither will I always be angry; for the spirit would faint before me, and the souls whom I have made.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I dwell with him that is of a contrite spirit
 
 ### Why This Verse
 
@@ -920,14 +2459,41 @@ God's nearness to the humble
 ### Chapter Insight
 
 This chapter contrasts the fate of the righteous and the wicked. The key verse promises God's presence with the humble and repentant.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 58
 
-<div class="key-verse">Isaiah 58:6</div>
+::: {.key-verse}
+**Isaiah 58:6 (KJV)**
+:::
 
-<div class="identifier">Is not this the fast that I have chosen?</div>
+::: {.scripture-text}
+> \[Is\] not this the fast that I have chosen? to loose the bands of wickedness, to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 58:5</strong> — Is it such a fast that I have chosen? a day for a man to afflict his soul? [is it] to bow down his head as a bulrush, and to spread sackcloth and ashes [under him]? wilt thou call this a fast, and an acceptable day to the LORD?</p>
+<p><strong>Isaiah 58:7</strong> — [Is it] not to deal thy bread to the hungry, and that thou bring the poor that are cast out to thy house? when thou seest the naked, that thou cover him; and that thou hide not thyself from thine own flesh?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 58:6 (WEB)</strong> — “Isn’t this the fast that I have chosen: to release the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and that you break every yoke?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 58:5</strong> — Is this the fast that I have chosen? A day for a man to humble his soul? Is it to bow down his head like a reed, and to spread sackcloth and ashes under himself? Will you call this a fast, and an acceptable day to Yahweh?</p>
+<p><strong>Isaiah 58:7</strong> — Isn’t it to distribute your bread to the hungry, and that you bring the poor who are cast out to your house? When you see the naked, that you cover him; and that you not hide yourself from your own flesh?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Is not this the fast that I have chosen?
 
 ### Why This Verse
 
@@ -936,14 +2502,41 @@ Foundational justice passage
 ### Chapter Insight
 
 This chapter defines true fasting and genuine righteousness. The key verse emphasizes practical compassion and justice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 59
 
-<div class="key-verse">Isaiah 59:1</div>
+::: {.key-verse}
+**Isaiah 59:1 (KJV)**
+:::
 
-<div class="identifier">The LORD's hand is not shortened</div>
+::: {.scripture-text}
+> Behold, the LORD’s hand is not shortened, that it cannot save; neither his ear heavy, that it cannot hear:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 58:14</strong> — Then shalt thou delight thyself in the LORD; and I will cause thee to ride upon the high places of the earth, and feed thee with the heritage of Jacob thy father: for the mouth of the LORD hath spoken [it].</p>
+<p><strong>Isaiah 59:2</strong> — But your iniquities have separated between you and your God, and your sins have hid [his] face from you, that he will not hear.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 59:1 (WEB)</strong> — Behold, Yahweh’s hand is not shortened, that it can’t save; nor his ear dull, that it can’t hear.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 58:14</strong> — then you will delight yourself in Yahweh, and I will make you to ride on the high places of the earth, and I will feed you with the heritage of Jacob your father;” for Yahweh’s mouth has spoken it.</p>
+<p><strong>Isaiah 59:2</strong> — But your iniquities have separated you and your God, and your sins have hidden his face from you, so that he will not hear.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD's hand is not shortened
 
 ### Why This Verse
 
@@ -952,14 +2545,41 @@ God's ability to save
 ### Chapter Insight
 
 This chapter explains how sin separates people from God. The key verse highlights God's power to save despite human failure.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 60
 
-<div class="key-verse">Isaiah 60:1</div>
+::: {.key-verse}
+**Isaiah 60:1 (KJV)**
+:::
 
-<div class="identifier">Arise, shine; for thy light is come</div>
+::: {.scripture-text}
+> Arise, shine; for thy light is come, and the glory of the LORD is risen upon thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 59:21</strong> — As for me, this [is] my covenant with them, saith the LORD; My spirit that [is] upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed, saith the LORD, from henceforth and for ever.</p>
+<p><strong>Isaiah 60:2</strong> — For, behold, the darkness shall cover the earth, and gross darkness the people: but the LORD shall arise upon thee, and his glory shall be seen upon thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 60:1 (WEB)</strong> — “Arise, shine; for your light has come, and Yahweh’s glory has risen on you!</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 59:21</strong> — “As for me, this is my covenant with them,” says Yahweh. “My Spirit who is on you, and my words which I have put in your mouth shall not depart out of your mouth, nor out of the mouth of your offspring, nor out of the mouth of your offspring’s offspring,” says Yahweh, “from now on and forever.”</p>
+<p><strong>Isaiah 60:2</strong> — For behold, darkness will cover the earth, and thick darkness the peoples; but Yahweh will arise on you, and his glory shall be seen on you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Arise, shine; for thy light is come
 
 ### Why This Verse
 
@@ -968,14 +2588,41 @@ One of Isaiah's most famous calls
 ### Chapter Insight
 
 This chapter foretells Zion's future glory. The key verse calls God's people to arise because His light has come.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 61
 
-<div class="key-verse">Isaiah 61:1</div>
+::: {.key-verse}
+**Isaiah 61:1 (KJV)**
+:::
 
-<div class="identifier">The Spirit of the Lord GOD is upon me</div>
+::: {.scripture-text}
+> The Spirit of the Lord GOD \[is\] upon me; because the LORD hath anointed me to preach good tidings unto the meek; he hath sent me to bind up the brokenhearted, to proclaim liberty to the captives, and the opening of the prison to \[them that are\] bound;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 60:22</strong> — A little one shall become a thousand, and a small one a strong nation: I the LORD will hasten it in his time.</p>
+<p><strong>Isaiah 61:2</strong> — To proclaim the acceptable year of the LORD, and the day of vengeance of our God; to comfort all that mourn;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 61:1 (WEB)</strong> — The Lord Yahweh’s Spirit is on me, because Yahweh has anointed me to preach good news to the humble. He has sent me to bind up the broken hearted, to proclaim liberty to the captives and release to those who are bound,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 60:22</strong> — The little one will become a thousand, and the small one a strong nation. I, Yahweh, will do this quickly in its time.”</p>
+<p><strong>Isaiah 61:2</strong> — to proclaim the year of Yahweh’s favor and the day of vengeance of our God, to comfort all who mourn,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Spirit of the Lord GOD is upon me
 
 ### Why This Verse
 
@@ -984,14 +2631,41 @@ Read by Jesus in Luke 4
 ### Chapter Insight
 
 This chapter presents the mission of the Anointed One. The key verse proclaims good news, healing, liberty, and restoration.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 62
 
-<div class="key-verse">Isaiah 62:1</div>
+::: {.key-verse}
+**Isaiah 62:1 (KJV)**
+:::
 
-<div class="identifier">For Zion's sake will I not hold my peace</div>
+::: {.scripture-text}
+> For Zion’s sake will I not hold my peace, and for Jerusalem’s sake I will not rest, until the righteousness thereof go forth as brightness, and the salvation thereof as a lamp \[that\] burneth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 61:11</strong> — For as the earth bringeth forth her bud, and as the garden causeth the things that are sown in it to spring forth; so the Lord GOD will cause righteousness and praise to spring forth before all the nations.</p>
+<p><strong>Isaiah 62:2</strong> — And the Gentiles shall see thy righteousness, and all kings thy glory: and thou shalt be called by a new name, which the mouth of the LORD shall name.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 62:1 (WEB)</strong> — For Zion’s sake I will not hold my peace, and for Jerusalem’s sake I will not rest, until her righteousness shines out like the dawn, and her salvation like a burning lamp.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 61:11</strong> — For as the earth produces its bud, and as the garden causes the things that are sown in it to spring up, so the Lord Yahweh will cause righteousness and praise to spring up before all the nations.</p>
+<p><strong>Isaiah 62:2</strong> — The nations will see your righteousness, and all kings your glory. You will be called by a new name, which Yahweh’s mouth will name.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For Zion's sake will I not hold my peace
 
 ### Why This Verse
 
@@ -1000,14 +2674,41 @@ Commitment to restoration
 ### Chapter Insight
 
 This chapter promises Jerusalem's future vindication. The key verse emphasizes God's commitment to His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 63
 
-<div class="key-verse">Isaiah 63:9</div>
+::: {.key-verse}
+**Isaiah 63:9 (KJV)**
+:::
 
-<div class="identifier">In all their affliction He was afflicted</div>
+::: {.scripture-text}
+> In all their affliction he was afflicted, and the angel of his presence saved them: in his love and in his pity he redeemed them; and he bare them, and carried them all the days of old.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 63:8</strong> — For he said, Surely they [are] my people, children [that] will not lie: so he was their Saviour.</p>
+<p><strong>Isaiah 63:10</strong> — ¶ But they rebelled, and vexed his holy Spirit: therefore he was turned to be their enemy, [and] he fought against them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 63:9 (WEB)</strong> — In all their affliction he was afflicted, and the angel of his presence saved them. In his love and in his pity he redeemed them. He bore them, and carried them all the days of old.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 63:8</strong> — For he said, “Surely, they are my people, children who will not deal falsely;” so he became their Savior.</p>
+<p><strong>Isaiah 63:10</strong> — But they rebelled and grieved his Holy Spirit. Therefore he turned and became their enemy, and he himself fought against them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In all their affliction He was afflicted
 
 ### Why This Verse
 
@@ -1016,14 +2717,41 @@ Divine compassion
 ### Chapter Insight
 
 This chapter reflects on God's past mercies and coming judgment. The key verse celebrates God's role as Redeemer.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 64
 
-<div class="key-verse">Isaiah 64:8</div>
+::: {.key-verse}
+**Isaiah 64:8 (KJV)**
+:::
 
-<div class="identifier">We are the clay, and Thou our potter</div>
+::: {.scripture-text}
+> But now, O LORD, thou \[art\] our father; we \[are\] the clay, and thou our potter; and we all \[are\] the work of thy hand.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 64:7</strong> — And [there is] none that calleth upon thy name, that stirreth up himself to take hold of thee: for thou hast hid thy face from us, and hast consumed us, because of our iniquities.</p>
+<p><strong>Isaiah 64:9</strong> — ¶ Be not wroth very sore, O LORD, neither remember iniquity for ever: behold, see, we beseech thee, we [are] all thy people.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 64:8 (WEB)</strong> — But now, Yahweh, you are our Father. We are the clay and you our potter. We all are the work of your hand.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 64:7</strong> — There is no one who calls on your name, who stirs himself up to take hold of you; for you have hidden your face from us, and have consumed us by means of our iniquities.</p>
+<p><strong>Isaiah 64:9</strong> — Don’t be furious, Yahweh. Don’t remember iniquity forever. Look and see, we beg you, we are all your people.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We are the clay, and Thou our potter
 
 ### Why This Verse
 
@@ -1032,14 +2760,41 @@ Classic dependence imagery
 ### Chapter Insight
 
 This chapter is a prayer for God's intervention and mercy. The key verse acknowledges God's authority as Creator and Father.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 65
 
-<div class="key-verse">Isaiah 65:17</div>
+::: {.key-verse}
+**Isaiah 65:17 (KJV)**
+:::
 
-<div class="identifier">Behold, I create new heavens and a new earth</div>
+::: {.scripture-text}
+> ¶ For, behold, I create new heavens and a new earth: and the former shall not be remembered, nor come into mind.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 65:16</strong> — That he who blesseth himself in the earth shall bless himself in the God of truth; and he that sweareth in the earth shall swear by the God of truth; because the former troubles are forgotten, and because they are hid from mine eyes.</p>
+<p><strong>Isaiah 65:18</strong> — But be ye glad and rejoice for ever [in that] which I create: for, behold, I create Jerusalem a rejoicing, and her people a joy.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 65:17 (WEB)</strong> — “For, behold, I create new heavens and a new earth; and the former things will not be remembered, nor come into mind.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 65:16</strong> — so that he who blesses himself on the earth will bless himself in the God of truth; and he who swears on the earth will swear by the God of truth; because the former troubles are forgotten, and because they are hidden from my eyes.</p>
+<p><strong>Isaiah 65:18</strong> — But be glad and rejoice forever in that which I create; for, behold, I create Jerusalem to be a delight, and her people a joy.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold, I create new heavens and a new earth
 
 ### Why This Verse
 
@@ -1048,14 +2803,41 @@ Quoted in Revelation
 ### Chapter Insight
 
 This chapter contrasts judgment with future blessing. The key verse introduces the promise of a new heavens and a new earth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 66
 
-<div class="key-verse">Isaiah 66:13</div>
+::: {.key-verse}
+**Isaiah 66:13 (KJV)**
+:::
 
-<div class="identifier">As one whom his mother comforteth</div>
+::: {.scripture-text}
+> As one whom his mother comforteth, so will I comfort you; and ye shall be comforted in Jerusalem.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Isaiah 66:12</strong> — For thus saith the LORD, Behold, I will extend peace to her like a river, and the glory of the Gentiles like a flowing stream: then shall ye suck, ye shall be borne upon [her] sides, and be dandled upon [her] knees.</p>
+<p><strong>Isaiah 66:14</strong> — And when ye see [this], your heart shall rejoice, and your bones shall flourish like an herb: and the hand of the LORD shall be known toward his servants, and [his] indignation toward his enemies.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Isaiah 66:13 (WEB)</strong> — As one whom his mother comforts, so I will comfort you. You will be comforted in Jerusalem.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Isaiah 66:12</strong> — For Yahweh says, “Behold, I will extend peace to her like a river, and the glory of the nations like an overflowing stream, and you will nurse. You will be carried on her side, and will be dandled on her knees.</p>
+<p><strong>Isaiah 66:14</strong> — You will see it, and your heart shall rejoice, and your bones will flourish like the tender grass. Yahweh’s hand will be known among his servants; and he will have indignation against his enemies.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As one whom his mother comforteth
 
 ### Why This Verse
 
@@ -1064,5 +2846,5 @@ Tender image of God's comfort
 ### Chapter Insight
 
 This chapter concludes Isaiah with themes of worship, judgment, and restoration. The key verse emphasizes humility and reverence before God.
-:::
+::::
 

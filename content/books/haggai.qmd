@@ -10,12 +10,39 @@ title: "Haggai"
 Haggai encourages the returned exiles to rebuild the Temple and prioritize God's work. The book teaches that spiritual priorities bring lasting blessing.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Haggai 1:5</div>
+::: {.key-verse}
+**Haggai 1:5 (KJV)**
+:::
 
-<div class="identifier">Consider your ways</div>
+::: {.scripture-text}
+> Now therefore thus saith the LORD of hosts; Consider your ways.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Haggai 1:4</strong> — [Is it] time for you, O ye, to dwell in your cieled houses, and this house [lie] waste?</p>
+<p><strong>Haggai 1:6</strong> — Ye have sown much, and bring in little; ye eat, but ye have not enough; ye drink, but ye are not filled with drink; ye clothe you, but there is none warm; and he that earneth wages earneth wages [to put it] into a bag with holes.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Haggai 1:5 (WEB)</strong> — Now therefore this is what Yahweh of Armies says: Consider your ways.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Haggai 1:4</strong> — “Is it a time for you yourselves to dwell in your paneled houses, while this house lies waste?</p>
+<p><strong>Haggai 1:6</strong> — You have sown much, and bring in little. You eat, but you don’t have enough. You drink, but you aren’t filled with drink. You clothe yourselves, but no one is warm; and he who earns wages earns wages to put them into a bag with holes in it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Consider your ways
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Central challenge of the book
 ### Chapter Insight
 
 This chapter calls the returned exiles to prioritize rebuilding God's Temple. The key verse challenges God's people to examine their priorities and place God's work above personal comfort and prosperity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Haggai 2:9</div>
+::: {.key-verse}
+**Haggai 2:9 (KJV)**
+:::
 
-<div class="identifier">The glory of this latter house shall be greater</div>
+::: {.scripture-text}
+> The glory of this latter house shall be greater than of the former, saith the LORD of hosts: and in this place will I give peace, saith the LORD of hosts.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Haggai 2:8</strong> — The silver [is] mine, and the gold [is] mine, saith the LORD of hosts.</p>
+<p><strong>Haggai 2:10</strong> — ¶ In the four and twentieth [day] of the ninth [month], in the second year of Darius, came the word of the LORD by Haggai the prophet, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Haggai 2:9 (WEB)</strong> — ‘The latter glory of this house will be greater than the former,’ says Yahweh of Armies; ‘and in this place I will give peace,’ says Yahweh of Armies.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Haggai 2:8</strong> — The silver is mine, and the gold is mine,’ says Yahweh of Armies.</p>
+<p><strong>Haggai 2:10</strong> — In the twenty-fourth day of the ninth month, in the second year of Darius, Yahweh’s word came by Haggai the prophet, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The glory of this latter house shall be greater
 
 ### Why This Verse
 
@@ -40,5 +94,5 @@ Famous temple promise
 ### Chapter Insight
 
 This chapter encourages the people with promises of God's presence, future glory, and coming blessing. The key verse points to a future fulfillment in which God's glory will surpass anything seen before and His kingdom purposes will prevail.
-:::
+::::
 

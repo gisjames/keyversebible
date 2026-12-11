@@ -10,12 +10,39 @@ title: "Deuteronomy"
 Deuteronomy records Moses' final speeches, urging Israel to remember God's faithfulness and renew their covenant before entering the Promised Land. The book teaches that wholehearted love for God is demonstrated through faithful obedience.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Deuteronomy 1:31</div>
+::: {.key-verse}
+**Deuteronomy 1:31 (KJV)**
+:::
 
-<div class="identifier">The LORD carried thee</div>
+::: {.scripture-text}
+> And in the wilderness, where thou hast seen how that the LORD thy God bare thee, as a man doth bear his son, in all the way that ye went, until ye came into this place.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 1:30</strong> — The LORD your God which goeth before you, he shall fight for you, according to all that he did for you in Egypt before your eyes;</p>
+<p><strong>Deuteronomy 1:32</strong> — Yet in this thing ye did not believe the LORD your God,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 1:31 (WEB)</strong> — and in the wilderness where you have seen how that Yahweh your God carried you, as a man carries his son, in all the way that you went, until you came to this place.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 1:30</strong> — Yahweh your God, who goes before you, he will fight for you, according to all that he did for you in Egypt before your eyes,</p>
+<p><strong>Deuteronomy 1:32</strong> — Yet in this thing you didn’t believe Yahweh your God,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD carried thee
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Summary of God's care
 ### Chapter Insight
 
 This chapter reviews Israel's journey from Horeb and their failure at Kadesh-barnea. The key verse highlights how unbelief delayed God's promises.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Deuteronomy 2:7</div>
+::: {.key-verse}
+**Deuteronomy 2:7 (KJV)**
+:::
 
-<div class="identifier">The LORD thy God hath been with thee</div>
+::: {.scripture-text}
+> For the LORD thy God hath blessed thee in all the works of thy hand: he knoweth thy walking through this great wilderness: these forty years the LORD thy God \[hath been\] with thee; thou hast lacked nothing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 2:6</strong> — Ye shall buy meat of them for money, that ye may eat; and ye shall also buy water of them for money, that ye may drink.</p>
+<p><strong>Deuteronomy 2:8</strong> — And when we passed by from our brethren the children of Esau, which dwelt in Seir, through the way of the plain from Elath, and from Ezion-gaber, we turned and passed by the way of the wilderness of Moab.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 2:7 (WEB)</strong> — For Yahweh your God has blessed you in all the work of your hands. He has known your walking through this great wilderness. These forty years, Yahweh your God has been with you. You have lacked nothing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 2:6</strong> — You shall purchase food from them for money, that you may eat. You shall also buy water from them for money, that you may drink.’”</p>
+<p><strong>Deuteronomy 2:8</strong> — So we passed by from our brothers, the children of Esau, who dwell in Seir, from the way of the Arabah from Elath and from Ezion Geber. We turned and passed by the way of the wilderness of Moab.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD thy God hath been with thee
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Wilderness provision
 ### Chapter Insight
 
 This chapter recounts Israel's wilderness travels and victories east of the Jordan. The key verse emphasizes God's sovereign guidance and provision.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Deuteronomy 3:22</div>
+::: {.key-verse}
+**Deuteronomy 3:22 (KJV)**
+:::
 
-<div class="identifier">The LORD shall fight for you</div>
+::: {.scripture-text}
+> Ye shall not fear them: for the LORD your God he shall fight for you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 3:21</strong> — ¶ And I commanded Joshua at that time, saying, Thine eyes have seen all that the LORD your God hath done unto these two kings: so shall the LORD do unto all the kingdoms whither thou passest.</p>
+<p><strong>Deuteronomy 3:23</strong> — And I besought the LORD at that time, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 3:22 (WEB)</strong> — You shall not fear them; for Yahweh your God himself fights for you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 3:21</strong> — I commanded Joshua at that time, saying, “Your eyes have seen all that Yahweh your God has done to these two kings. So shall Yahweh do to all the kingdoms where you go over.</p>
+<p><strong>Deuteronomy 3:23</strong> — I begged Yahweh at that time, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD shall fight for you
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Encouragement before conquest
 ### Chapter Insight
 
 This chapter records victories over Og and preparations to enter Canaan. The key verse reminds Israel that God fights for His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Deuteronomy 4:29</div>
+::: {.key-verse}
+**Deuteronomy 4:29 (KJV)**
+:::
 
-<div class="identifier">Seek the LORD and find Him</div>
+::: {.scripture-text}
+> But if from thence thou shalt seek the LORD thy God, thou shalt find \[him\], if thou seek him with all thy heart and with all thy soul.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 4:28</strong> — And there ye shall serve gods, the work of men’s hands, wood and stone, which neither see, nor hear, nor eat, nor smell.</p>
+<p><strong>Deuteronomy 4:30</strong> — When thou art in tribulation, and all these things are come upon thee, [even] in the latter days, if thou turn to the LORD thy God, and shalt be obedient unto his voice;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 4:29 (WEB)</strong> — But from there you shall seek Yahweh your God, and you will find him when you search after him with all your heart and with all your soul.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 4:28</strong> — There you will serve gods, the work of men’s hands, wood and stone, which neither see, nor hear, nor eat, nor smell.</p>
+<p><strong>Deuteronomy 4:30</strong> — When you are in oppression, and all these things have come on you, in the latter days you shall return to Yahweh your God and listen to his voice.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seek the LORD and find Him
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Foundational promise of repentance
 ### Chapter Insight
 
 This chapter calls Israel to remember and obey God's laws. The key verse emphasizes the unique privilege of having God near to His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Deuteronomy 5:7</div>
+::: {.key-verse}
+**Deuteronomy 5:7 (KJV)**
+:::
 
-<div class="identifier">Thou shalt have no other gods</div>
+::: {.scripture-text}
+> Thou shalt have none other gods before me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 5:6</strong> — ¶ I [am] the LORD thy God, which brought thee out of the land of Egypt, from the house of bondage.</p>
+<p><strong>Deuteronomy 5:8</strong> — Thou shalt not make thee [any] graven image, [or] any likeness [of any thing] that [is] in heaven above, or that [is] in the earth beneath, or that [is] in the waters beneath the earth:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 5:7 (WEB)</strong> — “You shall have no other gods before me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 5:6</strong> — “I am Yahweh your God, who brought you out of the land of Egypt, out of the house of bondage.</p>
+<p><strong>Deuteronomy 5:8</strong> — “You shall not make a carved image for yourself—any likeness of what is in heaven above, or what is on the earth beneath, or that is in the water under the earth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou shalt have no other gods
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Restatement of the Ten Commandments
 ### Chapter Insight
 
 This chapter restates the Ten Commandments for the new generation. The key verse underscores covenant obedience as the foundation of national life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Deuteronomy 6:4</div>
+::: {.key-verse}
+**Deuteronomy 6:4 (KJV)**
+:::
 
-<div class="identifier">Hear, O Israel: The LORD is one</div>
+::: {.scripture-text}
+> Hear, O Israel: The LORD our God \[is\] one LORD:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 6:3</strong> — ¶ Hear therefore, O Israel, and observe to do [it;] that it may be well with thee, and that ye may increase mightily, as the LORD God of thy fathers hath promised thee, in the land that floweth with milk and honey.</p>
+<p><strong>Deuteronomy 6:5</strong> — And thou shalt love the LORD thy God with all thine heart, and with all thy soul, and with all thy might.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 6:4 (WEB)</strong> — Hear, Israel: Yahweh is our God. Yahweh is one.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 6:3</strong> — Hear therefore, Israel, and observe to do it, that it may be well with you, and that you may increase mightily, as Yahweh, the God of your fathers, has promised to you, in a land flowing with milk and honey.</p>
+<p><strong>Deuteronomy 6:5</strong> — You shall love Yahweh your God with all your heart, with all your soul, and with all your might.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Hear, O Israel: The LORD is one
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ The Shema; among Judaism's most important verses
 ### Chapter Insight
 
 This chapter teaches wholehearted devotion to God. The key verse presents the Great Commandment as the heart of covenant faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Deuteronomy 7:9</div>
+::: {.key-verse}
+**Deuteronomy 7:9 (KJV)**
+:::
 
-<div class="identifier">Know that the LORD is God</div>
+::: {.scripture-text}
+> Know therefore that the LORD thy God, he \[is\] God, the faithful God, which keepeth covenant and mercy with them that love him and keep his commandments to a thousand generations;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 7:8</strong> — But because the LORD loved you, and because he would keep the oath which he had sworn unto your fathers, hath the LORD brought you out with a mighty hand, and redeemed you out of the house of bondmen, from the hand of Pharaoh king of Egypt.</p>
+<p><strong>Deuteronomy 7:10</strong> — And repayeth them that hate him to their face, to destroy them: he will not be slack to him that hateth him, he will repay him to his face.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 7:9 (WEB)</strong> — Know therefore that Yahweh your God himself is God, the faithful God, who keeps covenant and loving kindness to a thousand generations with those who love him and keep his commandments,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 7:8</strong> — but because Yahweh loves you, and because he desires to keep the oath which he swore to your fathers, Yahweh has brought you out with a mighty hand and redeemed you out of the house of bondage, from the hand of Pharaoh king of Egypt.</p>
+<p><strong>Deuteronomy 7:10</strong> — and repays those who hate him to their face, to destroy them. He will not be slack to him who hates him. He will repay him to his face.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Know that the LORD is God
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Covenant faithfulness
 ### Chapter Insight
 
 This chapter explains Israel's calling as God's chosen people. The key verse highlights God's love and covenant faithfulness rather than Israel's merit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Deuteronomy 8:3</div>
+::: {.key-verse}
+**Deuteronomy 8:3 (KJV)**
+:::
 
-<div class="identifier">Man shall not live by bread alone</div>
+::: {.scripture-text}
+> And he humbled thee, and suffered thee to hunger, and fed thee with manna, which thou knewest not, neither did thy fathers know; that he might make thee know that man doth not live by bread only, but by every \[word\] that proceedeth out of the mouth of the LORD doth man live.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 8:2</strong> — And thou shalt remember all the way which the LORD thy God led thee these forty years in the wilderness, to humble thee, [and] to prove thee, to know what [was] in thine heart, whether thou wouldest keep his commandments, or no.</p>
+<p><strong>Deuteronomy 8:4</strong> — Thy raiment waxed not old upon thee, neither did thy foot swell, these forty years.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 8:3 (WEB)</strong> — He humbled you, allowed you to be hungry, and fed you with manna, which you didn’t know, neither did your fathers know, that he might teach you that man does not live by bread only, but man lives by every word that proceeds out of Yahweh’s mouth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 8:2</strong> — You shall remember all the way which Yahweh your God has led you these forty years in the wilderness, that he might humble you, to test you, to know what was in your heart, whether you would keep his commandments or not.</p>
+<p><strong>Deuteronomy 8:4</strong> — Your clothing didn’t grow old on you, neither did your foot swell, these forty years.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Man shall not live by bread alone
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Quoted by Jesus during temptation
 ### Chapter Insight
 
 This chapter warns against forgetting God in times of prosperity. The key verse teaches dependence upon God's word above material provision.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Deuteronomy 9:5</div>
+::: {.key-verse}
+**Deuteronomy 9:5 (KJV)**
+:::
 
-<div class="identifier">Not for thy righteousness</div>
+::: {.scripture-text}
+> Not for thy righteousness, or for the uprightness of thine heart, dost thou go to possess their land: but for the wickedness of these nations the LORD thy God doth drive them out from before thee, and that he may perform the word which the LORD sware unto thy fathers, Abraham, Isaac, and Jacob.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 9:4</strong> — Speak not thou in thine heart, after that the LORD thy God hath cast them out from before thee, saying, For my righteousness the LORD hath brought me in to possess this land: but for the wickedness of these nations the LORD doth drive them out from before thee.</p>
+<p><strong>Deuteronomy 9:6</strong> — Understand therefore, that the LORD thy God giveth thee not this good land to possess it for thy righteousness; for thou [art] a stiffnecked people.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 9:5 (WEB)</strong> — Not for your righteousness or for the uprightness of your heart do you go in to possess their land; but for the wickedness of these nations Yahweh your God does drive them out from before you, and that he may establish the word which Yahweh swore to your fathers, to Abraham, to Isaac, and to Jacob.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 9:4</strong> — Don’t say in your heart, after Yahweh your God has thrust them out from before you, “For my righteousness Yahweh has brought me in to possess this land;” because Yahweh drives them out before you because of the wickedness of these nations.</p>
+<p><strong>Deuteronomy 9:6</strong> — Know therefore that Yahweh your God doesn’t give you this good land to possess for your righteousness, for you are a stiff-necked people.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Not for thy righteousness
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Grace over merit
 ### Chapter Insight
 
 This chapter reminds Israel that victory comes from God's grace, not their righteousness. The key verse warns against spiritual pride.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Deuteronomy 10:12</div>
+::: {.key-verse}
+**Deuteronomy 10:12 (KJV)**
+:::
 
-<div class="identifier">What doth the LORD require of thee</div>
+::: {.scripture-text}
+> ¶ And now, Israel, what doth the LORD thy God require of thee, but to fear the LORD thy God, to walk in all his ways, and to love him, and to serve the LORD thy God with all thy heart and with all thy soul,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 10:11</strong> — And the LORD said unto me, Arise, take [thy] journey before the people, that they may go in and possess the land, which I sware unto their fathers to give unto them.</p>
+<p><strong>Deuteronomy 10:13</strong> — To keep the commandments of the LORD, and his statutes, which I command thee this day for thy good?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 10:12 (WEB)</strong> — Now, Israel, what does Yahweh your God require of you, but to fear Yahweh your God, to walk in all his ways, to love him, and to serve Yahweh your God with all your heart and with all your soul,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 10:11</strong> — Yahweh said to me, “Arise, take your journey before the people; and they shall go in and possess the land which I swore to their fathers to give to them.”</p>
+<p><strong>Deuteronomy 10:13</strong> — to keep Yahweh’s commandments and statutes, which I command you today for your good?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What doth the LORD require of thee
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Summary of covenant duty
 ### Chapter Insight
 
 This chapter emphasizes God's mercy and His desire for heartfelt obedience. The key verse summarizes God's requirements for His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Deuteronomy 11:26</div>
+::: {.key-verse}
+**Deuteronomy 11:26 (KJV)**
+:::
 
-<div class="identifier">I set before you blessing and curse</div>
+::: {.scripture-text}
+> ¶ Behold, I set before you this day a blessing and a curse;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 11:25</strong> — There shall no man be able to stand before you: [for] the LORD your God shall lay the fear of you and the dread of you upon all the land that ye shall tread upon, as he hath said unto you.</p>
+<p><strong>Deuteronomy 11:27</strong> — A blessing, if ye obey the commandments of the LORD your God, which I command you this day:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 11:26 (WEB)</strong> — Behold, I set before you today a blessing and a curse:</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 11:25</strong> — No man will be able to stand before you. Yahweh your God will lay the fear of you and the dread of you on all the land that you tread on, as he has spoken to you.</p>
+<p><strong>Deuteronomy 11:27</strong> — the blessing, if you listen to the commandments of Yahweh your God, which I command you today;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I set before you blessing and curse
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Central covenant choice
 ### Chapter Insight
 
 This chapter contrasts the blessings of obedience with the consequences of disobedience. The key verse urges Israel to choose God's blessing through faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Deuteronomy 12:5</div>
+::: {.key-verse}
+**Deuteronomy 12:5 (KJV)**
+:::
 
-<div class="identifier">The place the LORD shall choose</div>
+::: {.scripture-text}
+> But unto the place which the LORD your God shall choose out of all your tribes to put his name there, \[even\] unto his habitation shall ye seek, and thither thou shalt come:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 12:4</strong> — Ye shall not do so unto the LORD your God.</p>
+<p><strong>Deuteronomy 12:6</strong> — And thither ye shall bring your burnt offerings, and your sacrifices, and your tithes, and heave offerings of your hand, and your vows, and your freewill offerings, and the firstlings of your herds and of your flocks:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 12:5 (WEB)</strong> — But to the place which Yahweh your God shall choose out of all your tribes, to put his name there, you shall seek his habitation, and you shall come there.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 12:4</strong> — You shall not do so to Yahweh your God.</p>
+<p><strong>Deuteronomy 12:6</strong> — You shall bring your burnt offerings, your sacrifices, your tithes, the wave offering of your hand, your vows, your free will offerings, and the firstborn of your herd and of your flock there.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The place the LORD shall choose
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Worship centralization
 ### Chapter Insight
 
 This chapter centralizes worship in the place God chooses. The key verse stresses worship according to God's instructions rather than personal preference.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Deuteronomy 13:4</div>
+::: {.key-verse}
+**Deuteronomy 13:4 (KJV)**
+:::
 
-<div class="identifier">Walk after the LORD your God</div>
+::: {.scripture-text}
+> Ye shall walk after the LORD your God, and fear him, and keep his commandments, and obey his voice, and ye shall serve him, and cleave unto him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 13:3</strong> — Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the LORD your God proveth you, to know whether ye love the LORD your God with all your heart and with all your soul.</p>
+<p><strong>Deuteronomy 13:5</strong> — And that prophet, or that dreamer of dreams, shall be put to death; because he hath spoken to turn [you] away from the LORD your God, which brought you out of the land of Egypt, and redeemed you out of the house of bondage, to thrust thee out of the way which the LORD thy God commanded thee to walk in. So shalt thou put the evil away from the midst of thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 13:4 (WEB)</strong> — You shall walk after Yahweh your God, fear him, keep his commandments, and obey his voice. You shall serve him, and cling to him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 13:3</strong> — you shall not listen to the words of that prophet, or to that dreamer of dreams; for Yahweh your God is testing you, to know whether you love Yahweh your God with all your heart and with all your soul.</p>
+<p><strong>Deuteronomy 13:5</strong> — That prophet, or that dreamer of dreams, shall be put to death, because he has spoken rebellion against Yahweh your God, who brought you out of the land of Egypt and redeemed you out of the house of bondage, to draw you aside out of the way which Yahweh your God commanded you to walk in. So you shall remove the evil from among you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Walk after the LORD your God
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Loyalty to God
 ### Chapter Insight
 
 This chapter warns against false prophets and idolatry. The key verse teaches loyalty to God above all other influences.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Deuteronomy 14:2</div>
+::: {.key-verse}
+**Deuteronomy 14:2 (KJV)**
+:::
 
-<div class="identifier">A holy people unto the LORD</div>
+::: {.scripture-text}
+> For thou \[art\] an holy people unto the LORD thy God, and the LORD hath chosen thee to be a peculiar people unto himself, above all the nations that \[are\] upon the earth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 14:1</strong> — Ye [are] the children of the LORD your God: ye shall not cut yourselves, nor make any baldness between your eyes for the dead.</p>
+<p><strong>Deuteronomy 14:3</strong> — ¶ Thou shalt not eat any abominable thing.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 14:2 (WEB)</strong> — For you are a holy people to Yahweh your God, and Yahweh has chosen you to be a people for his own possession, above all peoples who are on the face of the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 14:1</strong> — You are the children of Yahweh your God. You shall not cut yourselves, nor make any baldness between your eyes for the dead.</p>
+<p><strong>Deuteronomy 14:3</strong> — You shall not eat any abominable thing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A holy people unto the LORD
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Covenant identity
 ### Chapter Insight
 
 This chapter distinguishes Israel as a holy people. The key verse connects everyday conduct with covenant identity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Deuteronomy 15:11</div>
+::: {.key-verse}
+**Deuteronomy 15:11 (KJV)**
+:::
 
-<div class="identifier">The poor shall never cease from the land</div>
+::: {.scripture-text}
+> For the poor shall never cease out of the land: therefore I command thee, saying, Thou shalt open thine hand wide unto thy brother, to thy poor, and to thy needy, in thy land.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 15:10</strong> — Thou shalt surely give him, and thine heart shall not be grieved when thou givest unto him: because that for this thing the LORD thy God shall bless thee in all thy works, and in all that thou puttest thine hand unto.</p>
+<p><strong>Deuteronomy 15:12</strong> — ¶ [And] if thy brother, an Hebrew man, or an Hebrew woman, be sold unto thee, and serve thee six years; then in the seventh year thou shalt let him go free from thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 15:11 (WEB)</strong> — For the poor will never cease out of the land. Therefore I command you to surely open your hand to your brother, to your needy, and to your poor, in your land.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 15:10</strong> — You shall surely give, and your heart shall not be grieved when you give to him, because it is for this thing Yahweh your God will bless you in all your work and in all that you put your hand to.</p>
+<p><strong>Deuteronomy 15:12</strong> — If your brother, a Hebrew man, or a Hebrew woman, is sold to you and serves you six years, then in the seventh year you shall let him go free from you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The poor shall never cease from the land
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Frequently quoted social teaching
 ### Chapter Insight
 
 This chapter outlines laws regarding debt release and generosity. The key verse reveals God's concern for compassion toward the needy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Deuteronomy 16:20</div>
+::: {.key-verse}
+**Deuteronomy 16:20 (KJV)**
+:::
 
-<div class="identifier">Justice, justice shalt thou pursue</div>
+::: {.scripture-text}
+> That which is altogether just shalt thou follow, that thou mayest live, and inherit the land which the LORD thy God giveth thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 16:19</strong> — Thou shalt not wrest judgment; thou shalt not respect persons, neither take a gift: for a gift doth blind the eyes of the wise, and pervert the words of the righteous.</p>
+<p><strong>Deuteronomy 16:21</strong> — ¶ Thou shalt not plant thee a grove of any trees near unto the altar of the LORD thy God, which thou shalt make thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 16:20 (WEB)</strong> — You shall follow that which is altogether just, that you may live and inherit the land which Yahweh your God gives you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 16:19</strong> — You shall not pervert justice. You shall not show partiality. You shall not take a bribe, for a bribe blinds the eyes of the wise and perverts the words of the righteous.</p>
+<p><strong>Deuteronomy 16:21</strong> — You shall not plant for yourselves an Asherah of any kind of tree beside Yahweh your God’s altar, which you shall make for yourselves.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Justice, justice shalt thou pursue
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ One of the most cited OT justice texts
 ### Chapter Insight
 
 This chapter reviews Israel's major feasts and principles of justice. The key verse highlights joyful worship and remembrance of God's redemption.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Deuteronomy 17:20</div>
+::: {.key-verse}
+**Deuteronomy 17:20 (KJV)**
+:::
 
-<div class="identifier">That his heart be not lifted up</div>
+::: {.scripture-text}
+> That his heart be not lifted up above his brethren, and that he turn not aside from the commandment, \[to\] the right hand, or \[to\] the left: to the end that he may prolong \[his\] days in his kingdom, he, and his children, in the midst of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 17:19</strong> — And it shall be with him, and he shall read therein all the days of his life: that he may learn to fear the LORD his God, to keep all the words of this law and these statutes, to do them:</p>
+<p><strong>Deuteronomy 18:1</strong> — The priests the Levites, [and] all the tribe of Levi, shall have no part nor inheritance with Israel: they shall eat the offerings of the LORD made by fire, and his inheritance.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 17:20 (WEB)</strong> — that his heart not be lifted up above his brothers, and that he not turn away from the commandment to the right hand, or to the left, to the end that he may prolong his days in his kingdom, he and his children, in the middle of Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 17:19</strong> — It shall be with him, and he shall read from it all the days of his life, that he may learn to fear Yahweh his God, to keep all the words of this law and these statutes, to do them;</p>
+<p><strong>Deuteronomy 18:1</strong> — The priests and the Levites—all the tribe of Levi—shall have no portion nor inheritance with Israel. They shall eat the offerings of Yahweh made by fire and his portion.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* That his heart be not lifted up
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Kingship under God's law
 ### Chapter Insight
 
 This chapter establishes guidelines for judges, priests, and kings. The key verse emphasizes submission to God's authority through appointed leadership.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Deuteronomy 18:15</div>
+::: {.key-verse}
+**Deuteronomy 18:15 (KJV)**
+:::
 
-<div class="identifier">A prophet like unto me</div>
+::: {.scripture-text}
+> ¶ The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 18:14</strong> — For these nations, which thou shalt possess, hearkened unto observers of times, and unto diviners: but as for thee, the LORD thy God hath not suffered thee so [to do].</p>
+<p><strong>Deuteronomy 18:16</strong> — According to all that thou desiredst of the LORD thy God in Horeb in the day of the assembly, saying, Let me not hear again the voice of the LORD my God, neither let me see this great fire any more, that I die not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 18:15 (WEB)</strong> — Yahweh your God will raise up to you a prophet from among you, of your brothers, like me. You shall listen to him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 18:14</strong> — For these nations that you shall dispossess listen to those who practice sorcery and to diviners; but as for you, Yahweh your God has not allowed you so to do.</p>
+<p><strong>Deuteronomy 18:16</strong> — This is according to all that you desired of Yahweh your God in Horeb in the day of the assembly, saying, “Let me not hear again Yahweh my God’s voice, neither let me see this great fire any more, that I not die.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A prophet like unto me
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Major messianic passage
 ### Chapter Insight
 
 This chapter describes God's provision of prophets and warns against pagan practices. The key verse promises a future prophet whom God's people must hear.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Deuteronomy 19:15</div>
+::: {.key-verse}
+**Deuteronomy 19:15 (KJV)**
+:::
 
-<div class="identifier">Two or three witnesses</div>
+::: {.scripture-text}
+> ¶ One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sinneth: at the mouth of two witnesses, or at the mouth of three witnesses, shall the matter be established.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 19:14</strong> — ¶ Thou shalt not remove thy neighbour’s landmark, which they of old time have set in thine inheritance, which thou shalt inherit in the land that the LORD thy God giveth thee to possess it.</p>
+<p><strong>Deuteronomy 19:16</strong> — ¶ If a false witness rise up against any man to testify against him [that which is] wrong;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 19:15 (WEB)</strong> — One witness shall not rise up against a man for any iniquity, or for any sin that he sins. At the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 19:14</strong> — You shall not remove your neighbor’s landmark, which they of old time have set, in your inheritance which you shall inherit, in the land that Yahweh your God gives you to possess.</p>
+<p><strong>Deuteronomy 19:16</strong> — If an unrighteous witness rises up against any man to testify against him of wrongdoing,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Two or three witnesses
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Frequently cited legal principle
 ### Chapter Insight
 
 This chapter establishes cities of refuge and principles of justice. The key verse demonstrates God's concern for both mercy and fairness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Deuteronomy 20:4</div>
+::: {.key-verse}
+**Deuteronomy 20:4 (KJV)**
+:::
 
-<div class="identifier">The LORD goes with you to fight</div>
+::: {.scripture-text}
+> For the LORD your God \[is\] he that goeth with you, to fight for you against your enemies, to save you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 20:3</strong> — And shall say unto them, Hear, O Israel, ye approach this day unto battle against your enemies: let not your hearts faint, fear not, and do not tremble, neither be ye terrified because of them;</p>
+<p><strong>Deuteronomy 20:5</strong> — ¶ And the officers shall speak unto the people, saying, What man [is there] that hath built a new house, and hath not dedicated it? let him go and return to his house, lest he die in the battle, and another man dedicate it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 20:4 (WEB)</strong> — for Yahweh your God is he who goes with you, to fight for you against your enemies, to save you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 20:3</strong> — and shall tell them, “Hear, Israel, you draw near today to battle against your enemies. Don’t let your heart faint! Don’t be afraid, nor tremble, neither be scared of them;</p>
+<p><strong>Deuteronomy 20:5</strong> — The officers shall speak to the people, saying, “What man is there who has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD goes with you to fight
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Divine warfare promise
 ### Chapter Insight
 
 This chapter provides laws for warfare. The key verse reminds Israel that victory comes from God's presence rather than military strength.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Deuteronomy 21:23</div>
+::: {.key-verse}
+**Deuteronomy 21:23 (KJV)**
+:::
 
-<div class="identifier">Cursed is everyone who hangs on a tree</div>
+::: {.scripture-text}
+> His body shall not remain all night upon the tree, but thou shalt in any wise bury him that day; (for he that is hanged \[is\] accursed of God;) that thy land be not defiled, which the LORD thy God giveth thee \[for\] an inheritance.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 21:22</strong> — ¶ And if a man have committed a sin worthy of death, and he be to be put to death, and thou hang him on a tree:</p>
+<p><strong>Deuteronomy 22:1</strong> — Thou shalt not see thy brother’s ox or his sheep go astray, and hide thyself from them: thou shalt in any case bring them again unto thy brother.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 21:23 (WEB)</strong> — his body shall not remain all night on the tree, but you shall surely bury him the same day; for he who is hanged is accursed of God. Don’t defile your land which Yahweh your God gives you for an inheritance.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 21:22</strong> — If a man has committed a sin worthy of death, and he is put to death, and you hang him on a tree,</p>
+<p><strong>Deuteronomy 22:1</strong> — You shall not see your brother’s ox or his sheep go astray and hide yourself from them. You shall surely bring them again to your brother.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Cursed is everyone who hangs on a tree
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Quoted by Paul in Galatians
 ### Chapter Insight
 
 This chapter addresses various social and legal responsibilities. The key verse emphasizes justice and responsibility within the covenant community.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Deuteronomy 22:4</div>
+::: {.key-verse}
+**Deuteronomy 22:4 (KJV)**
+:::
 
-<div class="identifier">Thou shalt not hide thyself</div>
+::: {.scripture-text}
+> ¶ Thou shalt not see thy brother’s ass or his ox fall down by the way, and hide thyself from them: thou shalt surely help him to lift \[them\] up again.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 22:3</strong> — In like manner shalt thou do with his ass; and so shalt thou do with his raiment; and with all lost thing of thy brother’s, which he hath lost, and thou hast found, shalt thou do likewise: thou mayest not hide thyself.</p>
+<p><strong>Deuteronomy 22:5</strong> — ¶ The woman shall not wear that which pertaineth unto a man, neither shall a man put on a woman’s garment: for all that do so [are] abomination unto the LORD thy God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 22:4 (WEB)</strong> — You shall not see your brother’s donkey or his ox fallen down by the way, and hide yourself from them. You shall surely help him to lift them up again.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 22:3</strong> — So you shall do with his donkey. So you shall do with his garment. So you shall do with every lost thing of your brother’s, which he has lost and you have found. You may not hide yourself.</p>
+<p><strong>Deuteronomy 22:5</strong> — A woman shall not wear men’s clothing, neither shall a man put on women’s clothing; for whoever does these things is an abomination to Yahweh your God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou shalt not hide thyself
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Responsibility toward neighbor
 ### Chapter Insight
 
 This chapter applies covenant principles to everyday life. The key verse illustrates God's concern for practical righteousness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Deuteronomy 23:14</div>
+::: {.key-verse}
+**Deuteronomy 23:14 (KJV)**
+:::
 
-<div class="identifier">The LORD walks in the midst of thy camp</div>
+::: {.scripture-text}
+> For the LORD thy God walketh in the midst of thy camp, to deliver thee, and to give up thine enemies before thee; therefore shall thy camp be holy: that he see no unclean thing in thee, and turn away from thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 23:13</strong> — And thou shalt have a paddle upon thy weapon; and it shall be, when thou wilt ease thyself abroad, thou shalt dig therewith, and shalt turn back and cover that which cometh from thee:</p>
+<p><strong>Deuteronomy 23:15</strong> — ¶ Thou shalt not deliver unto his master the servant which is escaped from his master unto thee:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 23:14 (WEB)</strong> — for Yahweh your God walks in the middle of your camp, to deliver you, and to give up your enemies before you. Therefore your camp shall be holy, that he may not see an unclean thing in you, and turn away from you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 23:13</strong> — You shall have a trowel among your weapons. It shall be, when you relieve yourself, you shall dig with it, and shall turn back and cover your excrement;</p>
+<p><strong>Deuteronomy 23:15</strong> — You shall not deliver to his master a servant who has escaped from his master to you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD walks in the midst of thy camp
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Divine presence and holiness
 ### Chapter Insight
 
 This chapter regulates holiness within the camp and community. The key verse emphasizes that God's presence requires purity among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Deuteronomy 24:19</div>
+::: {.key-verse}
+**Deuteronomy 24:19 (KJV)**
+:::
 
-<div class="identifier">Leave some for the stranger, fatherless, widow</div>
+::: {.scripture-text}
+> ¶ When thou cuttest down thine harvest in thy field, and hast forgot a sheaf in the field, thou shalt not go again to fetch it: it shall be for the stranger, for the fatherless, and for the widow: that the LORD thy God may bless thee in all the work of thine hands.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 24:18</strong> — But thou shalt remember that thou wast a bondman in Egypt, and the LORD thy God redeemed thee thence: therefore I command thee to do this thing.</p>
+<p><strong>Deuteronomy 24:20</strong> — When thou beatest thine olive tree, thou shalt not go over the boughs again: it shall be for the stranger, for the fatherless, and for the widow.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 24:19 (WEB)</strong> — When you reap your harvest in your field, and have forgotten a sheaf in the field, you shall not go again to get it. It shall be for the foreigner, for the fatherless, and for the widow, that Yahweh your God may bless you in all the work of your hands.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 24:18</strong> — but you shall remember that you were a slave in Egypt, and Yahweh your God redeemed you there. Therefore I command you to do this thing.</p>
+<p><strong>Deuteronomy 24:20</strong> — When you beat your olive tree, you shall not go over the boughs again. It shall be for the foreigner, for the fatherless, and for the widow.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Leave some for the stranger, fatherless, widow
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Cornerstone of biblical charity
 ### Chapter Insight
 
 This chapter contains laws protecting marriage, workers, and the vulnerable. The key verse highlights God's concern for compassion and fairness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Deuteronomy 25:4</div>
+::: {.key-verse}
+**Deuteronomy 25:4 (KJV)**
+:::
 
-<div class="identifier">Thou shalt not muzzle the ox</div>
+::: {.scripture-text}
+> ¶ Thou shalt not muzzle the ox when he treadeth out \[the corn\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 25:3</strong> — Forty stripes he may give him, [and] not exceed: lest, [if] he should exceed, and beat him above these with many stripes, then thy brother should seem vile unto thee.</p>
+<p><strong>Deuteronomy 25:5</strong> — ¶ If brethren dwell together, and one of them die, and have no child, the wife of the dead shall not marry without unto a stranger: her husband’s brother shall go in unto her, and take her to him to wife, and perform the duty of an husband’s brother unto her.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 25:4 (WEB)</strong> — You shall not muzzle the ox when he treads out the grain.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 25:3</strong> — He may sentence him to no more than forty stripes. He shall not give more, lest if he should give more and beat him more than that many stripes, then your brother will be degraded in your sight.</p>
+<p><strong>Deuteronomy 25:5</strong> — If brothers dwell together, and one of them dies and has no son, the wife of the dead shall not be married outside to a stranger. Her husband’s brother shall go in to her, and take her as his wife, and perform the duty of a husband’s brother to her.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou shalt not muzzle the ox
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Quoted by Paul regarding ministry
 ### Chapter Insight
 
 This chapter continues laws regarding justice and community life. The key verse stresses integrity and honesty in all dealings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Deuteronomy 26:18</div>
+::: {.key-verse}
+**Deuteronomy 26:18 (KJV)**
+:::
 
-<div class="identifier">A peculiar people unto Himself</div>
+::: {.scripture-text}
+> And the LORD hath avouched thee this day to be his peculiar people, as he hath promised thee, and that \[thou\] shouldest keep all his commandments;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 26:17</strong> — Thou hast avouched the LORD this day to be thy God, and to walk in his ways, and to keep his statutes, and his commandments, and his judgments, and to hearken unto his voice:</p>
+<p><strong>Deuteronomy 26:19</strong> — And to make thee high above all nations which he hath made, in praise, and in name, and in honour; and that thou mayest be an holy people unto the LORD thy God, as he hath spoken.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 26:18 (WEB)</strong> — Yahweh has declared today that you are a people for his own possession, as he has promised you, and that you should keep all his commandments.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 26:17</strong> — You have declared today that Yahweh is your God, and that you would walk in his ways, keep his statutes, his commandments, and his ordinances, and listen to his voice.</p>
+<p><strong>Deuteronomy 26:19</strong> — He will make you high above all nations that he has made, in praise, in name, and in honor, and that you may be a holy people to Yahweh your God, as he has spoken.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A peculiar people unto Himself
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Covenant declaration
 ### Chapter Insight
 
 This chapter prescribes offerings of firstfruits and tithes. The key verse encourages gratitude by remembering God's faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Deuteronomy 27:26</div>
+::: {.key-verse}
+**Deuteronomy 27:26 (KJV)**
+:::
 
-<div class="identifier">Cursed is he that confirmeth not this law</div>
+::: {.scripture-text}
+> Cursed \[be\] he that confirmeth not \[all\] the words of this law to do them. And all the people shall say, Amen.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 27:25</strong> — Cursed [be] he that taketh reward to slay an innocent person. And all the people shall say, Amen.</p>
+<p><strong>Deuteronomy 28:1</strong> — And it shall come to pass, if thou shalt hearken diligently unto the voice of the LORD thy God, to observe [and] to do all his commandments which I command thee this day, that the LORD thy God will set thee on high above all nations of the earth:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 27:26 (WEB)</strong> — ‘Cursed is he who doesn’t uphold the words of this law by doing them.’ All the people shall say, ‘Amen.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 27:25</strong> — ‘Cursed is he who takes a bribe to kill an innocent person.’ All the people shall say, ‘Amen.’</p>
+<p><strong>Deuteronomy 28:1</strong> — It shall happen, if you shall listen diligently to Yahweh your God’s voice, to observe to do all his commandments which I command you today, that Yahweh your God will set you high above all the nations of the earth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Cursed is he that confirmeth not this law
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Quoted in Galatians
 ### Chapter Insight
 
 This chapter instructs Israel to renew the covenant upon entering Canaan. The key verse emphasizes public commitment to God's law.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Deuteronomy 28:1</div>
+::: {.key-verse}
+**Deuteronomy 28:1 (KJV)**
+:::
 
-<div class="identifier">If thou shalt diligently obey</div>
+::: {.scripture-text}
+> And it shall come to pass, if thou shalt hearken diligently unto the voice of the LORD thy God, to observe \[and\] to do all his commandments which I command thee this day, that the LORD thy God will set thee on high above all nations of the earth:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 27:26</strong> — Cursed [be] he that confirmeth not [all] the words of this law to do them. And all the people shall say, Amen.</p>
+<p><strong>Deuteronomy 28:2</strong> — And all these blessings shall come on thee, and overtake thee, if thou shalt hearken unto the voice of the LORD thy God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 28:1 (WEB)</strong> — It shall happen, if you shall listen diligently to Yahweh your God’s voice, to observe to do all his commandments which I command you today, that Yahweh your God will set you high above all the nations of the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 27:26</strong> — ‘Cursed is he who doesn’t uphold the words of this law by doing them.’ All the people shall say, ‘Amen.’”</p>
+<p><strong>Deuteronomy 28:2</strong> — All these blessings will come upon you, and overtake you, if you listen to Yahweh your God’s voice.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If thou shalt diligently obey
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Opening of blessings and curses
 ### Chapter Insight
 
 This chapter presents blessings for obedience and curses for disobedience. The key verse summarizes the consequences of covenant choices.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Deuteronomy 29:29</div>
+::: {.key-verse}
+**Deuteronomy 29:29 (KJV)**
+:::
 
-<div class="identifier">Secret things belong unto the LORD</div>
+::: {.scripture-text}
+> The secret \[things belong\] unto the LORD our God: but those \[things which are\] revealed \[belong\] unto us and to our children for ever, that \[we\] may do all the words of this law.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 29:28</strong> — And the LORD rooted them out of their land in anger, and in wrath, and in great indignation, and cast them into another land, as [it is] this day.</p>
+<p><strong>Deuteronomy 30:1</strong> — And it shall come to pass, when all these things are come upon thee, the blessing and the curse, which I have set before thee, and thou shalt call [them] to mind among all the nations, whither the LORD thy God hath driven thee,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 29:29 (WEB)</strong> — The secret things belong to Yahweh our God; but the things that are revealed belong to us and to our children forever, that we may do all the words of this law.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 29:28</strong> — Yahweh rooted them out of their land in anger, in wrath, and in great indignation, and thrust them into another land, as it is today.”</p>
+<p><strong>Deuteronomy 30:1</strong> — It shall happen, when all these things have come on you, the blessing and the curse, which I have set before you, and you shall call them to mind among all the nations where Yahweh your God has driven you,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Secret things belong unto the LORD
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ One of the most quoted verses in Deuteronomy
 ### Chapter Insight
 
 This chapter renews the covenant with a new generation. The key verse stresses personal responsibility before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Deuteronomy 30:19</div>
+::: {.key-verse}
+**Deuteronomy 30:19 (KJV)**
+:::
 
-<div class="identifier">Choose life</div>
+::: {.scripture-text}
+> I call heaven and earth to record this day against you, \[that\] I have set before you life and death, blessing and cursing: therefore choose life, that both thou and thy seed may live:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 30:18</strong> — I denounce unto you this day, that ye shall surely perish, [and that] ye shall not prolong [your] days upon the land, whither thou passest over Jordan to go to possess it.</p>
+<p><strong>Deuteronomy 30:20</strong> — That thou mayest love the LORD thy God, [and] that thou mayest obey his voice, and that thou mayest cleave unto him: for he [is] thy life, and the length of thy days: that thou mayest dwell in the land which the LORD sware unto thy fathers, to Abraham, to Isaac, and to Jacob, to give them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 30:19 (WEB)</strong> — I call heaven and earth to witness against you today that I have set before you life and death, the blessing and the curse. Therefore choose life, that you may live, you and your descendants,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 30:18</strong> — I declare to you today that you will surely perish. You will not prolong your days in the land where you pass over the Jordan to go in to possess it.</p>
+<p><strong>Deuteronomy 30:20</strong> — to love Yahweh your God, to obey his voice, and to cling to him; for he is your life, and the length of your days, that you may dwell in the land which Yahweh swore to your fathers, to Abraham, to Isaac, and to Jacob, to give them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Choose life
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Famous covenant appeal
 ### Chapter Insight
 
 This chapter calls Israel to choose life through obedience and faith. The key verse presents one of Scripture's clearest invitations to choose God's way.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Deuteronomy 31:6</div>
+::: {.key-verse}
+**Deuteronomy 31:6 (KJV)**
+:::
 
-<div class="identifier">Be strong and of good courage</div>
+::: {.scripture-text}
+> Be strong and of a good courage, fear not, nor be afraid of them: for the LORD thy God, he \[it is\] that doth go with thee; he will not fail thee, nor forsake thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 31:5</strong> — And the LORD shall give them up before your face, that ye may do unto them according unto all the commandments which I have commanded you.</p>
+<p><strong>Deuteronomy 31:7</strong> — ¶ And Moses called unto Joshua, and said unto him in the sight of all Israel, Be strong and of a good courage: for thou must go with this people unto the land which the LORD hath sworn unto their fathers to give them; and thou shalt cause them to inherit it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 31:6 (WEB)</strong> — Be strong and courageous. Don’t be afraid or scared of them, for Yahweh your God himself is who goes with you. He will not fail you nor forsake you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 31:5</strong> — Yahweh will deliver them up before you, and you shall do to them according to all the commandment which I have commanded you.</p>
+<p><strong>Deuteronomy 31:7</strong> — Moses called to Joshua, and said to him in the sight of all Israel, “Be strong and courageous, for you shall go with this people into the land which Yahweh has sworn to their fathers to give them; and you shall cause them to inherit it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be strong and of good courage
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Widely quoted encouragement
 ### Chapter Insight
 
 This chapter records Moses' final instructions and Joshua's commissioning. The key verse encourages courage through God's abiding presence.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">Deuteronomy 32:4</div>
+::: {.key-verse}
+**Deuteronomy 32:4 (KJV)**
+:::
 
-<div class="identifier">He is the Rock, His work is perfect</div>
+::: {.scripture-text}
+> \[He is\] the Rock, his work \[is\] perfect: for all his ways \[are\] judgment: a God of truth and without iniquity, just and right \[is\] he.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 32:3</strong> — Because I will publish the name of the LORD: ascribe ye greatness unto our God.</p>
+<p><strong>Deuteronomy 32:5</strong> — They have corrupted themselves, their spot [is] not [the spot] of his children: [they are] a perverse and crooked generation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 32:4 (WEB)</strong> — The Rock: his work is perfect, for all his ways are just. A God of faithfulness who does no wrong, just and right is he.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 32:3</strong> — For I will proclaim Yahweh’s name. Ascribe greatness to our God!</p>
+<p><strong>Deuteronomy 32:5</strong> — They have dealt corruptly with him. They are not his children, because of their defect. They are a perverse and crooked generation.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He is the Rock, His work is perfect
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ Foundational statement about God
 ### Chapter Insight
 
 This chapter contains the Song of Moses. The key verse declares God's perfect faithfulness and justice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">Deuteronomy 33:27</div>
+::: {.key-verse}
+**Deuteronomy 33:27 (KJV)**
+:::
 
-<div class="identifier">The eternal God is thy refuge</div>
+::: {.scripture-text}
+> The eternal God \[is thy\] refuge, and underneath \[are\] the everlasting arms: and he shall thrust out the enemy from before thee; and shall say, Destroy \[them\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 33:26</strong> — ¶ [There is] none like unto the God of Jeshurun, [who] rideth upon the heaven in thy help, and in his excellency on the sky.</p>
+<p><strong>Deuteronomy 33:28</strong> — Israel then shall dwell in safety alone: the fountain of Jacob [shall be] upon a land of corn and wine; also his heavens shall drop down dew.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 33:27 (WEB)</strong> — The eternal God is your dwelling place. Underneath are the everlasting arms. He thrust out the enemy from before you, and said, ‘Destroy!’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 33:26</strong> — “There is no one like God, Jeshurun, who rides on the heavens for your help, in his excellency on the skies.</p>
+<p><strong>Deuteronomy 33:28</strong> — Israel dwells in safety, the fountain of Jacob alone, In a land of grain and new wine. Yes, his heavens drop down dew.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The eternal God is thy refuge
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ Beloved promise verse
 ### Chapter Insight
 
 This chapter records Moses' blessings upon the tribes. The key verse celebrates the security and blessing found in God alone.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">Deuteronomy 34:10</div>
+::: {.key-verse}
+**Deuteronomy 34:10 (KJV)**
+:::
 
-<div class="identifier">No prophet arose like Moses</div>
+::: {.scripture-text}
+> ¶ And there arose not a prophet since in Israel like unto Moses, whom the LORD knew face to face,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Deuteronomy 34:9</strong> — ¶ And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him: and the children of Israel hearkened unto him, and did as the LORD commanded Moses.</p>
+<p><strong>Deuteronomy 34:11</strong> — In all the signs and the wonders, which the LORD sent him to do in the land of Egypt to Pharaoh, and to all his servants, and to all his land,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Deuteronomy 34:10 (WEB)</strong> — Since then, there has not arisen a prophet in Israel like Moses, whom Yahweh knew face to face,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Deuteronomy 34:9</strong> — Joshua the son of Nun was full of the spirit of wisdom, for Moses had laid his hands on him. The children of Israel listened to him, and did as Yahweh commanded Moses.</p>
+<p><strong>Deuteronomy 34:11</strong> — in all the signs and the wonders which Yahweh sent him to do in the land of Egypt, to Pharaoh, and to all his servants, and to all his land,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* No prophet arose like Moses
 
 ### Why This Verse
 
@@ -552,5 +1470,5 @@ Conclusion of Moses' life
 ### Chapter Insight
 
 This chapter recounts Moses' death and Joshua's succession. The key verse honors Moses' unique role as God's servant and prophet.
-:::
+::::
 

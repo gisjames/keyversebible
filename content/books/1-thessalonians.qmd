@@ -10,12 +10,39 @@ title: "1 Thessalonians"
 1 Thessalonians encourages believers to remain faithful while awaiting Christ's return, living with hope, holiness, and perseverance.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 Thessalonians 1:3</div>
+::: {.key-verse}
+**1 Thessalonians 1:3 (KJV)**
+:::
 
-<div class="identifier">Work of faith, labor of love</div>
+::: {.scripture-text}
+> Remembering without ceasing your work of faith, and labour of love, and patience of hope in our Lord Jesus Christ, in the sight of God and our Father;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Thessalonians 1:2</strong> — We give thanks to God always for you all, making mention of you in our prayers;</p>
+<p><strong>1 Thessalonians 1:4</strong> — Knowing, brethren beloved, your election of God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Thessalonians 1:3 (WEB)</strong> — remembering without ceasing your work of faith and labor of love and perseverance of hope in our Lord Jesus Christ, before our God and Father.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Thessalonians 1:2</strong> — We always give thanks to God for all of you, mentioning you in our prayers,</p>
+<p><strong>1 Thessalonians 1:4</strong> — We know, brothers loved by God, that you are chosen,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Work of faith, labor of love
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Christian maturity
 ### Chapter Insight
 
 This chapter commends the Thessalonian believers for their faith, love, and hope. The key verse highlights their example of genuine conversion and faithful witness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 Thessalonians 2:13</div>
+::: {.key-verse}
+**1 Thessalonians 2:13 (KJV)**
+:::
 
-<div class="identifier">The word of God effectually worketh</div>
+::: {.scripture-text}
+> For this cause also thank we God without ceasing, because, when ye received the word of God which ye heard of us, ye received \[it\] not \[as\] the word of men, but as it is in truth, the word of God, which effectually worketh also in you that believe.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Thessalonians 2:12</strong> — That ye would walk worthy of God, who hath called you unto his kingdom and glory.</p>
+<p><strong>1 Thessalonians 2:14</strong> — For ye, brethren, became followers of the churches of God which in Judaea are in Christ Jesus: for ye also have suffered like things of your own countrymen, even as they [have] of the Jews:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Thessalonians 2:13 (WEB)</strong> — For this cause we also thank God without ceasing that when you received from us the word of the message of God, you accepted it not as the word of men, but as it is in truth, God’s word, which also works in you who believe.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Thessalonians 2:12</strong> — to the end that you should walk worthily of God, who calls you into his own Kingdom and glory.</p>
+<p><strong>1 Thessalonians 2:14</strong> — For you, brothers, became imitators of the assemblies of God which are in Judea in Christ Jesus; for you also suffered the same things from your own countrymen, even as they did from the Jews</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The word of God effectually worketh
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Authority of Scripture
 ### Chapter Insight
 
 This chapter describes Paul's ministry among the Thessalonians. The key verse emphasizes sincere, sacrificial service motivated by love rather than personal gain.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 Thessalonians 3:12</div>
+::: {.key-verse}
+**1 Thessalonians 3:12 (KJV)**
+:::
 
-<div class="identifier">The Lord make you increase in love</div>
+::: {.scripture-text}
+> And the Lord make you to increase and abound in love one toward another, and toward all \[men\], even as we \[do\] toward you:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Thessalonians 3:11</strong> — Now God himself and our Father, and our Lord Jesus Christ, direct our way unto you.</p>
+<p><strong>1 Thessalonians 3:13</strong> — To the end he may stablish your hearts unblameable in holiness before God, even our Father, at the coming of our Lord Jesus Christ with all his saints.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Thessalonians 3:12 (WEB)</strong> — May the Lord make you to increase and abound in love toward one another and toward all men, even as we also do toward you,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Thessalonians 3:11</strong> — Now may our God and Father himself, and our Lord Jesus Christ, direct our way to you.</p>
+<p><strong>1 Thessalonians 3:13</strong> — to the end he may establish your hearts blameless in holiness before our God and Father at the coming of our Lord Jesus with all his saints.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Lord make you increase in love
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Prayer and growth
 ### Chapter Insight
 
 This chapter expresses Paul's concern for their spiritual growth and perseverance. The key verse highlights the importance of strengthening believers in times of trial.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 Thessalonians 4:16</div>
+::: {.key-verse}
+**1 Thessalonians 4:16 (KJV)**
+:::
 
-<div class="identifier">The Lord Himself shall descend from heaven</div>
+::: {.scripture-text}
+> For the Lord himself shall descend from heaven with a shout, with the voice of the archangel, and with the trump of God: and the dead in Christ shall rise first:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Thessalonians 4:15</strong> — For this we say unto you by the word of the Lord, that we which are alive [and] remain unto the coming of the Lord shall not prevent them which are asleep.</p>
+<p><strong>1 Thessalonians 4:17</strong> — Then we which are alive [and] remain shall be caught up together with them in the clouds, to meet the Lord in the air: and so shall we ever be with the Lord.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Thessalonians 4:16 (WEB)</strong> — For the Lord himself will descend from heaven with a shout, with the voice of the archangel and with God’s trumpet. The dead in Christ will rise first,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Thessalonians 4:15</strong> — For this we tell you by the word of the Lord, that we who are alive, who are left until the coming of the Lord, will in no way precede those who have fallen asleep.</p>
+<p><strong>1 Thessalonians 4:17</strong> — then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air. So we will be with the Lord forever.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Lord Himself shall descend from heaven
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Major rapture/resurrection passage
 ### Chapter Insight
 
 This chapter teaches holy living, brotherly love, and Christ's return. The key verse provides comfort regarding believers who have died before Christ's coming.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 Thessalonians 5:17</div>
+::: {.key-verse}
+**1 Thessalonians 5:17 (KJV)**
+:::
 
-<div class="identifier">Pray without ceasing</div>
+::: {.scripture-text}
+> Pray without ceasing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Thessalonians 5:16</strong> — Rejoice evermore.</p>
+<p><strong>1 Thessalonians 5:18</strong> — In every thing give thanks: for this is the will of God in Christ Jesus concerning you.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Thessalonians 5:17 (WEB)</strong> — Pray without ceasing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Thessalonians 5:16</strong> — Always rejoice.</p>
+<p><strong>1 Thessalonians 5:18</strong> — In everything give thanks, for this is the will of God in Christ Jesus toward you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Pray without ceasing
 
 ### Why This Verse
 
@@ -88,5 +223,5 @@ One of the shortest and most quoted commands
 ### Chapter Insight
 
 This chapter addresses the Day of the Lord and practical Christian living. The key verse encourages believers to remain spiritually alert, faithful, and joyful while awaiting Christ's return.
-:::
+::::
 

@@ -10,12 +10,39 @@ title: "Titus"
 Titus focuses on healthy churches through sound doctrine, godly leadership, and transformed lives marked by good works.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Titus 1:15</div>
+::: {.key-verse}
+**Titus 1:15 (KJV)**
+:::
 
-<div class="identifier">Unto the pure all things are pure</div>
+::: {.scripture-text}
+> Unto the pure all things \[are\] pure: but unto them that are defiled and unbelieving \[is\] nothing pure; but even their mind and conscience is defiled.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Titus 1:14</strong> — Not giving heed to Jewish fables, and commandments of men, that turn from the truth.</p>
+<p><strong>Titus 1:16</strong> — They profess that they know God; but in works they deny [him], being abominable, and disobedient, and unto every good work reprobate.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Titus 1:15 (WEB)</strong> — To the pure, all things are pure, but to those who are defiled and unbelieving, nothing is pure; but both their mind and their conscience are defiled.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Titus 1:14</strong> — not paying attention to Jewish fables and commandments of men who turn away from the truth.</p>
+<p><strong>Titus 1:16</strong> — They profess that they know God, but by their deeds they deny him, being abominable, disobedient, and unfit for any good work.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Unto the pure all things are pure
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Frequently quoted principle
 ### Chapter Insight
 
 This chapter outlines qualifications for elders and warns against false teachers. The key verse emphasizes that church leaders must be people of godly character who faithfully uphold sound doctrine.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Titus 2:11</div>
+::: {.key-verse}
+**Titus 2:11 (KJV)**
+:::
 
-<div class="identifier">The grace of God that brings salvation has appeared</div>
+::: {.scripture-text}
+> For the grace of God that bringeth salvation hath appeared to all men,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Titus 2:10</strong> — Not purloining, but shewing all good fidelity; that they may adorn the doctrine of God our Saviour in all things.</p>
+<p><strong>Titus 2:12</strong> — Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Titus 2:11 (WEB)</strong> — For the grace of God has appeared, bringing salvation to all men,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Titus 2:10</strong> — not stealing, but showing all good fidelity, that they may adorn the doctrine of God, our Savior, in all things.</p>
+<p><strong>Titus 2:12</strong> — instructing us to the intent that, denying ungodliness and worldly lusts, we would live soberly, righteously, and godly in this present age;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The grace of God that brings salvation has appeared
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Salvation and discipleship
 ### Chapter Insight
 
 This chapter teaches practical Christian living for various groups within the church. The key verse highlights God's grace as the foundation for holy and self-controlled living.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Titus 3:5</div>
+::: {.key-verse}
+**Titus 3:5 (KJV)**
+:::
 
-<div class="identifier">Not by works of righteousness which we have done</div>
+::: {.scripture-text}
+> Not by works of righteousness which we have done, but according to his mercy he saved us, by the washing of regeneration, and renewing of the Holy Ghost;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Titus 3:4</strong> — But after that the kindness and love of God our Saviour toward man appeared,</p>
+<p><strong>Titus 3:6</strong> — Which he shed on us abundantly through Jesus Christ our Saviour;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Titus 3:5 (WEB)</strong> — not by works of righteousness which we did ourselves, but according to his mercy, he saved us through the washing of regeneration and renewing by the Holy Spirit,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Titus 3:4</strong> — But when the kindness of God our Savior and his love toward mankind appeared,</p>
+<p><strong>Titus 3:6</strong> — whom he poured out on us richly through Jesus Christ our Savior;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Not by works of righteousness which we have done
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ One of the clearest salvation verses
 ### Chapter Insight
 
 This chapter emphasizes good works, salvation by grace, and Christian conduct. The key verse teaches that salvation comes through God's mercy and spiritual renewal rather than human righteousness.
-:::
+::::
 

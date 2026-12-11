@@ -10,12 +10,39 @@ title: "Amos"
 Amos proclaims God's demand for justice, righteousness, and sincere worship. The book teaches that religious activity without obedience is unacceptable to God.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Amos 1:3</div>
+::: {.key-verse}
+**Amos 1:3 (KJV)**
+:::
 
-<div class="identifier">For three transgressions and for four</div>
+::: {.scripture-text}
+> Thus saith the LORD; For three transgressions of Damascus, and for four, I will not turn away \[the punishment\] thereof; because they have threshed Gilead with threshing instruments of iron:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 1:2</strong> — And he said, The LORD will roar from Zion, and utter his voice from Jerusalem; and the habitations of the shepherds shall mourn, and the top of Carmel shall wither.</p>
+<p><strong>Amos 1:4</strong> — But I will send a fire into the house of Hazael, which shall devour the palaces of Ben-hadad.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 1:3 (WEB)</strong> — Yahweh says: “For three transgressions of Damascus, yes, for four, I will not turn away its punishment, because they have threshed Gilead with threshing instruments of iron;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 1:2</strong> — He said: “Yahweh will roar from Zion, and utter his voice from Jerusalem; and the pastures of the shepherds will mourn, and the top of Carmel will wither.”</p>
+<p><strong>Amos 1:4</strong> — but I will send a fire into the house of Hazael, and it will devour the palaces of Ben Hadad.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For three transgressions and for four
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Repeated prophetic formula
 ### Chapter Insight
 
 This chapter begins with judgments against Israel's surrounding nations. The key verse emphasizes that God holds all peoples accountable for their actions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Amos 2:7</div>
+::: {.key-verse}
+**Amos 2:7 (KJV)**
+:::
 
-<div class="identifier">They pant after the dust of the earth</div>
+::: {.scripture-text}
+> That pant after the dust of the earth on the head of the poor, and turn aside the way of the meek: and a man and his father will go in unto the \[same\] maid, to profane my holy name:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 2:6</strong> — ¶ Thus saith the LORD; For three transgressions of Israel, and for four, I will not turn away [the punishment] thereof; because they sold the righteous for silver, and the poor for a pair of shoes;</p>
+<p><strong>Amos 2:8</strong> — And they lay [themselves] down upon clothes laid to pledge by every altar, and they drink the wine of the condemned [in] the house of their god.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 2:7 (WEB)</strong> — They trample the heads of the poor into the dust of the earth and deny justice to the oppressed. A man and his father use the same maiden, to profane my holy name.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 2:6</strong> — Yahweh says: “For three transgressions of Israel, yes, for four, I will not turn away its punishment, because they have sold the righteous for silver, and the needy for a pair of sandals;</p>
+<p><strong>Amos 2:8</strong> — They lay themselves down beside every altar on clothes taken in pledge. In the house of their God they drink the wine of those who have been fined.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They pant after the dust of the earth
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Social injustice condemned
 ### Chapter Insight
 
 This chapter continues judgments against the nations and turns specifically to Judah and Israel. The key verse highlights Israel's guilt despite receiving God's blessings and revelation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Amos 3:3</div>
+::: {.key-verse}
+**Amos 3:3 (KJV)**
+:::
 
-<div class="identifier">Can two walk together, except they be agreed?</div>
+::: {.scripture-text}
+> Can two walk together, except they be agreed?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 3:2</strong> — You only have I known of all the families of the earth: therefore I will punish you for all your iniquities.</p>
+<p><strong>Amos 3:4</strong> — Will a lion roar in the forest, when he hath no prey? will a young lion cry out of his den, if he have taken nothing?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 3:3 (WEB)</strong> — Do two walk together, unless they have agreed?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 3:2</strong> — “I have chosen only you of all the families of the earth. Therefore I will punish you for all of your sins.”</p>
+<p><strong>Amos 3:4</strong> — Will a lion roar in the thicket, when he has no prey? Does a young lion cry out of his den, if he has caught nothing?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Can two walk together, except they be agreed?
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ One of Amos' most quoted verses
 ### Chapter Insight
 
 This chapter explains why God is judging Israel. The key verse emphasizes that privilege brings responsibility and accountability before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Amos 4:12</div>
+::: {.key-verse}
+**Amos 4:12 (KJV)**
+:::
 
-<div class="identifier">Prepare to meet thy God</div>
+::: {.scripture-text}
+> Therefore thus will I do unto thee, O Israel: \[and\] because I will do this unto thee, prepare to meet thy God, O Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 4:11</strong> — I have overthrown [some] of you, as God overthrew Sodom and Gomorrah, and ye were as a firebrand plucked out of the burning: yet have ye not returned unto me, saith the LORD.</p>
+<p><strong>Amos 4:13</strong> — For, lo, he that formeth the mountains, and createth the wind, and declareth unto man what [is] his thought, that maketh the morning darkness, and treadeth upon the high places of the earth, The LORD, The God of hosts, [is] his name.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 4:12 (WEB)</strong> — “Therefore I will do this to you, Israel; because I will do this to you, prepare to meet your God, Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 4:11</strong> — “I have overthrown some of you, as when God overthrew Sodom and Gomorrah, and you were like a burning stick plucked out of the fire; yet you haven’t returned to me,” says Yahweh.</p>
+<p><strong>Amos 4:13</strong> — For, behold, he who forms the mountains, creates the wind, declares to man what is his thought, who makes the morning darkness, and treads on the high places of the earth: Yahweh, the God of Armies, is his name.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Prepare to meet thy God
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Famous prophetic warning
 ### Chapter Insight
 
 This chapter recounts God's repeated attempts to bring Israel to repentance. The key verse reveals that God's discipline was intended to lead His people back to Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Amos 5:24</div>
+::: {.key-verse}
+**Amos 5:24 (KJV)**
+:::
 
-<div class="identifier">Let judgment run down as waters</div>
+::: {.scripture-text}
+> But let judgment run down as waters, and righteousness as a mighty stream.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 5:23</strong> — Take thou away from me the noise of thy songs; for I will not hear the melody of thy viols.</p>
+<p><strong>Amos 5:25</strong> — Have ye offered unto me sacrifices and offerings in the wilderness forty years, O house of Israel?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 5:24 (WEB)</strong> — But let justice roll on like rivers, and righteousness like a mighty stream.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 5:23</strong> — Take away from me the noise of your songs! I will not listen to the music of your harps.</p>
+<p><strong>Amos 5:25</strong> — “Did you bring to me sacrifices and offerings in the wilderness forty years, house of Israel?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let judgment run down as waters
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ One of the most cited justice passages in Scripture
 ### Chapter Insight
 
 This chapter calls Israel to seek the Lord and live. The key verse emphasizes genuine righteousness rather than empty religious observance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Amos 6:1</div>
+::: {.key-verse}
+**Amos 6:1 (KJV)**
+:::
 
-<div class="identifier">Woe to them that are at ease in Zion</div>
+::: {.scripture-text}
+> Woe to them \[that are\] at ease in Zion, and trust in the mountain of Samaria, \[which are\] named chief of the nations, to whom the house of Israel came!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 5:27</strong> — Therefore will I cause you to go into captivity beyond Damascus, saith the LORD, whose name [is] The God of hosts.</p>
+<p><strong>Amos 6:2</strong> — Pass ye unto Calneh, and see; and from thence go ye to Hamath the great: then go down to Gath of the Philistines: [be they] better than these kingdoms? or their border greater than your border?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 6:1 (WEB)</strong> — Woe to those who are at ease in Zion, and to those who are secure on the mountain of Samaria, the notable men of the chief of the nations, to whom the house of Israel come!</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 5:27</strong> — Therefore I will cause you to go into captivity beyond Damascus,” says Yahweh, whose name is the God of Armies.</p>
+<p><strong>Amos 6:2</strong> — Go to Calneh, and see. From there go to Hamath the great. Then go down to Gath of the Philistines. Are they better than these kingdoms? Is their border greater than your border?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Woe to them that are at ease in Zion
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Warning against complacency
 ### Chapter Insight
 
 This chapter condemns complacency and self-indulgence. The key verse warns against false security amid spiritual decline.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Amos 7:8</div>
+::: {.key-verse}
+**Amos 7:8 (KJV)**
+:::
 
-<div class="identifier">A plumb line in the midst of My people</div>
+::: {.scripture-text}
+> And the LORD said unto me, Amos, what seest thou? And I said, A plumbline. Then said the Lord, Behold, I will set a plumbline in the midst of my people Israel: I will not again pass by them any more:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 7:7</strong> — ¶ Thus he shewed me: and, behold, the Lord stood upon a wall [made] by a plumbline, with a plumbline in his hand.</p>
+<p><strong>Amos 7:9</strong> — And the high places of Isaac shall be desolate, and the sanctuaries of Israel shall be laid waste; and I will rise against the house of Jeroboam with the sword.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 7:8 (WEB)</strong> — Yahweh said to me, “Amos, what do you see?” I said, “A plumb line.” Then the Lord said, “Behold, I will set a plumb line in the middle of my people Israel. I will not again pass by them any more.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 7:7</strong> — Thus he showed me: behold, the Lord stood beside a wall made by a plumb line, with a plumb line in his hand.</p>
+<p><strong>Amos 7:9</strong> — The high places of Isaac will be desolate, the sanctuaries of Israel will be laid waste; and I will rise against the house of Jeroboam with the sword.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A plumb line in the midst of My people
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Famous prophetic image
 ### Chapter Insight
 
 This chapter records visions of coming judgment and Amos's confrontation with Amaziah. The key verse highlights the prophet's faithfulness in delivering God's message.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Amos 8:11</div>
+::: {.key-verse}
+**Amos 8:11 (KJV)**
+:::
 
-<div class="identifier">A famine of hearing the words of the LORD</div>
+::: {.scripture-text}
+> ¶ Behold, the days come, saith the Lord GOD, that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing the words of the LORD:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 8:10</strong> — And I will turn your feasts into mourning, and all your songs into lamentation; and I will bring up sackcloth upon all loins, and baldness upon every head; and I will make it as the mourning of an only [son], and the end thereof as a bitter day.</p>
+<p><strong>Amos 8:12</strong> — And they shall wander from sea to sea, and from the north even to the east, they shall run to and fro to seek the word of the LORD, and shall not find [it].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 8:11 (WEB)</strong> — Behold, the days come,” says the Lord Yahweh, “that I will send a famine in the land, not a famine of bread, nor a thirst for water, but of hearing Yahweh’s words.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 8:10</strong> — I will turn your feasts into mourning, and all your songs into lamentation; and I will make you wear sackcloth on all your bodies, and baldness on every head. I will make it like the mourning for an only son, and its end like a bitter day.</p>
+<p><strong>Amos 8:12</strong> — They will wander from sea to sea, and from the north even to the east; they will run back and forth to seek Yahweh’s word, and will not find it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A famine of hearing the words of the LORD
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Frequently quoted verse
 ### Chapter Insight
 
 This chapter contains the vision of the basket of summer fruit. The key verse warns of a coming famine of hearing God's word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Amos 9:11</div>
+::: {.key-verse}
+**Amos 9:11 (KJV)**
+:::
 
-<div class="identifier">I will raise up the tabernacle of David</div>
+::: {.scripture-text}
+> ¶ In that day will I raise up the tabernacle of David that is fallen, and close up the breaches thereof; and I will raise up his ruins, and I will build it as in the days of old:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Amos 9:10</strong> — All the sinners of my people shall die by the sword, which say, The evil shall not overtake nor prevent us.</p>
+<p><strong>Amos 9:12</strong> — That they may possess the remnant of Edom, and of all the heathen, which are called by my name, saith the LORD that doeth this.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Amos 9:11 (WEB)</strong> — In that day I will raise up the tent of David who is fallen and close up its breaches, and I will raise up its ruins, and I will build it as in the days of old,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Amos 9:10</strong> — All the sinners of my people will die by the sword, who say, ‘Evil won’t overtake nor meet us.’</p>
+<p><strong>Amos 9:12</strong> — that they may possess the remnant of Edom and all the nations who are called by my name,” says Yahweh who does this.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will raise up the tabernacle of David
 
 ### Why This Verse
 
@@ -152,5 +395,5 @@ Quoted in Acts 15
 ### Chapter Insight
 
 This chapter concludes with judgment followed by restoration. The key verse promises the future rebuilding and blessing of God's people.
-:::
+::::
 

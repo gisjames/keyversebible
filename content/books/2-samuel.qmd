@@ -10,12 +10,39 @@ title: "2 Samuel"
 2 Samuel chronicles David's reign, revealing both his greatest triumphs and deepest failures. The book demonstrates God's covenant faithfulness despite human weakness and points toward the coming eternal King.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Samuel 1:26</div>
+::: {.key-verse}
+**2 Samuel 1:26 (KJV)**
+:::
 
-<div class="identifier">Wonderful was thy love to me</div>
+::: {.scripture-text}
+> I am distressed for thee, my brother Jonathan: very pleasant hast thou been unto me: thy love to me was wonderful, passing the love of women.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 1:25</strong> — How are the mighty fallen in the midst of the battle! O Jonathan, [thou wast] slain in thine high places.</p>
+<p><strong>2 Samuel 1:27</strong> — How are the mighty fallen, and the weapons of war perished!</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 1:26 (WEB)</strong> — I am distressed for you, my brother Jonathan. You have been very pleasant to me. Your love to me was wonderful, surpassing the love of women.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 1:25</strong> — How the mighty have fallen in the middle of the battle! Jonathan was slain on your high places.</p>
+<p><strong>2 Samuel 1:27</strong> — How the mighty have fallen, and the weapons of war have perished!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Wonderful was thy love to me
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ David's lament for Jonathan
 ### Chapter Insight
 
 This chapter records David's response to the deaths of Saul and Jonathan. The key verse highlights David's honor, grief, and respect for God's anointed.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Samuel 2:1</div>
+::: {.key-verse}
+**2 Samuel 2:1 (KJV)**
+:::
 
-<div class="identifier">Shall I go up?</div>
+::: {.scripture-text}
+> And it came to pass after this, that David enquired of the LORD, saying, Shall I go up into any of the cities of Judah? And the LORD said unto him, Go up. And David said, Whither shall I go up? And he said, Unto Hebron.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 1:27</strong> — How are the mighty fallen, and the weapons of war perished!</p>
+<p><strong>2 Samuel 2:2</strong> — So David went up thither, and his two wives also, Ahinoam the Jezreelitess, and Abigail Nabal’s wife the Carmelite.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 2:1 (WEB)</strong> — After this, David inquired of Yahweh, saying, “Shall I go up into any of the cities of Judah?” Yahweh said to him, “Go up.” David said, “Where shall I go up?” He said, “To Hebron.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 1:27</strong> — How the mighty have fallen, and the weapons of war have perished!”</p>
+<p><strong>2 Samuel 2:2</strong> — So David went up there with his two wives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Shall I go up?
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ David seeks God's guidance
 ### Chapter Insight
 
 This chapter describes David's rise as king of Judah. The key verse emphasizes seeking God's guidance before taking action.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Samuel 3:39</div>
+::: {.key-verse}
+**2 Samuel 3:39 (KJV)**
+:::
 
-<div class="identifier">The LORD reward the evildoer</div>
+::: {.scripture-text}
+> And I \[am\] this day weak, though anointed king; and these men the sons of Zeruiah \[be\] too hard for me: the LORD shall reward the doer of evil according to his wickedness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 3:38</strong> — And the king said unto his servants, Know ye not that there is a prince and a great man fallen this day in Israel?</p>
+<p><strong>2 Samuel 4:1</strong> — And when Saul’s son heard that Abner was dead in Hebron, his hands were feeble, and all the Israelites were troubled.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 3:39 (WEB)</strong> — I am weak today, though anointed king. These men, the sons of Zeruiah are too hard for me. May Yahweh reward the evildoer according to his wickedness.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 3:38</strong> — The king said to his servants, “Don’t you know that a prince and a great man has fallen today in Israel?</p>
+<p><strong>2 Samuel 4:1</strong> — When Saul’s son heard that Abner was dead in Hebron, his hands became feeble, and all the Israelites were troubled.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD reward the evildoer
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ David's response to Abner's death
 ### Chapter Insight
 
 This chapter recounts the struggle between the houses of Saul and David. The key verse highlights God's steady fulfillment of His promise to David.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">2 Samuel 4:4</div>
+::: {.key-verse}
+**2 Samuel 4:4 (KJV)**
+:::
 
-<div class="identifier">Mephibosheth was lame</div>
+::: {.scripture-text}
+> And Jonathan, Saul’s son, had a son \[that was\] lame of \[his\] feet. He was five years old when the tidings came of Saul and Jonathan out of Jezreel, and his nurse took him up, and fled: and it came to pass, as she made haste to flee, that he fell, and became lame. And his name \[was\] Mephibosheth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 4:3</strong> — And the Beerothites fled to Gittaim, and were sojourners there until this day.)</p>
+<p><strong>2 Samuel 4:5</strong> — And the sons of Rimmon the Beerothite, Rechab and Baanah, went, and came about the heat of the day to the house of Ish-bosheth, who lay on a bed at noon.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 4:4 (WEB)</strong> — Now Jonathan, Saul’s son, had a son who was lame in his feet. He was five years old when the news came about Saul and Jonathan out of Jezreel; and his nurse picked him up and fled. As she hurried to flee, he fell and became lame. His name was Mephibosheth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 4:3</strong> — and the Beerothites fled to Gittaim, and have lived as foreigners there until today).</p>
+<p><strong>2 Samuel 4:5</strong> — The sons of Rimmon the Beerothite, Rechab and Baanah, went out and came at about the heat of the day to the house of Ishbosheth as he took his rest at noon.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Mephibosheth was lame
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Important introduction
 ### Chapter Insight
 
 This chapter records the murder of Ish-bosheth. The key verse demonstrates David's commitment to justice despite personal advantage.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">2 Samuel 5:10</div>
+::: {.key-verse}
+**2 Samuel 5:10 (KJV)**
+:::
 
-<div class="identifier">The LORD God of hosts was with him</div>
+::: {.scripture-text}
+> And David went on, and grew great, and the LORD God of hosts \[was\] with him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 5:9</strong> — So David dwelt in the fort, and called it the city of David. And David built round about from Millo and inward.</p>
+<p><strong>2 Samuel 5:11</strong> — ¶ And Hiram king of Tyre sent messengers to David, and cedar trees, and carpenters, and masons: and they built David an house.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 5:10 (WEB)</strong> — David grew greater and greater, for Yahweh, the God of Armies, was with him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 5:9</strong> — David lived in the stronghold, and called it David’s city. David built around from Millo and inward.</p>
+<p><strong>2 Samuel 5:11</strong> — Hiram king of Tyre sent messengers to David, with cedar trees, carpenters, and masons; and they built David a house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD God of hosts was with him
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Summary of David's rise
 ### Chapter Insight
 
 This chapter marks David's coronation over all Israel and the capture of Jerusalem. The key verse emphasizes that David's success came from God's presence.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">2 Samuel 6:14</div>
+::: {.key-verse}
+**2 Samuel 6:14 (KJV)**
+:::
 
-<div class="identifier">David danced before the LORD</div>
+::: {.scripture-text}
+> And David danced before the LORD with all \[his\] might; and David \[was\] girded with a linen ephod.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 6:13</strong> — And it was [so], that when they that bare the ark of the LORD had gone six paces, he sacrificed oxen and fatlings.</p>
+<p><strong>2 Samuel 6:15</strong> — So David and all the house of Israel brought up the ark of the LORD with shouting, and with the sound of the trumpet.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 6:14 (WEB)</strong> — David danced before Yahweh with all his might; and David was clothed in a linen ephod.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 6:13</strong> — When those who bore Yahweh’s ark had gone six paces, he sacrificed an ox and a fattened calf.</p>
+<p><strong>2 Samuel 6:15</strong> — So David and all the house of Israel brought up Yahweh’s ark with shouting and with the sound of the trumpet.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David danced before the LORD
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Famous worship passage
 ### Chapter Insight
 
 This chapter recounts the return of the ark to Jerusalem. The key verse highlights joyful worship and reverence for God's holiness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">2 Samuel 7:16</div>
+::: {.key-verse}
+**2 Samuel 7:16 (KJV)**
+:::
 
-<div class="identifier">Thy kingdom shall be established forever</div>
+::: {.scripture-text}
+> And thine house and thy kingdom shall be established for ever before thee: thy throne shall be established for ever.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 7:15</strong> — But my mercy shall not depart away from him, as I took [it] from Saul, whom I put away before thee.</p>
+<p><strong>2 Samuel 7:17</strong> — According to all these words, and according to all this vision, so did Nathan speak unto David.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 7:16 (WEB)</strong> — Your house and your kingdom will be made sure forever before you. Your throne will be established forever.”’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 7:15</strong> — but my loving kindness will not depart from him, as I took it from Saul, whom I put away before you.</p>
+<p><strong>2 Samuel 7:17</strong> — Nathan spoke to David all these words, and according to all this vision.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thy kingdom shall be established forever
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Davidic Covenant centerpiece
 ### Chapter Insight
 
 This chapter records God's covenant with David. The key verse promises an enduring kingdom and points forward to the Messiah.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">2 Samuel 8:15</div>
+::: {.key-verse}
+**2 Samuel 8:15 (KJV)**
+:::
 
-<div class="identifier">David executed justice and righteousness</div>
+::: {.scripture-text}
+> And David reigned over all Israel; and David executed judgment and justice unto all his people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 8:14</strong> — ¶ And he put garrisons in Edom; throughout all Edom put he garrisons, and all they of Edom became David’s servants. And the LORD preserved David whithersoever he went.</p>
+<p><strong>2 Samuel 8:16</strong> — And Joab the son of Zeruiah [was] over the host; and Jehoshaphat the son of Ahilud [was] recorder;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 8:15 (WEB)</strong> — David reigned over all Israel; and David executed justice and righteousness for all his people.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 8:14</strong> — He put garrisons in Edom. Throughout all Edom, he put garrisons, and all the Edomites became servants to David. Yahweh gave victory to David wherever he went.</p>
+<p><strong>2 Samuel 8:16</strong> — Joab the son of Zeruiah was over the army, Jehoshaphat the son of Ahilud was recorder,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David executed justice and righteousness
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Summary of David's reign
 ### Chapter Insight
 
 This chapter summarizes David's military victories and administration. The key verse emphasizes that the Lord gave David victory wherever he went.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">2 Samuel 9:7</div>
+::: {.key-verse}
+**2 Samuel 9:7 (KJV)**
+:::
 
-<div class="identifier">I will show thee kindness</div>
+::: {.scripture-text}
+> ¶ And David said unto him, Fear not: for I will surely shew thee kindness for Jonathan thy father’s sake, and will restore thee all the land of Saul thy father; and thou shalt eat bread at my table continually.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 9:6</strong> — Now when Mephibosheth, the son of Jonathan, the son of Saul, was come unto David, he fell on his face, and did reverence. And David said, Mephibosheth. And he answered, Behold thy servant!</p>
+<p><strong>2 Samuel 9:8</strong> — And he bowed himself, and said, What [is] thy servant, that thou shouldest look upon such a dead dog as I [am]?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 9:7 (WEB)</strong> — David said to him, “Don’t be afraid, for I will surely show you kindness for Jonathan your father’s sake, and will restore to you all the land of Saul your father. You will eat bread at my table continually.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 9:6</strong> — Mephibosheth, the son of Jonathan, the son of Saul, came to David, fell on his face, and showed respect. David said, “Mephibosheth?” He answered, “Behold, your servant!”</p>
+<p><strong>2 Samuel 9:8</strong> — He bowed down, and said, “What is your servant, that you should look at such a dead dog as I am?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will show thee kindness
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ David's grace to Mephibosheth
 ### Chapter Insight
 
 This chapter records David's kindness to Mephibosheth. The key verse illustrates covenant faithfulness and undeserved grace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">2 Samuel 10:12</div>
+::: {.key-verse}
+**2 Samuel 10:12 (KJV)**
+:::
 
-<div class="identifier">Be of good courage</div>
+::: {.scripture-text}
+> Be of good courage, and let us play the men for our people, and for the cities of our God: and the LORD do that which seemeth him good.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 10:11</strong> — And he said, If the Syrians be too strong for me, then thou shalt help me: but if the children of Ammon be too strong for thee, then I will come and help thee.</p>
+<p><strong>2 Samuel 10:13</strong> — And Joab drew nigh, and the people that [were] with him, unto the battle against the Syrians: and they fled before him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 10:12 (WEB)</strong> — Be courageous, and let’s be strong for our people and for the cities of our God; and may Yahweh do what seems good to him.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 10:11</strong> — He said, “If the Syrians are too strong for me, then you shall help me; but if the children of Ammon are too strong for you, then I will come and help you.</p>
+<p><strong>2 Samuel 10:13</strong> — So Joab and the people who were with him came near to the battle against the Syrians, and they fled before him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be of good courage
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Joab's exhortation
 ### Chapter Insight
 
 This chapter describes David's war with Ammon and Syria. The key verse calls God's people to courage while trusting Him for the outcome.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">2 Samuel 11:27</div>
+::: {.key-verse}
+**2 Samuel 11:27 (KJV)**
+:::
 
-<div class="identifier">The thing David had done displeased the LORD</div>
+::: {.scripture-text}
+> And when the mourning was past, David sent and fetched her to his house, and she became his wife, and bare him a son. But the thing that David had done displeased the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 11:26</strong> — ¶ And when the wife of Uriah heard that Uriah her husband was dead, she mourned for her husband.</p>
+<p><strong>2 Samuel 12:1</strong> — And the LORD sent Nathan unto David. And he came unto him, and said unto him, There were two men in one city; the one rich, and the other poor.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 11:27 (WEB)</strong> — When the mourning was past, David sent and took her home to his house, and she became his wife and bore him a son. But the thing that David had done displeased Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 11:26</strong> — When Uriah’s wife heard that Uriah her husband was dead, she mourned for her husband.</p>
+<p><strong>2 Samuel 12:1</strong> — Yahweh sent Nathan to David. He came to him, and said to him, “There were two men in one city: the one rich, and the other poor.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The thing David had done displeased the LORD
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Judgment on David's sin
 ### Chapter Insight
 
 This chapter recounts David's sin with Bathsheba. The key verse marks the beginning of a tragic season caused by moral failure.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">2 Samuel 12:7</div>
+::: {.key-verse}
+**2 Samuel 12:7 (KJV)**
+:::
 
-<div class="identifier">Thou art the man</div>
+::: {.scripture-text}
+> ¶ And Nathan said to David, Thou \[art\] the man. Thus saith the LORD God of Israel, I anointed thee king over Israel, and I delivered thee out of the hand of Saul;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 12:6</strong> — And he shall restore the lamb fourfold, because he did this thing, and because he had no pity.</p>
+<p><strong>2 Samuel 12:8</strong> — And I gave thee thy master’s house, and thy master’s wives into thy bosom, and gave thee the house of Israel and of Judah; and if [that had been] too little, I would moreover have given unto thee such and such things.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 12:7 (WEB)</strong> — Nathan said to David, “You are the man! This is what Yahweh, the God of Israel, says: ‘I anointed you king over Israel, and I delivered you out of the hand of Saul.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 12:6</strong> — He must restore the lamb fourfold, because he did this thing and because he had no pity!”</p>
+<p><strong>2 Samuel 12:8</strong> — I gave you your master’s house and your master’s wives into your bosom, and gave you the house of Israel and of Judah; and if that would have been too little, I would have added to you many more such things.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou art the man
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Nathan confronts David
 ### Chapter Insight
 
 This chapter records Nathan's confrontation and David's repentance. The key verse reveals the seriousness of sin while pointing to God's mercy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">2 Samuel 13:22</div>
+::: {.key-verse}
+**2 Samuel 13:22 (KJV)**
+:::
 
-<div class="identifier">Absalom hated Amnon</div>
+::: {.scripture-text}
+> And Absalom spake unto his brother Amnon neither good nor bad: for Absalom hated Amnon, because he had forced his sister Tamar.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 13:21</strong> — ¶ But when king David heard of all these things, he was very wroth.</p>
+<p><strong>2 Samuel 13:23</strong> — ¶ And it came to pass after two full years, that Absalom had sheepshearers in Baal-hazor, which [is] beside Ephraim: and Absalom invited all the king’s sons.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 13:22 (WEB)</strong> — Absalom spoke to Amnon neither good nor bad; for Absalom hated Amnon, because he had forced his sister Tamar.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 13:21</strong> — But when King David heard of all these things, he was very angry.</p>
+<p><strong>2 Samuel 13:23</strong> — After two full years, Absalom had sheep shearers in Baal Hazor, which is beside Ephraim; and Absalom invited all the king’s sons.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Absalom hated Amnon
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Beginning of family tragedy
 ### Chapter Insight
 
 This chapter describes Amnon's sin against Tamar and Absalom's revenge. The key verse demonstrates the devastating consequences of unchecked sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">2 Samuel 14:14</div>
+::: {.key-verse}
+**2 Samuel 14:14 (KJV)**
+:::
 
-<div class="identifier">God devises means to bring back the banished</div>
+::: {.scripture-text}
+> For we must needs die, and \[are\] as water spilt on the ground, which cannot be gathered up again; neither doth God respect \[any\] person: yet doth he devise means, that his banished be not expelled from him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 14:13</strong> — And the woman said, Wherefore then hast thou thought such a thing against the people of God? for the king doth speak this thing as one which is faulty, in that the king doth not fetch home again his banished.</p>
+<p><strong>2 Samuel 14:15</strong> — Now therefore that I am come to speak of this thing unto my lord the king, [it is] because the people have made me afraid: and thy handmaid said, I will now speak unto the king; it may be that the king will perform the request of his handmaid.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 14:14 (WEB)</strong> — For we must die, and are like water spilled on the ground, which can’t be gathered up again; neither does God take away life, but devises means, that he who is banished not be an outcast from him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 14:13</strong> — The woman said, “Why then have you devised such a thing against the people of God? For in speaking this word the king is as one who is guilty, in that the king does not bring home again his banished one.</p>
+<p><strong>2 Samuel 14:15</strong> — Now therefore, seeing that I have come to speak this word to my lord the king, it is because the people have made me afraid. Your servant said, ‘I will now speak to the king; it may be that the king will perform the request of his servant.’</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God devises means to bring back the banished
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Frequently quoted mercy verse
 ### Chapter Insight
 
 This chapter recounts Absalom's return to Jerusalem. The key verse highlights the tension between justice and reconciliation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">2 Samuel 15:26</div>
+::: {.key-verse}
+**2 Samuel 15:26 (KJV)**
+:::
 
-<div class="identifier">Let Him do to me as seems good</div>
+::: {.scripture-text}
+> But if he thus say, I have no delight in thee; behold, \[here am\] I, let him do to me as seemeth good unto him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 15:25</strong> — And the king said unto Zadok, Carry back the ark of God into the city: if I shall find favour in the eyes of the LORD, he will bring me again, and shew me [both] it, and his habitation:</p>
+<p><strong>2 Samuel 15:27</strong> — The king said also unto Zadok the priest, [Art not] thou a seer? return into the city in peace, and your two sons with you, Ahimaaz thy son, and Jonathan the son of Abiathar.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 15:26 (WEB)</strong> — but if he says, ‘I have no delight in you,’ behold, here I am. Let him do to me as seems good to him.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 15:25</strong> — The king said to Zadok, “Carry God’s ark back into the city. If I find favor in Yahweh’s eyes, he will bring me again, and show me both it and his habitation;</p>
+<p><strong>2 Samuel 15:27</strong> — The king said also to Zadok the priest, “Aren’t you a seer? Return into the city in peace, and your two sons with you, Ahimaaz your son and Jonathan the son of Abiathar.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let Him do to me as seems good
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ David's submission
 ### Chapter Insight
 
 This chapter records Absalom's rebellion against David. The key verse reveals David's humility and trust in God's sovereignty.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">2 Samuel 16:12</div>
+::: {.key-verse}
+**2 Samuel 16:12 (KJV)**
+:::
 
-<div class="identifier">The LORD may look upon my affliction</div>
+::: {.scripture-text}
+> It may be that the LORD will look on mine affliction, and that the LORD will requite me good for his cursing this day.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 16:11</strong> — And David said to Abishai, and to all his servants, Behold, my son, which came forth of my bowels, seeketh my life: how much more now [may this] Benjamite [do it]? let him alone, and let him curse; for the LORD hath bidden him.</p>
+<p><strong>2 Samuel 16:13</strong> — And as David and his men went by the way, Shimei went along on the hill’s side over against him, and cursed as he went, and threw stones at him, and cast dust.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 16:12 (WEB)</strong> — It may be that Yahweh will look on the wrong done to me, and that Yahweh will repay me good for the cursing of me today.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 16:11</strong> — David said to Abishai and to all his servants, “Behold, my son, who came out of my bowels, seeks my life. How much more this Benjamite, now? Leave him alone, and let him curse; for Yahweh has invited him.</p>
+<p><strong>2 Samuel 16:13</strong> — So David and his men went by the way; and Shimei went along on the hillside opposite him and cursed as he went, threw stones at him, and threw dust.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD may look upon my affliction
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ David's humility
 ### Chapter Insight
 
 This chapter describes David's flight and the responses of various individuals. The key verse demonstrates David's willingness to submit to God's discipline.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">2 Samuel 17:14</div>
+::: {.key-verse}
+**2 Samuel 17:14 (KJV)**
+:::
 
-<div class="identifier">The LORD had appointed to defeat Ahithophel's counsel</div>
+::: {.scripture-text}
+> And Absalom and all the men of Israel said, The counsel of Hushai the Archite \[is\] better than the counsel of Ahithophel. For the LORD had appointed to defeat the good counsel of Ahithophel, to the intent that the LORD might bring evil upon Absalom.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 17:13</strong> — Moreover, if he be gotten into a city, then shall all Israel bring ropes to that city, and we will draw it into the river, until there be not one small stone found there.</p>
+<p><strong>2 Samuel 17:15</strong> — ¶ Then said Hushai unto Zadok and to Abiathar the priests, Thus and thus did Ahithophel counsel Absalom and the elders of Israel; and thus and thus have I counselled.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 17:14 (WEB)</strong> — Absalom and all the men of Israel said, “The counsel of Hushai the Archite is better than the counsel of Ahithophel.” For Yahweh had ordained to defeat the good counsel of Ahithophel, to the intent that Yahweh might bring evil on Absalom.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 17:13</strong> — Moreover, if he has gone into a city, then all Israel will bring ropes to that city, and we will draw it into the river, until there isn’t one small stone found there.”</p>
+<p><strong>2 Samuel 17:15</strong> — Then Hushai said to Zadok and to Abiathar the priests, “Ahithophel counseled Absalom and the elders of Israel that way; and I have counseled this way.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD had appointed to defeat Ahithophel's counsel
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Divine providence
 ### Chapter Insight
 
 This chapter records the competing counsel given to Absalom. The key verse emphasizes God's sovereign overruling of human plans.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">2 Samuel 18:33</div>
+::: {.key-verse}
+**2 Samuel 18:33 (KJV)**
+:::
 
-<div class="identifier">O my son Absalom</div>
+::: {.scripture-text}
+> ¶ And the king was much moved, and went up to the chamber over the gate, and wept: and as he went, thus he said, O my son Absalom, my son, my son Absalom! would God I had died for thee, O Absalom, my son, my son!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 18:32</strong> — And the king said unto Cushi, Is the young man Absalom safe? And Cushi answered, The enemies of my lord the king, and all that rise against thee to do [thee] hurt, be as [that] young man [is].</p>
+<p><strong>2 Samuel 19:1</strong> — And it was told Joab, Behold, the king weepeth and mourneth for Absalom.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 18:33 (WEB)</strong> — The king was much moved, and went up to the room over the gate and wept. As he went, he said, “My son Absalom! My son, my son Absalom! I wish I had died instead of you, Absalom, my son, my son!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 18:32</strong> — The king said to the Cushite, “Is it well with the young man Absalom?” The Cushite answered, “May the enemies of my lord the king, and all who rise up against you to do you harm, be as that young man is.”</p>
+<p><strong>2 Samuel 19:1</strong> — Joab was told, “Behold, the king weeps and mourns for Absalom.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* O my son Absalom
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ One of the Bible's most famous laments
 ### Chapter Insight
 
 This chapter recounts Absalom's death and David's grief. The key verse reveals the heart of a father despite betrayal.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">2 Samuel 19:14</div>
+::: {.key-verse}
+**2 Samuel 19:14 (KJV)**
+:::
 
-<div class="identifier">He bowed the hearts of Judah</div>
+::: {.scripture-text}
+> And he bowed the heart of all the men of Judah, even as \[the heart of\] one man; so that they sent \[this word\] unto the king, Return thou, and all thy servants.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 19:13</strong> — And say ye to Amasa, [Art] thou not of my bone, and of my flesh? God do so to me, and more also, if thou be not captain of the host before me continually in the room of Joab.</p>
+<p><strong>2 Samuel 19:15</strong> — So the king returned, and came to Jordan. And Judah came to Gilgal, to go to meet the king, to conduct the king over Jordan.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 19:14 (WEB)</strong> — He bowed the heart of all the men of Judah, even as one man, so that they sent to the king, saying, “Return, you and all your servants.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 19:13</strong> — Say to Amasa, ‘Aren’t you my bone and my flesh? God do so to me, and more also, if you aren’t captain of the army before me continually instead of Joab.’”</p>
+<p><strong>2 Samuel 19:15</strong> — So the king returned, and came to the Jordan. Judah came to Gilgal, to go to meet the king, to bring the king over the Jordan.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He bowed the hearts of Judah
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Restoration of David
 ### Chapter Insight
 
 This chapter records David's restoration to the throne. The key verse highlights the challenge of reconciliation after conflict.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">2 Samuel 20:22</div>
+::: {.key-verse}
+**2 Samuel 20:22 (KJV)**
+:::
 
-<div class="identifier">So he blew a trumpet</div>
+::: {.scripture-text}
+> Then the woman went unto all the people in her wisdom. And they cut off the head of Sheba the son of Bichri, and cast \[it\] out to Joab. And he blew a trumpet, and they retired from the city, every man to his tent. And Joab returned to Jerusalem unto the king.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 20:21</strong> — The matter [is] not so: but a man of mount Ephraim, Sheba the son of Bichri by name, hath lifted up his hand against the king, [even] against David: deliver him only, and I will depart from the city. And the woman said unto Joab, Behold, his head shall be thrown to thee over the wall.</p>
+<p><strong>2 Samuel 20:23</strong> — ¶ Now Joab [was] over all the host of Israel: and Benaiah the son of Jehoiada [was] over the Cherethites and over the Pelethites:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 20:22 (WEB)</strong> — Then the woman went to all the people in her wisdom. They cut off the head of Sheba the son of Bichri, and threw it out to Joab. He blew the trumpet, and they were dispersed from the city, every man to his tent. Then Joab returned to Jerusalem to the king.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 20:21</strong> — The matter is not so. But a man of the hill country of Ephraim, Sheba the son of Bichri by name, has lifted up his hand against the king, even against David. Just deliver him, and I will depart from the city.” The woman said to Joab, “Behold, his head will be thrown to you over the wall.”</p>
+<p><strong>2 Samuel 20:23</strong> — Now Joab was over all the army of Israel, Benaiah the son of Jehoiada was over the Cherethites and over the Pelethites,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* So he blew a trumpet
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ End of Sheba's rebellion
 ### Chapter Insight
 
 This chapter describes Sheba's rebellion. The key verse emphasizes the ongoing need for unity under godly leadership.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">2 Samuel 21:1</div>
+::: {.key-verse}
+**2 Samuel 21:1 (KJV)**
+:::
 
-<div class="identifier">There was a famine three years</div>
+::: {.scripture-text}
+> Then there was a famine in the days of David three years, year after year; and David enquired of the LORD. And the LORD answered, \[It is\] for Saul, and for \[his\] bloody house, because he slew the Gibeonites.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 20:26</strong> — And Ira also the Jairite was a chief ruler about David.</p>
+<p><strong>2 Samuel 21:2</strong> — And the king called the Gibeonites, and said unto them; (now the Gibeonites [were] not of the children of Israel, but of the remnant of the Amorites; and the children of Israel had sworn unto them: and Saul sought to slay them in his zeal to the children of Israel and Judah.)</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 21:1 (WEB)</strong> — There was a famine in the days of David for three years, year after year; and David sought the face of Yahweh. Yahweh said, “It is for Saul, and for his bloody house, because he put the Gibeonites to death.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 20:26</strong> — and Ira the Jairite was chief minister to David.</p>
+<p><strong>2 Samuel 21:2</strong> — The king called the Gibeonites and said to them (now the Gibeonites were not of the children of Israel, but of the remnant of the Amorites, and the children of Israel had sworn to them; and Saul sought to kill them in his zeal for the children of Israel and Judah);</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There was a famine three years
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Covenant accountability
 ### Chapter Insight
 
 This chapter records acts of justice and victories over Israel's enemies. The key verse highlights covenant faithfulness and divine justice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">2 Samuel 22:31</div>
+::: {.key-verse}
+**2 Samuel 22:31 (KJV)**
+:::
 
-<div class="identifier">As for God, His way is perfect</div>
+::: {.scripture-text}
+> \[As for\] God, his way \[is\] perfect; the word of the LORD \[is\] tried: he \[is\] a buckler to all them that trust in him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 22:30</strong> — For by thee I have run through a troop: by my God have I leaped over a wall.</p>
+<p><strong>2 Samuel 22:32</strong> — For who [is] God, save the LORD? and who [is] a rock, save our God?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 22:31 (WEB)</strong> — As for God, his way is perfect. Yahweh’s word is tested. He is a shield to all those who take refuge in him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 22:30</strong> — For by you, I run against a troop. By my God, I leap over a wall.</p>
+<p><strong>2 Samuel 22:32</strong> — For who is God, besides Yahweh? Who is a rock, besides our God?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As for God, His way is perfect
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Classic statement of trust
 ### Chapter Insight
 
 This chapter contains David's song of deliverance. The key verse celebrates God as the source of strength, protection, and salvation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">2 Samuel 23:3</div>
+::: {.key-verse}
+**2 Samuel 23:3 (KJV)**
+:::
 
-<div class="identifier">He that rules must be just</div>
+::: {.scripture-text}
+> The God of Israel said, the Rock of Israel spake to me, He that ruleth over men \[must be\] just, ruling in the fear of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 23:2</strong> — The Spirit of the LORD spake by me, and his word [was] in my tongue.</p>
+<p><strong>2 Samuel 23:4</strong> — And [he shall be] as the light of the morning, [when] the sun riseth, [even] a morning without clouds; [as] the tender grass [springing] out of the earth by clear shining after rain.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 23:3 (WEB)</strong> — The God of Israel said, the Rock of Israel spoke to me, ‘One who rules over men righteously, who rules in the fear of God,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 23:2</strong> — “Yahweh’s Spirit spoke by me. His word was on my tongue.</p>
+<p><strong>2 Samuel 23:4</strong> — shall be as the light of the morning when the sun rises, a morning without clouds, when the tender grass springs out of the earth, through clear shining after rain.’</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that rules must be just
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ David's last words
 ### Chapter Insight
 
 This chapter records David's final words and honors his mighty men. The key verse reflects the ideal of righteous leadership under God's authority.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">2 Samuel 24:2</div>
+::: {.key-verse}
+**2 Samuel 24:2 (KJV)**
+:::
 
-<div class="identifier">Number the people</div>
+::: {.scripture-text}
+> For the king said to Joab the captain of the host, which \[was\] with him, Go now through all the tribes of Israel, from Dan even to Beer-sheba, and number ye the people, that I may know the number of the people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Samuel 24:1</strong> — And again the anger of the LORD was kindled against Israel, and he moved David against them to say, Go, number Israel and Judah.</p>
+<p><strong>2 Samuel 24:3</strong> — And Joab said unto the king, Now the LORD thy God add unto the people, how many soever they be, an hundredfold, and that the eyes of my lord the king may see [it:] but why doth my lord the king delight in this thing?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Samuel 24:2 (WEB)</strong> — The king said to Joab the captain of the army, who was with him, “Now go back and forth through all the tribes of Israel, from Dan even to Beersheba, and count the people, that I may know the sum of the people.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Samuel 24:1</strong> — Again Yahweh’s anger burned against Israel, and he moved David against them, saying, “Go, count Israel and Judah.”</p>
+<p><strong>2 Samuel 24:3</strong> — Joab said to the king, “Now may Yahweh your God add to the people, however many they may be, one hundred times; and may the eyes of my lord the king see it. But why does my lord the king delight in this thing?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Number the people
 
 ### Why This Verse
 
@@ -392,5 +1040,5 @@ Beginning of David's census account
 ### Chapter Insight
 
 This chapter recounts David's census and its consequences. The key verse demonstrates David's trust in God's mercy even amid judgment.
-:::
+::::
 

@@ -10,12 +10,39 @@ title: "Ecclesiastes"
 Ecclesiastes examines the meaning of life apart from God and concludes that lasting purpose is found only in revering Him. The book teaches that earthly pursuits are ultimately empty without an eternal perspective.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Ecclesiastes 1:2</div>
+::: {.key-verse}
+**Ecclesiastes 1:2 (KJV)**
+:::
 
-<div class="identifier">Vanity of vanities</div>
+::: {.scripture-text}
+> Vanity of vanities, saith the Preacher, vanity of vanities; all \[is\] vanity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 1:1</strong> — The words of the Preacher, the son of David, king in Jerusalem.</p>
+<p><strong>Ecclesiastes 1:3</strong> — What profit hath a man of all his labour which he taketh under the sun?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 1:2 (WEB)</strong> — “Vanity of vanities,” says the Preacher; “Vanity of vanities, all is vanity.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 1:1</strong> — The words of the Preacher, the son of David, king in Jerusalem:</p>
+<p><strong>Ecclesiastes 1:3</strong> — What does man gain from all his labor in which he labors under the sun?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Vanity of vanities
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Opening thesis of the book
 ### Chapter Insight
 
 This chapter introduces the theme of life's futility apart from God. The key verse highlights the repetitive and unsatisfying nature of life when viewed solely from an earthly perspective.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Ecclesiastes 2:11</div>
+::: {.key-verse}
+**Ecclesiastes 2:11 (KJV)**
+:::
 
-<div class="identifier">All was vanity and striving after wind</div>
+::: {.scripture-text}
+> Then I looked on all the works that my hands had wrought, and on the labour that I had laboured to do: and, behold, all \[was\] vanity and vexation of spirit, and \[there was\] no profit under the sun.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 2:10</strong> — And whatsoever mine eyes desired I kept not from them, I withheld not my heart from any joy; for my heart rejoiced in all my labour: and this was my portion of all my labour.</p>
+<p><strong>Ecclesiastes 2:12</strong> — ¶ And I turned myself to behold wisdom, and madness, and folly: for what [can] the man [do] that cometh after the king? [even] that which hath been already done.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 2:11 (WEB)</strong> — Then I looked at all the works that my hands had worked, and at the labor that I had labored to do; and behold, all was vanity and a chasing after wind, and there was no profit under the sun.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 2:10</strong> — Whatever my eyes desired, I didn’t keep from them. I didn’t withhold my heart from any joy, for my heart rejoiced because of all my labor, and this was my portion from all my labor.</p>
+<p><strong>Ecclesiastes 2:12</strong> — I turned myself to consider wisdom, madness, and folly; for what can the king’s successor do? Just that which has been done long ago.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All was vanity and striving after wind
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Solomon's conclusion about earthly pursuits
 ### Chapter Insight
 
 This chapter recounts Solomon's pursuit of pleasure, achievement, and wealth. The key verse reveals that earthly accomplishments alone cannot provide lasting meaning.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Ecclesiastes 3:1</div>
+::: {.key-verse}
+**Ecclesiastes 3:1 (KJV)**
+:::
 
-<div class="identifier">To every thing there is a season</div>
+::: {.scripture-text}
+> To every \[thing there is\] a season, and a time to every purpose under the heaven:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 2:26</strong> — For [God] giveth to a man that [is] good in his sight wisdom, and knowledge, and joy: but to the sinner he giveth travail, to gather and to heap up, that he may give to [him that is] good before God. This also [is] vanity and vexation of spirit.</p>
+<p><strong>Ecclesiastes 3:2</strong> — A time to be born, and a time to die; a time to plant, and a time to pluck up [that which is] planted;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 3:1 (WEB)</strong> — For everything there is a season, and a time for every purpose under heaven:</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 2:26</strong> — For to the man who pleases him, God gives wisdom, knowledge, and joy; but to the sinner he gives travail, to gather and to heap up, that he may give to him who pleases God. This also is vanity and a chasing after wind.</p>
+<p><strong>Ecclesiastes 3:2</strong> — a time to be born, and a time to die; a time to plant, and a time to pluck up that which is planted;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* To every thing there is a season
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Most famous passage in Ecclesiastes
 ### Chapter Insight
 
 This chapter reflects on God's ordering of life's seasons. The key verse establishes that every event has its appointed time under God's sovereign control.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Ecclesiastes 4:9</div>
+::: {.key-verse}
+**Ecclesiastes 4:9 (KJV)**
+:::
 
-<div class="identifier">Two are better than one</div>
+::: {.scripture-text}
+> ¶ Two \[are\] better than one; because they have a good reward for their labour.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 4:8</strong> — There is one [alone], and [there is] not a second; yea, he hath neither child nor brother: yet [is there] no end of all his labour; neither is his eye satisfied with riches; neither [saith he], For whom do I labour, and bereave my soul of good? This [is] also vanity, yea, it [is] a sore travail.</p>
+<p><strong>Ecclesiastes 4:10</strong> — For if they fall, the one will lift up his fellow: but woe to him [that is] alone when he falleth; for [he hath] not another to help him up.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 4:9 (WEB)</strong> — Two are better than one, because they have a good reward for their labor.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 4:8</strong> — There is one who is alone, and he has neither son nor brother. There is no end to all of his labor, neither are his eyes satisfied with wealth. “For whom then do I labor and deprive my soul of enjoyment?” This also is vanity. Yes, it is a miserable business.</p>
+<p><strong>Ecclesiastes 4:10</strong> — For if they fall, the one will lift up his fellow; but woe to him who is alone when he falls, and doesn’t have another to lift him up.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Two are better than one
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Frequently quoted at weddings and on friendship
 ### Chapter Insight
 
 This chapter examines oppression, loneliness, and the value of companionship. The key verse emphasizes the strength and support found in godly relationships.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Ecclesiastes 5:10</div>
+::: {.key-verse}
+**Ecclesiastes 5:10 (KJV)**
+:::
 
-<div class="identifier">He that loves silver shall not be satisfied with silver</div>
+::: {.scripture-text}
+> He that loveth silver shall not be satisfied with silver; nor he that loveth abundance with increase: this \[is\] also vanity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 5:9</strong> — ¶ Moreover the profit of the earth is for all: the king [himself] is served by the field.</p>
+<p><strong>Ecclesiastes 5:11</strong> — When goods increase, they are increased that eat them: and what good [is there] to the owners thereof, saving the beholding [of them] with their eyes?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 5:10 (WEB)</strong> — He who loves silver shall not be satisfied with silver, nor he who loves abundance, with increase. This also is vanity.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 5:9</strong> — Moreover the profit of the earth is for all. The king profits from the field.</p>
+<p><strong>Ecclesiastes 5:11</strong> — When goods increase, those who eat them are increased; and what advantage is there to its owner, except to feast on them with his eyes?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that loves silver shall not be satisfied with silver
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Warning about wealth
 ### Chapter Insight
 
 This chapter warns against careless worship and misplaced trust in wealth. The key verse teaches reverence before God and contentment with His gifts.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Ecclesiastes 6:9</div>
+::: {.key-verse}
+**Ecclesiastes 6:9 (KJV)**
+:::
 
-<div class="identifier">Better is the sight of the eyes</div>
+::: {.scripture-text}
+> ¶ Better \[is\] the sight of the eyes than the wandering of the desire: this \[is\] also vanity and vexation of spirit.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 6:8</strong> — For what hath the wise more than the fool? what hath the poor, that knoweth to walk before the living?</p>
+<p><strong>Ecclesiastes 6:10</strong> — That which hath been is named already, and it is known that it [is] man: neither may he contend with him that is mightier than he.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 6:9 (WEB)</strong> — Better is the sight of the eyes than the wandering of the desire. This also is vanity and a chasing after wind.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 6:8</strong> — For what advantage has the wise more than the fool? What has the poor man, that knows how to walk before the living?</p>
+<p><strong>Ecclesiastes 6:10</strong> — Whatever has been, its name was given long ago; and it is known what man is; neither can he contend with him who is mightier than he.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Better is the sight of the eyes
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Contentment theme
 ### Chapter Insight
 
 This chapter reflects on the limitations of wealth and human striving. The key verse demonstrates that possessions alone cannot satisfy the soul.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Ecclesiastes 7:14</div>
+::: {.key-verse}
+**Ecclesiastes 7:14 (KJV)**
+:::
 
-<div class="identifier">In the day of prosperity be joyful</div>
+::: {.scripture-text}
+> In the day of prosperity be joyful, but in the day of adversity consider: God also hath set the one over against the other, to the end that man should find nothing after him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 7:13</strong> — Consider the work of God: for who can make [that] straight, which he hath made crooked?</p>
+<p><strong>Ecclesiastes 7:15</strong> — All [things] have I seen in the days of my vanity: there is a just [man] that perisheth in his righteousness, and there is a wicked [man] that prolongeth [his life] in his wickedness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 7:14 (WEB)</strong> — In the day of prosperity be joyful, and in the day of adversity consider; yes, God has made the one side by side with the other, to the end that man should not find out anything after him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 7:13</strong> — Consider the work of God, for who can make that straight which he has made crooked?</p>
+<p><strong>Ecclesiastes 7:15</strong> — All this I have seen in my days of vanity: there is a righteous man who perishes in his righteousness, and there is a wicked man who lives long in his evildoing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In the day of prosperity be joyful
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Wisdom for changing circumstances
 ### Chapter Insight
 
 This chapter contrasts wisdom and folly through practical observations. The key verse emphasizes that wisdom provides strength and perspective in life's difficulties.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Ecclesiastes 8:12</div>
+::: {.key-verse}
+**Ecclesiastes 8:12 (KJV)**
+:::
 
-<div class="identifier">Yet surely I know that it shall be well with them that fear God</div>
+::: {.scripture-text}
+> ¶ Though a sinner do evil an hundred times, and his \[days\] be prolonged, yet surely I know that it shall be well with them that fear God, which fear before him:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 8:11</strong> — Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.</p>
+<p><strong>Ecclesiastes 8:13</strong> — But it shall not be well with the wicked, neither shall he prolong [his] days, [which are] as a shadow; because he feareth not before God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 8:12 (WEB)</strong> — Though a sinner commits crimes a hundred times, and lives long, yet surely I know that it will be better with those who fear God, who are reverent before him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 8:11</strong> — Because sentence against an evil work is not executed speedily, therefore the heart of the sons of men is fully set in them to do evil.</p>
+<p><strong>Ecclesiastes 8:13</strong> — But it shall not be well with the wicked, neither shall he lengthen days like a shadow, because he doesn’t fear God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Yet surely I know that it shall be well with them that fear God
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Hope amid injustice
 ### Chapter Insight
 
 This chapter considers wisdom, authority, and the mysteries of God's providence. The key verse encourages trust in God despite limited human understanding.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Ecclesiastes 9:10</div>
+::: {.key-verse}
+**Ecclesiastes 9:10 (KJV)**
+:::
 
-<div class="identifier">Whatsoever thy hand finds to do, do it with thy might</div>
+::: {.scripture-text}
+> Whatsoever thy hand findeth to do, do \[it\] with thy might; for \[there is\] no work, nor device, nor knowledge, nor wisdom, in the grave, whither thou goest.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 9:9</strong> — Live joyfully with the wife whom thou lovest all the days of the life of thy vanity, which he hath given thee under the sun, all the days of thy vanity: for that [is] thy portion in [this] life, and in thy labour which thou takest under the sun.</p>
+<p><strong>Ecclesiastes 9:11</strong> — ¶ I returned, and saw under the sun, that the race [is] not to the swift, nor the battle to the strong, neither yet bread to the wise, nor yet riches to men of understanding, nor yet favour to men of skill; but time and chance happeneth to them all.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 9:10 (WEB)</strong> — Whatever your hand finds to do, do it with your might; for there is no work, nor plan, nor knowledge, nor wisdom, in Sheol, where you are going.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 9:9</strong> — Live joyfully with the wife whom you love all the days of your life of vanity, which he has given you under the sun, all your days of vanity, for that is your portion in life, and in your labor in which you labor under the sun.</p>
+<p><strong>Ecclesiastes 9:11</strong> — I returned and saw under the sun that the race is not to the swift, nor the battle to the strong, neither yet bread to the wise, nor yet riches to men of understanding, nor yet favor to men of skill; but time and chance happen to them all.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Whatsoever thy hand finds to do, do it with thy might
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ One of the book's most quoted verses
 ### Chapter Insight
 
 This chapter reflects on mortality and the uncertainties of life. The key verse encourages diligent living while opportunities remain.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Ecclesiastes 10:10</div>
+::: {.key-verse}
+**Ecclesiastes 10:10 (KJV)**
+:::
 
-<div class="identifier">If the iron be blunt, wisdom is profitable to direct</div>
+::: {.scripture-text}
+> If the iron be blunt, and he do not whet the edge, then must he put to more strength: but wisdom \[is\] profitable to direct.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 10:9</strong> — Whoso removeth stones shall be hurt therewith; [and] he that cleaveth wood shall be endangered thereby.</p>
+<p><strong>Ecclesiastes 10:11</strong> — Surely the serpent will bite without enchantment; and a babbler is no better.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 10:10 (WEB)</strong> — If the ax is blunt, and one doesn’t sharpen the edge, then he must use more strength; but skill brings success.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 10:9</strong> — Whoever carves out stones may be injured by them. Whoever splits wood may be endangered by it.</p>
+<p><strong>Ecclesiastes 10:11</strong> — If the snake bites before it is charmed, then is there no profit for the charmer’s tongue.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If the iron be blunt, wisdom is profitable to direct
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Wisdom and effectiveness
 ### Chapter Insight
 
 This chapter presents practical contrasts between wisdom and foolishness. The key verse highlights how small acts of folly can undermine great accomplishments.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Ecclesiastes 11:1</div>
+::: {.key-verse}
+**Ecclesiastes 11:1 (KJV)**
+:::
 
-<div class="identifier">Cast thy bread upon the waters</div>
+::: {.scripture-text}
+> Cast thy bread upon the waters: for thou shalt find it after many days.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 10:20</strong> — ¶ Curse not the king, no not in thy thought; and curse not the rich in thy bedchamber: for a bird of the air shall carry the voice, and that which hath wings shall tell the matter.</p>
+<p><strong>Ecclesiastes 11:2</strong> — Give a portion to seven, and also to eight; for thou knowest not what evil shall be upon the earth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 11:1 (WEB)</strong> — Cast your bread on the waters; for you shall find it after many days.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 10:20</strong> — Don’t curse the king, no, not in your thoughts; and don’t curse the rich in your bedroom, for a bird of the sky may carry your voice, and that which has wings may tell the matter.</p>
+<p><strong>Ecclesiastes 11:2</strong> — Give a portion to seven, yes, even to eight; for you don’t know what evil will be on the earth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Cast thy bread upon the waters
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Faith, generosity, and risk
 ### Chapter Insight
 
 This chapter encourages generosity, diligence, and faith despite uncertainty. The key verse teaches trusting God while faithfully engaging in life's opportunities.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Ecclesiastes 12:13</div>
+::: {.key-verse}
+**Ecclesiastes 12:13 (KJV)**
+:::
 
-<div class="identifier">Fear God, and keep His commandments</div>
+::: {.scripture-text}
+> ¶ Let us hear the conclusion of the whole matter: Fear God, and keep his commandments: for this \[is\] the whole \[duty\] of man.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ecclesiastes 12:12</strong> — And further, by these, my son, be admonished: of making many books [there is] no end; and much study [is] a weariness of the flesh.</p>
+<p><strong>Ecclesiastes 12:14</strong> — For God shall bring every work into judgment, with every secret thing, whether [it be] good, or whether [it be] evil.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ecclesiastes 12:13 (WEB)</strong> — This is the end of the matter. All has been heard. Fear God and keep his commandments; for this is the whole duty of man.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ecclesiastes 12:12</strong> — Furthermore, my son, be admonished: of making many books there is no end; and much study is a weariness of the flesh.</p>
+<p><strong>Ecclesiastes 12:14</strong> — For God will bring every work into judgment, with every hidden thing, whether it is good, or whether it is evil.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear God, and keep His commandments
 
 ### Why This Verse
 
@@ -200,5 +524,5 @@ The book's final conclusion
 ### Chapter Insight
 
 This chapter concludes with a call to remember God before old age and death. The key verse summarizes the entire book by declaring humanity's ultimate duty before God.
-:::
+::::
 

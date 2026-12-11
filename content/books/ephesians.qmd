@@ -10,12 +10,39 @@ title: "Ephesians"
 Ephesians presents God's eternal plan to redeem and unite people through Jesus Christ. Believers are saved by grace, united as one body, and called to holy living.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Ephesians 1:7</div>
+::: {.key-verse}
+**Ephesians 1:7 (KJV)**
+:::
 
-<div class="identifier">In whom we have redemption through His blood</div>
+::: {.scripture-text}
+> In whom we have redemption through his blood, the forgiveness of sins, according to the riches of his grace;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ephesians 1:6</strong> — To the praise of the glory of his grace, wherein he hath made us accepted in the beloved.</p>
+<p><strong>Ephesians 1:8</strong> — Wherein he hath abounded toward us in all wisdom and prudence;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ephesians 1:7 (WEB)</strong> — In him we have our redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ephesians 1:6</strong> — to the praise of the glory of his grace, by which he freely gave us favor in the Beloved.</p>
+<p><strong>Ephesians 1:8</strong> — which he made to abound toward us in all wisdom and prudence,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In whom we have redemption through His blood
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Redemption theme
 ### Chapter Insight
 
 This chapter celebrates believers' spiritual blessings in Christ. The key verse emphasizes God's eternal plan of redemption and the believer's identity in Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Ephesians 2:8</div>
+::: {.key-verse}
+**Ephesians 2:8 (KJV)**
+:::
 
-<div class="identifier">By grace are ye saved through faith</div>
+::: {.scripture-text}
+> For by grace are ye saved through faith; and that not of yourselves: \[it is\] the gift of God:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ephesians 2:7</strong> — That in the ages to come he might shew the exceeding riches of his grace in [his] kindness toward us through Christ Jesus.</p>
+<p><strong>Ephesians 2:9</strong> — Not of works, lest any man should boast.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ephesians 2:8 (WEB)</strong> — for by grace you have been saved through faith, and that not of yourselves; it is the gift of God,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ephesians 2:7</strong> — that in the ages to come he might show the exceeding riches of his grace in kindness toward us in Christ Jesus;</p>
+<p><strong>Ephesians 2:9</strong> — not of works, that no one would boast.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* By grace are ye saved through faith
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ One of the foundational salvation verses
 ### Chapter Insight
 
 This chapter explains salvation by grace and the unity of believers. The key verse teaches that salvation is God's gift, received through faith rather than earned by works.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Ephesians 3:20</div>
+::: {.key-verse}
+**Ephesians 3:20 (KJV)**
+:::
 
-<div class="identifier">Able to do exceeding abundantly above all that we ask or think</div>
+::: {.scripture-text}
+> Now unto him that is able to do exceeding abundantly above all that we ask or think, according to the power that worketh in us,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ephesians 3:19</strong> — And to know the love of Christ, which passeth knowledge, that ye might be filled with all the fulness of God.</p>
+<p><strong>Ephesians 3:21</strong> — Unto him [be] glory in the church by Christ Jesus throughout all ages, world without end. Amen.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ephesians 3:20 (WEB)</strong> — Now to him who is able to do exceedingly abundantly above all that we ask or think, according to the power that works in us,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ephesians 3:19</strong> — and to know Christ’s love which surpasses knowledge, that you may be filled with all the fullness of God.</p>
+<p><strong>Ephesians 3:21</strong> — to him be the glory in the assembly and in Christ Jesus to all generations, forever and ever. Amen.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Able to do exceeding abundantly above all that we ask or think
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Famous promise
 ### Chapter Insight
 
 This chapter reveals God's mystery of including Gentiles in His family. The key verse highlights the immeasurable love of Christ that surpasses human understanding.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Ephesians 4:32</div>
+::: {.key-verse}
+**Ephesians 4:32 (KJV)**
+:::
 
-<div class="identifier">Be ye kind one to another</div>
+::: {.scripture-text}
+> And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ephesians 4:31</strong> — Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice:</p>
+<p><strong>Ephesians 5:1</strong> — Be ye therefore followers of God, as dear children;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ephesians 4:32 (WEB)</strong> — And be kind to one another, tender hearted, forgiving each other, just as God also in Christ forgave you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ephesians 4:31</strong> — Let all bitterness, wrath, anger, outcry, and slander be put away from you, with all malice.</p>
+<p><strong>Ephesians 5:1</strong> — Be therefore imitators of God, as beloved children.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be ye kind one to another
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Christian character
 ### Chapter Insight
 
 This chapter calls believers to unity and spiritual maturity. The key verse encourages living in a manner worthy of God's calling.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Ephesians 5:25</div>
+::: {.key-verse}
+**Ephesians 5:25 (KJV)**
+:::
 
-<div class="identifier">Husbands, love your wives</div>
+::: {.scripture-text}
+> Husbands, love your wives, even as Christ also loved the church, and gave himself for it;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ephesians 5:24</strong> — Therefore as the church is subject unto Christ, so [let] the wives [be] to their own husbands in every thing.</p>
+<p><strong>Ephesians 5:26</strong> — That he might sanctify and cleanse it with the washing of water by the word,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ephesians 5:25 (WEB)</strong> — Husbands, love your wives, even as Christ also loved the assembly and gave himself up for her,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ephesians 5:24</strong> — But as the assembly is subject to Christ, so let the wives also be to their own husbands in everything.</p>
+<p><strong>Ephesians 5:26</strong> — that he might sanctify her, having cleansed her by the washing of water with the word,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Husbands, love your wives
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Marriage teaching
 ### Chapter Insight
 
 This chapter teaches holy living, love, wisdom, and godly relationships. The key verse calls believers to imitate God and walk in love as Christ loved them.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Ephesians 6:11</div>
+::: {.key-verse}
+**Ephesians 6:11 (KJV)**
+:::
 
-<div class="identifier">Put on the whole armor of God</div>
+::: {.scripture-text}
+> Put on the whole armour of God, that ye may be able to stand against the wiles of the devil.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ephesians 6:10</strong> — Finally, my brethren, be strong in the Lord, and in the power of his might.</p>
+<p><strong>Ephesians 6:12</strong> — For we wrestle not against flesh and blood, but against principalities, against powers, against the rulers of the darkness of this world, against spiritual wickedness in high [places].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ephesians 6:11 (WEB)</strong> — Put on the whole armor of God, that you may be able to stand against the wiles of the devil.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ephesians 6:10</strong> — Finally, be strong in the Lord and in the strength of his might.</p>
+<p><strong>Ephesians 6:12</strong> — For our wrestling is not against flesh and blood, but against the principalities, against the powers, against the world’s rulers of the darkness of this age, and against the spiritual forces of wickedness in the heavenly places.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Put on the whole armor of God
 
 ### Why This Verse
 
@@ -104,5 +266,5 @@ Spiritual warfare
 ### Chapter Insight
 
 This chapter addresses family relationships, work, and spiritual warfare. The key verse instructs believers to put on the whole armor of God to stand firm against spiritual opposition.
-:::
+::::
 

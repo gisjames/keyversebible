@@ -10,12 +10,39 @@ title: "1 Peter"
 1 Peter encourages believers facing suffering to live with hope, holiness, and faithful witness because of their living hope in Christ.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 Peter 1:3</div>
+::: {.key-verse}
+**1 Peter 1:3 (KJV)**
+:::
 
-<div class="identifier">Blessed be the God and Father of our Lord Jesus Christ</div>
+::: {.scripture-text}
+> Blessed \[be\] the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Peter 1:2</strong> — Elect according to the foreknowledge of God the Father, through sanctification of the Spirit, unto obedience and sprinkling of the blood of Jesus Christ: Grace unto you, and peace, be multiplied.</p>
+<p><strong>1 Peter 1:4</strong> — To an inheritance incorruptible, and undefiled, and that fadeth not away, reserved in heaven for you,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Peter 1:3 (WEB)</strong> — Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Peter 1:2</strong> — according to the foreknowledge of God the Father, in sanctification of the Spirit, that you may obey Jesus Christ and be sprinkled with his blood: Grace to you and peace be multiplied.</p>
+<p><strong>1 Peter 1:4</strong> — to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blessed be the God and Father of our Lord Jesus Christ
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Living hope
 ### Chapter Insight
 
 This chapter encourages believers with the hope of salvation amid suffering. The key verse emphasizes living holy lives because of the living hope secured through Christ's resurrection.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 Peter 2:9</div>
+::: {.key-verse}
+**1 Peter 2:9 (KJV)**
+:::
 
-<div class="identifier">Ye are a chosen generation</div>
+::: {.scripture-text}
+> But ye \[are\] a chosen generation, a royal priesthood, an holy nation, a peculiar people; that ye should shew forth the praises of him who hath called you out of darkness into his marvellous light:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Peter 2:8</strong> — And a stone of stumbling, and a rock of offence, [even to them] which stumble at the word, being disobedient: whereunto also they were appointed.</p>
+<p><strong>1 Peter 2:10</strong> — Which in time past [were] not a people, but [are] now the people of God: which had not obtained mercy, but now have obtained mercy.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Peter 2:9 (WEB)</strong> — But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Peter 2:8</strong> — and, “a stumbling stone and a rock of offense.” For they stumble at the word, being disobedient, to which also they were appointed.</p>
+<p><strong>1 Peter 2:10</strong> — In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye are a chosen generation
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Christian identity
 ### Chapter Insight
 
 This chapter describes believers' identity and witness in the world. The key verse declares Christians to be God's chosen people called to proclaim His excellencies.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 Peter 3:15</div>
+::: {.key-verse}
+**1 Peter 3:15 (KJV)**
+:::
 
-<div class="identifier">Be ready always to give an answer</div>
+::: {.scripture-text}
+> But sanctify the Lord God in your hearts: and \[be\] ready always to \[give\] an answer to every man that asketh you a reason of the hope that is in you with meekness and fear:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Peter 3:14</strong> — But and if ye suffer for righteousness’ sake, happy [are ye]: and be not afraid of their terror, neither be troubled;</p>
+<p><strong>1 Peter 3:16</strong> — Having a good conscience; that, whereas they speak evil of you, as of evildoers, they may be ashamed that falsely accuse your good conversation in Christ.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Peter 3:15 (WEB)</strong> — But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Peter 3:14</strong> — But even if you should suffer for righteousness’ sake, you are blessed. “Don’t fear what they fear, neither be troubled.”</p>
+<p><strong>1 Peter 3:16</strong> — having a good conscience. Thus, while you are spoken against as evildoers, they may be disappointed who curse your good way of life in Christ.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be ready always to give an answer
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Apologetics cornerstone
 ### Chapter Insight
 
 This chapter addresses relationships, suffering, and Christian witness. The key verse encourages believers to be prepared to give a reason for their hope with gentleness and respect.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 Peter 4:8</div>
+::: {.key-verse}
+**1 Peter 4:8 (KJV)**
+:::
 
-<div class="identifier">Charity shall cover the multitude of sins</div>
+::: {.scripture-text}
+> And above all things have fervent charity among yourselves: for charity shall cover the multitude of sins.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Peter 4:7</strong> — But the end of all things is at hand: be ye therefore sober, and watch unto prayer.</p>
+<p><strong>1 Peter 4:9</strong> — Use hospitality one to another without grudging.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Peter 4:8 (WEB)</strong> — And above all things be earnest in your love among yourselves, for love covers a multitude of sins.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Peter 4:7</strong> — But the end of all things is near. Therefore be of sound mind, self-controlled, and sober in prayer.</p>
+<p><strong>1 Peter 4:9</strong> — Be hospitable to one another without grumbling.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Charity shall cover the multitude of sins
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Christian love
 ### Chapter Insight
 
 This chapter calls believers to live for God's will rather than sinful desires. The key verse emphasizes faithful stewardship and perseverance amid suffering.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 Peter 5:7</div>
+::: {.key-verse}
+**1 Peter 5:7 (KJV)**
+:::
 
-<div class="identifier">Casting all your care upon Him</div>
+::: {.scripture-text}
+> Casting all your care upon him; for he careth for you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Peter 5:6</strong> — Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time:</p>
+<p><strong>1 Peter 5:8</strong> — Be sober, be vigilant; because your adversary the devil, as a roaring lion, walketh about, seeking whom he may devour:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Peter 5:7 (WEB)</strong> — casting all your worries on him, because he cares for you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Peter 5:6</strong> — Humble yourselves therefore under the mighty hand of God, that he may exalt you in due time,</p>
+<p><strong>1 Peter 5:8</strong> — Be sober and self-controlled. Be watchful. Your adversary, the devil, walks around like a roaring lion, seeking whom he may devour.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Casting all your care upon Him
 
 ### Why This Verse
 
@@ -88,5 +223,5 @@ One of the most beloved comfort verses
 ### Chapter Insight
 
 This chapter instructs church leaders and encourages humility and trust in God. The key verse teaches believers to cast their anxieties upon God because He cares for them.
-:::
+::::
 

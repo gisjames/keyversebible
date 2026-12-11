@@ -10,12 +10,39 @@ title: "Ezekiel"
 Ezekiel proclaims God's holiness, judgment, and future restoration through vivid visions and prophetic signs. The book teaches that God acts for the sake of His holy name and will restore His people.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Ezekiel 1:28</div>
+::: {.key-verse}
+**Ezekiel 1:28 (KJV)**
+:::
 
-<div class="identifier">The appearance of the likeness of the glory of the LORD</div>
+::: {.scripture-text}
+> As the appearance of the bow that is in the cloud in the day of rain, so \[was\] the appearance of the brightness round about. This \[was\] the appearance of the likeness of the glory of the LORD. And when I saw \[it\], I fell upon my face, and I heard a voice of one that spake.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 1:27</strong> — And I saw as the colour of amber, as the appearance of fire round about within it, from the appearance of his loins even upward, and from the appearance of his loins even downward, I saw as it were the appearance of fire, and it had brightness round about.</p>
+<p><strong>Ezekiel 2:1</strong> — And he said unto me, Son of man, stand upon thy feet, and I will speak unto thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 1:28 (WEB)</strong> — As the appearance of the rainbow that is in the cloud in the day of rain, so was the appearance of the brightness all around. This was the appearance of the likeness of Yahweh’s glory. When I saw it, I fell on my face, and I heard a voice of one that spoke.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 1:27</strong> — I saw as it were glowing metal, as the appearance of fire within it all around, from the appearance of his waist and upward; and from the appearance of his waist and downward I saw as it were the appearance of fire, and there was brightness around him.</p>
+<p><strong>Ezekiel 2:1</strong> — He said to me, “Son of man, stand on your feet, and I will speak with you.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The appearance of the likeness of the glory of the LORD
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Foundational vision of God's glory
 ### Chapter Insight
 
 This chapter records Ezekiel's vision of God's glory. The key verse reveals God's majesty and sovereignty even during exile.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Ezekiel 2:6</div>
+::: {.key-verse}
+**Ezekiel 2:6 (KJV)**
+:::
 
-<div class="identifier">Be not afraid of them</div>
+::: {.scripture-text}
+> ¶ And thou, son of man, be not afraid of them, neither be afraid of their words, though briers and thorns \[be\] with thee, and thou dost dwell among scorpions: be not afraid of their words, nor be dismayed at their looks, though they \[be\] a rebellious house.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 2:5</strong> — And they, whether they will hear, or whether they will forbear, (for they [are] a rebellious house,) yet shall know that there hath been a prophet among them.</p>
+<p><strong>Ezekiel 2:7</strong> — And thou shalt speak my words unto them, whether they will hear, or whether they will forbear: for they [are] most rebellious.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 2:6 (WEB)</strong> — You, son of man, don’t be afraid of them, neither be afraid of their words, though briers and thorns are with you, and you dwell among scorpions. Don’t be afraid of their words, nor be dismayed at their looks, though they are a rebellious house.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 2:5</strong> — They, whether they will hear, or whether they will refuse—for they are a rebellious house—yet they will know that there has been a prophet among them.</p>
+<p><strong>Ezekiel 2:7</strong> — You shall speak my words to them, whether they will hear or whether they will refuse; for they are most rebellious.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be not afraid of them
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Call to prophetic courage
 ### Chapter Insight
 
 This chapter contains Ezekiel's commission as a prophet. The key verse emphasizes faithful proclamation regardless of the people's response.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Ezekiel 3:17</div>
+::: {.key-verse}
+**Ezekiel 3:17 (KJV)**
+:::
 
-<div class="identifier">Son of man, I have made thee a watchman</div>
+::: {.scripture-text}
+> Son of man, I have made thee a watchman unto the house of Israel: therefore hear the word at my mouth, and give them warning from me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 3:16</strong> — And it came to pass at the end of seven days, that the word of the LORD came unto me, saying,</p>
+<p><strong>Ezekiel 3:18</strong> — When I say unto the wicked, Thou shalt surely die; and thou givest him not warning, nor speakest to warn the wicked from his wicked way, to save his life; the same wicked [man] shall die in his iniquity; but his blood will I require at thine hand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 3:17 (WEB)</strong> — “Son of man, I have made you a watchman to the house of Israel. Therefore hear the word from my mouth, and warn them from me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 3:16</strong> — At the end of seven days, Yahweh’s word came to me, saying,</p>
+<p><strong>Ezekiel 3:18</strong> — When I tell the wicked, ‘You will surely die;’ and you give him no warning, nor speak to warn the wicked from his wicked way, to save his life, that wicked man will die in his iniquity; but I will require his blood at your hand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Son of man, I have made thee a watchman
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ One of Ezekiel's defining verses
 ### Chapter Insight
 
 This chapter establishes Ezekiel as a watchman for Israel. The key verse highlights personal responsibility to warn others of God's truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Ezekiel 4:6</div>
+::: {.key-verse}
+**Ezekiel 4:6 (KJV)**
+:::
 
-<div class="identifier">I have appointed thee each day for a year</div>
+::: {.scripture-text}
+> And when thou hast accomplished them, lie again on thy right side, and thou shalt bear the iniquity of the house of Judah forty days: I have appointed thee each day for a year.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 4:5</strong> — For I have laid upon thee the years of their iniquity, according to the number of the days, three hundred and ninety days: so shalt thou bear the iniquity of the house of Israel.</p>
+<p><strong>Ezekiel 4:7</strong> — Therefore thou shalt set thy face toward the siege of Jerusalem, and thine arm [shall be] uncovered, and thou shalt prophesy against it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 4:6 (WEB)</strong> — “Again, when you have accomplished these, you shall lie on your right side, and shall bear the iniquity of the house of Judah. I have appointed forty days, each day for a year, to you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 4:5</strong> — For I have appointed the years of their iniquity to be to you a number of days, even three hundred ninety days. So you shall bear the iniquity of the house of Israel.</p>
+<p><strong>Ezekiel 4:7</strong> — You shall set your face toward the siege of Jerusalem, with your arm uncovered; and you shall prophesy against it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have appointed thee each day for a year
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Famous prophetic sign
 ### Chapter Insight
 
 This chapter uses symbolic acts to portray Jerusalem's coming siege. The key verse demonstrates the certainty of God's judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Ezekiel 5:8</div>
+::: {.key-verse}
+**Ezekiel 5:8 (KJV)**
+:::
 
-<div class="identifier">I, even I, am against thee</div>
+::: {.scripture-text}
+> Therefore thus saith the Lord GOD; Behold, I, even I, \[am\] against thee, and will execute judgments in the midst of thee in the sight of the nations.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 5:7</strong> — Therefore thus saith the Lord GOD; Because ye multiplied more than the nations that [are] round about you, [and] have not walked in my statutes, neither have kept my judgments, neither have done according to the judgments of the nations that [are] round about you;</p>
+<p><strong>Ezekiel 5:9</strong> — And I will do in thee that which I have not done, and whereunto I will not do any more the like, because of all thine abominations.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 5:8 (WEB)</strong> — therefore the Lord Yahweh says: ‘Behold, I, even I, am against you; and I will execute judgments among you in the sight of the nations.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 5:7</strong> — “Therefore the Lord Yahweh says: ‘Because you are more turbulent than the nations that are around you, and have not walked in my statutes, neither have kept my ordinances, neither have followed the ordinances of the nations that are around you;’</p>
+<p><strong>Ezekiel 5:9</strong> — I will do in you that which I have not done, and which I will not do anything like it any more, because of all your abominations.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I, even I, am against thee
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Judgment against Jerusalem
 ### Chapter Insight
 
 This chapter symbolizes the scattering of Jerusalem's inhabitants. The key verse emphasizes the consequences of persistent rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Ezekiel 6:10</div>
+::: {.key-verse}
+**Ezekiel 6:10 (KJV)**
+:::
 
-<div class="identifier">They shall know that I am the LORD</div>
+::: {.scripture-text}
+> And they shall know that I \[am\] the LORD, \[and that\] I have not said in vain that I would do this evil unto them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 6:9</strong> — And they that escape of you shall remember me among the nations whither they shall be carried captives, because I am broken with their whorish heart, which hath departed from me, and with their eyes, which go a whoring after their idols: and they shall lothe themselves for the evils which they have committed in all their abominations.</p>
+<p><strong>Ezekiel 6:11</strong> — ¶ Thus saith the Lord GOD; Smite with thine hand, and stamp with thy foot, and say, Alas for all the evil abominations of the house of Israel! for they shall fall by the sword, by the famine, and by the pestilence.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 6:10 (WEB)</strong> — They will know that I am Yahweh. I have not said in vain that I would do this evil to them.”’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 6:9</strong> — Those of you that escape will remember me among the nations where they are carried captive, how I have been broken with their lewd heart, which has departed from me, and with their eyes, which play the prostitute after their idols. Then they will loathe themselves in their own sight for the evils which they have committed in all their abominations.</p>
+<p><strong>Ezekiel 6:11</strong> — “The Lord Yahweh says: ‘Strike with your hand, and stamp with your foot, and say, “Alas!”, because of all the evil abominations of the house of Israel; for they will fall by the sword, by the famine, and by the pestilence.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall know that I am the LORD
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Repeated theme in Ezekiel
 ### Chapter Insight
 
 This chapter prophesies against Israel's idolatrous high places. The key verse reveals God's desire that His people recognize Him as Lord.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Ezekiel 7:19</div>
+::: {.key-verse}
+**Ezekiel 7:19 (KJV)**
+:::
 
-<div class="identifier">Their silver and gold shall not deliver them</div>
+::: {.scripture-text}
+> They shall cast their silver in the streets, and their gold shall be removed: their silver and their gold shall not be able to deliver them in the day of the wrath of the LORD: they shall not satisfy their souls, neither fill their bowels: because it is the stumblingblock of their iniquity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 7:18</strong> — They shall also gird [themselves] with sackcloth, and horror shall cover them; and shame [shall be] upon all faces, and baldness upon all their heads.</p>
+<p><strong>Ezekiel 7:20</strong> — ¶ As for the beauty of his ornament, he set it in majesty: but they made the images of their abominations [and] of their detestable things therein: therefore have I set it far from them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 7:19 (WEB)</strong> — They will cast their silver in the streets, and their gold will be as an unclean thing. Their silver and their gold won’t be able to deliver them in the day of Yahweh’s wrath. They won’t satisfy their souls or fill their bellies; because it has been the stumbling block of their iniquity.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 7:18</strong> — They will also clothe themselves with sackcloth, and horror will cover them. Shame will be on all faces, and baldness on all their heads.</p>
+<p><strong>Ezekiel 7:20</strong> — As for the beauty of his ornament, he set it in majesty; but they made the images of their abominations and their detestable things therein. Therefore I have made it to them as an unclean thing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Their silver and gold shall not deliver them
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Futility of wealth
 ### Chapter Insight
 
 This chapter announces the approaching end of judgment. The key verse emphasizes the inevitability of God's justice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Ezekiel 8:6</div>
+::: {.key-verse}
+**Ezekiel 8:6 (KJV)**
+:::
 
-<div class="identifier">Great abominations</div>
+::: {.scripture-text}
+> He said furthermore unto me, Son of man, seest thou what they do? \[even\] the great abominations that the house of Israel committeth here, that I should go far off from my sanctuary? but turn thee yet again, \[and\] thou shalt see greater abominations.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 8:5</strong> — ¶ Then said he unto me, Son of man, lift up thine eyes now the way toward the north. So I lifted up mine eyes the way toward the north, and behold northward at the gate of the altar this image of jealousy in the entry.</p>
+<p><strong>Ezekiel 8:7</strong> — ¶ And he brought me to the door of the court; and when I looked, behold a hole in the wall.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 8:6 (WEB)</strong> — He said to me, “Son of man, do you see what they do? Even the great abominations that the house of Israel commit here, that I should go far off from my sanctuary? But you will again see yet other great abominations.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 8:5</strong> — Then he said to me, “Son of man, lift up your eyes now the way toward the north.” So I lifted up my eyes the way toward the north, and saw, northward of the gate of the altar this image of jealousy in the entry.</p>
+<p><strong>Ezekiel 8:7</strong> — He brought me to the door of the court; and when I looked, behold, a hole in the wall.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Great abominations
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Temple corruption exposed
 ### Chapter Insight
 
 This chapter reveals the hidden idolatry within the Temple. The key verse exposes the spiritual corruption that provoked God's judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Ezekiel 9:4</div>
+::: {.key-verse}
+**Ezekiel 9:4 (KJV)**
+:::
 
-<div class="identifier">Set a mark upon the foreheads</div>
+::: {.scripture-text}
+> And the LORD said unto him, Go through the midst of the city, through the midst of Jerusalem, and set a mark upon the foreheads of the men that sigh and that cry for all the abominations that be done in the midst thereof.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 9:3</strong> — And the glory of the God of Israel was gone up from the cherub, whereupon he was, to the threshold of the house. And he called to the man clothed with linen, which [had] the writer’s inkhorn by his side;</p>
+<p><strong>Ezekiel 9:5</strong> — ¶ And to the others he said in mine hearing, Go ye after him through the city, and smite: let not your eye spare, neither have ye pity:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 9:4 (WEB)</strong> — Yahweh said to him, “Go through the middle of the city, through the middle of Jerusalem, and set a mark on the foreheads of the men that sigh and that cry over all the abominations that are done within it.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 9:3</strong> — The glory of the God of Israel went up from the cherub, whereupon it was, to the threshold of the house; and he called to the man clothed in linen, who had the writer’s inkhorn by his side.</p>
+<p><strong>Ezekiel 9:5</strong> — To the others he said in my hearing, “Go through the city after him, and strike. Don’t let your eye spare, neither have pity.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Set a mark upon the foreheads
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Protection of the faithful remnant
 ### Chapter Insight
 
 This chapter depicts judgment upon Jerusalem with protection for the faithful remnant. The key verse highlights God's distinction between the righteous and the wicked.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Ezekiel 10:18</div>
+::: {.key-verse}
+**Ezekiel 10:18 (KJV)**
+:::
 
-<div class="identifier">The glory of the LORD departed</div>
+::: {.scripture-text}
+> Then the glory of the LORD departed from off the threshold of the house, and stood over the cherubims.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 10:17</strong> — When they stood, [these] stood; and when they were lifted up, [these] lifted up themselves [also:] for the spirit of the living creature [was] in them.</p>
+<p><strong>Ezekiel 10:19</strong> — And the cherubims lifted up their wings, and mounted up from the earth in my sight: when they went out, the wheels also [were] beside them, and [every one] stood at the door of the east gate of the LORD’s house; and the glory of the God of Israel [was] over them above.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 10:18 (WEB)</strong> — Yahweh’s glory went out from over the threshold of the house and stood over the cherubim.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 10:17</strong> — When they stood, these stood. When they mounted up, these mounted up with them; for the spirit of the living creature was in them.</p>
+<p><strong>Ezekiel 10:19</strong> — The cherubim lifted up their wings and mounted up from the earth in my sight when they went out, with the wheels beside them. Then they stood at the door of the east gate of Yahweh’s house; and the glory of the God of Israel was over them above.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The glory of the LORD departed
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Major turning point
 ### Chapter Insight
 
 This chapter records the departure of God's glory from the Temple. The key verse symbolizes the seriousness of covenant unfaithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Ezekiel 11:19</div>
+::: {.key-verse}
+**Ezekiel 11:19 (KJV)**
+:::
 
-<div class="identifier">I will give them one heart and a new spirit</div>
+::: {.scripture-text}
+> And I will give them one heart, and I will put a new spirit within you; and I will take the stony heart out of their flesh, and will give them an heart of flesh:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 11:18</strong> — And they shall come thither, and they shall take away all the detestable things thereof and all the abominations thereof from thence.</p>
+<p><strong>Ezekiel 11:20</strong> — That they may walk in my statutes, and keep mine ordinances, and do them: and they shall be my people, and I will be their God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 11:19 (WEB)</strong> — I will give them one heart, and I will put a new spirit within them. I will take the stony heart out of their flesh, and will give them a heart of flesh,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 11:18</strong> — “‘They will come there, and they will take away all its detestable things and all its abominations from there.</p>
+<p><strong>Ezekiel 11:20</strong> — that they may walk in my statutes, and keep my ordinances, and do them. They will be my people, and I will be their God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will give them one heart and a new spirit
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Major restoration promise
 ### Chapter Insight
 
 This chapter promises future restoration despite present judgment. The key verse foretells God giving His people a new heart and spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Ezekiel 12:25</div>
+::: {.key-verse}
+**Ezekiel 12:25 (KJV)**
+:::
 
-<div class="identifier">I am the LORD; I will speak</div>
+::: {.scripture-text}
+> For I \[am\] the LORD: I will speak, and the word that I shall speak shall come to pass; it shall be no more prolonged: for in your days, O rebellious house, will I say the word, and will perform it, saith the Lord GOD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 12:24</strong> — For there shall be no more any vain vision nor flattering divination within the house of Israel.</p>
+<p><strong>Ezekiel 12:26</strong> — ¶ Again the word of the LORD came to me, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 12:25 (WEB)</strong> — For I am Yahweh. I will speak, and the word that I speak will be performed. It will be no more deferred; for in your days, rebellious house, I will speak the word and will perform it,” says the Lord Yahweh.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 12:24</strong> — For there will be no more any false vision nor flattering divination within the house of Israel.</p>
+<p><strong>Ezekiel 12:26</strong> — Again Yahweh’s word came to me, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am the LORD; I will speak
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Certainty of God's word
 ### Chapter Insight
 
 This chapter portrays exile through symbolic actions. The key verse demonstrates that God's warnings will surely come to pass.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Ezekiel 13:10</div>
+::: {.key-verse}
+**Ezekiel 13:10 (KJV)**
+:::
 
-<div class="identifier">They have seduced My people, saying, Peace</div>
+::: {.scripture-text}
+> ¶ Because, even because they have seduced my people, saying, Peace; and \[there was\] no peace; and one built up a wall, and, lo, others daubed it with untempered \[morter:\]
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 13:9</strong> — And mine hand shall be upon the prophets that see vanity, and that divine lies: they shall not be in the assembly of my people, neither shall they be written in the writing of the house of Israel, neither shall they enter into the land of Israel; and ye shall know that I [am] the Lord GOD.</p>
+<p><strong>Ezekiel 13:11</strong> — Say unto them which daub [it] with untempered [morter], that it shall fall: there shall be an overflowing shower; and ye, O great hailstones, shall fall; and a stormy wind shall rend [it].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 13:10 (WEB)</strong> — “‘Because, even because they have seduced my people, saying, “Peace;” and there is no peace. When one builds up a wall, behold, they plaster it with whitewash.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 13:9</strong> — “My hand will be against the prophets who see false visions and who utter lying divinations. They will not be in the council of my people, neither will they be written in the writing of the house of Israel, neither will they enter into the land of Israel. Then you will know that I am the Lord Yahweh.”</p>
+<p><strong>Ezekiel 13:11</strong> — Tell those who plaster it with whitewash that it will fall. There will be an overflowing shower; and you, great hailstones, will fall. A stormy wind will tear it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They have seduced My people, saying, Peace
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ False prophets condemned
 ### Chapter Insight
 
 This chapter condemns false prophets and false assurances. The key verse emphasizes the danger of proclaiming peace where God has not spoken.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Ezekiel 14:14</div>
+::: {.key-verse}
+**Ezekiel 14:14 (KJV)**
+:::
 
-<div class="identifier">Though Noah, Daniel, and Job were in it</div>
+::: {.scripture-text}
+> Though these three men, Noah, Daniel, and Job, were in it, they should deliver \[but\] their own souls by their righteousness, saith the Lord GOD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 14:13</strong> — Son of man, when the land sinneth against me by trespassing grievously, then will I stretch out mine hand upon it, and will break the staff of the bread thereof, and will send famine upon it, and will cut off man and beast from it:</p>
+<p><strong>Ezekiel 14:15</strong> — ¶ If I cause noisome beasts to pass through the land, and they spoil it, so that it be desolate, that no man may pass through because of the beasts:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 14:14 (WEB)</strong> — though these three men, Noah, Daniel, and Job, were in it, they would deliver only their own souls by their righteousness,” says the Lord Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 14:13</strong> — “Son of man, when a land sins against me by committing a trespass, and I stretch out my hand on it, and break the staff of its bread and send famine on it, and cut off from it man and animal—</p>
+<p><strong>Ezekiel 14:15</strong> — “If I cause evil animals to pass through the land, and they ravage it and it is made desolate, so that no man may pass through because of the animals—</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Though Noah, Daniel, and Job were in it
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Individual responsibility emphasized
 ### Chapter Insight
 
 This chapter addresses idolatry within the heart. The key verse teaches that true repentance must be inward as well as outward.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Ezekiel 15:6</div>
+::: {.key-verse}
+**Ezekiel 15:6 (KJV)**
+:::
 
-<div class="identifier">As the vine among the trees</div>
+::: {.scripture-text}
+> ¶ Therefore thus saith the Lord GOD; As the vine tree among the trees of the forest, which I have given to the fire for fuel, so will I give the inhabitants of Jerusalem.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 15:5</strong> — Behold, when it was whole, it was meet for no work: how much less shall it be meet yet for [any] work, when the fire hath devoured it, and it is burned?</p>
+<p><strong>Ezekiel 15:7</strong> — And I will set my face against them; they shall go out from [one] fire, and [another] fire shall devour them; and ye shall know that I [am] the LORD, when I set my face against them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 15:6 (WEB)</strong> — Therefore the Lord Yahweh says: “As the vine wood among the trees of the forest, which I have given to the fire for fuel, so I will give the inhabitants of Jerusalem.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 15:5</strong> — Behold, when it was whole, it was suitable for no work. How much less, when the fire has devoured it, and it has been burned, will it yet be suitable for any work?”</p>
+<p><strong>Ezekiel 15:7</strong> — I will set my face against them. They will go out from the fire, but the fire will still devour them. Then you will know that I am Yahweh, when I set my face against them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As the vine among the trees
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Worthless vine metaphor
 ### Chapter Insight
 
 This chapter compares Jerusalem to a useless vine. The key verse illustrates the consequences of failing God's intended purpose.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Ezekiel 16:60</div>
+::: {.key-verse}
+**Ezekiel 16:60 (KJV)**
+:::
 
-<div class="identifier">I will remember My covenant with thee</div>
+::: {.scripture-text}
+> ¶ Nevertheless I will remember my covenant with thee in the days of thy youth, and I will establish unto thee an everlasting covenant.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 16:59</strong> — For thus saith the Lord GOD; I will even deal with thee as thou hast done, which hast despised the oath in breaking the covenant.</p>
+<p><strong>Ezekiel 16:61</strong> — Then thou shalt remember thy ways, and be ashamed, when thou shalt receive thy sisters, thine elder and thy younger: and I will give them unto thee for daughters, but not by thy covenant.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 16:60 (WEB)</strong> — Nevertheless I will remember my covenant with you in the days of your youth, and I will establish an everlasting covenant with you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 16:59</strong> — “‘For the Lord Yahweh says: “I will also deal with you as you have done, who have despised the oath in breaking the covenant.</p>
+<p><strong>Ezekiel 16:61</strong> — Then you will remember your ways and be ashamed when you receive your sisters, your elder sisters and your younger; and I will give them to you for daughters, but not by your covenant.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will remember My covenant with thee
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Grace despite unfaithfulness
 ### Chapter Insight
 
 This chapter portrays Jerusalem as an unfaithful spouse. The key verse highlights God's grace despite profound covenant betrayal.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Ezekiel 17:24</div>
+::: {.key-verse}
+**Ezekiel 17:24 (KJV)**
+:::
 
-<div class="identifier">I the LORD bring down the high tree</div>
+::: {.scripture-text}
+> And all the trees of the field shall know that I the LORD have brought down the high tree, have exalted the low tree, have dried up the green tree, and have made the dry tree to flourish: I the LORD have spoken and have done \[it\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 17:23</strong> — In the mountain of the height of Israel will I plant it: and it shall bring forth boughs, and bear fruit, and be a goodly cedar: and under it shall dwell all fowl of every wing; in the shadow of the branches thereof shall they dwell.</p>
+<p><strong>Ezekiel 18:1</strong> — The word of the LORD came unto me again, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 17:24 (WEB)</strong> — All the trees of the field will know that I, Yahweh, have brought down the high tree, have exalted the low tree, have dried up the green tree, and have made the dry tree flourish. “‘I, Yahweh, have spoken and have done it.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 17:23</strong> — I will plant it in the mountain of the height of Israel; and it will produce boughs, and bear fruit, and be a good cedar. Birds of every kind will dwell in the shade of its branches.</p>
+<p><strong>Ezekiel 18:1</strong> — Yahweh’s word came to me again, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I the LORD bring down the high tree
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ God's sovereignty over nations
 ### Chapter Insight
 
 This chapter uses a parable of eagles and a vine. The key verse points to God's ultimate establishment of His kingdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Ezekiel 18:20</div>
+::: {.key-verse}
+**Ezekiel 18:20 (KJV)**
+:::
 
-<div class="identifier">The soul that sinneth, it shall die</div>
+::: {.scripture-text}
+> The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 18:19</strong> — ¶ Yet say ye, Why? doth not the son bear the iniquity of the father? When the son hath done that which is lawful and right, [and] hath kept all my statutes, and hath done them, he shall surely live.</p>
+<p><strong>Ezekiel 18:21</strong> — But if the wicked will turn from all his sins that he hath committed, and keep all my statutes, and do that which is lawful and right, he shall surely live, he shall not die.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 18:20 (WEB)</strong> — The soul who sins, he shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son. The righteousness of the righteous shall be on him, and the wickedness of the wicked shall be on him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 18:19</strong> — “Yet you say, ‘Why doesn’t the son bear the iniquity of the father?’ When the son has done that which is lawful and right, and has kept all my statutes, and has done them, he will surely live.</p>
+<p><strong>Ezekiel 18:21</strong> — “But if the wicked turns from all his sins that he has committed, and keeps all my statutes, and does that which is lawful and right, he shall surely live. He shall not die.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The soul that sinneth, it shall die
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ One of Ezekiel's most important theological statements
 ### Chapter Insight
 
 This chapter emphasizes individual responsibility before God. The key verse teaches that each person is accountable for his own choices.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Ezekiel 19:10</div>
+::: {.key-verse}
+**Ezekiel 19:10 (KJV)**
+:::
 
-<div class="identifier">Thy mother is like a vine</div>
+::: {.scripture-text}
+> ¶ Thy mother \[is\] like a vine in thy blood, planted by the waters: she was fruitful and full of branches by reason of many waters.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 19:9</strong> — And they put him in ward in chains, and brought him to the king of Babylon: they brought him into holds, that his voice should no more be heard upon the mountains of Israel.</p>
+<p><strong>Ezekiel 19:11</strong> — And she had strong rods for the sceptres of them that bare rule, and her stature was exalted among the thick branches, and she appeared in her height with the multitude of her branches.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 19:10 (WEB)</strong> — “‘Your mother was like a vine in your blood, planted by the waters. It was fruitful and full of branches by reason of many waters.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 19:9</strong> — They put him in a cage with hooks, and brought him to the king of Babylon. They brought him into strongholds, so that his voice should no more be heard on the mountains of Israel.</p>
+<p><strong>Ezekiel 19:11</strong> — It had strong branches for the scepters of those who ruled. Their stature was exalted among the thick boughs. They were seen in their height with the multitude of their branches.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thy mother is like a vine
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Lament for Judah's rulers
 ### Chapter Insight
 
 This chapter laments the downfall of Judah's leaders. The key verse reflects the tragic consequences of failed leadership.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Ezekiel 20:12</div>
+::: {.key-verse}
+**Ezekiel 20:12 (KJV)**
+:::
 
-<div class="identifier">I gave them My Sabbaths</div>
+::: {.scripture-text}
+> Moreover also I gave them my sabbaths, to be a sign between me and them, that they might know that I \[am\] the LORD that sanctify them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 20:11</strong> — And I gave them my statutes, and shewed them my judgments, which [if] a man do, he shall even live in them.</p>
+<p><strong>Ezekiel 20:13</strong> — But the house of Israel rebelled against me in the wilderness: they walked not in my statutes, and they despised my judgments, which [if] a man do, he shall even live in them; and my sabbaths they greatly polluted: then I said, I would pour out my fury upon them in the wilderness, to consume them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 20:12 (WEB)</strong> — Moreover also I gave them my Sabbaths, to be a sign between me and them, that they might know that I am Yahweh who sanctifies them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 20:11</strong> — I gave them my statutes and showed them my ordinances, which if a man does, he will live in them.</p>
+<p><strong>Ezekiel 20:13</strong> — “‘“But the house of Israel rebelled against me in the wilderness. They didn’t walk in my statutes and they rejected my ordinances, which if a man keeps, he shall live in them. They greatly profaned my Sabbaths. Then I said I would pour out my wrath on them in the wilderness, to consume them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I gave them My Sabbaths
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Covenant sign emphasized
 ### Chapter Insight
 
 This chapter reviews Israel's history of rebellion. The key verse highlights God's faithfulness despite continual disobedience.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Ezekiel 21:27</div>
+::: {.key-verse}
+**Ezekiel 21:27 (KJV)**
+:::
 
-<div class="identifier">Until He come whose right it is</div>
+::: {.scripture-text}
+> I will overturn, overturn, overturn, it: and it shall be no \[more\], until he come whose right it is; and I will give it \[him\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 21:26</strong> — Thus saith the Lord GOD; Remove the diadem, and take off the crown: this [shall] not [be] the same: exalt [him that is] low, and abase [him that is] high.</p>
+<p><strong>Ezekiel 21:28</strong> — ¶ And thou, son of man, prophesy and say, Thus saith the Lord GOD concerning the Ammonites, and concerning their reproach; even say thou, The sword, the sword [is] drawn: for the slaughter [it is] furbished, to consume because of the glittering:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 21:27 (WEB)</strong> — I will overturn, overturn, overturn it. This also will be no more, until he comes whose right it is; and I will give it.”’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 21:26</strong> — the Lord Yahweh says: “Remove the turban, and take off the crown. This will not be as it was. Exalt that which is low, and humble that which is high.</p>
+<p><strong>Ezekiel 21:28</strong> — “You, son of man, prophesy and say, ‘The Lord Yahweh says this concerning the children of Ammon, and concerning their reproach: “A sword! A sword is drawn! It is polished for the slaughter, to cause it to devour, that it may be as lightning;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Until He come whose right it is
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Frequently viewed as messianic
 ### Chapter Insight
 
 This chapter announces the sword of God's judgment. The key verse emphasizes the certainty of coming punishment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Ezekiel 22:30</div>
+::: {.key-verse}
+**Ezekiel 22:30 (KJV)**
+:::
 
-<div class="identifier">I sought for a man among them</div>
+::: {.scripture-text}
+> And I sought for a man among them, that should make up the hedge, and stand in the gap before me for the land, that I should not destroy it: but I found none.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 22:29</strong> — The people of the land have used oppression, and exercised robbery, and have vexed the poor and needy: yea, they have oppressed the stranger wrongfully.</p>
+<p><strong>Ezekiel 22:31</strong> — Therefore have I poured out mine indignation upon them; I have consumed them with the fire of my wrath: their own way have I recompensed upon their heads, saith the Lord GOD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 22:30 (WEB)</strong> — “I sought for a man among them who would build up the wall and stand in the gap before me for the land, that I would not destroy it; but I found no one.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 22:29</strong> — The people of the land have used oppression and exercised robbery. Yes, they have troubled the poor and needy, and have oppressed the foreigner wrongfully.</p>
+<p><strong>Ezekiel 22:31</strong> — Therefore I have poured out my indignation on them. I have consumed them with the fire of my wrath. I have brought their own way on their heads,” says the Lord Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I sought for a man among them
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ One of the most quoted verses in Ezekiel
 ### Chapter Insight
 
 This chapter catalogs Jerusalem's sins. The key verse reveals God's search for someone to stand in the gap for the nation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Ezekiel 23:49</div>
+::: {.key-verse}
+**Ezekiel 23:49 (KJV)**
+:::
 
-<div class="identifier">Ye shall know that I am the Lord GOD</div>
+::: {.scripture-text}
+> And they shall recompense your lewdness upon you, and ye shall bear the sins of your idols: and ye shall know that I \[am\] the Lord GOD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 23:48</strong> — Thus will I cause lewdness to cease out of the land, that all women may be taught not to do after your lewdness.</p>
+<p><strong>Ezekiel 24:1</strong> — Again in the ninth year, in the tenth month, in the tenth [day] of the month, the word of the LORD came unto me, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 23:49 (WEB)</strong> — They will recompense your lewdness on you, and you will bear the sins of your idols. Then you will know that I am the Lord Yahweh.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 23:48</strong> — “‘Thus I will cause lewdness to cease out of the land, that all women may be taught not to be lewd like you.</p>
+<p><strong>Ezekiel 24:1</strong> — Again, in the ninth year, in the tenth month, in the tenth day of the month, Yahweh’s word came to me, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye shall know that I am the Lord GOD
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Judgment and recognition
 ### Chapter Insight
 
 This chapter uses two sisters to depict Israel's and Judah's unfaithfulness. The key verse demonstrates the seriousness of spiritual adultery.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Ezekiel 24:16</div>
+::: {.key-verse}
+**Ezekiel 24:16 (KJV)**
+:::
 
-<div class="identifier">I take away from thee the desire of thine eyes</div>
+::: {.scripture-text}
+> Son of man, behold, I take away from thee the desire of thine eyes with a stroke: yet neither shalt thou mourn nor weep, neither shall thy tears run down.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 24:15</strong> — ¶ Also the word of the LORD came unto me, saying,</p>
+<p><strong>Ezekiel 24:17</strong> — Forbear to cry, make no mourning for the dead, bind the tire of thine head upon thee, and put on thy shoes upon thy feet, and cover not [thy] lips, and eat not the bread of men.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 24:16 (WEB)</strong> — “Son of man, behold, I will take away from you the desire of your eyes with one stroke; yet you shall neither mourn nor weep, neither shall your tears run down.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 24:15</strong> — Also Yahweh’s word came to me, saying,</p>
+<p><strong>Ezekiel 24:17</strong> — Sigh, but not aloud. Make no mourning for the dead. Bind your headdress on you, and put your sandals on your feet. Don’t cover your lips, and don’t eat mourner’s bread.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I take away from thee the desire of thine eyes
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Profound prophetic sign
 ### Chapter Insight
 
 This chapter marks the beginning of Jerusalem's final siege. The key verse symbolizes God's judgment through the image of a boiling pot.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Ezekiel 25:17</div>
+::: {.key-verse}
+**Ezekiel 25:17 (KJV)**
+:::
 
-<div class="identifier">They shall know that I am the LORD</div>
+::: {.scripture-text}
+> And I will execute great vengeance upon them with furious rebukes; and they shall know that I \[am\] the LORD, when I shall lay my vengeance upon them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 25:16</strong> — Therefore thus saith the Lord GOD; Behold, I will stretch out mine hand upon the Philistines, and I will cut off the Cherethims, and destroy the remnant of the sea coast.</p>
+<p><strong>Ezekiel 26:1</strong> — And it came to pass in the eleventh year, in the first [day] of the month, [that] the word of the LORD came unto me, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 25:17 (WEB)</strong> — I will execute great vengeance on them with wrathful rebukes. Then they will know that I am Yahweh, when I lay my vengeance on them.”’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 25:16</strong> — therefore the Lord Yahweh says, “Behold, I will stretch out my hand on the Philistines, and I will cut off the Cherethites, and destroy the remnant of the sea coast.</p>
+<p><strong>Ezekiel 26:1</strong> — In the eleventh year, in the first of the month, Yahweh’s word came to me, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall know that I am the LORD
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Famous judgment formula
 ### Chapter Insight
 
 This chapter pronounces judgment on Israel's neighboring nations. The key verse demonstrates that God holds all nations accountable for their actions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Ezekiel 26:14</div>
+::: {.key-verse}
+**Ezekiel 26:14 (KJV)**
+:::
 
-<div class="identifier">Thou shalt be built no more</div>
+::: {.scripture-text}
+> And I will make thee like the top of a rock: thou shalt be \[a place\] to spread nets upon; thou shalt be built no more: for I the LORD have spoken \[it\], saith the Lord GOD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 26:13</strong> — And I will cause the noise of thy songs to cease; and the sound of thy harps shall be no more heard.</p>
+<p><strong>Ezekiel 26:15</strong> — ¶ Thus saith the Lord GOD to Tyrus; Shall not the isles shake at the sound of thy fall, when the wounded cry, when the slaughter is made in the midst of thee?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 26:14 (WEB)</strong> — I will make you a bare rock. You will be a place for the spreading of nets. You will be built no more; for I Yahweh have spoken it,’ says the Lord Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 26:13</strong> — I will cause the noise of your songs to cease. The sound of your harps won’t be heard any more.</p>
+<p><strong>Ezekiel 26:15</strong> — “The Lord Yahweh says to Tyre: ‘Won’t the islands shake at the sound of your fall, when the wounded groan, when the slaughter is made within you?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou shalt be built no more
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Prophecy against Tyre
 ### Chapter Insight
 
 This chapter prophesies the fall of Tyre. The key verse reveals God's sovereignty over powerful cities and empires.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Ezekiel 27:3</div>
+::: {.key-verse}
+**Ezekiel 27:3 (KJV)**
+:::
 
-<div class="identifier">O Tyre, thou hast said, I am of perfect beauty</div>
+::: {.scripture-text}
+> And say unto Tyrus, O thou that art situate at the entry of the sea, \[which art\] a merchant of the people for many isles, Thus saith the Lord GOD; O Tyrus, thou hast said, I \[am\] of perfect beauty.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 27:2</strong> — Now, thou son of man, take up a lamentation for Tyrus;</p>
+<p><strong>Ezekiel 27:4</strong> — Thy borders [are] in the midst of the seas, thy builders have perfected thy beauty.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 27:3 (WEB)</strong> — and tell Tyre, ‘You who dwell at the entry of the sea, who are the merchant of the peoples to many islands, the Lord Yahweh says: “You, Tyre, have said, ‘I am perfect in beauty.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 27:2</strong> — “You, son of man, take up a lamentation over Tyre;</p>
+<p><strong>Ezekiel 27:4</strong> — Your borders are in the heart of the seas. Your builders have perfected your beauty.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* O Tyre, thou hast said, I am of perfect beauty
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Beginning of Tyre's lament
 ### Chapter Insight
 
 This chapter laments the downfall of Tyre's commercial greatness. The key verse highlights the fragility of wealth and worldly success.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Ezekiel 28:17</div>
+::: {.key-verse}
+**Ezekiel 28:17 (KJV)**
+:::
 
-<div class="identifier">Thine heart was lifted up because of thy beauty</div>
+::: {.scripture-text}
+> Thine heart was lifted up because of thy beauty, thou hast corrupted thy wisdom by reason of thy brightness: I will cast thee to the ground, I will lay thee before kings, that they may behold thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 28:16</strong> — By the multitude of thy merchandise they have filled the midst of thee with violence, and thou hast sinned: therefore I will cast thee as profane out of the mountain of God: and I will destroy thee, O covering cherub, from the midst of the stones of fire.</p>
+<p><strong>Ezekiel 28:18</strong> — Thou hast defiled thy sanctuaries by the multitude of thine iniquities, by the iniquity of thy traffick; therefore will I bring forth a fire from the midst of thee, it shall devour thee, and I will bring thee to ashes upon the earth in the sight of all them that behold thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 28:17 (WEB)</strong> — Your heart was lifted up because of your beauty. You have corrupted your wisdom by reason of your splendor. I have cast you to the ground. I have laid you before kings, that they may see you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 28:16</strong> — By the abundance of your commerce, your insides were filled with violence, and you have sinned. Therefore I have cast you as profane out of God’s mountain. I have destroyed you, covering cherub, from the middle of the stones of fire.</p>
+<p><strong>Ezekiel 28:18</strong> — By the multitude of your iniquities, in the unrighteousness of your commerce, you have profaned your sanctuaries. Therefore I have brought out a fire from the middle of you. It has devoured you. I have turned you to ashes on the earth in the sight of all those who see you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thine heart was lifted up because of thy beauty
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Often cited regarding pride and downfall
 ### Chapter Insight
 
 This chapter condemns the pride of Tyre's ruler. The key verse warns that self-exaltation leads to destruction.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Ezekiel 29:3</div>
+::: {.key-verse}
+**Ezekiel 29:3 (KJV)**
+:::
 
-<div class="identifier">I am against thee, Pharaoh</div>
+::: {.scripture-text}
+> Speak, and say, Thus saith the Lord GOD; Behold, I \[am\] against thee, Pharaoh king of Egypt, the great dragon that lieth in the midst of his rivers, which hath said, My river \[is\] mine own, and I have made \[it\] for myself.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 29:2</strong> — Son of man, set thy face against Pharaoh king of Egypt, and prophesy against him, and against all Egypt:</p>
+<p><strong>Ezekiel 29:4</strong> — But I will put hooks in thy jaws, and I will cause the fish of thy rivers to stick unto thy scales, and I will bring thee up out of the midst of thy rivers, and all the fish of thy rivers shall stick unto thy scales.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 29:3 (WEB)</strong> — Speak and say, ‘The Lord Yahweh says: “Behold, I am against you, Pharaoh king of Egypt, the great monster that lies in the middle of his rivers, that has said, ‘My river is my own, and I have made it for myself.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 29:2</strong> — “Son of man, set your face against Pharaoh king of Egypt, and prophesy against him and against all Egypt.</p>
+<p><strong>Ezekiel 29:4</strong> — I will put hooks in your jaws, and I will make the fish of your rivers stick to your scales. I will bring you up out of the middle of your rivers, with all the fish of your rivers which stick to your scales.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am against thee, Pharaoh
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Judgment on Egypt
 ### Chapter Insight
 
 This chapter announces judgment against Egypt. The key verse demonstrates the futility of trusting human power instead of God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Ezekiel 30:3</div>
+::: {.key-verse}
+**Ezekiel 30:3 (KJV)**
+:::
 
-<div class="identifier">The day of the LORD is near</div>
+::: {.scripture-text}
+> For the day \[is\] near, even the day of the LORD \[is\] near, a cloudy day; it shall be the time of the heathen.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 30:2</strong> — Son of man, prophesy and say, Thus saith the Lord GOD; Howl ye, Woe worth the day!</p>
+<p><strong>Ezekiel 30:4</strong> — And the sword shall come upon Egypt, and great pain shall be in Ethiopia, when the slain shall fall in Egypt, and they shall take away her multitude, and her foundations shall be broken down.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 30:3 (WEB)</strong> — For the day is near, even Yahweh’s day is near. It will be a day of clouds, a time of the nations.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 30:2</strong> — “Son of man, prophesy, and say, ‘The Lord Yahweh says: “Wail, ‘Alas for the day!’</p>
+<p><strong>Ezekiel 30:4</strong> — A sword will come on Egypt, and anguish will be in Ethiopia, when the slain fall in Egypt. They take away her multitude, and her foundations are broken down.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The day of the LORD is near
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Major prophetic theme
 ### Chapter Insight
 
 This chapter continues the prophecy against Egypt. The key verse emphasizes God's authority over nations and rulers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Ezekiel 31:10</div>
+::: {.key-verse}
+**Ezekiel 31:10 (KJV)**
+:::
 
-<div class="identifier">Because thou hast lifted up thyself in height</div>
+::: {.scripture-text}
+> ¶ Therefore thus saith the Lord GOD; Because thou hast lifted up thyself in height, and he hath shot up his top among the thick boughs, and his heart is lifted up in his height;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 31:9</strong> — I have made him fair by the multitude of his branches: so that all the trees of Eden, that [were] in the garden of God, envied him.</p>
+<p><strong>Ezekiel 31:11</strong> — I have therefore delivered him into the hand of the mighty one of the heathen; he shall surely deal with him: I have driven him out for his wickedness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 31:10 (WEB)</strong> — “Therefore thus said the Lord Yahweh: ‘Because he is exalted in stature, and he has set his top among the thick branches, and his heart is lifted up in his height,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 31:9</strong> — I made it beautiful by the multitude of its branches, so that all the trees of Eden, that were in the garden of God, envied it.’</p>
+<p><strong>Ezekiel 31:11</strong> — I will deliver him into the hand of the mighty one of the nations. He will surely deal with him. I have driven him out for his wickedness.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Because thou hast lifted up thyself in height
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Pride preceding judgment
 ### Chapter Insight
 
 This chapter compares Egypt to a great tree brought low. The key verse illustrates the downfall of pride before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">Ezekiel 32:7</div>
+::: {.key-verse}
+**Ezekiel 32:7 (KJV)**
+:::
 
-<div class="identifier">I will cover the heavens and make the stars dark</div>
+::: {.scripture-text}
+> And when I shall put thee out, I will cover the heaven, and make the stars thereof dark; I will cover the sun with a cloud, and the moon shall not give her light.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 32:6</strong> — I will also water with thy blood the land wherein thou swimmest, [even] to the mountains; and the rivers shall be full of thee.</p>
+<p><strong>Ezekiel 32:8</strong> — All the bright lights of heaven will I make dark over thee, and set darkness upon thy land, saith the Lord GOD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 32:7 (WEB)</strong> — When I extinguish you, I will cover the heavens and make its stars dark. I will cover the sun with a cloud, and the moon won’t give its light.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 32:6</strong> — I will also water the land in which you swim with your blood, even to the mountains. The watercourses will be full of you.</p>
+<p><strong>Ezekiel 32:8</strong> — I will make all the bright lights of the sky dark over you, and set darkness on your land,” says the Lord Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will cover the heavens and make the stars dark
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ Cosmic judgment imagery
 ### Chapter Insight
 
 This chapter laments Pharaoh and Egypt's coming judgment. The key verse reminds nations that earthly glory is temporary.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">Ezekiel 33:11</div>
+::: {.key-verse}
+**Ezekiel 33:11 (KJV)**
+:::
 
-<div class="identifier">I have no pleasure in the death of the wicked</div>
+::: {.scripture-text}
+> Say unto them, \[As\] I live, saith the Lord GOD, I have no pleasure in the death of the wicked; but that the wicked turn from his way and live: turn ye, turn ye from your evil ways; for why will ye die, O house of Israel?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 33:10</strong> — Therefore, O thou son of man, speak unto the house of Israel; Thus ye speak, saying, If our transgressions and our sins [be] upon us, and we pine away in them, how should we then live?</p>
+<p><strong>Ezekiel 33:12</strong> — Therefore, thou son of man, say unto the children of thy people, The righteousness of the righteous shall not deliver him in the day of his transgression: as for the wickedness of the wicked, he shall not fall thereby in the day that he turneth from his wickedness; neither shall the righteous be able to live for his [righteousness] in the day that he sinneth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 33:11 (WEB)</strong> — Tell them, ‘“As I live,” says the Lord Yahweh, “I have no pleasure in the death of the wicked, but that the wicked turn from his way and live. Turn, turn from your evil ways! For why will you die, house of Israel?”’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 33:10</strong> — “You, son of man, tell the house of Israel: ‘You say this, “Our transgressions and our sins are on us, and we pine away in them. How then can we live?”’</p>
+<p><strong>Ezekiel 33:12</strong> — “You, son of man, tell the children of your people, ‘The righteousness of the righteous will not deliver him in the day of his disobedience. And as for the wickedness of the wicked, he will not fall by it in the day that he turns from his wickedness; neither will he who is righteous be able to live by it in the day that he sins.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have no pleasure in the death of the wicked
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ One of Ezekiel's central themes
 ### Chapter Insight
 
 This chapter renews Ezekiel's commission as a watchman. The key verse emphasizes personal responsibility in responding to God's warnings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">Ezekiel 34:16</div>
+::: {.key-verse}
+**Ezekiel 34:16 (KJV)**
+:::
 
-<div class="identifier">I will seek that which was lost</div>
+::: {.scripture-text}
+> I will seek that which was lost, and bring again that which was driven away, and will bind up \[that which was\] broken, and will strengthen that which was sick: but I will destroy the fat and the strong; I will feed them with judgment.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 34:15</strong> — I will feed my flock, and I will cause them to lie down, saith the Lord GOD.</p>
+<p><strong>Ezekiel 34:17</strong> — And [as for] you, O my flock, thus saith the Lord GOD; Behold, I judge between cattle and cattle, between the rams and the he goats.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 34:16 (WEB)</strong> — “I will seek that which was lost, and will bring back that which was driven away, and will bind up that which was broken, and will strengthen that which was sick; but I will destroy the fat and the strong. I will feed them in justice.”’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 34:15</strong> — I myself will be the shepherd of my sheep, and I will cause them to lie down,” says the Lord Yahweh.</p>
+<p><strong>Ezekiel 34:17</strong> — “As for you, O my flock, the Lord Yahweh says: ‘Behold, I judge between sheep and sheep, the rams and the male goats.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will seek that which was lost
 
 ### Why This Verse
 
@@ -552,14 +1470,41 @@ Shepherd imagery later echoed by Jesus
 ### Chapter Insight
 
 This chapter condemns Israel's false shepherds and promises God's care. The key verse points to the coming Shepherd-King who will tend His flock.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 35
 
-<div class="key-verse">Ezekiel 35:15</div>
+::: {.key-verse}
+**Ezekiel 35:15 (KJV)**
+:::
 
-<div class="identifier">As thou didst rejoice over the inheritance of Israel</div>
+::: {.scripture-text}
+> As thou didst rejoice at the inheritance of the house of Israel, because it was desolate, so will I do unto thee: thou shalt be desolate, O mount Seir, and all Idumea, \[even\] all of it: and they shall know that I \[am\] the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 35:14</strong> — Thus saith the Lord GOD; When the whole earth rejoiceth, I will make thee desolate.</p>
+<p><strong>Ezekiel 36:1</strong> — Also, thou son of man, prophesy unto the mountains of Israel, and say, Ye mountains of Israel, hear the word of the LORD:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 35:15 (WEB)</strong> — As you rejoiced over the inheritance of the house of Israel because it was desolate, so I will do to you. You will be desolate, Mount Seir, and all Edom, even all of it. Then they will know that I am Yahweh.”’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 35:14</strong> — The Lord Yahweh says: “When the whole earth rejoices, I will make you desolate.</p>
+<p><strong>Ezekiel 36:1</strong> — You, son of man, prophesy to the mountains of Israel, and say, “You mountains of Israel, hear Yahweh’s word.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As thou didst rejoice over the inheritance of Israel
 
 ### Why This Verse
 
@@ -568,14 +1513,41 @@ Judgment on Edom
 ### Chapter Insight
 
 This chapter prophesies judgment against Edom. The key verse highlights God's justice toward those who oppose His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 36
 
-<div class="key-verse">Ezekiel 36:26</div>
+::: {.key-verse}
+**Ezekiel 36:26 (KJV)**
+:::
 
-<div class="identifier">A new heart also will I give you</div>
+::: {.scripture-text}
+> A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 36:25</strong> — ¶ Then will I sprinkle clean water upon you, and ye shall be clean: from all your filthiness, and from all your idols, will I cleanse you.</p>
+<p><strong>Ezekiel 36:27</strong> — And I will put my spirit within you, and cause you to walk in my statutes, and ye shall keep my judgments, and do [them].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 36:26 (WEB)</strong> — I will also give you a new heart, and I will put a new spirit within you. I will take away the stony heart out of your flesh, and I will give you a heart of flesh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 36:25</strong> — I will sprinkle clean water on you, and you will be clean. I will cleanse you from all your filthiness and from all your idols.</p>
+<p><strong>Ezekiel 36:27</strong> — I will put my Spirit within you, and cause you to walk in my statutes. You will keep my ordinances and do them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A new heart also will I give you
 
 ### Why This Verse
 
@@ -584,14 +1556,41 @@ One of the most important restoration promises
 ### Chapter Insight
 
 This chapter promises Israel's restoration and spiritual renewal. The key verse foretells God giving His people a new heart and spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 37
 
-<div class="key-verse">Ezekiel 37:5</div>
+::: {.key-verse}
+**Ezekiel 37:5 (KJV)**
+:::
 
-<div class="identifier">I will cause breath to enter into you</div>
+::: {.scripture-text}
+> Thus saith the Lord GOD unto these bones; Behold, I will cause breath to enter into you, and ye shall live:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 37:4</strong> — Again he said unto me, Prophesy upon these bones, and say unto them, O ye dry bones, hear the word of the LORD.</p>
+<p><strong>Ezekiel 37:6</strong> — And I will lay sinews upon you, and will bring up flesh upon you, and cover you with skin, and put breath in you, and ye shall live; and ye shall know that I [am] the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 37:5 (WEB)</strong> — The Lord Yahweh says to these bones: “Behold, I will cause breath to enter into you, and you will live.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 37:4</strong> — Again he said to me, “Prophesy over these bones, and tell them, ‘You dry bones, hear Yahweh’s word.</p>
+<p><strong>Ezekiel 37:6</strong> — I will lay sinews on you, and will bring up flesh on you, and cover you with skin, and put breath in you, and you will live. Then you will know that I am Yahweh.”’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will cause breath to enter into you
 
 ### Why This Verse
 
@@ -600,14 +1599,41 @@ Famous valley of dry bones prophecy
 ### Chapter Insight
 
 This chapter contains the vision of the Valley of Dry Bones. The key verse demonstrates God's power to bring life, restoration, and hope from apparent impossibility.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 38
 
-<div class="key-verse">Ezekiel 38:23</div>
+::: {.key-verse}
+**Ezekiel 38:23 (KJV)**
+:::
 
-<div class="identifier">Thus will I magnify Myself</div>
+::: {.scripture-text}
+> Thus will I magnify myself, and sanctify myself; and I will be known in the eyes of many nations, and they shall know that I \[am\] the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 38:22</strong> — And I will plead against him with pestilence and with blood; and I will rain upon him, and upon his bands, and upon the many people that [are] with him, an overflowing rain, and great hailstones, fire, and brimstone.</p>
+<p><strong>Ezekiel 39:1</strong> — Therefore, thou son of man, prophesy against Gog, and say, Thus saith the Lord GOD; Behold, I [am] against thee, O Gog, the chief prince of Meshech and Tubal:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 38:23 (WEB)</strong> — I will magnify myself and sanctify myself, and I will make myself known in the eyes of many nations. Then they will know that I am Yahweh.”’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 38:22</strong> — I will enter into judgment with him with pestilence and with blood. I will rain on him, on his hordes, and on the many peoples who are with him, torrential rains with great hailstones, fire, and sulfur.</p>
+<p><strong>Ezekiel 39:1</strong> — “You, son of man, prophesy against Gog, and say, ‘The Lord Yahweh says: “Behold, I am against you, Gog, prince of Rosh, Meshech, and Tubal.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thus will I magnify Myself
 
 ### Why This Verse
 
@@ -616,14 +1642,41 @@ God's victory over Gog
 ### Chapter Insight
 
 This chapter introduces the prophecy concerning Gog. The key verse emphasizes God's ultimate victory over hostile nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 39
 
-<div class="key-verse">Ezekiel 39:29</div>
+::: {.key-verse}
+**Ezekiel 39:29 (KJV)**
+:::
 
-<div class="identifier">I have poured out My Spirit</div>
+::: {.scripture-text}
+> Neither will I hide my face any more from them: for I have poured out my spirit upon the house of Israel, saith the Lord GOD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 39:28</strong> — Then shall they know that I [am] the LORD their God, which caused them to be led into captivity among the heathen: but I have gathered them unto their own land, and have left none of them any more there.</p>
+<p><strong>Ezekiel 40:1</strong> — In the five and twentieth year of our captivity, in the beginning of the year, in the tenth [day] of the month, in the fourteenth year after that the city was smitten, in the selfsame day the hand of the LORD was upon me, and brought me thither.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 39:29 (WEB)</strong> — I won’t hide my face from them any more, for I have poured out my Spirit on the house of Israel,’ says the Lord Yahweh.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 39:28</strong> — They will know that I am Yahweh their God, in that I caused them to go into captivity among the nations, and have gathered them to their own land. Then I will leave none of them captive any more.</p>
+<p><strong>Ezekiel 40:1</strong> — In the twenty-fifth year of our captivity, in the beginning of the year, in the tenth day of the month, in the fourteenth year after the city was struck, in the same day, Yahweh’s hand was on me, and he brought me there.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have poured out My Spirit
 
 ### Why This Verse
 
@@ -632,14 +1685,41 @@ Restoration and renewal
 ### Chapter Insight
 
 This chapter continues God's judgment against Gog. The key verse reveals God's purpose of making His holiness known among the nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 40
 
-<div class="key-verse">Ezekiel 40:4</div>
+::: {.key-verse}
+**Ezekiel 40:4 (KJV)**
+:::
 
-<div class="identifier">Declare all that thou seest</div>
+::: {.scripture-text}
+> And the man said unto me, Son of man, behold with thine eyes, and hear with thine ears, and set thine heart upon all that I shall shew thee; for to the intent that I might shew \[them\] unto thee \[art\] thou brought hither: declare all that thou seest to the house of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 40:3</strong> — And he brought me thither, and, behold, [there was] a man, whose appearance [was] like the appearance of brass, with a line of flax in his hand, and a measuring reed; and he stood in the gate.</p>
+<p><strong>Ezekiel 40:5</strong> — And behold a wall on the outside of the house round about, and in the man’s hand a measuring reed of six cubits [long] by the cubit and an hand breadth: so he measured the breadth of the building, one reed; and the height, one reed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 40:4 (WEB)</strong> — The man said to me, “Son of man, see with your eyes, and hear with your ears, and set your heart on all that I will show you; for you have been brought here so that I may show them to you. Declare all that you see to the house of Israel.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 40:3</strong> — He brought me there; and, behold, there was a man whose appearance was like the appearance of bronze, with a line of flax in his hand and a measuring reed; and he stood in the gate.</p>
+<p><strong>Ezekiel 40:5</strong> — Behold, there was a wall on the outside of the house all around, and in the man’s hand a measuring reed six cubits long, of a cubit and a hand width each. So he measured the thickness of the building, one reed; and the height, one reed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Declare all that thou seest
 
 ### Why This Verse
 
@@ -648,14 +1728,41 @@ Vision of the future temple
 ### Chapter Insight
 
 This chapter begins the vision of the future Temple. The key verse emphasizes God's orderly and holy design for worship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 41
 
-<div class="key-verse">Ezekiel 41:4</div>
+::: {.key-verse}
+**Ezekiel 41:4 (KJV)**
+:::
 
-<div class="identifier">This is the most holy place</div>
+::: {.scripture-text}
+> So he measured the length thereof, twenty cubits; and the breadth, twenty cubits, before the temple: and he said unto me, This \[is\] the most holy \[place\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 41:3</strong> — Then went he inward, and measured the post of the door, two cubits; and the door, six cubits; and the breadth of the door, seven cubits.</p>
+<p><strong>Ezekiel 41:5</strong> — After he measured the wall of the house, six cubits; and the breadth of [every] side chamber, four cubits, round about the house on every side.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 41:4 (WEB)</strong> — He measured its length, twenty cubits, and the width, twenty cubits, before the nave. He said to me, “This is the most holy place.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 41:3</strong> — Then he went inward and measured each post of the entrance, two cubits; and the entrance, six cubits; and the width of the entrance, seven cubits.</p>
+<p><strong>Ezekiel 41:5</strong> — Then he measured the wall of the house, six cubits; and the width of every side room, four cubits, all around the house on every side.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* This is the most holy place
 
 ### Why This Verse
 
@@ -664,14 +1771,41 @@ Temple centerpiece
 ### Chapter Insight
 
 This chapter details the structure of the Temple. The key verse highlights the centrality of God's dwelling place.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 42
 
-<div class="key-verse">Ezekiel 42:20</div>
+::: {.key-verse}
+**Ezekiel 42:20 (KJV)**
+:::
 
-<div class="identifier">To make a separation between holy and common</div>
+::: {.scripture-text}
+> He measured it by the four sides: it had a wall round about, five hundred \[reeds\] long, and five hundred broad, to make a separation between the sanctuary and the profane place.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 42:19</strong> — ¶ He turned about to the west side, [and] measured five hundred reeds with the measuring reed.</p>
+<p><strong>Ezekiel 43:1</strong> — Afterward he brought me to the gate, [even] the gate that looketh toward the east:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 42:20 (WEB)</strong> — He measured it on the four sides. It had a wall around it, the length five hundred cubits, and the width five hundred cubits, to make a separation between that which was holy and that which was common.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 42:19</strong> — He turned about to the west side, and measured five hundred reeds with the measuring reed.</p>
+<p><strong>Ezekiel 43:1</strong> — Afterward he brought me to the gate, even the gate that looks toward the east.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* To make a separation between holy and common
 
 ### Why This Verse
 
@@ -680,14 +1814,41 @@ Temple holiness
 ### Chapter Insight
 
 This chapter describes the Temple chambers and sacred spaces. The key verse emphasizes holiness and separation unto God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 43
 
-<div class="key-verse">Ezekiel 43:2</div>
+::: {.key-verse}
+**Ezekiel 43:2 (KJV)**
+:::
 
-<div class="identifier">The glory of the God of Israel came</div>
+::: {.scripture-text}
+> And, behold, the glory of the God of Israel came from the way of the east: and his voice \[was\] like a noise of many waters: and the earth shined with his glory.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 43:1</strong> — Afterward he brought me to the gate, [even] the gate that looketh toward the east:</p>
+<p><strong>Ezekiel 43:3</strong> — And [it was] according to the appearance of the vision which I saw, [even] according to the vision that I saw when I came to destroy the city: and the visions [were] like the vision that I saw by the river Chebar; and I fell upon my face.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 43:2 (WEB)</strong> — Behold, the glory of the God of Israel came from the way of the east. His voice was like the sound of many waters; and the earth was illuminated with his glory.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 43:1</strong> — Afterward he brought me to the gate, even the gate that looks toward the east.</p>
+<p><strong>Ezekiel 43:3</strong> — It was like the appearance of the vision which I saw, even according to the vision that I saw when I came to destroy the city; and the visions were like the vision that I saw by the river Chebar; and I fell on my face.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The glory of the God of Israel came
 
 ### Why This Verse
 
@@ -696,14 +1857,41 @@ Return of God's glory
 ### Chapter Insight
 
 This chapter records the return of God's glory to the Temple. The key verse marks the restoration of God's presence among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 44
 
-<div class="key-verse">Ezekiel 44:23</div>
+::: {.key-verse}
+**Ezekiel 44:23 (KJV)**
+:::
 
-<div class="identifier">Teach My people the difference between holy and profane</div>
+::: {.scripture-text}
+> And they shall teach my people \[the difference\] between the holy and profane, and cause them to discern between the unclean and the clean.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 44:22</strong> — Neither shall they take for their wives a widow, nor her that is put away: but they shall take maidens of the seed of the house of Israel, or a widow that had a priest before.</p>
+<p><strong>Ezekiel 44:24</strong> — And in controversy they shall stand in judgment; [and] they shall judge it according to my judgments: and they shall keep my laws and my statutes in all mine assemblies; and they shall hallow my sabbaths.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 44:23 (WEB)</strong> — They shall teach my people the difference between the holy and the common, and cause them to discern between the unclean and the clean.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 44:22</strong> — They shall not take for their wives a widow, or her who is put away; but they shall take virgins of the offspring of the house of Israel, or a widow who is the widow of a priest.</p>
+<p><strong>Ezekiel 44:24</strong> — “‘“In a controversy they shall stand to judge. They shall judge it according to my ordinances. They shall keep my laws and my statutes in all my appointed feasts. They shall make my Sabbaths holy.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Teach My people the difference between holy and profane
 
 ### Why This Verse
 
@@ -712,14 +1900,41 @@ Priestly responsibility
 ### Chapter Insight
 
 This chapter establishes regulations for worship and priestly service. The key verse emphasizes reverence and holiness in approaching God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 45
 
-<div class="key-verse">Ezekiel 45:9</div>
+::: {.key-verse}
+**Ezekiel 45:9 (KJV)**
+:::
 
-<div class="identifier">Remove violence and spoil</div>
+::: {.scripture-text}
+> ¶ Thus saith the Lord GOD; Let it suffice you, O princes of Israel: remove violence and spoil, and execute judgment and justice, take away your exactions from my people, saith the Lord GOD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 45:8</strong> — In the land shall be his possession in Israel: and my princes shall no more oppress my people; and [the rest of] the land shall they give to the house of Israel according to their tribes.</p>
+<p><strong>Ezekiel 45:10</strong> — Ye shall have just balances, and a just ephah, and a just bath.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 45:9 (WEB)</strong> — “‘The Lord Yahweh says: “Enough, you princes of Israel! Remove violence and plunder, and execute justice and righteousness! Stop dispossessing my people!” says the Lord Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 45:8</strong> — In the land it shall be to him for a possession in Israel. My princes shall no more oppress my people, but they shall give the land to the house of Israel according to their tribes.”</p>
+<p><strong>Ezekiel 45:10</strong> — “You shall have just balances, a just ephah, and a just bath.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Remove violence and spoil
 
 ### Why This Verse
 
@@ -728,14 +1943,41 @@ Call to justice
 ### Chapter Insight
 
 This chapter outlines sacred portions of land and worship practices. The key verse highlights justice and proper stewardship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 46
 
-<div class="key-verse">Ezekiel 46:9</div>
+::: {.key-verse}
+**Ezekiel 46:9 (KJV)**
+:::
 
-<div class="identifier">None shall return by the way he came</div>
+::: {.scripture-text}
+> ¶ But when the people of the land shall come before the LORD in the solemn feasts, he that entereth in by the way of the north gate to worship shall go out by the way of the south gate; and he that entereth by the way of the south gate shall go forth by the way of the north gate: he shall not return by the way of the gate whereby he came in, but shall go forth over against it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 46:8</strong> — And when the prince shall enter, he shall go in by the way of the porch of [that] gate, and he shall go forth by the way thereof.</p>
+<p><strong>Ezekiel 46:10</strong> — And the prince in the midst of them, when they go in, shall go in; and when they go forth, shall go forth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 46:9 (WEB)</strong> — “‘“But when the people of the land come before Yahweh in the appointed feasts, he who enters by the way of the north gate to worship shall go out by the way of the south gate; and he who enters by the way of the south gate shall go out by the way of the north gate. He shall not return by the way of the gate by which he came in, but shall go out straight before him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 46:8</strong> — When the prince enters, he shall go in by the way of the porch of the gate, and he shall go out by its way.</p>
+<p><strong>Ezekiel 46:10</strong> — The prince shall go in with them when they go in. When they go out, he shall go out.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* None shall return by the way he came
 
 ### Why This Verse
 
@@ -744,14 +1986,41 @@ Worship order
 ### Chapter Insight
 
 This chapter describes offerings and worship observances. The key verse emphasizes regular devotion and obedience.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 47
 
-<div class="key-verse">Ezekiel 47:9</div>
+::: {.key-verse}
+**Ezekiel 47:9 (KJV)**
+:::
 
-<div class="identifier">Everything shall live where the river comes</div>
+::: {.scripture-text}
+> And it shall come to pass, \[that\] every thing that liveth, which moveth, whithersoever the rivers shall come, shall live: and there shall be a very great multitude of fish, because these waters shall come thither: for they shall be healed; and every thing shall live whither the river cometh.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 47:8</strong> — Then said he unto me, These waters issue out toward the east country, and go down into the desert, and go into the sea: [which being] brought forth into the sea, the waters shall be healed.</p>
+<p><strong>Ezekiel 47:10</strong> — And it shall come to pass, [that] the fishers shall stand upon it from En-gedi even unto En-eglaim; they shall be a [place] to spread forth nets; their fish shall be according to their kinds, as the fish of the great sea, exceeding many.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 47:9 (WEB)</strong> — It will happen that every living creature which swarms, in every place where the rivers come, will live. Then there will be a very great multitude of fish; for these waters have come there, and the waters of the sea will be healed, and everything will live wherever the river comes.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 47:8</strong> — Then he said to me, “These waters flow out toward the eastern region and will go down into the Arabah. Then they will go toward the sea and flow into the sea which will be made to flow out; and the waters will be healed.</p>
+<p><strong>Ezekiel 47:10</strong> — It will happen that fishermen will stand by it. From En Gedi even to En Eglaim will be a place for the spreading of nets. Their fish will be after their kinds, as the fish of the great sea, exceedingly many.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Everything shall live where the river comes
 
 ### Why This Verse
 
@@ -760,14 +2029,41 @@ River of life vision
 ### Chapter Insight
 
 This chapter contains the vision of the river flowing from the Temple. The key verse portrays God's life-giving blessing flowing outward to bring healing.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 48
 
-<div class="key-verse">Ezekiel 48:35</div>
+::: {.key-verse}
+**Ezekiel 48:35 (KJV)**
+:::
 
-<div class="identifier">The LORD is there</div>
+::: {.scripture-text}
+> \[It was\] round about eighteen thousand \[measures:\] and the name of the city from \[that\] day \[shall be\], The LORD \[is\] there.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezekiel 48:34</strong> — At the west side four thousand and five hundred, [with] their three gates; one gate of Gad, one gate of Asher, one gate of Naphtali.</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezekiel 48:35 (WEB)</strong> — “It shall be eighteen thousand reeds in circumference; and the name of the city from that day shall be, ‘Yahweh is there.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezekiel 48:34</strong> — “At the west side four thousand five hundred reeds, with their three gates: the gate of Gad, one; the gate of Asher, one; the gate of Naphtali, one.</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD is there
 
 ### Why This Verse
 
@@ -776,5 +2072,5 @@ Final message of Ezekiel (Jehovah-Shammah)
 ### Chapter Insight
 
 This chapter concludes with the division of the land and the new city. The key verse declares the city's name: "The LORD Is There."
-:::
+::::
 

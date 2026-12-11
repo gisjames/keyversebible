@@ -10,12 +10,39 @@ title: "Malachi"
 Malachi calls God's people back to covenant faithfulness while anticipating the coming Messenger. The book teaches that wholehearted devotion honors God and prepares the way for His redemption.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Malachi 1:11</div>
+::: {.key-verse}
+**Malachi 1:11 (KJV)**
+:::
 
-<div class="identifier">My name shall be great among the nations</div>
+::: {.scripture-text}
+> For from the rising of the sun even unto the going down of the same my name \[shall be\] great among the Gentiles; and in every place incense \[shall be\] offered unto my name, and a pure offering: for my name \[shall be\] great among the heathen, saith the LORD of hosts.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Malachi 1:10</strong> — Who [is there] even among you that would shut the doors [for nought?] neither do ye kindle [fire] on mine altar for nought. I have no pleasure in you, saith the LORD of hosts, neither will I accept an offering at your hand.</p>
+<p><strong>Malachi 1:12</strong> — ¶ But ye have profaned it, in that ye say, The table of the LORD [is] polluted; and the fruit thereof, [even] his meat, [is] contemptible.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Malachi 1:11 (WEB)</strong> — For from the rising of the sun even to its going down, my name is great among the nations, and in every place incense will be offered to my name, and a pure offering; for my name is great among the nations,” says Yahweh of Armies.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Malachi 1:10</strong> — “Oh that there were one among you who would shut the doors, that you might not kindle fire on my altar in vain! I have no pleasure in you,” says Yahweh of Armies, “neither will I accept an offering at your hand.</p>
+<p><strong>Malachi 1:12</strong> — “But you profane it when you say, ‘Yahweh’s table is polluted, and its fruit, even its food, is contemptible.’</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My name shall be great among the nations
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Universal worship
 ### Chapter Insight
 
 This chapter affirms God's love for Israel while confronting their dishonorable worship. The key verse emphasizes that God deserves sincere honor and wholehearted devotion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Malachi 2:16</div>
+::: {.key-verse}
+**Malachi 2:16 (KJV)**
+:::
 
-<div class="identifier">I hate divorce, saith the LORD</div>
+::: {.scripture-text}
+> For the LORD, the God of Israel, saith that he hateth putting away: for \[one\] covereth violence with his garment, saith the LORD of hosts: therefore take heed to your spirit, that ye deal not treacherously.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Malachi 2:15</strong> — And did not he make one? Yet had he the residue of the spirit. And wherefore one? That he might seek a godly seed. Therefore take heed to your spirit, and let none deal treacherously against the wife of his youth.</p>
+<p><strong>Malachi 2:17</strong> — ¶ Ye have wearied the LORD with your words. Yet ye say, Wherein have we wearied [him?] When ye say, Every one that doeth evil [is] good in the sight of the LORD, and he delighteth in them; or, Where [is] the God of judgment?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Malachi 2:16 (WEB)</strong> — One who hates and divorces”, says Yahweh, the God of Israel, “covers his garment with violence!” says Yahweh of Armies. “Therefore pay attention to your spirit, that you don’t be unfaithful.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Malachi 2:15</strong> — Did he not make you one, although he had the residue of the Spirit? Why one? He sought godly offspring. Therefore take heed to your spirit, and let no one deal treacherously against the wife of his youth.</p>
+<p><strong>Malachi 2:17</strong> — You have wearied Yahweh with your words. Yet you say, “How have we wearied him?” In that you say, “Everyone who does evil is good in Yahweh’s sight, and he delights in them;” or “Where is the God of justice?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I hate divorce, saith the LORD
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Frequently cited marriage passage
 ### Chapter Insight
 
 This chapter rebukes corrupt priests and addresses covenant unfaithfulness in marriage. The key verse highlights God's desire for faithfulness in both worship and relationships.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Malachi 3:10</div>
+::: {.key-verse}
+**Malachi 3:10 (KJV)**
+:::
 
-<div class="identifier">Bring ye all the tithes into the storehouse</div>
+::: {.scripture-text}
+> Bring ye all the tithes into the storehouse, that there may be meat in mine house, and prove me now herewith, saith the LORD of hosts, if I will not open you the windows of heaven, and pour you out a blessing, that \[there shall\] not \[be room\] enough \[to receive it\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Malachi 3:9</strong> — Ye [are] cursed with a curse: for ye have robbed me, [even] this whole nation.</p>
+<p><strong>Malachi 3:11</strong> — And I will rebuke the devourer for your sakes, and he shall not destroy the fruits of your ground; neither shall your vine cast her fruit before the time in the field, saith the LORD of hosts.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Malachi 3:10 (WEB)</strong> — Bring the whole tithe into the storehouse, that there may be food in my house, and test me now in this,” says Yahweh of Armies, “if I will not open you the windows of heaven, and pour you out a blessing, that there will not be enough room for.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Malachi 3:9</strong> — You are cursed with the curse; for you rob me, even this whole nation.</p>
+<p><strong>Malachi 3:11</strong> — I will rebuke the devourer for your sakes, and he shall not destroy the fruits of your ground; neither shall your vine cast its fruit before its time in the field,” says Yahweh of Armies.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Bring ye all the tithes into the storehouse
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Most quoted verse in Malachi
 ### Chapter Insight
 
 This chapter foretells the coming messenger and calls God's people to repentance. The key verse promises God's blessing upon those who faithfully honor Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Malachi 4:2</div>
+::: {.key-verse}
+**Malachi 4:2 (KJV)**
+:::
 
-<div class="identifier">Unto you that fear My name shall the Sun of righteousness arise</div>
+::: {.scripture-text}
+> ¶ But unto you that fear my name shall the Sun of righteousness arise with healing in his wings; and ye shall go forth, and grow up as calves of the stall.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Malachi 4:1</strong> — For, behold, the day cometh, that shall burn as an oven; and all the proud, yea, and all that do wickedly, shall be stubble: and the day that cometh shall burn them up, saith the LORD of hosts, that it shall leave them neither root nor branch.</p>
+<p><strong>Malachi 4:3</strong> — And ye shall tread down the wicked; for they shall be ashes under the soles of your feet in the day that I shall do [this], saith the LORD of hosts.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Malachi 4:2 (WEB)</strong> — But to you who fear my name shall the sun of righteousness arise with healing in its wings. You will go out and leap like calves of the stall.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Malachi 4:1</strong> — “For behold, the day comes, burning like a furnace, when all the proud and all who work wickedness will be stubble. The day that comes will burn them up,” says Yahweh of Armies, “so that it will leave them neither root nor branch.</p>
+<p><strong>Malachi 4:3</strong> — You shall tread down the wicked; for they will be ashes under the soles of your feet in the day that I make,” says Yahweh of Armies.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Unto you that fear My name shall the Sun of righteousness arise
 
 ### Why This Verse
 
@@ -72,5 +180,5 @@ Famous messianic promise
 ### Chapter Insight
 
 This chapter contrasts the fate of the wicked and the righteous and promises the coming of Elijah. The key verse points to the coming day when God's justice and healing will be fully revealed.
-:::
+::::
 

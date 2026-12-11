@@ -10,12 +10,39 @@ title: "2 Timothy"
 2 Timothy encourages believers to remain faithful to God's Word, endure hardship, and finish their race with perseverance.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Timothy 1:7</div>
+::: {.key-verse}
+**2 Timothy 1:7 (KJV)**
+:::
 
-<div class="identifier">God hath not given us the spirit of fear</div>
+::: {.scripture-text}
+> For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Timothy 1:6</strong> — Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands.</p>
+<p><strong>2 Timothy 1:8</strong> — Be not thou therefore ashamed of the testimony of our Lord, nor of me his prisoner: but be thou partaker of the afflictions of the gospel according to the power of God;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Timothy 1:7 (WEB)</strong> — For God didn’t give us a spirit of fear, but of power, love, and self-control.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Timothy 1:6</strong> — For this cause, I remind you that you should stir up the gift of God which is in you through the laying on of my hands.</p>
+<p><strong>2 Timothy 1:8</strong> — Therefore don’t be ashamed of the testimony of our Lord, nor of me his prisoner; but endure hardship for the Good News according to the power of God,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God hath not given us the spirit of fear
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ One of the most quoted encouragement verses
 ### Chapter Insight
 
 This chapter encourages Timothy to remain faithful and courageous in ministry. The key verse emphasizes that God gives believers power, love, and self-discipline rather than fear.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Timothy 2:15</div>
+::: {.key-verse}
+**2 Timothy 2:15 (KJV)**
+:::
 
-<div class="identifier">Study to shew thyself approved unto God</div>
+::: {.scripture-text}
+> Study to shew thyself approved unto God, a workman that needeth not to be ashamed, rightly dividing the word of truth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Timothy 2:14</strong> — Of these things put [them] in remembrance, charging [them] before the Lord that they strive not about words to no profit, [but] to the subverting of the hearers.</p>
+<p><strong>2 Timothy 2:16</strong> — But shun profane [and] vain babblings: for they will increase unto more ungodliness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Timothy 2:15 (WEB)</strong> — Give diligence to present yourself approved by God, a workman who doesn’t need to be ashamed, properly handling the Word of Truth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Timothy 2:14</strong> — Remind them of these things, charging them in the sight of the Lord that they don’t argue about words to no profit, to the subverting of those who hear.</p>
+<p><strong>2 Timothy 2:16</strong> — But shun empty chatter, for it will go further in ungodliness,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Study to shew thyself approved unto God
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Foundational verse on handling Scripture
 ### Chapter Insight
 
 This chapter calls for endurance, diligence, and faithful teaching. The key verse encourages believers to present themselves as approved workers who correctly handle God's Word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Timothy 3:16</div>
+::: {.key-verse}
+**2 Timothy 3:16 (KJV)**
+:::
 
-<div class="identifier">All Scripture is given by inspiration of God</div>
+::: {.scripture-text}
+> All scripture \[is\] given by inspiration of God, and \[is\] profitable for doctrine, for reproof, for correction, for instruction in righteousness:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Timothy 3:15</strong> — And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.</p>
+<p><strong>2 Timothy 3:17</strong> — That the man of God may be perfect, throughly furnished unto all good works.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Timothy 3:16 (WEB)</strong> — Every Scripture is God-breathed and profitable for teaching, for reproof, for correction, and for instruction in righteousness,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Timothy 3:15</strong> — From infancy, you have known the holy Scriptures which are able to make you wise for salvation through faith which is in Christ Jesus.</p>
+<p><strong>2 Timothy 3:17</strong> — that each person who belongs to God may be complete, thoroughly equipped for every good work.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All Scripture is given by inspiration of God
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Key doctrine of Scripture
 ### Chapter Insight
 
 This chapter warns of difficult times and emphasizes the authority of Scripture. The key verse teaches that all Scripture is inspired by God and equips believers for every good work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">2 Timothy 4:7</div>
+::: {.key-verse}
+**2 Timothy 4:7 (KJV)**
+:::
 
-<div class="identifier">I have fought a good fight</div>
+::: {.scripture-text}
+> I have fought a good fight, I have finished \[my\] course, I have kept the faith:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Timothy 4:6</strong> — For I am now ready to be offered, and the time of my departure is at hand.</p>
+<p><strong>2 Timothy 4:8</strong> — Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Timothy 4:7 (WEB)</strong> — I have fought the good fight. I have finished the course. I have kept the faith.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Timothy 4:6</strong> — For I am already being offered, and the time of my departure has come.</p>
+<p><strong>2 Timothy 4:8</strong> — From now on, the crown of righteousness is stored up for me, which the Lord, the righteous judge, will give to me on that day; and not to me only, but also to all those who have loved his appearing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have fought a good fight
 
 ### Why This Verse
 
@@ -72,5 +180,5 @@ Paul's famous farewell
 ### Chapter Insight
 
 This chapter contains Paul's final charge and personal testimony. The key verse highlights finishing the race faithfully and anticipating God's eternal reward.
-:::
+::::
 

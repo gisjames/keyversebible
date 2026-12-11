@@ -10,12 +10,39 @@ title: "Colossians"
 Colossians emphasizes the absolute supremacy and sufficiency of Jesus Christ. Believers are complete in Him and called to live transformed lives.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Colossians 1:16</div>
+::: {.key-verse}
+**Colossians 1:16 (KJV)**
+:::
 
-<div class="identifier">By Him were all things created</div>
+::: {.scripture-text}
+> For by him were all things created, that are in heaven, and that are in earth, visible and invisible, whether \[they be\] thrones, or dominions, or principalities, or powers: all things were created by him, and for him:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Colossians 1:15</strong> — Who is the image of the invisible God, the firstborn of every creature:</p>
+<p><strong>Colossians 1:17</strong> — And he is before all things, and by him all things consist.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Colossians 1:16 (WEB)</strong> — For by him all things were created in the heavens and on the earth, visible things and invisible things, whether thrones or dominions or principalities or powers. All things have been created through him and for him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Colossians 1:15</strong> — He is the image of the invisible God, the firstborn of all creation.</p>
+<p><strong>Colossians 1:17</strong> — He is before all things, and in him all things are held together.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* By Him were all things created
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Christ's supremacy
 ### Chapter Insight
 
 This chapter exalts the supremacy of Christ in creation and redemption. The key verse emphasizes that Christ is preeminent over all things and reconciles believers to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Colossians 2:8</div>
+::: {.key-verse}
+**Colossians 2:8 (KJV)**
+:::
 
-<div class="identifier">Beware lest any man spoil you through philosophy</div>
+::: {.scripture-text}
+> Beware lest any man spoil you through philosophy and vain deceit, after the tradition of men, after the rudiments of the world, and not after Christ.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Colossians 2:7</strong> — Rooted and built up in him, and stablished in the faith, as ye have been taught, abounding therein with thanksgiving.</p>
+<p><strong>Colossians 2:9</strong> — For in him dwelleth all the fulness of the Godhead bodily.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Colossians 2:8 (WEB)</strong> — Be careful that you don’t let anyone rob you through his philosophy and vain deceit, after the tradition of men, after the elemental spirits of the world, and not after Christ.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Colossians 2:7</strong> — rooted and built up in him and established in the faith, even as you were taught, abounding in it in thanksgiving.</p>
+<p><strong>Colossians 2:9</strong> — For in him all the fullness of the Deity dwells bodily,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Beware lest any man spoil you through philosophy
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Warning against false teaching
 ### Chapter Insight
 
 This chapter warns against false teachings and spiritual deception. The key verse teaches that believers are complete in Christ and do not need additional spiritual systems for salvation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Colossians 3:23</div>
+::: {.key-verse}
+**Colossians 3:23 (KJV)**
+:::
 
-<div class="identifier">Whatsoever ye do, do it heartily</div>
+::: {.scripture-text}
+> And what soever ye do, do \[it\] heartily, as to the Lord, and not unto men;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Colossians 3:22</strong> — Servants, obey in all things [your] masters according to the flesh; not with eyeservice, as menpleasers; but in singleness of heart, fearing God:</p>
+<p><strong>Colossians 3:24</strong> — Knowing that of the Lord ye shall receive the reward of the inheritance: for ye serve the Lord Christ.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Colossians 3:23 (WEB)</strong> — And whatever you do, work heartily, as for the Lord and not for men,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Colossians 3:22</strong> — Servants, obey in all things those who are your masters according to the flesh, not just when they are looking, as men pleasers, but in singleness of heart, fearing God.</p>
+<p><strong>Colossians 3:24</strong> — knowing that from the Lord you will receive the reward of the inheritance; for you serve the Lord Christ.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Whatsoever ye do, do it heartily
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Work as worship
 ### Chapter Insight
 
 This chapter calls believers to live according to their new identity in Christ. The key verse encourages setting one's mind on heavenly realities and putting on Christlike character.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Colossians 4:6</div>
+::: {.key-verse}
+**Colossians 4:6 (KJV)**
+:::
 
-<div class="identifier">Let your speech be always with grace</div>
+::: {.scripture-text}
+> Let your speech \[be\] alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Colossians 4:5</strong> — Walk in wisdom toward them that are without, redeeming the time.</p>
+<p><strong>Colossians 4:7</strong> — All my state shall Tychicus declare unto you, [who is] a beloved brother, and a faithful minister and fellowservant in the Lord:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Colossians 4:6 (WEB)</strong> — Let your speech always be with grace, seasoned with salt, that you may know how you ought to answer each one.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Colossians 4:5</strong> — Walk in wisdom toward those who are outside, redeeming the time.</p>
+<p><strong>Colossians 4:7</strong> — All my affairs will be made known to you by Tychicus, the beloved brother, faithful servant, and fellow bondservant in the Lord.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let your speech be always with grace
 
 ### Why This Verse
 
@@ -72,5 +180,5 @@ Christian witness
 ### Chapter Insight
 
 This chapter provides practical instructions for prayer, witness, and relationships. The key verse emphasizes wisdom and grace in interactions with others.
-:::
+::::
 

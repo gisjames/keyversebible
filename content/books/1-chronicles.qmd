@@ -10,12 +10,39 @@ title: "1 Chronicles"
 1 Chronicles reviews Israel's history with emphasis on David, worship, and God's covenant promises. The book encourages God's people to remain faithful in worship and trust His enduring purposes.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 Chronicles 1:1</div>
+::: {.key-verse}
+**1 Chronicles 1:1 (KJV)**
+:::
 
-<div class="identifier">Adam</div>
+::: {.scripture-text}
+> Adam, Sheth, Enosh,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p class="context-boundary">No preceding verse in this book.</p>
+<p><strong>1 Chronicles 1:2</strong> — Kenan, Mahalaleel, Jered,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 1:1 (WEB)</strong> — Adam, Seth, Enosh,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p class="context-boundary">No preceding verse in this book.</p>
+<p><strong>1 Chronicles 1:2</strong> — Kenan, Mahalalel, Jared,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Adam
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Opening of biblical genealogy
 ### Chapter Insight
 
 This chapter traces humanity's genealogy from Adam to the nations. The key verse emphasizes God's sovereign oversight of history and peoples.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 Chronicles 2:55</div>
+::: {.key-verse}
+**1 Chronicles 2:55 (KJV)**
+:::
 
-<div class="identifier">Families of the scribes</div>
+::: {.scripture-text}
+> And the families of the scribes which dwelt at Jabez; the Tirathites, the Shimeathites, \[and\] Suchathites. These \[are\] the Kenites that came of Hemath, the father of the house of Rechab.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 2:54</strong> — The sons of Salma; Beth-lehem, and the Netophathites, Ataroth, the house of Joab, and half of the Manahethites, the Zorites.</p>
+<p><strong>1 Chronicles 3:1</strong> — Now these were the sons of David, which were born unto him in Hebron; the firstborn Amnon, of Ahinoam the Jezreelitess; the second Daniel, of Abigail the Carmelitess:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 2:55 (WEB)</strong> — The families of scribes who lived at Jabez: the Tirathites, the Shimeathites, and the Sucathites. These are the Kenites who came from Hammath, the father of the house of Rechab.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 2:54</strong> — The sons of Salma: Bethlehem, the Netophathites, Atroth Beth Joab, and half of the Manahathites, the Zorites.</p>
+<p><strong>1 Chronicles 3:1</strong> — Now these were the sons of David, who were born to him in Hebron: the firstborn, Amnon, of Ahinoam the Jezreelitess; the second, Daniel, of Abigail the Carmelitess;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Families of the scribes
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Memorable genealogical note
 ### Chapter Insight
 
 This chapter records the genealogy of Judah. The key verse highlights the tribe through which God's covenant promises would unfold.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 Chronicles 3:17</div>
+::: {.key-verse}
+**1 Chronicles 3:17 (KJV)**
+:::
 
-<div class="identifier">Jeconiah's descendants</div>
+::: {.scripture-text}
+> ¶ And the sons of Jeconiah; Assir, Salathiel his son,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 3:16</strong> — And the sons of Jehoiakim: Jeconiah his son, Zedekiah his son.</p>
+<p><strong>1 Chronicles 3:18</strong> — Malchiram also, and Pedaiah, and Shenazar, Jecamiah, Hoshama, and Nedabiah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 3:17 (WEB)</strong> — The sons of Jeconiah, the captive: Shealtiel his son,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 3:16</strong> — The sons of Jehoiakim: Jeconiah his son, and Zedekiah his son.</p>
+<p><strong>1 Chronicles 3:18</strong> — Malchiram, Pedaiah, Shenazzar, Jekamiah, Hoshama, and Nedabiah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Jeconiah's descendants
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Messianic genealogy importance
 ### Chapter Insight
 
 This chapter traces the royal line of David. The key verse emphasizes God's preservation of the Davidic dynasty.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 Chronicles 4:10</div>
+::: {.key-verse}
+**1 Chronicles 4:10 (KJV)**
+:::
 
-<div class="identifier">Prayer of Jabez</div>
+::: {.scripture-text}
+> And Jabez called on the God of Israel, saying, Oh that thou wouldest bless me indeed, and enlarge my coast, and that thine hand might be with me, and that thou wouldest keep \[me\] from evil, that it may not grieve me! And God granted him that which he requested.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 4:9</strong> — ¶ And Jabez was more honourable than his brethren: and his mother called his name Jabez, saying, Because I bare him with sorrow.</p>
+<p><strong>1 Chronicles 4:11</strong> — ¶ And Chelub the brother of Shuah begat Mehir, which [was] the father of Eshton.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 4:10 (WEB)</strong> — Jabez called on the God of Israel, saying, “Oh that you would bless me indeed, and enlarge my border! May your hand be with me, and may you keep me from evil, that I may not cause pain!” God granted him that which he requested.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 4:9</strong> — Jabez was more honorable than his brothers. His mother named him Jabez, saying, “Because I bore him with sorrow.”</p>
+<p><strong>1 Chronicles 4:11</strong> — Chelub the brother of Shuhah became the father of Mehir, who was the father of Eshton.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Prayer of Jabez
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Most famous verse in Chronicles
 ### Chapter Insight
 
 This chapter continues genealogies and includes the prayer of Jabez. The key verse highlights dependence upon God's blessing and guidance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 Chronicles 5:20</div>
+::: {.key-verse}
+**1 Chronicles 5:20 (KJV)**
+:::
 
-<div class="identifier">They cried to God in battle</div>
+::: {.scripture-text}
+> And they were helped against them, and the Hagarites were delivered into their hand, and all that \[were\] with them: for they cried to God in the battle, and he was intreated of them; because they put their trust in him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 5:19</strong> — And they made war with the Hagarites, with Jetur, and Nephish, and Nodab.</p>
+<p><strong>1 Chronicles 5:21</strong> — And they took away their cattle; of their camels fifty thousand, and of sheep two hundred and fifty thousand, and of asses two thousand, and of men an hundred thousand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 5:20 (WEB)</strong> — They were helped against them, and the Hagrites were delivered into their hand, and all who were with them; for they cried to God in the battle, and he answered them because they put their trust in him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 5:19</strong> — They made war with the Hagrites, with Jetur, and Naphish, and Nodab.</p>
+<p><strong>1 Chronicles 5:21</strong> — They took away their livestock: of their camels fifty thousand, and of sheep two hundred fifty thousand, and of donkeys two thousand, and of men one hundred thousand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They cried to God in battle
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Victory through dependence
 ### Chapter Insight
 
 This chapter records the genealogies of the eastern tribes. The key verse emphasizes that victory comes through trust in God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">1 Chronicles 6:31</div>
+::: {.key-verse}
+**1 Chronicles 6:31 (KJV)**
+:::
 
-<div class="identifier">David appointed singers</div>
+::: {.scripture-text}
+> And these \[are they\] whom David set over the service of song in the house of the LORD, after that the ark had rest.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 6:30</strong> — Shimea his son, Haggiah his son, Asaiah his son.</p>
+<p><strong>1 Chronicles 6:32</strong> — And they ministered before the dwelling place of the tabernacle of the congregation with singing, until Solomon had built the house of the LORD in Jerusalem: and [then] they waited on their office according to their order.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 6:31 (WEB)</strong> — These are they whom David set over the service of song in Yahweh’s house after the ark came to rest there.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 6:30</strong> — Shimea his son, Haggiah his son, Asaiah his son.</p>
+<p><strong>1 Chronicles 6:32</strong> — They ministered with song before the tabernacle of the Tent of Meeting until Solomon had built Yahweh’s house in Jerusalem. They performed the duties of their office according to their order.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David appointed singers
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Beginning of temple music emphasis
 ### Chapter Insight
 
 This chapter traces the lineage and duties of the Levites. The key verse highlights the importance of worship and service before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">1 Chronicles 7:23</div>
+::: {.key-verse}
+**1 Chronicles 7:23 (KJV)**
+:::
 
-<div class="identifier">He called his name Beriah</div>
+::: {.scripture-text}
+> ¶ And when he went in to his wife, she conceived, and bare a son, and he called his name Beriah, because it went evil with his house.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 7:22</strong> — And Ephraim their father mourned many days, and his brethren came to comfort him.</p>
+<p><strong>1 Chronicles 7:24</strong> — (And his daughter [was] Sherah, who built Beth-horon the nether, and the upper, and Uzzen-sherah.)</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 7:23 (WEB)</strong> — He went in to his wife, and she conceived and bore a son, and he named him Beriah, because there was trouble with his house.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 7:22</strong> — Ephraim their father mourned many days, and his brothers came to comfort him.</p>
+<p><strong>1 Chronicles 7:24</strong> — His daughter was Sheerah, who built Beth Horon the lower and the upper, and Uzzen Sheerah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He called his name Beriah
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Notable family account
 ### Chapter Insight
 
 This chapter records genealogies of several northern tribes. The key verse demonstrates God's preservation of His covenant people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">1 Chronicles 8:33</div>
+::: {.key-verse}
+**1 Chronicles 8:33 (KJV)**
+:::
 
-<div class="identifier">Saul begat Jonathan</div>
+::: {.scripture-text}
+> ¶ And Ner begat Kish, and Kish begat Saul, and Saul begat Jonathan, and Malchi-shua, and Abinadab, and Esh-baal.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 8:32</strong> — And Mikloth begat Shimeah. And these also dwelt with their brethren in Jerusalem, over against them.</p>
+<p><strong>1 Chronicles 8:34</strong> — And the son of Jonathan [was] Merib-baal; and Merib-baal begat Micah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 8:33 (WEB)</strong> — Ner became the father of Kish. Kish became the father of Saul. Saul became the father of Jonathan, Malchishua, Abinadab, and Eshbaal.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 8:32</strong> — and Mikloth, who became the father of Shimeah. They also lived with their families in Jerusalem, near their relatives.</p>
+<p><strong>1 Chronicles 8:34</strong> — The son of Jonathan was Merib-baal. Merib-baal became the father of Micah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Saul begat Jonathan
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Links genealogy to kingdom history
 ### Chapter Insight
 
 This chapter focuses on the tribe of Benjamin. The key verse prepares for the introduction of Saul's family line.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">1 Chronicles 9:22</div>
+::: {.key-verse}
+**1 Chronicles 9:22 (KJV)**
+:::
 
-<div class="identifier">Chosen gatekeepers</div>
+::: {.scripture-text}
+> All these \[which were\] chosen to be porters in the gates \[were\] two hundred and twelve. These were reckoned by their genealogy in their villages, whom David and Samuel the seer did ordain in their set office.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 9:21</strong> — [And] Zechariah the son of Meshelemiah [was] porter of the door of the tabernacle of the congregation.</p>
+<p><strong>1 Chronicles 9:23</strong> — So they and their children [had] the oversight of the gates of the house of the LORD, [namely], the house of the tabernacle, by wards.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 9:22 (WEB)</strong> — All these who were chosen to be gatekeepers in the thresholds were two hundred twelve. These were listed by genealogy in their villages, whom David and Samuel the seer ordained in their office of trust.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 9:21</strong> — Zechariah the son of Meshelemiah was gatekeeper of the door of the Tent of Meeting.</p>
+<p><strong>1 Chronicles 9:23</strong> — So they and their children had the oversight of the gates of Yahweh’s house, even the house of the tent, as guards.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Chosen gatekeepers
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Temple service emphasis
 ### Chapter Insight
 
 This chapter records those who returned from exile and served in Jerusalem. The key verse emphasizes restoration and renewed worship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">1 Chronicles 10:13</div>
+::: {.key-verse}
+**1 Chronicles 10:13 (KJV)**
+:::
 
-<div class="identifier">Saul died for his transgression</div>
+::: {.scripture-text}
+> ¶ So Saul died for his transgression which he committed against the LORD, \[even\] against the word of the LORD, which he kept not, and also for asking \[counsel\] of \[one that had\] a familiar spirit, to enquire \[of it;\]
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 10:12</strong> — They arose, all the valiant men, and took away the body of Saul, and the bodies of his sons, and brought them to Jabesh, and buried their bones under the oak in Jabesh, and fasted seven days.</p>
+<p><strong>1 Chronicles 10:14</strong> — And enquired not of the LORD: therefore he slew him, and turned the kingdom unto David the son of Jesse.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 10:13 (WEB)</strong> — So Saul died for his trespass which he committed against Yahweh, because of Yahweh’s word, which he didn’t keep, and also because he asked counsel of one who had a familiar spirit, to inquire,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 10:12</strong> — all the valiant men arose and took away the body of Saul and the bodies of his sons, and brought them to Jabesh, and buried their bones under the oak in Jabesh, and fasted seven days.</p>
+<p><strong>1 Chronicles 10:14</strong> — and didn’t inquire of Yahweh. Therefore he killed him, and turned the kingdom over to David the son of Jesse.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Saul died for his transgression
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Divine explanation of Saul's death
 ### Chapter Insight
 
 This chapter recounts Saul's death. The key verse explains that Saul's downfall resulted from unfaithfulness to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">1 Chronicles 11:9</div>
+::: {.key-verse}
+**1 Chronicles 11:9 (KJV)**
+:::
 
-<div class="identifier">David waxed greater and greater</div>
+::: {.scripture-text}
+> So David waxed greater and greater: for the LORD of hosts \[was\] with him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 11:8</strong> — And he built the city round about, even from Millo round about: and Joab repaired the rest of the city.</p>
+<p><strong>1 Chronicles 11:10</strong> — ¶ These also [are] the chief of the mighty men whom David had, who strengthened themselves with him in his kingdom, [and] with all Israel, to make him king, according to the word of the LORD concerning Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 11:9 (WEB)</strong> — David grew greater and greater, for Yahweh of Armies was with him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 11:8</strong> — He built the city all around, from Millo even around; and Joab repaired the rest of the city.</p>
+<p><strong>1 Chronicles 11:10</strong> — Now these are the chief of the mighty men whom David had, who showed themselves strong with him in his kingdom, together with all Israel, to make him king, according to Yahweh’s word concerning Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David waxed greater and greater
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Summary of David's rise
 ### Chapter Insight
 
 This chapter records David's rise as king over all Israel. The key verse highlights God's establishment of David according to His promise.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">1 Chronicles 12:32</div>
+::: {.key-verse}
+**1 Chronicles 12:32 (KJV)**
+:::
 
-<div class="identifier">Men who understood the times</div>
+::: {.scripture-text}
+> And of the children of Issachar, \[which were men\] that had understanding of the times, to know what Israel ought to do; the heads of them \[were\] two hundred; and all their brethren \[were\] at their commandment.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 12:31</strong> — And of the half tribe of Manasseh eighteen thousand, which were expressed by name, to come and make David king.</p>
+<p><strong>1 Chronicles 12:33</strong> — Of Zebulun, such as went forth to battle, expert in war, with all instruments of war, fifty thousand, which could keep rank: [they were] not of double heart.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 12:32 (WEB)</strong> — Of the children of Issachar, men who had understanding of the times, to know what Israel ought to do, their heads were two hundred; and all their brothers were at their command.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 12:31</strong> — Of the half-tribe of Manasseh: eighteen thousand, who were mentioned by name, to come and make David king.</p>
+<p><strong>1 Chronicles 12:33</strong> — Of Zebulun, such as were able to go out in the army, who could set the battle in array with all kinds of instruments of war: fifty thousand who could command and were not of double heart.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Men who understood the times
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Frequently quoted leadership verse
 ### Chapter Insight
 
 This chapter lists those who supported David. The key verse emphasizes unity in advancing God's purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">1 Chronicles 13:10</div>
+::: {.key-verse}
+**1 Chronicles 13:10 (KJV)**
+:::
 
-<div class="identifier">Uzzah put forth his hand</div>
+::: {.scripture-text}
+> And the anger of the LORD was kindled against Uzza, and he smote him, because he put his hand to the ark: and there he died before God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 13:9</strong> — ¶ And when they came unto the threshingfloor of Chidon, Uzza put forth his hand to hold the ark; for the oxen stumbled.</p>
+<p><strong>1 Chronicles 13:11</strong> — And David was displeased, because the LORD had made a breach upon Uzza: wherefore that place is called Perez-uzza to this day.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 13:10 (WEB)</strong> — Yahweh’s anger burned against Uzza, and he struck him because he put his hand on the ark; and he died there before God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 13:9</strong> — When they came to Chidon’s threshing floor, Uzza put out his hand to hold the ark, for the oxen stumbled.</p>
+<p><strong>1 Chronicles 13:11</strong> — David was displeased, because Yahweh had broken out against Uzza. He called that place Perez Uzza, to this day.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Uzzah put forth his hand
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Reverence for God's holiness
 ### Chapter Insight
 
 This chapter records the unsuccessful attempt to move the ark. The key verse highlights the importance of approaching God according to His instructions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">1 Chronicles 14:11</div>
+::: {.key-verse}
+**1 Chronicles 14:11 (KJV)**
+:::
 
-<div class="identifier">God has broken through my enemies</div>
+::: {.scripture-text}
+> So they came up to Baal-perazim; and David smote them there. Then David said, God hath broken in upon mine enemies by mine hand like the breaking forth of waters: therefore they called the name of that place Baal-perazim.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 14:10</strong> — And David enquired of God, saying, Shall I go up against the Philistines? and wilt thou deliver them into mine hand? And the LORD said unto him, Go up; for I will deliver them into thine hand.</p>
+<p><strong>1 Chronicles 14:12</strong> — And when they had left their gods there, David gave a commandment, and they were burned with fire.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 14:11 (WEB)</strong> — So they came up to Baal Perazim, and David defeated them there. David said, “God has broken my enemies by my hand, like waters breaking out.” Therefore they called the name of that place Baal Perazim.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 14:10</strong> — David inquired of God, saying, “Shall I go up against the Philistines? Will you deliver them into my hand?” Yahweh said to him, “Go up; for I will deliver them into your hand.”</p>
+<p><strong>1 Chronicles 14:12</strong> — They left their gods there; and David gave a command, and they were burned with fire.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God has broken through my enemies
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Baal-perazim
 ### Chapter Insight
 
 This chapter describes David's victories and growing kingdom. The key verse emphasizes that God established David for the sake of His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">1 Chronicles 15:13</div>
+::: {.key-verse}
+**1 Chronicles 15:13 (KJV)**
+:::
 
-<div class="identifier">We sought Him not after the due order</div>
+::: {.scripture-text}
+> For because ye \[did it\] not at the first, the LORD our God made a breach upon us, for that we sought him not after the due order.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 15:12</strong> — And said unto them, Ye [are] the chief of the fathers of the Levites: sanctify yourselves, [both] ye and your brethren, that ye may bring up the ark of the LORD God of Israel unto [the place that] I have prepared for it.</p>
+<p><strong>1 Chronicles 15:14</strong> — So the priests and the Levites sanctified themselves to bring up the ark of the LORD God of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 15:13 (WEB)</strong> — For because you didn’t carry it at first, Yahweh our God broke out in anger against us, because we didn’t seek him according to the ordinance.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 15:12</strong> — and said to them, “You are the heads of the fathers’ households of the Levites. Sanctify yourselves, both you and your brothers, that you may bring the ark of Yahweh, the God of Israel, up to the place that I have prepared for it.</p>
+<p><strong>1 Chronicles 15:14</strong> — So the priests and the Levites sanctified themselves to bring up the ark of Yahweh, the God of Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We sought Him not after the due order
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Lesson from Uzzah incident
 ### Chapter Insight
 
 This chapter records the proper transport of the ark. The key verse demonstrates worship carried out in obedience to God's commands.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">1 Chronicles 16:11</div>
+::: {.key-verse}
+**1 Chronicles 16:11 (KJV)**
+:::
 
-<div class="identifier">Seek the LORD and His strength</div>
+::: {.scripture-text}
+> Seek the LORD and his strength, seek his face continually.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 16:10</strong> — Glory ye in his holy name: let the heart of them rejoice that seek the LORD.</p>
+<p><strong>1 Chronicles 16:12</strong> — Remember his marvellous works that he hath done, his wonders, and the judgments of his mouth;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 16:11 (WEB)</strong> — Seek Yahweh and his strength. Seek his face forever more.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 16:10</strong> — Glory in his holy name. Let the heart of those who seek Yahweh rejoice.</p>
+<p><strong>1 Chronicles 16:12</strong> — Remember his marvelous works that he has done, his wonders, and the judgments of his mouth,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seek the LORD and His strength
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Widely quoted worship verse
 ### Chapter Insight
 
 This chapter celebrates the ark's arrival in Jerusalem. The key verse calls God's people to remember and proclaim His works.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">1 Chronicles 17:14</div>
+::: {.key-verse}
+**1 Chronicles 17:14 (KJV)**
+:::
 
-<div class="identifier">I will establish him forever</div>
+::: {.scripture-text}
+> But I will settle him in mine house and in my kingdom for ever: and his throne shall be established for evermore.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 17:13</strong> — I will be his father, and he shall be my son: and I will not take my mercy away from him, as I took [it] from [him] that was before thee:</p>
+<p><strong>1 Chronicles 17:15</strong> — According to all these words, and according to all this vision, so did Nathan speak unto David.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 17:14 (WEB)</strong> — but I will settle him in my house and in my kingdom forever. His throne will be established forever.”’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 17:13</strong> — I will be his father, and he will be my son. I will not take my loving kindness away from him, as I took it from him who was before you;</p>
+<p><strong>1 Chronicles 17:15</strong> — According to all these words, and according to all this vision, so Nathan spoke to David.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will establish him forever
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Davidic covenant reaffirmed
 ### Chapter Insight
 
 This chapter records God's covenant with David. The key verse promises an enduring kingdom and points to the coming Messiah.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">1 Chronicles 18:14</div>
+::: {.key-verse}
+**1 Chronicles 18:14 (KJV)**
+:::
 
-<div class="identifier">David executed judgment and justice</div>
+::: {.scripture-text}
+> ¶ So David reigned over all Israel, and executed judgment and justice among all his people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 18:13</strong> — ¶ And he put garrisons in Edom; and all the Edomites became David’s servants. Thus the LORD preserved David whithersoever he went.</p>
+<p><strong>1 Chronicles 18:15</strong> — And Joab the son of Zeruiah [was] over the host; and Jehoshaphat the son of Ahilud, recorder.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 18:14 (WEB)</strong> — David reigned over all Israel; and he executed justice and righteousness for all his people.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 18:13</strong> — He put garrisons in Edom; and all the Edomites became servants to David. Yahweh gave victory to David wherever he went.</p>
+<p><strong>1 Chronicles 18:15</strong> — Joab the son of Zeruiah was over the army; Jehoshaphat the son of Ahilud was recorder;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David executed judgment and justice
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Summary of righteous rule
 ### Chapter Insight
 
 This chapter summarizes David's military victories. The key verse emphasizes that the Lord gave victory wherever David went.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">1 Chronicles 19:13</div>
+::: {.key-verse}
+**1 Chronicles 19:13 (KJV)**
+:::
 
-<div class="identifier">Be strong and let us behave ourselves valiantly</div>
+::: {.scripture-text}
+> Be of good courage, and let us behave ourselves valiantly for our people, and for the cities of our God: and let the LORD do \[that which is\] good in his sight.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 19:12</strong> — And he said, If the Syrians be too strong for me, then thou shalt help me: but if the children of Ammon be too strong for thee, then I will help thee.</p>
+<p><strong>1 Chronicles 19:14</strong> — So Joab and the people that [were] with him drew nigh before the Syrians unto the battle; and they fled before him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 19:13 (WEB)</strong> — Be courageous, and let’s be strong for our people and for the cities of our God. May Yahweh do that which seems good to him.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 19:12</strong> — He said, “If the Syrians are too strong for me, then you are to help me; but if the children of Ammon are too strong for you, then I will help you.</p>
+<p><strong>1 Chronicles 19:14</strong> — So Joab and the people who were with him came near to the front of the Syrians to the battle; and they fled before him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be strong and let us behave ourselves valiantly
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Joab's exhortation
 ### Chapter Insight
 
 This chapter records conflict with Ammon and Syria. The key verse highlights courage and trust in God's sovereignty.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">1 Chronicles 20:8</div>
+::: {.key-verse}
+**1 Chronicles 20:8 (KJV)**
+:::
 
-<div class="identifier">These were born to the giant</div>
+::: {.scripture-text}
+> These were born unto the giant in Gath; and they fell by the hand of David, and by the hand of his servants.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 20:7</strong> — But when he defied Israel, Jonathan the son of Shimea David’s brother slew him.</p>
+<p><strong>1 Chronicles 21:1</strong> — And Satan stood up against Israel, and provoked David to number Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 20:8 (WEB)</strong> — These were born to the giant in Gath; and they fell by the hand of David and by the hand of his servants.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 20:7</strong> — When he defied Israel, Jonathan the son of Shimea, David’s brother, killed him.</p>
+<p><strong>1 Chronicles 21:1</strong> — Satan stood up against Israel, and moved David to take a census of Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* These were born to the giant
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Closing victory summary
 ### Chapter Insight
 
 This chapter continues David's military successes. The key verse demonstrates God's faithfulness in securing victory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">1 Chronicles 21:13</div>
+::: {.key-verse}
+**1 Chronicles 21:13 (KJV)**
+:::
 
-<div class="identifier">Let me fall into the hand of the LORD</div>
+::: {.scripture-text}
+> And David said unto Gad, I am in a great strait: let me fall now into the hand of the LORD; for very great \[are\] his mercies: but let me not fall into the hand of man.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 21:12</strong> — Either three years’ famine; or three months to be destroyed before thy foes, while that the sword of thine enemies overtaketh [thee;] or else three days the sword of the LORD, even the pestilence, in the land, and the angel of the LORD destroying throughout all the coasts of Israel. Now therefore advise thyself what word I shall bring again to him that sent me.</p>
+<p><strong>1 Chronicles 21:14</strong> — ¶ So the LORD sent pestilence upon Israel: and there fell of Israel seventy thousand men.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 21:13 (WEB)</strong> — David said to Gad, “I am in distress. Let me fall, I pray, into Yahweh’s hand, for his mercies are very great. Don’t let me fall into man’s hand.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 21:12</strong> — either three years of famine; or three months to be consumed before your foes, while the sword of your enemies overtakes you; or else three days of the sword of Yahweh, even pestilence in the land, and Yahweh’s angel destroying throughout all the borders of Israel. Now therefore consider what answer I shall return to him who sent me.’”</p>
+<p><strong>1 Chronicles 21:14</strong> — So Yahweh sent a pestilence on Israel, and seventy thousand men of Israel fell.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let me fall into the hand of the LORD
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ David's repentance
 ### Chapter Insight
 
 This chapter recounts David's census and repentance. The key verse emphasizes reliance upon God's mercy rather than human strength.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">1 Chronicles 22:13</div>
+::: {.key-verse}
+**1 Chronicles 22:13 (KJV)**
+:::
 
-<div class="identifier">Be strong and of good courage</div>
+::: {.scripture-text}
+> Then shalt thou prosper, if thou takest heed to fulfil the statutes and judgments which the LORD charged Moses with concerning Israel: be strong, and of good courage; dread not, nor be dismayed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 22:12</strong> — Only the LORD give thee wisdom and understanding, and give thee charge concerning Israel, that thou mayest keep the law of the LORD thy God.</p>
+<p><strong>1 Chronicles 22:14</strong> — Now, behold, in my trouble I have prepared for the house of the LORD an hundred thousand talents of gold, and a thousand thousand talents of silver; and of brass and iron without weight; for it is in abundance: timber also and stone have I prepared; and thou mayest add thereto.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 22:13 (WEB)</strong> — Then you will prosper, if you observe to do the statutes and the ordinances which Yahweh gave Moses concerning Israel. Be strong and courageous. Don’t be afraid and don’t be dismayed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 22:12</strong> — May Yahweh give you discretion and understanding, and put you in charge of Israel, so that you may keep the law of Yahweh your God.</p>
+<p><strong>1 Chronicles 22:14</strong> — Now, behold, in my affliction I have prepared for Yahweh’s house one hundred thousand talents of gold, one million talents of silver, and bronze and iron without weight; for it is in abundance. I have also prepared timber and stone; and you may add to them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be strong and of good courage
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ David's charge to Solomon
 ### Chapter Insight
 
 This chapter records David's preparations for the Temple. The key verse highlights devotion to God's future work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">1 Chronicles 23:30</div>
+::: {.key-verse}
+**1 Chronicles 23:30 (KJV)**
+:::
 
-<div class="identifier">Praise and thank the LORD morning and evening</div>
+::: {.scripture-text}
+> And to stand every morning to thank and praise the LORD, and likewise at even;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 23:29</strong> — Both for the shewbread, and for the fine flour for meat offering, and for the unleavened cakes, and for [that which is baked in] the pan, and for that which is fried, and for all manner of measure and size;</p>
+<p><strong>1 Chronicles 23:31</strong> — And to offer all burnt sacrifices unto the LORD in the sabbaths, in the new moons, and on the set feasts, by number, according to the order commanded unto them, continually before the LORD:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 23:30 (WEB)</strong> — and to stand every morning to thank and praise Yahweh, and likewise in the evening;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 23:29</strong> — for the show bread also, and for the fine flour for a meal offering, whether of unleavened wafers, or of that which is baked in the pan, or of that which is soaked, and for all measurements of quantity and size;</p>
+<p><strong>1 Chronicles 23:31</strong> — and to offer all burnt offerings to Yahweh on the Sabbaths, on the new moons, and on the set feasts, in number according to the ordinance concerning them, continually before Yahweh;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Praise and thank the LORD morning and evening
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Worship duty
 ### Chapter Insight
 
 This chapter organizes the Levites for Temple service. The key verse emphasizes orderly worship and faithful stewardship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">1 Chronicles 24:19</div>
+::: {.key-verse}
+**1 Chronicles 24:19 (KJV)**
+:::
 
-<div class="identifier">Order of priestly service</div>
+::: {.scripture-text}
+> These \[were\] the orderings of them in their service to come into the house of the LORD, according to their manner, under Aaron their father, as the LORD God of Israel had commanded him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 24:18</strong> — The three and twentieth to Delaiah, the four and twentieth to Maaziah.</p>
+<p><strong>1 Chronicles 24:20</strong> — ¶ And the rest of the sons of Levi [were these:] Of the sons of Amram; Shubael: of the sons of Shubael; Jehdeiah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 24:19 (WEB)</strong> — This was their ordering in their service, to come into Yahweh’s house according to the ordinance given to them by Aaron their father, as Yahweh, the God of Israel, had commanded him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 24:18</strong> — the twenty-third to Delaiah, and the twenty-fourth to Maaziah.</p>
+<p><strong>1 Chronicles 24:20</strong> — Of the rest of the sons of Levi: of the sons of Amram, Shubael; of the sons of Shubael, Jehdeiah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Order of priestly service
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Organization of priesthood
 ### Chapter Insight
 
 This chapter arranges the priestly divisions. The key verse demonstrates God's order in ministry and worship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">1 Chronicles 25:7</div>
+::: {.key-verse}
+**1 Chronicles 25:7 (KJV)**
+:::
 
-<div class="identifier">Trained in singing unto the LORD</div>
+::: {.scripture-text}
+> So the number of them, with their brethren that were instructed in the songs of the LORD, \[even\] all that were cunning, was two hundred fourscore and eight.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 25:6</strong> — All these [were] under the hands of their father for song [in] the house of the LORD, with cymbals, psalteries, and harps, for the service of the house of God, according to the king’s order to Asaph, Jeduthun, and Heman.</p>
+<p><strong>1 Chronicles 25:8</strong> — ¶ And they cast lots, ward against [ward], as well the small as the great, the teacher as the scholar.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 25:7 (WEB)</strong> — The number of them, with their brothers who were instructed in singing to Yahweh, even all who were skillful, was two hundred eighty-eight.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 25:6</strong> — All these were under the hands of their father for song in Yahweh’s house, with cymbals, stringed instruments, and harps, for the service of God’s house: Asaph, Jeduthun, and Heman being under the order of the king.</p>
+<p><strong>1 Chronicles 25:8</strong> — They cast lots for their offices, all alike, the small as well as the great, the teacher as well as the student.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Trained in singing unto the LORD
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Temple music ministry
 ### Chapter Insight
 
 This chapter organizes musicians for Temple worship. The key verse highlights the role of praise in serving God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">1 Chronicles 26:20</div>
+::: {.key-verse}
+**1 Chronicles 26:20 (KJV)**
+:::
 
-<div class="identifier">Treasures of the house of God</div>
+::: {.scripture-text}
+> ¶ And of the Levites, Ahijah \[was\] over the treasures of the house of God, and over the treasures of the dedicated things.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 26:19</strong> — These [are] the divisions of the porters among the sons of Kore, and among the sons of Merari.</p>
+<p><strong>1 Chronicles 26:21</strong> — [As concerning] the sons of Laadan; the sons of the Gershonite Laadan, chief fathers, [even] of Laadan the Gershonite, [were] Jehieli.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 26:20 (WEB)</strong> — Of the Levites, Ahijah was over the treasures of God’s house and over the treasures of the dedicated things.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 26:19</strong> — These were the divisions of the doorkeepers; of the sons of the Korahites, and of the sons of Merari.</p>
+<p><strong>1 Chronicles 26:21</strong> — The sons of Ladan, the sons of the Gershonites belonging to Ladan, the heads of the fathers’ households belonging to Ladan the Gershonite: Jehieli.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Treasures of the house of God
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Stewardship responsibility
 ### Chapter Insight
 
 This chapter appoints gatekeepers and treasurers. The key verse emphasizes faithful administration of God's work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">1 Chronicles 27:1</div>
+::: {.key-verse}
+**1 Chronicles 27:1 (KJV)**
+:::
 
-<div class="identifier">Divisions serving month by month</div>
+::: {.scripture-text}
+> Now the children of Israel after their number, \[to wit\], the chief fathers and captains of thousands and hundreds, and their officers that served the king in any matter of the courses, which came in and went out month by month throughout all the months of the year, of every course \[were\] twenty and four thousand.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 26:32</strong> — And his brethren, men of valour, [were] two thousand and seven hundred chief fathers, whom king David made rulers over the Reubenites, the Gadites, and the half tribe of Manasseh, for every matter pertaining to God, and affairs of the king.</p>
+<p><strong>1 Chronicles 27:2</strong> — Over the first course for the first month [was] Jashobeam the son of Zabdiel: and in his course [were] twenty and four thousand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 27:1 (WEB)</strong> — Now the children of Israel after their number, the heads of fathers’ households and the captains of thousands and of hundreds, and their officers who served the king in any matter of the divisions which came in and went out month by month throughout all the months of the year—of every division were twenty-four thousand.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 26:32</strong> — His relatives, men of valor, were two thousand seven hundred, heads of fathers’ households, whom King David made overseers over the Reubenites, the Gadites, and the half-tribe of the Manassites, for every matter pertaining to God and for the affairs of the king.</p>
+<p><strong>1 Chronicles 27:2</strong> — Over the first division for the first month was Jashobeam the son of Zabdiel. In his division were twenty-four thousand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Divisions serving month by month
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ National organization
 ### Chapter Insight
 
 This chapter records military and governmental organization. The key verse demonstrates wise leadership and accountability.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">1 Chronicles 28:9</div>
+::: {.key-verse}
+**1 Chronicles 28:9 (KJV)**
+:::
 
-<div class="identifier">If thou seek Him, He will be found</div>
+::: {.scripture-text}
+> ¶ And thou, Solomon my son, know thou the God of thy father, and serve him with a perfect heart and with a willing mind: for the LORD searcheth all hearts, and understandeth all the imaginations of the thoughts: if thou seek him, he will be found of thee; but if thou forsake him, he will cast thee off for ever.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 28:8</strong> — Now therefore in the sight of all Israel the congregation of the LORD, and in the audience of our God, keep and seek for all the commandments of the LORD your God: that ye may possess this good land, and leave [it] for an inheritance for your children after you for ever.</p>
+<p><strong>1 Chronicles 28:10</strong> — Take heed now; for the LORD hath chosen thee to build an house for the sanctuary: be strong, and do [it].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 28:9 (WEB)</strong> — You, Solomon my son, know the God of your father, and serve him with a perfect heart and with a willing mind; for Yahweh searches all hearts, and understands all the imaginations of the thoughts. If you seek him, he will be found by you; but if you forsake him, he will cast you off forever.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 28:8</strong> — Now therefore, in the sight of all Israel, Yahweh’s assembly, and in the audience of our God, observe and seek out all the commandments of Yahweh your God, that you may possess this good land, and leave it for an inheritance to your children after you forever.</p>
+<p><strong>1 Chronicles 28:10</strong> — Take heed now, for Yahweh has chosen you to build a house for the sanctuary. Be strong, and do it.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If thou seek Him, He will be found
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ David's charge to Solomon
 ### Chapter Insight
 
 This chapter contains David's charge to Solomon. The key verse urges wholehearted devotion and obedience to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">1 Chronicles 29:11</div>
+::: {.key-verse}
+**1 Chronicles 29:11 (KJV)**
+:::
 
-<div class="identifier">Thine, O LORD, is the greatness</div>
+::: {.scripture-text}
+> Thine, O LORD, \[is\] the greatness, and the power, and the glory, and the victory, and the majesty: for all \[that is\] in the heaven and in the earth \[is thine;\] thine \[is\] the kingdom, O LORD, and thou art exalted as head above all.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Chronicles 29:10</strong> — ¶ Wherefore David blessed the LORD before all the congregation: and David said, Blessed [be] thou, LORD God of Israel our father, for ever and ever.</p>
+<p><strong>1 Chronicles 29:12</strong> — Both riches and honour [come] of thee, and thou reignest over all; and in thine hand [is] power and might; and in thine hand [it is] to make great, and to give strength unto all.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Chronicles 29:11 (WEB)</strong> — Yours, Yahweh, is the greatness, the power, the glory, the victory, and the majesty! For all that is in the heavens and on the earth is yours. Yours is the kingdom, Yahweh, and you are exalted as head above all.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Chronicles 29:10</strong> — Therefore David blessed Yahweh before all the assembly; and David said, “You are blessed, Yahweh, the God of Israel our father, forever and ever.</p>
+<p><strong>1 Chronicles 29:12</strong> — Both riches and honor come from you, and you rule over all! In your hand is power and might! It is in your hand to make great, and to give strength to all!</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thine, O LORD, is the greatness
 
 ### Why This Verse
 
@@ -472,5 +1255,5 @@ One of Scripture's great doxologies
 ### Chapter Insight
 
 This chapter records offerings for the Temple and David's final prayer. The key verse acknowledges that all blessings and resources come from God.
-:::
+::::
 

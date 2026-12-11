@@ -10,12 +10,39 @@ title: "2 Kings"
 2 Kings traces the decline and exile of Israel and Judah because of persistent unfaithfulness. The book demonstrates God's justice while preserving hope through His covenant promises.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Kings 1:3</div>
+::: {.key-verse}
+**2 Kings 1:3 (KJV)**
+:::
 
-<div class="identifier">Is it because there is no God in Israel?</div>
+::: {.scripture-text}
+> But the angel of the LORD said to Elijah the Tishbite, Arise, go up to meet the messengers of the king of Samaria, and say unto them, \[Is it\] not because \[there is\] not a God in Israel, \[that\] ye go to enquire of Baal-zebub the god of Ekron?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 1:2</strong> — And Ahaziah fell down through a lattice in his upper chamber that [was] in Samaria, and was sick: and he sent messengers, and said unto them, Go, enquire of Baal-zebub the god of Ekron whether I shall recover of this disease.</p>
+<p><strong>2 Kings 1:4</strong> — Now therefore thus saith the LORD, Thou shalt not come down from that bed on which thou art gone up, but shalt surely die. And Elijah departed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 1:3 (WEB)</strong> — But Yahweh’s angel said to Elijah the Tishbite, “Arise, go up to meet the messengers of the king of Samaria, and tell them, ‘Is it because there is no God in Israel that you go to inquire of Baal Zebub, the god of Ekron?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 1:2</strong> — Ahaziah fell down through the lattice in his upper room that was in Samaria, and was sick. So he sent messengers, and said to them, “Go, inquire of Baal Zebub, the god of Ekron, whether I will recover from this sickness.”</p>
+<p><strong>2 Kings 1:4</strong> — Now therefore Yahweh says, “You will not come down from the bed where you have gone up, but you will surely die.”’” Then Elijah departed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Is it because there is no God in Israel?
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Elijah confronts idolatry
 ### Chapter Insight
 
 This chapter records Ahaziah's inquiry of Baal-zebub and Elijah's response. The key verse demonstrates that God alone is the source of truth and guidance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Kings 2:11</div>
+::: {.key-verse}
+**2 Kings 2:11 (KJV)**
+:::
 
-<div class="identifier">Elijah went up by a whirlwind</div>
+::: {.scripture-text}
+> And it came to pass, as they still went on, and talked, that, behold, \[there appeared\] a chariot of fire, and horses of fire, and parted them both asunder; and Elijah went up by a whirlwind into heaven.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 2:10</strong> — And he said, Thou hast asked a hard thing: [nevertheless], if thou see me [when I am] taken from thee, it shall be so unto thee; but if not, it shall not be [so].</p>
+<p><strong>2 Kings 2:12</strong> — ¶ And Elisha saw [it], and he cried, My father, my father, the chariot of Israel, and the horsemen thereof. And he saw him no more: and he took hold of his own clothes, and rent them in two pieces.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 2:11 (WEB)</strong> — As they continued on and talked, behold, a chariot of fire and horses of fire separated them; and Elijah went up by a whirlwind into heaven.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 2:10</strong> — He said, “You have asked a hard thing. If you see me when I am taken from you, it will be so for you; but if not, it will not be so.”</p>
+<p><strong>2 Kings 2:12</strong> — Elisha saw it, and he cried, “My father, my father, the chariots of Israel and its horsemen!” He saw him no more. Then he took hold of his own clothes and tore them in two pieces.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Elijah went up by a whirlwind
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Elijah's translation to heaven
 ### Chapter Insight
 
 This chapter recounts Elijah's departure and Elisha's succession. The key verse emphasizes the continuation of God's work through faithful servants.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Kings 3:17</div>
+::: {.key-verse}
+**2 Kings 3:17 (KJV)**
+:::
 
-<div class="identifier">Ye shall not see wind or rain</div>
+::: {.scripture-text}
+> For thus saith the LORD, Ye shall not see wind, neither shall ye see rain; yet that valley shall be filled with water, that ye may drink, both ye, and your cattle, and your beasts.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 3:16</strong> — And he said, Thus saith the LORD, Make this valley full of ditches.</p>
+<p><strong>2 Kings 3:18</strong> — And this is [but] a light thing in the sight of the LORD: he will deliver the Moabites also into your hand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 3:17 (WEB)</strong> — For Yahweh says, ‘You will not see wind, neither will you see rain, yet that valley will be filled with water, and you will drink, both you and your livestock and your other animals.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 3:16</strong> — He said, “Yahweh says, ‘Make this valley full of trenches.’</p>
+<p><strong>2 Kings 3:18</strong> — This is an easy thing in Yahweh’s sight. He will also deliver the Moabites into your hand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye shall not see wind or rain
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ God's miraculous provision
 ### Chapter Insight
 
 This chapter records God's deliverance of Israel through Elisha's prophecy. The key verse highlights God's provision even when circumstances seem impossible.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">2 Kings 4:43</div>
+::: {.key-verse}
+**2 Kings 4:43 (KJV)**
+:::
 
-<div class="identifier">They shall eat and have some left</div>
+::: {.scripture-text}
+> And his servitor said, What, should I set this before an hundred men? He said again, Give the people, that they may eat: for thus saith the LORD, They shall eat, and shall leave \[thereof\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 4:42</strong> — ¶ And there came a man from Baal-shalisha, and brought the man of God bread of the firstfruits, twenty loaves of barley, and full ears of corn in the husk thereof. And he said, Give unto the people, that they may eat.</p>
+<p><strong>2 Kings 4:44</strong> — So he set [it] before them, and they did eat, and left [thereof], according to the word of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 4:43 (WEB)</strong> — His servant said, “What, should I set this before a hundred men?” But he said, “Give it to the people, that they may eat; for Yahweh says, ‘They will eat, and will have some left over.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 4:42</strong> — A man from Baal Shalishah came, and brought the man of God some bread of the first fruits: twenty loaves of barley and fresh ears of grain in his sack. Elisha said, “Give to the people, that they may eat.”</p>
+<p><strong>2 Kings 4:44</strong> — So he set it before them and they ate and had some left over, according to Yahweh’s word.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall eat and have some left
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Memorable miracle of provision
 ### Chapter Insight
 
 This chapter contains several miracles through Elisha. The key verse demonstrates God's compassion and power to meet human needs.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">2 Kings 5:14</div>
+::: {.key-verse}
+**2 Kings 5:14 (KJV)**
+:::
 
-<div class="identifier">Naaman was clean</div>
+::: {.scripture-text}
+> Then went he down, and dipped himself seven times in Jordan, according to the saying of the man of God: and his flesh came again like unto the flesh of a little child, and he was clean.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 5:13</strong> — And his servants came near, and spake unto him, and said, My father, [if] the prophet had bid thee [do some] great thing, wouldest thou not have done [it]? how much rather then, when he saith to thee, Wash, and be clean?</p>
+<p><strong>2 Kings 5:15</strong> — ¶ And he returned to the man of God, he and all his company, and came, and stood before him: and he said, Behold, now I know that [there is] no God in all the earth, but in Israel: now therefore, I pray thee, take a blessing of thy servant.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 5:14 (WEB)</strong> — Then he went down and dipped himself seven times in the Jordan, according to the saying of the man of God; and his flesh was restored like the flesh of a little child, and he was clean.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 5:13</strong> — His servants came near and spoke to him, and said, “My father, if the prophet had asked you to do some great thing, wouldn’t you have done it? How much rather then, when he says to you, ‘Wash, and be clean’?”</p>
+<p><strong>2 Kings 5:15</strong> — He returned to the man of God, he and all his company, and came, and stood before him; and he said, “See now, I know that there is no God in all the earth, but in Israel. Now therefore, please take a gift from your servant.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Naaman was clean
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Famous healing account
 ### Chapter Insight
 
 This chapter recounts Naaman's healing from leprosy. The key verse emphasizes humble faith and obedience to God's instructions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">2 Kings 6:16</div>
+::: {.key-verse}
+**2 Kings 6:16 (KJV)**
+:::
 
-<div class="identifier">They that be with us are more than they that be with them</div>
+::: {.scripture-text}
+> And he answered, Fear not: for they that \[be\] with us \[are\] more than they that \[be\] with them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 6:15</strong> — And when the servant of the man of God was risen early, and gone forth, behold, an host compassed the city both with horses and chariots. And his servant said unto him, Alas, my master! how shall we do?</p>
+<p><strong>2 Kings 6:17</strong> — And Elisha prayed, and said, LORD, I pray thee, open his eyes, that he may see. And the LORD opened the eyes of the young man; and he saw: and, behold, the mountain [was] full of horses and chariots of fire round about Elisha.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 6:16 (WEB)</strong> — He answered, “Don’t be afraid, for those who are with us are more than those who are with them.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 6:15</strong> — When the servant of the man of God had risen early and gone out, behold, an army with horses and chariots was around the city. His servant said to him, “Alas, my master! What shall we do?”</p>
+<p><strong>2 Kings 6:17</strong> — Elisha prayed, and said, “Yahweh, please open his eyes, that he may see.” Yahweh opened the young man’s eyes, and he saw; and behold, the mountain was full of horses and chariots of fire around Elisha.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They that be with us are more than they that be with them
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of the book's best-known verses
 ### Chapter Insight
 
 This chapter records miraculous deliverances and divine protection. The key verse reveals God's unseen presence surrounding His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">2 Kings 7:9</div>
+::: {.key-verse}
+**2 Kings 7:9 (KJV)**
+:::
 
-<div class="identifier">This day is a day of good tidings</div>
+::: {.scripture-text}
+> Then they said one to another, We do not well: this day \[is\] a day of good tidings, and we hold our peace: if we tarry till the morning light, some mischief will come upon us: now therefore come, that we may go and tell the king’s household.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 7:8</strong> — And when these lepers came to the uttermost part of the camp, they went into one tent, and did eat and drink, and carried thence silver, and gold, and raiment, and went and hid [it;] and came again, and entered into another tent, and carried thence [also], and went and hid [it].</p>
+<p><strong>2 Kings 7:10</strong> — So they came and called unto the porter of the city: and they told them, saying, We came to the camp of the Syrians, and, behold, [there was] no man there, neither voice of man, but horses tied, and asses tied, and the tents as they [were].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 7:9 (WEB)</strong> — Then they said to one another, “We aren’t doing right. Today is a day of good news, and we keep silent. If we wait until the morning light, punishment will overtake us. Now therefore come, let’s go and tell the king’s household.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 7:8</strong> — When these lepers came to the outermost part of the camp, they went into one tent, and ate and drank, then carried away silver, gold, and clothing and went and hid it. Then they came back, and entered into another tent and carried things from there also, and went and hid them.</p>
+<p><strong>2 Kings 7:10</strong> — So they came and called to the city gatekeepers; and they told them, “We came to the camp of the Syrians, and, behold, there was no man there, not even a man’s voice, but the horses tied, and the donkeys tied, and the tents as they were.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* This day is a day of good tidings
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ The lepers' realization
 ### Chapter Insight
 
 This chapter describes God's miraculous provision during a famine. The key verse highlights God's ability to reverse hopeless situations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">2 Kings 8:13</div>
+::: {.key-verse}
+**2 Kings 8:13 (KJV)**
+:::
 
-<div class="identifier">Is thy servant a dog?</div>
+::: {.scripture-text}
+> And Hazael said, But what, \[is\] thy servant a dog, that he should do this great thing? And Elisha answered, The LORD hath shewed me that thou \[shalt be\] king over Syria.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 8:12</strong> — And Hazael said, Why weepeth my lord? And he answered, Because I know the evil that thou wilt do unto the children of Israel: their strong holds wilt thou set on fire, and their young men wilt thou slay with the sword, and wilt dash their children, and rip up their women with child.</p>
+<p><strong>2 Kings 8:14</strong> — So he departed from Elisha, and came to his master; who said to him, What said Elisha to thee? And he answered, He told me [that] thou shouldest surely recover.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 8:13 (WEB)</strong> — Hazael said, “But what is your servant, who is but a dog, that he could do this great thing?” Elisha answered, “Yahweh has shown me that you will be king over Syria.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 8:12</strong> — Hazael said, “Why do you weep, my lord?” He answered, “Because I know the evil that you will do to the children of Israel. You will set their strongholds on fire, and you will kill their young men with the sword, and will dash their little ones in pieces, and rip up their pregnant women.”</p>
+<p><strong>2 Kings 8:14</strong> — Then he departed from Elisha, and came to his master, who said to him, “What did Elisha say to you?” He answered, “He told me that you would surely recover.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Is thy servant a dog?
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Hazael prophecy
 ### Chapter Insight
 
 This chapter records prophecies concerning future kings and nations. The key verse demonstrates God's sovereign knowledge of coming events.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">2 Kings 9:22</div>
+::: {.key-verse}
+**2 Kings 9:22 (KJV)**
+:::
 
-<div class="identifier">What peace, so long as Jezebel's whoredoms remain?</div>
+::: {.scripture-text}
+> And it came to pass, when Joram saw Jehu, that he said, \[Is it\] peace, Jehu? And he answered, What peace, so long as the whoredoms of thy mother Jezebel and her witchcrafts \[are so\] many?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 9:21</strong> — And Joram said, Make ready. And his chariot was made ready. And Joram king of Israel and Ahaziah king of Judah went out, each in his chariot, and they went out against Jehu, and met him in the portion of Naboth the Jezreelite.</p>
+<p><strong>2 Kings 9:23</strong> — And Joram turned his hands, and fled, and said to Ahaziah, [There is] treachery, O Ahaziah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 9:22 (WEB)</strong> — When Joram saw Jehu, he said, “Is it peace, Jehu?” He answered, “What peace, so long as the prostitution of your mother Jezebel and her witchcraft abound?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 9:21</strong> — Joram said, “Get ready!” They got his chariot ready. Then Joram king of Israel and Ahaziah king of Judah went out, each in his chariot; and they went out to meet Jehu, and found him on Naboth the Jezreelite’s land.</p>
+<p><strong>2 Kings 9:23</strong> — Joram turned his hands and fled, and said to Ahaziah, “This is treason, Ahaziah!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What peace, so long as Jezebel's whoredoms remain?
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Jehu's confrontation
 ### Chapter Insight
 
 This chapter recounts Jehu's anointing and judgment upon Ahab's house. The key verse emphasizes God's faithfulness to fulfill His word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">2 Kings 10:30</div>
+::: {.key-verse}
+**2 Kings 10:30 (KJV)**
+:::
 
-<div class="identifier">Thou hast done well in executing what is right</div>
+::: {.scripture-text}
+> And the LORD said unto Jehu, Because thou hast done well in executing \[that which is\] right in mine eyes, \[and\] hast done unto the house of Ahab according to all that \[was\] in mine heart, thy children of the fourth \[generation\] shall sit on the throne of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 10:29</strong> — ¶ Howbeit [from] the sins of Jeroboam the son of Nebat, who made Israel to sin, Jehu departed not from after them, [to wit], the golden calves that [were] in Beth-el, and that [were] in Dan.</p>
+<p><strong>2 Kings 10:31</strong> — But Jehu took no heed to walk in the law of the LORD God of Israel with all his heart: for he departed not from the sins of Jeroboam, which made Israel to sin.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 10:30 (WEB)</strong> — Yahweh said to Jehu, “Because you have done well in executing that which is right in my eyes, and have done to Ahab’s house according to all that was in my heart, your descendants shall sit on the throne of Israel to the fourth generation.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 10:29</strong> — However, Jehu didn’t depart from the sins of Jeroboam the son of Nebat, with which he made Israel to sin—the golden calves that were in Bethel and that were in Dan.</p>
+<p><strong>2 Kings 10:31</strong> — But Jehu took no heed to walk in the law of Yahweh, the God of Israel, with all his heart. He didn’t depart from the sins of Jeroboam, with which he made Israel to sin.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou hast done well in executing what is right
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Jehu commended
 ### Chapter Insight
 
 This chapter describes Jehu's destruction of Baal worship. The key verse highlights zeal for reform while exposing incomplete obedience.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">2 Kings 11:17</div>
+::: {.key-verse}
+**2 Kings 11:17 (KJV)**
+:::
 
-<div class="identifier">Jehoiada made a covenant</div>
+::: {.scripture-text}
+> ¶ And Jehoiada made a covenant between the LORD and the king and the people, that they should be the LORD’s people; between the king also and the people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 11:16</strong> — And they laid hands on her; and she went by the way by the which the horses came into the king’s house: and there was she slain.</p>
+<p><strong>2 Kings 11:18</strong> — And all the people of the land went into the house of Baal, and brake it down; his altars and his images brake they in pieces thoroughly, and slew Mattan the priest of Baal before the altars. And the priest appointed officers over the house of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 11:17 (WEB)</strong> — Jehoiada made a covenant between Yahweh and the king and the people, that they should be Yahweh’s people; also between the king and the people.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 11:16</strong> — So they seized her; and she went by the way of the horses’ entry to the king’s house, and she was slain there.</p>
+<p><strong>2 Kings 11:18</strong> — All the people of the land went to the house of Baal, and broke it down. They broke his altars and his images in pieces thoroughly, and killed Mattan the priest of Baal before the altars. The priest appointed officers over Yahweh’s house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Jehoiada made a covenant
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ National renewal
 ### Chapter Insight
 
 This chapter records the preservation and coronation of Joash. The key verse demonstrates God's protection of the Davidic line.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">2 Kings 12:15</div>
+::: {.key-verse}
+**2 Kings 12:15 (KJV)**
+:::
 
-<div class="identifier">They dealt faithfully</div>
+::: {.scripture-text}
+> Moreover they reckoned not with the men, into whose hand they delivered the money to be bestowed on workmen: for they dealt faithfully.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 12:14</strong> — But they gave that to the workmen, and repaired therewith the house of the LORD.</p>
+<p><strong>2 Kings 12:16</strong> — The trespass money and sin money was not brought into the house of the LORD: it was the priests’.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 12:15 (WEB)</strong> — Moreover they didn’t demand an accounting from the men into whose hand they delivered the money to give to those who did the work; for they dealt faithfully.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 12:14</strong> — for they gave that to those who did the work, and repaired Yahweh’s house with it.</p>
+<p><strong>2 Kings 12:16</strong> — The money for the trespass offerings and the money for the sin offerings was not brought into Yahweh’s house. It was the priests’.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They dealt faithfully
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Integrity in stewardship
 ### Chapter Insight
 
 This chapter recounts the repair of the Temple under Joash. The key verse emphasizes faithful stewardship of God's house.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">2 Kings 13:21</div>
+::: {.key-verse}
+**2 Kings 13:21 (KJV)**
+:::
 
-<div class="identifier">The dead man revived</div>
+::: {.scripture-text}
+> And it came to pass, as they were burying a man, that, behold, they spied a band \[of men;\] and they cast the man into the sepulchre of Elisha: and when the man was let down, and touched the bones of Elisha, he revived, and stood up on his feet.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 13:20</strong> — ¶ And Elisha died, and they buried him. And the bands of the Moabites invaded the land at the coming in of the year.</p>
+<p><strong>2 Kings 13:22</strong> — ¶ But Hazael king of Syria oppressed Israel all the days of Jehoahaz.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 13:21 (WEB)</strong> — As they were burying a man, behold, they saw a band of raiders; and they threw the man into Elisha’s tomb. As soon as the man touched Elisha’s bones, he revived, and stood up on his feet.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 13:20</strong> — Elisha died, and they buried him. Now the bands of the Moabites invaded the land at the coming in of the year.</p>
+<p><strong>2 Kings 13:22</strong> — Hazael king of Syria oppressed Israel all the days of Jehoahaz.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The dead man revived
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Remarkable Elisha miracle
 ### Chapter Insight
 
 This chapter describes Israel's decline yet continued mercy from God. The key verse highlights God's compassion despite covenant unfaithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">2 Kings 14:6</div>
+::: {.key-verse}
+**2 Kings 14:6 (KJV)**
+:::
 
-<div class="identifier">Fathers shall not be put to death for children</div>
+::: {.scripture-text}
+> But the children of the murderers he slew not: according unto that which is written in the book of the law of Moses, wherein the LORD commanded, saying, The fathers shall not be put to death for the children, nor the children be put to death for the fathers; but every man shall be put to death for his own sin.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 14:5</strong> — ¶ And it came to pass, as soon as the kingdom was confirmed in his hand, that he slew his servants which had slain the king his father.</p>
+<p><strong>2 Kings 14:7</strong> — He slew of Edom in the valley of salt ten thousand, and took Selah by war, and called the name of it Joktheel unto this day.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 14:6 (WEB)</strong> — but the children of the murderers he didn’t put to death, according to that which is written in the book of the law of Moses, as Yahweh commanded, saying, “The fathers shall not be put to death for the children, nor the children be put to death for the fathers; but every man shall die for his own sin.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 14:5</strong> — As soon as the kingdom was established in his hand, he killed his servants who had slain the king his father,</p>
+<p><strong>2 Kings 14:7</strong> — He killed ten thousand Edomites in the Valley of Salt, and took Sela by war, and called its name Joktheel, to this day.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fathers shall not be put to death for children
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Important justice principle
 ### Chapter Insight
 
 This chapter records the reigns of Amaziah and Jeroboam II. The key verse demonstrates how pride can lead to downfall.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">2 Kings 15:35</div>
+::: {.key-verse}
+**2 Kings 15:35 (KJV)**
+:::
 
-<div class="identifier">The people still sacrificed in high places</div>
+::: {.scripture-text}
+> ¶ Howbeit the high places were not removed: the people sacrificed and burned incense still in the high places. He built the higher gate of the house of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 15:34</strong> — And he did [that which was] right in the sight of the LORD: he did according to all that his father Uzziah had done.</p>
+<p><strong>2 Kings 15:36</strong> — ¶ Now the rest of the acts of Jotham, and all that he did, [are] they not written in the book of the chronicles of the kings of Judah?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 15:35 (WEB)</strong> — However the high places were not taken away. The people still sacrificed and burned incense in the high places. He built the upper gate of Yahweh’s house.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 15:34</strong> — He did that which was right in Yahweh’s eyes. He did according to all that his father Uzziah had done.</p>
+<p><strong>2 Kings 15:36</strong> — Now the rest of the acts of Jotham, and all that he did, aren’t they written in the book of the chronicles of the kings of Judah?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The people still sacrificed in high places
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Persistent spiritual problem
 ### Chapter Insight
 
 This chapter summarizes several kings and increasing instability. The key verse reveals the consequences of persistent spiritual compromise.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">2 Kings 16:3</div>
+::: {.key-verse}
+**2 Kings 16:3 (KJV)**
+:::
 
-<div class="identifier">He made his son pass through the fire</div>
+::: {.scripture-text}
+> But he walked in the way of the kings of Israel, yea, and made his son to pass through the fire, according to the abominations of the heathen, whom the LORD cast out from before the children of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 16:2</strong> — Twenty years old [was] Ahaz when he began to reign, and reigned sixteen years in Jerusalem, and did not [that which was] right in the sight of the LORD his God, like David his father.</p>
+<p><strong>2 Kings 16:4</strong> — And he sacrificed and burnt incense in the high places, and on the hills, and under every green tree.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 16:3 (WEB)</strong> — But he walked in the way of the kings of Israel, and even made his son to pass through the fire, according to the abominations of the nations whom Yahweh cast out from before the children of Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 16:2</strong> — Ahaz was twenty years old when he began to reign, and he reigned sixteen years in Jerusalem. He didn’t do that which was right in Yahweh his God’s eyes, like David his father.</p>
+<p><strong>2 Kings 16:4</strong> — He sacrificed and burned incense in the high places, on the hills, and under every green tree.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He made his son pass through the fire
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Ahaz's apostasy
 ### Chapter Insight
 
 This chapter records Ahaz's idolatry and alliance with Assyria. The key verse highlights the danger of trusting human solutions over God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">2 Kings 17:13</div>
+::: {.key-verse}
+**2 Kings 17:13 (KJV)**
+:::
 
-<div class="identifier">Turn from your evil ways</div>
+::: {.scripture-text}
+> Yet the LORD testified against Israel, and against Judah, by all the prophets, \[and by\] all the seers, saying, Turn ye from your evil ways, and keep my commandments \[and\] my statutes, according to all the law which I commanded your fathers, and which I sent to you by my servants the prophets.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 17:12</strong> — For they served idols, whereof the LORD had said unto them, Ye shall not do this thing.</p>
+<p><strong>2 Kings 17:14</strong> — Notwithstanding they would not hear, but hardened their necks, like to the neck of their fathers, that did not believe in the LORD their God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 17:13 (WEB)</strong> — Yet Yahweh testified to Israel and to Judah, by every prophet and every seer, saying, “Turn from your evil ways, and keep my commandments and my statutes, according to all the law which I commanded your fathers, and which I sent to you by my servants the prophets.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 17:12</strong> — and they served idols, of which Yahweh had said to them, “You shall not do this thing.”</p>
+<p><strong>2 Kings 17:14</strong> — Notwithstanding, they would not listen, but hardened their neck like the neck of their fathers who didn’t believe in Yahweh their God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Turn from your evil ways
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Summary of prophetic warnings
 ### Chapter Insight
 
 This chapter recounts the fall of the Northern Kingdom of Israel. The key verse explains that judgment came because of persistent disobedience and idolatry.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">2 Kings 18:5</div>
+::: {.key-verse}
+**2 Kings 18:5 (KJV)**
+:::
 
-<div class="identifier">He trusted in the LORD</div>
+::: {.scripture-text}
+> He trusted in the LORD God of Israel; so that after him was none like him among all the kings of Judah, nor \[any\] that were before him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 18:4</strong> — ¶ He removed the high places, and brake the images, and cut down the groves, and brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it: and he called it Nehushtan.</p>
+<p><strong>2 Kings 18:6</strong> — For he clave to the LORD, [and] departed not from following him, but kept his commandments, which the LORD commanded Moses.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 18:5 (WEB)</strong> — He trusted in Yahweh, the God of Israel, so that after him was no one like him among all the kings of Judah, nor among them that were before him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 18:4</strong> — He removed the high places, broke the pillars, and cut down the Asherah. He also broke in pieces the bronze serpent that Moses had made, because in those days the children of Israel burned incense to it; and he called it Nehushtan.</p>
+<p><strong>2 Kings 18:6</strong> — For he joined with Yahweh. He didn’t depart from following him, but kept his commandments, which Yahweh commanded Moses.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He trusted in the LORD
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Hezekiah's defining characteristic
 ### Chapter Insight
 
 This chapter introduces Hezekiah's reforms and faithfulness. The key verse emphasizes trust in God rather than political alliances.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">2 Kings 19:19</div>
+::: {.key-verse}
+**2 Kings 19:19 (KJV)**
+:::
 
-<div class="identifier">Save us, that all kingdoms may know You</div>
+::: {.scripture-text}
+> Now therefore, O LORD our God, I beseech thee, save thou us out of his hand, that all the kingdoms of the earth may know that thou \[art\] the LORD God, \[even\] thou only.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 19:18</strong> — And have cast their gods into the fire: for they [were] no gods, but the work of men’s hands, wood and stone: therefore they have destroyed them.</p>
+<p><strong>2 Kings 19:20</strong> — ¶ Then Isaiah the son of Amoz sent to Hezekiah, saying, Thus saith the LORD God of Israel, [That] which thou hast prayed to me against Sennacherib king of Assyria I have heard.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 19:19 (WEB)</strong> — Now therefore, Yahweh our God, save us, I beg you, out of his hand, that all the kingdoms of the earth may know that you, Yahweh, are God alone.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 19:18</strong> — and have cast their gods into the fire; for they were no gods, but the work of men’s hands, wood and stone. Therefore they have destroyed them.</p>
+<p><strong>2 Kings 19:20</strong> — Then Isaiah the son of Amoz sent to Hezekiah, saying, “Yahweh, the God of Israel, says ‘You have prayed to me against Sennacherib king of Assyria, and I have heard you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Save us, that all kingdoms may know You
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Hezekiah's prayer
 ### Chapter Insight
 
 This chapter records God's deliverance of Jerusalem from Assyria. The key verse demonstrates God's power to save those who trust Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">2 Kings 20:5</div>
+::: {.key-verse}
+**2 Kings 20:5 (KJV)**
+:::
 
-<div class="identifier">I have heard thy prayer</div>
+::: {.scripture-text}
+> Turn again, and tell Hezekiah the captain of my people, Thus saith the LORD, the God of David thy father, I have heard thy prayer, I have seen thy tears: behold, I will heal thee: on the third day thou shalt go up unto the house of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 20:4</strong> — And it came to pass, afore Isaiah was gone out into the middle court, that the word of the LORD came to him, saying,</p>
+<p><strong>2 Kings 20:6</strong> — And I will add unto thy days fifteen years; and I will deliver thee and this city out of the hand of the king of Assyria; and I will defend this city for mine own sake, and for my servant David’s sake.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 20:5 (WEB)</strong> — “Turn back, and tell Hezekiah the prince of my people, ‘Yahweh, the God of David your father, says, “I have heard your prayer. I have seen your tears. Behold, I will heal you. On the third day, you will go up to Yahweh’s house.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 20:4</strong> — Before Isaiah had gone out into the middle part of the city, Yahweh’s word came to him, saying,</p>
+<p><strong>2 Kings 20:6</strong> — I will add to your days fifteen years. I will deliver you and this city out of the hand of the king of Assyria. I will defend this city for my own sake, and for my servant David’s sake.”’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have heard thy prayer
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Hezekiah healed
 ### Chapter Insight
 
 This chapter recounts Hezekiah's illness, healing, and failure. The key verse highlights both God's mercy and the danger of pride.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">2 Kings 21:16</div>
+::: {.key-verse}
+**2 Kings 21:16 (KJV)**
+:::
 
-<div class="identifier">Manasseh shed innocent blood</div>
+::: {.scripture-text}
+> Moreover Manasseh shed innocent blood very much, till he had filled Jerusalem from one end to another; beside his sin wherewith he made Judah to sin, in doing \[that which was\] evil in the sight of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 21:15</strong> — Because they have done [that which was] evil in my sight, and have provoked me to anger, since the day their fathers came forth out of Egypt, even unto this day.</p>
+<p><strong>2 Kings 21:17</strong> — ¶ Now the rest of the acts of Manasseh, and all that he did, and his sin that he sinned, [are] they not written in the book of the chronicles of the kings of Judah?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 21:16 (WEB)</strong> — Moreover Manasseh shed innocent blood very much, until he had filled Jerusalem from one end to another; in addition to his sin with which he made Judah to sin, in doing that which was evil in Yahweh’s sight.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 21:15</strong> — because they have done that which is evil in my sight, and have provoked me to anger since the day their fathers came out of Egypt, even to this day.’”</p>
+<p><strong>2 Kings 21:17</strong> — Now the rest of the acts of Manasseh, and all that he did, and his sin that he sinned, aren’t they written in the book of the chronicles of the kings of Judah?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Manasseh shed innocent blood
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Summary of his wickedness
 ### Chapter Insight
 
 This chapter describes the wicked reign of Manasseh. The key verse reveals the devastating effects of prolonged rebellion against God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">2 Kings 22:13</div>
+::: {.key-verse}
+**2 Kings 22:13 (KJV)**
+:::
 
-<div class="identifier">Great is the wrath of the LORD</div>
+::: {.scripture-text}
+> Go ye, enquire of the LORD for me, and for the people, and for all Judah, concerning the words of this book that is found: for great \[is\] the wrath of the LORD that is kindled against us, because our fathers have not hearkened unto the words of this book, to do according unto all that which is written concerning us.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 22:12</strong> — And the king commanded Hilkiah the priest, and Ahikam the son of Shaphan, and Achbor the son of Michaiah, and Shaphan the scribe, and Asahiah a servant of the king’s, saying,</p>
+<p><strong>2 Kings 22:14</strong> — So Hilkiah the priest, and Ahikam, and Achbor, and Shaphan, and Asahiah, went unto Huldah the prophetess, the wife of Shallum the son of Tikvah, the son of Harhas, keeper of the wardrobe; (now she dwelt in Jerusalem in the college;) and they communed with her.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 22:13 (WEB)</strong> — “Go inquire of Yahweh for me, and for the people, and for all Judah, concerning the words of this book that is found; for great is Yahweh’s wrath that is kindled against us, because our fathers have not listened to the words of this book, to do according to all that which is written concerning us.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 22:12</strong> — The king commanded Hilkiah the priest, Ahikam the son of Shaphan, Achbor the son of Micaiah, Shaphan the scribe, and Asaiah the king’s servant, saying,</p>
+<p><strong>2 Kings 22:14</strong> — So Hilkiah the priest, Ahikam, Achbor, Shaphan, and Asaiah went to Huldah the prophetess, the wife of Shallum the son of Tikvah, the son of Harhas, keeper of the wardrobe (now she lived in Jerusalem in the second quarter); and they talked with her.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Great is the wrath of the LORD
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Response to discovering the Law
 ### Chapter Insight
 
 This chapter records the discovery of the Book of the Law under Josiah. The key verse emphasizes the transformative power of God's word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">2 Kings 23:25</div>
+::: {.key-verse}
+**2 Kings 23:25 (KJV)**
+:::
 
-<div class="identifier">No king like Josiah</div>
+::: {.scripture-text}
+> And like unto him was there no king before him, that turned to the LORD with all his heart, and with all his soul, and with all his might, according to all the law of Moses; neither after him arose there \[any\] like him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 23:24</strong> — ¶ Moreover the [workers with] familiar spirits, and the wizards, and the images, and the idols, and all the abominations that were spied in the land of Judah and in Jerusalem, did Josiah put away, that he might perform the words of the law which were written in the book that Hilkiah the priest found in the house of the LORD.</p>
+<p><strong>2 Kings 23:26</strong> — ¶ Notwithstanding the LORD turned not from the fierceness of his great wrath, wherewith his anger was kindled against Judah, because of all the provocations that Manasseh had provoked him withal.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 23:25 (WEB)</strong> — There was no king like him before him, who turned to Yahweh with all his heart, and with all his soul, and with all his might, according to all the law of Moses; and there was none like him who arose after him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 23:24</strong> — Moreover, Josiah removed those who had familiar spirits, the wizards, and the teraphim, and the idols, and all the abominations that were seen in the land of Judah and in Jerusalem, that he might confirm the words of the law which were written in the book that Hilkiah the priest found in Yahweh’s house.</p>
+<p><strong>2 Kings 23:26</strong> — Notwithstanding, Yahweh didn’t turn from the fierceness of his great wrath, with which his anger burned against Judah, because of all the provocation with which Manasseh had provoked him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* No king like Josiah
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Josiah's unparalleled devotion
 ### Chapter Insight
 
 This chapter recounts Josiah's reforms and covenant renewal. The key verse highlights wholehearted devotion to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">2 Kings 24:3</div>
+::: {.key-verse}
+**2 Kings 24:3 (KJV)**
+:::
 
-<div class="identifier">Surely at the commandment of the LORD</div>
+::: {.scripture-text}
+> Surely at the commandment of the LORD came \[this\] upon Judah, to remove \[them\] out of his sight, for the sins of Manasseh, according to all that he did;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 24:2</strong> — And the LORD sent against him bands of the Chaldees, and bands of the Syrians, and bands of the Moabites, and bands of the children of Ammon, and sent them against Judah to destroy it, according to the word of the LORD, which he spake by his servants the prophets.</p>
+<p><strong>2 Kings 24:4</strong> — And also for the innocent blood that he shed: for he filled Jerusalem with innocent blood; which the LORD would not pardon.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 24:3 (WEB)</strong> — Surely at the commandment of Yahweh this came on Judah, to remove them out of his sight for the sins of Manasseh, according to all that he did,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 24:2</strong> — Yahweh sent against him bands of the Chaldeans, bands of the Syrians, bands of the Moabites, and bands of the children of Ammon, and sent them against Judah to destroy it, according to Yahweh’s word which he spoke by his servants the prophets.</p>
+<p><strong>2 Kings 24:4</strong> — and also for the innocent blood that he shed; for he filled Jerusalem with innocent blood, and Yahweh would not pardon.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Surely at the commandment of the LORD
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Judah's fall explained
 ### Chapter Insight
 
 This chapter records Judah's decline under Babylonian pressure. The key verse demonstrates the fulfillment of God's warnings through the prophets.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">2 Kings 25:27</div>
+::: {.key-verse}
+**2 Kings 25:27 (KJV)**
+:::
 
-<div class="identifier">Evil-merodach lifted up Jehoiachin's head</div>
+::: {.scripture-text}
+> ¶ And it came to pass in the seven and thirtieth year of the captivity of Jehoiachin king of Judah, in the twelfth month, on the seven and twentieth \[day\] of the month, \[that\] Evil-merodach king of Babylon in the year that he began to reign did lift up the head of Jehoiachin king of Judah out of prison;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Kings 25:26</strong> — And all the people, both small and great, and the captains of the armies, arose, and came to Egypt: for they were afraid of the Chaldees.</p>
+<p><strong>2 Kings 25:28</strong> — And he spake kindly to him, and set his throne above the throne of the kings that [were] with him in Babylon;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Kings 25:27 (WEB)</strong> — In the thirty-seventh year of the captivity of Jehoiachin king of Judah, in the twelfth month, on the twenty-seventh day of the month, Evilmerodach king of Babylon, in the year that he began to reign, released Jehoiachin king of Judah out of prison,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Kings 25:26</strong> — All the people, both small and great, and the captains of the forces arose and came to Egypt; for they were afraid of the Chaldeans.</p>
+<p><strong>2 Kings 25:28</strong> — and he spoke kindly to him and set his throne above the throne of the kings who were with him in Babylon,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Evil-merodach lifted up Jehoiachin's head
 
 ### Why This Verse
 
@@ -408,5 +1083,5 @@ Hope amid exile
 ### Chapter Insight
 
 This chapter describes the fall of Jerusalem and the exile. The key verse marks the tragic culmination of generations of covenant unfaithfulness while leaving a small note of hope.
-:::
+::::
 

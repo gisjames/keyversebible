@@ -10,12 +10,39 @@ title: "Ezra"
 Ezra records the return from exile and the rebuilding of the Temple. The book emphasizes God's faithfulness in restoring His people through worship and obedience to His Word.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Ezra 1:3</div>
+::: {.key-verse}
+**Ezra 1:3 (KJV)**
+:::
 
-<div class="identifier">Who is among His people? Let him go up</div>
+::: {.scripture-text}
+> Who \[is there\] among you of all his people? his God be with him, and let him go up to Jerusalem, which \[is\] in Judah, and build the house of the LORD God of Israel, (he \[is\] the God,) which \[is\] in Jerusalem.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 1:2</strong> — Thus saith Cyrus king of Persia, The LORD God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which [is] in Judah.</p>
+<p><strong>Ezra 1:4</strong> — And whosoever remaineth in any place where he sojourneth, let the men of his place help him with silver, and with gold, and with goods, and with beasts, beside the freewill offering for the house of God that [is] in Jerusalem.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 1:3 (WEB)</strong> — Whoever there is among you of all his people, may his God be with him, and let him go up to Jerusalem, which is in Judah, and build the house of Yahweh, the God of Israel (he is God), which is in Jerusalem.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 1:2</strong> — “Cyrus king of Persia says, ‘Yahweh, the God of heaven, has given me all the kingdoms of the earth; and he has commanded me to build him a house in Jerusalem, which is in Judah.</p>
+<p><strong>Ezra 1:4</strong> — Whoever is left, in any place where he lives, let the men of his place help him with silver, with gold, with goods, and with animals, in addition to the free will offering for God’s house which is in Jerusalem.’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Who is among His people? Let him go up
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Return from exile begins
 ### Chapter Insight
 
 This chapter records Cyrus's decree allowing the Jews to return to Jerusalem. The key verse demonstrates God's sovereignty in moving rulers to fulfill His promises.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Ezra 2:64</div>
+::: {.key-verse}
+**Ezra 2:64 (KJV)**
+:::
 
-<div class="identifier">The whole congregation together</div>
+::: {.scripture-text}
+> ¶ The whole congregation together \[was\] forty and two thousand three hundred \[and\] threescore,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 2:63</strong> — And the Tirshatha said unto them, that they should not eat of the most holy things, till there stood up a priest with Urim and with Thummim.</p>
+<p><strong>Ezra 2:65</strong> — Beside their servants and their maids, of whom [there were] seven thousand three hundred thirty and seven: and [ there were] among them two hundred singing men and singing women.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 2:64 (WEB)</strong> — The whole assembly together was forty-two thousand three hundred sixty,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 2:63</strong> — The governor told them that they should not eat of the most holy things until a priest stood up to serve with Urim and with Thummim.</p>
+<p><strong>Ezra 2:65</strong> — in addition to their male servants and their female servants, of whom there were seven thousand three hundred thirty-seven; and they had two hundred singing men and singing women.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The whole congregation together
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Summary of returnees
 ### Chapter Insight
 
 This chapter lists those who returned from exile. The key verse emphasizes God's faithfulness in preserving a remnant for restoration.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Ezra 3:11</div>
+::: {.key-verse}
+**Ezra 3:11 (KJV)**
+:::
 
-<div class="identifier">For He is good; His mercy endures forever</div>
+::: {.scripture-text}
+> And they sang together by course in praising and giving thanks unto the LORD; because \[he is\] good, for his mercy \[endureth\] for ever toward Israel. And all the people shouted with a great shout, when they praised the LORD, because the foundation of the house of the LORD was laid.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 3:10</strong> — And when the builders laid the foundation of the temple of the LORD, they set the priests in their apparel with trumpets, and the Levites the sons of Asaph with cymbals, to praise the LORD, after the ordinance of David king of Israel.</p>
+<p><strong>Ezra 3:12</strong> — But many of the priests and Levites and chief of the fathers, [who were] ancient men, that had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice; and many shouted aloud for joy:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 3:11 (WEB)</strong> — They sang to one another in praising and giving thanks to Yahweh, “For he is good, for his loving kindness endures forever toward Israel.” All the people shouted with a great shout, when they praised Yahweh, because the foundation of Yahweh’s house had been laid.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 3:10</strong> — When the builders laid the foundation of Yahweh’s temple, they set the priests in their vestments with trumpets, with the Levites the sons of Asaph with cymbals, to praise Yahweh, according to the directions of David king of Israel.</p>
+<p><strong>Ezra 3:12</strong> — But many of the priests and Levites and heads of fathers’ households, the old men who had seen the first house, when the foundation of this house was laid before their eyes, wept with a loud voice. Many also shouted aloud for joy,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For He is good; His mercy endures forever
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Temple rebuilding worship
 ### Chapter Insight
 
 This chapter describes the rebuilding of the altar and restoration of worship. The key verse highlights the priority of worship before reconstruction.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Ezra 4:4</div>
+::: {.key-verse}
+**Ezra 4:4 (KJV)**
+:::
 
-<div class="identifier">The people weakened the hands of Judah</div>
+::: {.scripture-text}
+> Then the people of the land weakened the hands of the people of Judah, and troubled them in building,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 4:3</strong> — But Zerubbabel, and Jeshua, and the rest of the chief of the fathers of Israel, said unto them, Ye have nothing to do with us to build an house unto our God; but we ourselves together will build unto the LORD God of Israel, as king Cyrus the king of Persia hath commanded us.</p>
+<p><strong>Ezra 4:5</strong> — And hired counsellors against them, to frustrate their purpose, all the days of Cyrus king of Persia, even until the reign of Darius king of Persia.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 4:4 (WEB)</strong> — Then the people of the land weakened the hands of the people of Judah, and troubled them in building.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 4:3</strong> — But Zerubbabel, Jeshua, and the rest of the heads of fathers’ households of Israel said to them, “You have nothing to do with us in building a house to our God; but we ourselves together will build to Yahweh, the God of Israel, as King Cyrus the king of Persia has commanded us.”</p>
+<p><strong>Ezra 4:5</strong> — They hired counselors against them to frustrate their purpose all the days of Cyrus king of Persia, even until the reign of Darius king of Persia.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The people weakened the hands of Judah
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Opposition to the work
 ### Chapter Insight
 
 This chapter records opposition to rebuilding efforts. The key verse demonstrates that God's work often faces resistance from adversaries.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Ezra 5:5</div>
+::: {.key-verse}
+**Ezra 5:5 (KJV)**
+:::
 
-<div class="identifier">The eye of their God was upon them</div>
+::: {.scripture-text}
+> But the eye of their God was upon the elders of the Jews, that they could not cause them to cease, till the matter came to Darius: and then they returned answer by letter concerning this \[matter\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 5:4</strong> — Then said we unto them after this manner, What are the names of the men that make this building?</p>
+<p><strong>Ezra 5:6</strong> — ¶ The copy of the letter that Tatnai, governor on this side the river, and Shethar-boznai, and his companions the Apharsachites, which [were] on this side the river, sent unto Darius the king:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 5:5 (WEB)</strong> — But the eye of their God was on the elders of the Jews, and they didn’t make them cease until the matter should come to Darius, and an answer should be returned by letter concerning it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 5:4</strong> — They also asked for the names of the men who were making this building.</p>
+<p><strong>Ezra 5:6</strong> — The copy of the letter that Tattenai, the governor beyond the River, and Shetharbozenai, and his companions the Apharsachites who were beyond the River, sent to Darius the king follows.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The eye of their God was upon them
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Divine protection
 ### Chapter Insight
 
 This chapter recounts the resumption of Temple construction through prophetic encouragement. The key verse emphasizes the power of God's word to renew obedience.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Ezra 6:14</div>
+::: {.key-verse}
+**Ezra 6:14 (KJV)**
+:::
 
-<div class="identifier">They prospered through the prophesying</div>
+::: {.scripture-text}
+> And the elders of the Jews builded, and they prospered through the prophesying of Haggai the prophet and Zechariah the son of Iddo. And they builded, and finished \[it\], according to the commandment of the God of Israel, and according to the commandment of Cyrus, and Darius, and Artaxerxes king of Persia.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 6:13</strong> — ¶ Then Tatnai, governor on this side the river, Shethar-boznai, and their companions, according to that which Darius the king had sent, so they did speedily.</p>
+<p><strong>Ezra 6:15</strong> — And this house was finished on the third day of the month Adar, which was in the sixth year of the reign of Darius the king.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 6:14 (WEB)</strong> — The elders of the Jews built and prospered, through the prophesying of Haggai the prophet and Zechariah the son of Iddo. They built and finished it, according to the commandment of the God of Israel, and according to the decree of Cyrus, Darius, and Artaxerxes king of Persia.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 6:13</strong> — Then Tattenai, the governor beyond the River, Shetharbozenai, and their companions did accordingly with all diligence, because Darius the king had sent a decree.</p>
+<p><strong>Ezra 6:15</strong> — This house was finished on the third day of the month Adar, which was in the sixth year of the reign of Darius the king.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They prospered through the prophesying
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Completion of the temple
 ### Chapter Insight
 
 This chapter records the completion and dedication of the Temple. The key verse celebrates God's faithfulness in bringing His work to completion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Ezra 7:10</div>
+::: {.key-verse}
+**Ezra 7:10 (KJV)**
+:::
 
-<div class="identifier">Ezra prepared his heart to seek the Law</div>
+::: {.scripture-text}
+> For Ezra had prepared his heart to seek the law of the LORD, and to do \[it\], and to teach in Israel statutes and judgments.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 7:9</strong> — For upon the first [day] of the first month began he to go up from Babylon, and on the first [day] of the fifth month came he to Jerusalem, according to the good hand of his God upon him.</p>
+<p><strong>Ezra 7:11</strong> — ¶ Now this [is] the copy of the letter that the king Artaxerxes gave unto Ezra the priest, the scribe, [even] a scribe of the words of the commandments of the LORD, and of his statutes to Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 7:10 (WEB)</strong> — For Ezra had set his heart to seek Yahweh’s law, and to do it, and to teach statutes and ordinances in Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 7:9</strong> — For on the first day of the first month he began to go up from Babylon; and on the first day of the fifth month he came to Jerusalem, according to the good hand of his God on him.</p>
+<p><strong>Ezra 7:11</strong> — Now this is the copy of the letter that King Artaxerxes gave to Ezra the priest, the scribe, even the scribe of the words of Yahweh’s commandments, and of his statutes to Israel:</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ezra prepared his heart to seek the Law
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Defining verse of Ezra's ministry
 ### Chapter Insight
 
 This chapter introduces Ezra and his mission to Jerusalem. The key verse highlights Ezra's devotion to studying, obeying, and teaching God's law.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Ezra 8:23</div>
+::: {.key-verse}
+**Ezra 8:23 (KJV)**
+:::
 
-<div class="identifier">We fasted and sought our God</div>
+::: {.scripture-text}
+> So we fasted and besought our God for this: and he was intreated of us.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 8:22</strong> — For I was ashamed to require of the king a band of soldiers and horsemen to help us against the enemy in the way: because we had spoken unto the king, saying, The hand of our God [is] upon all them for good that seek him; but his power and his wrath [is] against all them that forsake him.</p>
+<p><strong>Ezra 8:24</strong> — ¶ Then I separated twelve of the chief of the priests, Sherebiah, Hashabiah, and ten of their brethren with them,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 8:23 (WEB)</strong> — So we fasted and begged our God for this, and he granted our request.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 8:22</strong> — For I was ashamed to ask of the king a band of soldiers and horsemen to help us against the enemy on the way, because we had spoken to the king, saying, “The hand of our God is on all those who seek him, for good; but his power and his wrath is against all those who forsake him.”</p>
+<p><strong>Ezra 8:24</strong> — Then I set apart twelve of the chiefs of the priests, even Sherebiah, Hashabiah, and ten of their brothers with them,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We fasted and sought our God
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Dependence through prayer
 ### Chapter Insight
 
 This chapter records Ezra's journey and God's protection. The key verse demonstrates dependence upon God rather than human security.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Ezra 9:6</div>
+::: {.key-verse}
+**Ezra 9:6 (KJV)**
+:::
 
-<div class="identifier">O my God, I am ashamed and blush to lift up my face</div>
+::: {.scripture-text}
+> And said, O my God, I am ashamed and blush to lift up my face to thee, my God: for our iniquities are increased over \[our\] head, and our trespass is grown up unto the heavens.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 9:5</strong> — ¶ And at the evening sacrifice I arose up from my heaviness; and having rent my garment and my mantle, I fell upon my knees, and spread out my hands unto the LORD my God,</p>
+<p><strong>Ezra 9:7</strong> — Since the days of our fathers [have] we [been] in a great trespass unto this day; and for our iniquities have we, our kings, [and] our priests, been delivered into the hand of the kings of the lands, to the sword, to captivity, and to a spoil, and to confusion of face, as [it is] this day.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 9:6 (WEB)</strong> — and I said, “My God, I am ashamed and blush to lift up my face to you, my God, for our iniquities have increased over our head, and our guiltiness has grown up to the heavens.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 9:5</strong> — At the evening offering I rose up from my humiliation, even with my garment and my robe torn; and I fell on my knees, and spread out my hands to Yahweh my God;</p>
+<p><strong>Ezra 9:7</strong> — Since the days of our fathers we have been exceedingly guilty to this day; and for our iniquities we, our kings, and our priests have been delivered into the hand of the kings of the lands, to the sword, to captivity, to plunder, and to confusion of face, as it is this day.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* O my God, I am ashamed and blush to lift up my face
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Ezra's confession
 ### Chapter Insight
 
 This chapter recounts Ezra's grief over Israel's sin. The key verse emphasizes genuine repentance before a holy God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Ezra 10:4</div>
+::: {.key-verse}
+**Ezra 10:4 (KJV)**
+:::
 
-<div class="identifier">Arise; for this matter belongs unto thee</div>
+::: {.scripture-text}
+> Arise; for \[this\] matter \[belongeth\] unto thee: we also \[will be\] with thee: be of good courage, and do \[it\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Ezra 10:3</strong> — Now therefore let us make a covenant with our God to put away all the wives, and such as are born of them, according to the counsel of my lord, and of those that tremble at the commandment of our God; and let it be done according to the law.</p>
+<p><strong>Ezra 10:5</strong> — Then arose Ezra, and made the chief priests, the Levites, and all Israel, to swear that they should do according to this word. And they sware.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Ezra 10:4 (WEB)</strong> — Arise, for the matter belongs to you and we are with you. Be courageous, and do it.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Ezra 10:3</strong> — Now therefore let’s make a covenant with our God to put away all the wives and those who are born of them, according to the counsel of my lord and of those who tremble at the commandment of our God. Let it be done according to the law.</p>
+<p><strong>Ezra 10:5</strong> — Then Ezra arose, and made the chiefs of the priests, the Levites, and all Israel to swear that they would do according to this word. So they swore.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Arise; for this matter belongs unto thee
 
 ### Why This Verse
 
@@ -168,5 +438,5 @@ Call to decisive action
 ### Chapter Insight
 
 This chapter records the people's response and covenant renewal. The key verse highlights repentance expressed through decisive obedience.
-:::
+::::
 

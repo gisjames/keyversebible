@@ -10,12 +10,39 @@ title: "Nahum"
 Nahum announces the fall of Nineveh and celebrates God's justice. The book teaches that God will ultimately judge evil and vindicate His people.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Nahum 1:7</div>
+::: {.key-verse}
+**Nahum 1:7 (KJV)**
+:::
 
-<div class="identifier">The LORD is good, a stronghold in the day of trouble</div>
+::: {.scripture-text}
+> The LORD \[is\] good, a strong hold in the day of trouble; and he knoweth them that trust in him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nahum 1:6</strong> — Who can stand before his indignation? and who can abide in the fierceness of his anger? his fury is poured out like fire, and the rocks are thrown down by him.</p>
+<p><strong>Nahum 1:8</strong> — But with an overrunning flood he will make an utter end of the place thereof, and darkness shall pursue his enemies.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nahum 1:7 (WEB)</strong> — Yahweh is good, a stronghold in the day of trouble; and he knows those who take refuge in him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nahum 1:6</strong> — Who can stand before his indignation? Who can endure the fierceness of his anger? His wrath is poured out like fire, and the rocks are broken apart by him.</p>
+<p><strong>Nahum 1:8</strong> — But with an overflowing flood, he will make a full end of her place, and will pursue his enemies into darkness.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD is good, a stronghold in the day of trouble
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Most quoted verse in Nahum
 ### Chapter Insight
 
 This chapter proclaims God's justice, power, and goodness. The key verse emphasizes that while God judges evil, He is also a refuge for those who trust Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Nahum 2:3</div>
+::: {.key-verse}
+**Nahum 2:3 (KJV)**
+:::
 
-<div class="identifier">The shield of his mighty men is made red</div>
+::: {.scripture-text}
+> The shield of his mighty men is made red, the valiant men \[are\] in scarlet: the chariots \[shall be\] with flaming torches in the day of his preparation, and the fir trees shall be terribly shaken.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nahum 2:2</strong> — For the LORD hath turned away the excellency of Jacob, as the excellency of Israel: for the emptiers have emptied them out, and marred their vine branches.</p>
+<p><strong>Nahum 2:4</strong> — The chariots shall rage in the streets, they shall justle one against another in the broad ways: they shall seem like torches, they shall run like the lightnings.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nahum 2:3 (WEB)</strong> — The shield of his mighty men is made red. The valiant men are in scarlet. The chariots flash with steel in the day of his preparation, and the pine spears are brandished.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nahum 2:2</strong> — For Yahweh restores the excellency of Jacob as the excellency of Israel, for the destroyers have destroyed them and ruined their vine branches.</p>
+<p><strong>Nahum 2:4</strong> — The chariots rage in the streets. They rush back and forth in the wide ways. Their appearance is like torches. They run like the lightnings.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The shield of his mighty men is made red
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Vivid judgment imagery
 ### Chapter Insight
 
 This chapter vividly describes the fall of Nineveh. The key verse highlights the certainty of God's judgment against oppressive powers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Nahum 3:19</div>
+::: {.key-verse}
+**Nahum 3:19 (KJV)**
+:::
 
-<div class="identifier">There is no healing of thy bruise</div>
+::: {.scripture-text}
+> \[There is\] no healing of thy bruise; thy wound is grievous: all that hear the bruit of thee shall clap the hands over thee: for upon whom hath not thy wickedness passed continually?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Nahum 3:18</strong> — Thy shepherds slumber, O king of Assyria: thy nobles shall dwell [in the dust:] thy people is scattered upon the mountains, and no man gathereth [them].</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Nahum 3:19 (WEB)</strong> — There is no healing your wound, for your injury is fatal. All who hear the report of you clap their hands over you, for who hasn’t felt your endless cruelty?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Nahum 3:18</strong> — Your shepherds slumber, king of Assyria. Your nobles lie down. Your people are scattered on the mountains, and there is no one to gather them.</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is no healing of thy bruise
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ Final judgment on Nineveh
 ### Chapter Insight
 
 This chapter explains the reasons for Nineveh's destruction. The key verse demonstrates that violence, cruelty, and pride ultimately bring divine judgment.
-:::
+::::
 

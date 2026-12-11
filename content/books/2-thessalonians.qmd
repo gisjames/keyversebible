@@ -10,12 +10,39 @@ title: "2 Thessalonians"
 2 Thessalonians reassures believers that God remains in control of history and calls them to steadfastness while awaiting Christ's return.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Thessalonians 1:7</div>
+::: {.key-verse}
+**2 Thessalonians 1:7 (KJV)**
+:::
 
-<div class="identifier">The Lord Jesus shall be revealed from heaven</div>
+::: {.scripture-text}
+> And to you who are troubled rest with us, when the Lord Jesus shall be revealed from heaven with his mighty angels,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Thessalonians 1:6</strong> — Seeing [it is] a righteous thing with God to recompense tribulation to them that trouble you;</p>
+<p><strong>2 Thessalonians 1:8</strong> — In flaming fire taking vengeance on them that know not God, and that obey not the gospel of our Lord Jesus Christ:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Thessalonians 1:7 (WEB)</strong> — and to give relief to you who are afflicted with us when the Lord Jesus is revealed from heaven with his mighty angels in flaming fire,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Thessalonians 1:6</strong> — For it is a righteous thing with God to repay affliction to those who afflict you,</p>
+<p><strong>2 Thessalonians 1:8</strong> — punishing those who don’t know God, and to those who don’t obey the Good News of our Lord Jesus,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Lord Jesus shall be revealed from heaven
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Second Coming
 ### Chapter Insight
 
 This chapter encourages believers enduring persecution and affirms God's coming justice. The key verse emphasizes that God will ultimately reward the faithful and judge evil.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Thessalonians 2:3</div>
+::: {.key-verse}
+**2 Thessalonians 2:3 (KJV)**
+:::
 
-<div class="identifier">That day shall not come except there come a falling away first</div>
+::: {.scripture-text}
+> Let no man deceive you by any means: for \[that day shall not come\], except there come a falling away first, and that man of sin be revealed, the son of perdition;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Thessalonians 2:2</strong> — That ye be not soon shaken in mind, or be troubled, neither by spirit, nor by word, nor by letter as from us, as that the day of Christ is at hand.</p>
+<p><strong>2 Thessalonians 2:4</strong> — Who opposeth and exalteth himself above all that is called God, or that is worshipped; so that he as God sitteth in the temple of God, shewing himself that he is God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Thessalonians 2:3 (WEB)</strong> — Let no one deceive you in any way. For it will not be unless the rebellion comes first, and the man of sin is revealed, the son of destruction.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Thessalonians 2:2</strong> — not to be quickly shaken in your mind or troubled, either by spirit or by word or by letter as if from us, saying that the day of Christ has already come.</p>
+<p><strong>2 Thessalonians 2:4</strong> — He opposes and exalts himself against all that is called God or that is worshiped, so that he sits as God in the temple of God, setting himself up as God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* That day shall not come except there come a falling away first
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ End-times discussion
 ### Chapter Insight
 
 This chapter clarifies events concerning the Day of the Lord and warns against deception. The key verse teaches believers to stand firm in the truth they have received.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Thessalonians 3:10</div>
+::: {.key-verse}
+**2 Thessalonians 3:10 (KJV)**
+:::
 
-<div class="identifier">If any would not work, neither should he eat</div>
+::: {.scripture-text}
+> For even when we were with you, this we commanded you, that if any would not work, neither should he eat.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Thessalonians 3:9</strong> — Not because we have not power, but to make ourselves an ensample unto you to follow us.</p>
+<p><strong>2 Thessalonians 3:11</strong> — For we hear that there are some which walk among you disorderly, working not at all, but are busybodies.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Thessalonians 3:10 (WEB)</strong> — For even when we were with you, we commanded you this: “If anyone is not willing to work, don’t let him eat.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Thessalonians 3:9</strong> — This was not because we don’t have the right, but to make ourselves an example to you, that you should imitate us.</p>
+<p><strong>2 Thessalonians 3:11</strong> — For we hear of some who walk among you in rebellion, who don’t work at all, but are busybodies.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If any would not work, neither should he eat
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ Frequently quoted principle
 ### Chapter Insight
 
 This chapter addresses prayer, perseverance, and responsible living. The key verse emphasizes diligence, discipline, and faithfulness in daily life.
-:::
+::::
 

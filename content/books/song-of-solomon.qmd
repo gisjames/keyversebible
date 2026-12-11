@@ -10,12 +10,39 @@ title: "Song of Solomon"
 Song of Solomon celebrates the beauty of covenant love and marital intimacy. The book teaches that faithful love reflects God's good design for relationships.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Song of Solomon 1:2</div>
+::: {.key-verse}
+**Song of Solomon 1:2 (KJV)**
+:::
 
-<div class="identifier">Let him kiss me with the kisses of his mouth</div>
+::: {.scripture-text}
+> Let him kiss me with the kisses of his mouth: for thy love \[is\] better than wine.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 1:1</strong> — The song of songs, which [is] Solomon’s.</p>
+<p><strong>Song of Solomon 1:3</strong> — Because of the savour of thy good ointments thy name [is as] ointment poured forth, therefore do the virgins love thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 1:2 (WEB)</strong> — Let him kiss me with the kisses of his mouth; for your love is better than wine.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 1:1</strong> — The Song of songs, which is Solomon’s.</p>
+<p><strong>Song of Solomon 1:3</strong> — Your oils have a pleasing fragrance. Your name is oil poured out, therefore the virgins love you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let him kiss me with the kisses of his mouth
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Opening declaration of love
 ### Chapter Insight
 
 This chapter introduces the love between the bride and bridegroom. The key verse highlights the attraction, admiration, and delight found in covenant love.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Song of Solomon 2:4</div>
+::: {.key-verse}
+**Song of Solomon 2:4 (KJV)**
+:::
 
-<div class="identifier">His banner over me was love</div>
+::: {.scripture-text}
+> He brought me to the banqueting house, and his banner over me \[was\] love.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 2:3</strong> — As the apple tree among the trees of the wood, so [is] my beloved among the sons. I sat down under his shadow with great delight, and his fruit [was] sweet to my taste.</p>
+<p><strong>Song of Solomon 2:5</strong> — Stay me with flagons, comfort me with apples: for I [am] sick of love.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 2:4 (WEB)</strong> — He brought me to the banquet hall. His banner over me is love.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 2:3</strong> — As the apple tree among the trees of the wood, so is my beloved among the sons. I sat down under his shadow with great delight, his fruit was sweet to my taste.</p>
+<p><strong>Song of Solomon 2:5</strong> — Strengthen me with raisins, refresh me with apples; for I am faint with love.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* His banner over me was love
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Most quoted verse in the book
 ### Chapter Insight
 
 This chapter celebrates the beauty of love and the joy of being together. The key verse expresses security and belonging within a loving relationship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Song of Solomon 3:4</div>
+::: {.key-verse}
+**Song of Solomon 3:4 (KJV)**
+:::
 
-<div class="identifier">I found him whom my soul loveth</div>
+::: {.scripture-text}
+> \[It was\] but a little that I passed from them, but I found him whom my soul loveth: I held him, and would not let him go, until I had brought him into my mother’s house, and into the chamber of her that conceived me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 3:3</strong> — The watchmen that go about the city found me: [to whom I said], Saw ye him whom my soul loveth?</p>
+<p><strong>Song of Solomon 3:5</strong> — I charge you, O ye daughters of Jerusalem, by the roes, and by the hinds of the field, that ye stir not up, nor awake [my] love, till he please.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 3:4 (WEB)</strong> — I had scarcely passed from them, when I found him whom my soul loves. I held him, and would not let him go, until I had brought him into my mother’s house, into the room of her who conceived me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 3:3</strong> — The watchmen who go about the city found me; “Have you seen him whom my soul loves?”</p>
+<p><strong>Song of Solomon 3:5</strong> — I adjure you, daughters of Jerusalem, by the roes, or by the hinds of the field, that you not stir up nor awaken love, until it so desires.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I found him whom my soul loveth
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Beloved devotional passage
 ### Chapter Insight
 
 This chapter describes the bride's search for her beloved and their union. The key verse emphasizes the value of committed love that perseveres through longing.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Song of Solomon 4:7</div>
+::: {.key-verse}
+**Song of Solomon 4:7 (KJV)**
+:::
 
-<div class="identifier">Thou art altogether beautiful, my love</div>
+::: {.scripture-text}
+> Thou \[art\] all fair, my love; \[there is\] no spot in thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 4:6</strong> — Until the day break, and the shadows flee away, I will get me to the mountain of myrrh, and to the hill of frankincense.</p>
+<p><strong>Song of Solomon 4:8</strong> — ¶ Come with me from Lebanon, [my] spouse, with me from Lebanon: look from the top of Amana, from the top of Shenir and Hermon, from the lions’ dens, from the mountains of the leopards.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 4:7 (WEB)</strong> — You are all beautiful, my love. There is no spot in you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 4:6</strong> — Until the day is cool, and the shadows flee away, I will go to the mountain of myrrh, to the hill of frankincense.</p>
+<p><strong>Song of Solomon 4:8</strong> — Come with me from Lebanon, my bride, with me from Lebanon. Look from the top of Amana, from the top of Senir and Hermon, from the lions’ dens, from the mountains of the leopards.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou art altogether beautiful, my love
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Famous affirmation of beauty
 ### Chapter Insight
 
 This chapter contains the bridegroom's praise of the bride. The key verse highlights the beauty, worth, and cherished nature of covenant love.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Song of Solomon 5:16</div>
+::: {.key-verse}
+**Song of Solomon 5:16 (KJV)**
+:::
 
-<div class="identifier">He is altogether lovely</div>
+::: {.scripture-text}
+> His mouth \[is\] most sweet: yea, he \[is\] altogether lovely. This \[is\] my beloved, and this \[is\] my friend, O daughters of Jerusalem.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 5:15</strong> — His legs [are as] pillars of marble, set upon sockets of fine gold: his countenance [is] as Lebanon, excellent as the cedars.</p>
+<p><strong>Song of Solomon 6:1</strong> — Whither is thy beloved gone, O thou fairest among women? whither is thy beloved turned aside? that we may seek him with thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 5:16 (WEB)</strong> — His mouth is sweetness; yes, he is altogether lovely. This is my beloved, and this is my friend, daughters of Jerusalem.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 5:15</strong> — His legs are like pillars of marble set on sockets of fine gold. His appearance is like Lebanon, excellent as the cedars.</p>
+<p><strong>Song of Solomon 6:1</strong> — Where has your beloved gone, you fairest among women? Where has your beloved turned, that we may seek him with you?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He is altogether lovely
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Widely quoted in Christian devotion
 ### Chapter Insight
 
 This chapter records separation and renewed pursuit. The key verse emphasizes appreciation and devotion even during relational difficulty.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Song of Solomon 6:3</div>
+::: {.key-verse}
+**Song of Solomon 6:3 (KJV)**
+:::
 
-<div class="identifier">I am my beloved's, and my beloved is mine</div>
+::: {.scripture-text}
+> I \[am\] my beloved’s, and my beloved \[is\] mine: he feedeth among the lilies.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 6:2</strong> — My beloved is gone down into his garden, to the beds of spices, to feed in the gardens, and to gather lilies.</p>
+<p><strong>Song of Solomon 6:4</strong> — ¶ Thou [art] beautiful, O my love, as Tirzah, comely as Jerusalem, terrible as [an army] with banners.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 6:3 (WEB)</strong> — I am my beloved’s, and my beloved is mine. He browses among the lilies.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 6:2</strong> — My beloved has gone down to his garden, to the beds of spices, to pasture his flock in the gardens, and to gather lilies.</p>
+<p><strong>Song of Solomon 6:4</strong> — You are beautiful, my love, as Tirzah, lovely as Jerusalem, awesome as an army with banners.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am my beloved's, and my beloved is mine
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Covenant love theme
 ### Chapter Insight
 
 This chapter celebrates reconciliation and enduring affection. The key verse expresses the mutual commitment and exclusivity of true love.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Song of Solomon 7:10</div>
+::: {.key-verse}
+**Song of Solomon 7:10 (KJV)**
+:::
 
-<div class="identifier">I am my beloved's, and his desire is toward me</div>
+::: {.scripture-text}
+> ¶ I \[am\] my beloved’s, and his desire \[is\] toward me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 7:9</strong> — And the roof of thy mouth like the best wine for my beloved, that goeth [down] sweetly, causing the lips of those that are asleep to speak.</p>
+<p><strong>Song of Solomon 7:11</strong> — Come, my beloved, let us go forth into the field; let us lodge in the villages.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 7:10 (WEB)</strong> — I am my beloved’s. His desire is toward me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 7:9</strong> — Your mouth is like the best wine, that goes down smoothly for my beloved, gliding through the lips of those who are asleep.</p>
+<p><strong>Song of Solomon 7:11</strong> — Come, my beloved! Let’s go out into the field. Let’s lodge in the villages.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am my beloved's, and his desire is toward me
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Mutual affection
 ### Chapter Insight
 
 This chapter continues the celebration of marital love and admiration. The key verse highlights delight in one another within the covenant relationship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Song of Solomon 8:7</div>
+::: {.key-verse}
+**Song of Solomon 8:7 (KJV)**
+:::
 
-<div class="identifier">Many waters cannot quench love</div>
+::: {.scripture-text}
+> Many waters cannot quench love, neither can the floods drown it: if \[a\] man would give all the substance of his house for love, it would utterly be contemned.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Song of Solomon 8:6</strong> — ¶ Set me as a seal upon thine heart, as a seal upon thine arm: for love [is] strong as death; jealousy [is] cruel as the grave: the coals thereof [are] coals of fire, [which hath a] most vehement flame.</p>
+<p><strong>Song of Solomon 8:8</strong> — ¶ We have a little sister, and she hath no breasts: what shall we do for our sister in the day when she shall be spoken for?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Song of Solomon 8:7 (WEB)</strong> — Many waters can’t quench love, neither can floods drown it. If a man would give all the wealth of his house for love, he would be utterly scorned.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Song of Solomon 8:6</strong> — Set me as a seal on your heart, as a seal on your arm; for love is strong as death. Jealousy is as cruel as Sheol. Its flashes are flashes of fire, a very flame of Yah.</p>
+<p><strong>Song of Solomon 8:8</strong> — We have a little sister. She has no breasts. What shall we do for our sister in the day when she is to be spoken for?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Many waters cannot quench love
 
 ### Why This Verse
 
@@ -136,5 +352,5 @@ Climactic statement on love
 ### Chapter Insight
 
 This chapter concludes by emphasizing the strength and permanence of love. The key verse presents love as a powerful, enduring gift that cannot be purchased or extinguished.
-:::
+::::
 

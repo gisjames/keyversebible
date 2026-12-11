@@ -11,5 +11,5 @@ author: "Compiled and Edited by James Vogl"
 
 **Compiled and Edited by James Vogl**
 
-Edition 3.0 · 2026
+Edition 3.2 · 2026
 :::

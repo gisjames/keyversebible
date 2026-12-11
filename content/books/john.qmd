@@ -10,12 +10,39 @@ title: "John"
 John presents Jesus as the eternal Son of God so that readers may believe in Him and receive eternal life. The book emphasizes faith, love, and the deity of Christ.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">John 1:1</div>
+::: {.key-verse}
+**John 1:1 (KJV)**
+:::
 
-<div class="identifier">In the beginning was the Word</div>
+::: {.scripture-text}
+> In the beginning was the Word, and the Word was with God, and the Word was God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p class="context-boundary">No preceding verse in this book.</p>
+<p><strong>John 1:2</strong> — The same was in the beginning with God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 1:1 (WEB)</strong> — In the beginning was the Word, and the Word was with God, and the Word was God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p class="context-boundary">No preceding verse in this book.</p>
+<p><strong>John 1:2</strong> — The same was in the beginning with God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In the beginning was the Word
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Foundational Christological verse
 ### Chapter Insight
 
 This chapter introduces Jesus as the eternal Word made flesh and records the calling of the first disciples. The key verse reveals Christ's divine nature and His coming to dwell among humanity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">John 2:5</div>
+::: {.key-verse}
+**John 2:5 (KJV)**
+:::
 
-<div class="identifier">Whatsoever He saith unto you, do it</div>
+::: {.scripture-text}
+> His mother saith unto the servants, Whatsoever he saith unto you, do \[it\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 2:4</strong> — Jesus saith unto her, Woman, what have I to do with thee? mine hour is not yet come.</p>
+<p><strong>John 2:6</strong> — And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 2:5 (WEB)</strong> — His mother said to the servants, “Whatever he says to you, do it.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 2:4</strong> — Jesus said to her, “Woman, what does that have to do with you and me? My hour has not yet come.”</p>
+<p><strong>John 2:6</strong> — Now there were six water pots of stone set there after the Jews’ way of purifying, containing two or three metretes apiece.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Whatsoever He saith unto you, do it
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Cana miracle instruction
 ### Chapter Insight
 
 This chapter records Jesus' first miracle and the cleansing of the Temple. The key verse demonstrates Jesus' authority and reveals His glory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">John 3:16</div>
+::: {.key-verse}
+**John 3:16 (KJV)**
+:::
 
-<div class="identifier">For God so loved the world</div>
+::: {.scripture-text}
+> ¶ For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 3:15</strong> — That whosoever believeth in him should not perish, but have eternal life.</p>
+<p><strong>John 3:17</strong> — For God sent not his Son into the world to condemn the world; but that the world through him might be saved.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 3:16 (WEB)</strong> — For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 3:15</strong> — that whoever believes in him should not perish, but have eternal life.</p>
+<p><strong>John 3:17</strong> — For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For God so loved the world
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Most famous verse in Christianity
 ### Chapter Insight
 
 This chapter contains Jesus' conversation with Nicodemus. The key verse teaches that eternal life comes through faith in God's Son.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">John 4:24</div>
+::: {.key-verse}
+**John 4:24 (KJV)**
+:::
 
-<div class="identifier">God is a Spirit</div>
+::: {.scripture-text}
+> God \[is\] a Spirit: and they that worship him must worship \[him\] in spirit and in truth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 4:23</strong> — But the hour cometh, and now is, when the true worshippers shall worship the Father in spirit and in truth: for the Father seeketh such to worship him.</p>
+<p><strong>John 4:25</strong> — The woman saith unto him, I know that Messias cometh, which is called Christ: when he is come, he will tell us all things.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 4:24 (WEB)</strong> — God is spirit, and those who worship him must worship in spirit and truth.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 4:23</strong> — But the hour comes, and now is, when the true worshipers will worship the Father in spirit and truth, for the Father seeks such to be his worshipers.</p>
+<p><strong>John 4:25</strong> — The woman said to him, “I know that Messiah is coming, he who is called Christ. When he has come, he will declare to us all things.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is a Spirit
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Foundational statement on worship
 ### Chapter Insight
 
 This chapter records Jesus' ministry to the Samaritan woman and many others. The key verse reveals Jesus as the source of living water and true worship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">John 5:24</div>
+::: {.key-verse}
+**John 5:24 (KJV)**
+:::
 
-<div class="identifier">He that hears My word has everlasting life</div>
+::: {.scripture-text}
+> Verily, verily, I say unto you, He that heareth my word, and believeth on him that sent me, hath everlasting life, and shall not come into condemnation; but is passed from death unto life.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 5:23</strong> — That all [men] should honour the Son, even as they honour the Father. He that honoureth not the Son honoureth not the Father which hath sent him.</p>
+<p><strong>John 5:25</strong> — Verily, verily, I say unto you, The hour is coming, and now is, when the dead shall hear the voice of the Son of God: and they that hear shall live.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 5:24 (WEB)</strong> — “Most certainly I tell you, he who hears my word and believes him who sent me has eternal life, and doesn’t come into judgment, but has passed out of death into life.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 5:23</strong> — that all may honor the Son, even as they honor the Father. He who doesn’t honor the Son doesn’t honor the Father who sent him.</p>
+<p><strong>John 5:25</strong> — Most certainly I tell you, the hour comes, and now is, when the dead will hear the Son of God’s voice; and those who hear will live.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that hears My word has everlasting life
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Assurance of salvation
 ### Chapter Insight
 
 This chapter recounts the healing at Bethesda and Jesus' claims of equality with the Father. The key verse emphasizes Jesus' authority to give life and execute judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">John 6:35</div>
+::: {.key-verse}
+**John 6:35 (KJV)**
+:::
 
-<div class="identifier">I am the bread of life</div>
+::: {.scripture-text}
+> And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 6:34</strong> — Then said they unto him, Lord, evermore give us this bread.</p>
+<p><strong>John 6:36</strong> — But I said unto you, That ye also have seen me, and believe not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 6:35 (WEB)</strong> — Jesus said to them, “I am the bread of life. Whoever comes to me will not be hungry, and whoever believes in me will never be thirsty.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 6:34</strong> — They said therefore to him, “Lord, always give us this bread.”</p>
+<p><strong>John 6:36</strong> — But I told you that you have seen me, and yet you don’t believe.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am the bread of life
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ First major "I Am" statement
 ### Chapter Insight
 
 This chapter records the feeding of the five thousand and the Bread of Life discourse. The key verse presents Jesus as the true bread from heaven who satisfies spiritual hunger.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">John 7:38</div>
+::: {.key-verse}
+**John 7:38 (KJV)**
+:::
 
-<div class="identifier">Rivers of living water</div>
+::: {.scripture-text}
+> He that believeth on me, as the scripture hath said, out of his belly shall flow rivers of living water.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 7:37</strong> — In the last day, that great [day] of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto me, and drink.</p>
+<p><strong>John 7:39</strong> — (But this spake he of the Spirit, which they that believe on him should receive: for the Holy Ghost was not yet [given]; because that Jesus was not yet glorified.)</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 7:38 (WEB)</strong> — He who believes in me, as the Scripture has said, from within him will flow rivers of living water.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 7:37</strong> — Now on the last and greatest day of the feast, Jesus stood and cried out, “If anyone is thirsty, let him come to me and drink!</p>
+<p><strong>John 7:39</strong> — But he said this about the Spirit, which those believing in him were to receive. For the Holy Spirit was not yet given, because Jesus wasn’t yet glorified.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Rivers of living water
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Holy Spirit imagery
 ### Chapter Insight
 
 This chapter records growing debate concerning Jesus' identity. The key verse invites all who thirst to come to Christ and receive living water.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">John 8:32</div>
+::: {.key-verse}
+**John 8:32 (KJV)**
+:::
 
-<div class="identifier">Ye shall know the truth, and the truth shall make you free</div>
+::: {.scripture-text}
+> And ye shall know the truth, and the truth shall make you free.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 8:31</strong> — Then said Jesus to those Jews which believed on him, If ye continue in my word, [then] are ye my disciples indeed;</p>
+<p><strong>John 8:33</strong> — ¶ They answered him, We be Abraham’s seed, and were never in bondage to any man: how sayest thou, Ye shall be made free?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 8:32 (WEB)</strong> — You will know the truth, and the truth will make you free.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 8:31</strong> — Jesus therefore said to those Jews who had believed him, “If you remain in my word, then you are truly my disciples.</p>
+<p><strong>John 8:33</strong> — They answered him, “We are Abraham’s offspring, and have never been in bondage to anyone. How do you say, ‘You will be made free’?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye shall know the truth, and the truth shall make you free
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ One of the most quoted verses in the NT
 ### Chapter Insight
 
 This chapter records Jesus' teaching about truth, freedom, and His divine identity. The key verse reveals that true freedom comes through abiding in Christ and His truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">John 9:25</div>
+::: {.key-verse}
+**John 9:25 (KJV)**
+:::
 
-<div class="identifier">Whereas I was blind, now I see</div>
+::: {.scripture-text}
+> He answered and said, Whether he be a sinner \[or no\], I know not: one thing I know, that, whereas I was blind, now I see.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 9:24</strong> — Then again called they the man that was blind, and said unto him, Give God the praise: we know that this man is a sinner.</p>
+<p><strong>John 9:26</strong> — Then said they to him again, What did he to thee? how opened he thine eyes?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 9:25 (WEB)</strong> — He therefore answered, “I don’t know if he is a sinner. One thing I do know: that though I was blind, now I see.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 9:24</strong> — So they called the man who was blind a second time, and said to him, “Give glory to God. We know that this man is a sinner.”</p>
+<p><strong>John 9:26</strong> — They said to him again, “What did he do to you? How did he open your eyes?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Whereas I was blind, now I see
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Testimony of transformation
 ### Chapter Insight
 
 This chapter recounts the healing of a man born blind. The key verse demonstrates that Jesus is the Light of the World who brings both physical and spiritual sight.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">John 10:10</div>
+::: {.key-verse}
+**John 10:10 (KJV)**
+:::
 
-<div class="identifier">I am come that they might have life</div>
+::: {.scripture-text}
+> The thief cometh not, but for to steal, and to kill, and to destroy: I am come that they might have life, and that they might have \[it\] more abundantly.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 10:9</strong> — I am the door: by me if any man enter in, he shall be saved, and shall go in and out, and find pasture.</p>
+<p><strong>John 10:11</strong> — I am the good shepherd: the good shepherd giveth his life for the sheep.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 10:10 (WEB)</strong> — The thief only comes to steal, kill, and destroy. I came that they may have life, and may have it abundantly.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 10:9</strong> — I am the door. If anyone enters in by me, he will be saved, and will go in and go out and will find pasture.</p>
+<p><strong>John 10:11</strong> — “I am the good shepherd. The good shepherd lays down his life for the sheep.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am come that they might have life
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Abundant life verse
 ### Chapter Insight
 
 This chapter presents Jesus as the Good Shepherd. The key verse emphasizes Christ's sacrificial care for His sheep and His authority to give eternal life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">John 11:25</div>
+::: {.key-verse}
+**John 11:25 (KJV)**
+:::
 
-<div class="identifier">I am the resurrection and the life</div>
+::: {.scripture-text}
+> Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 11:24</strong> — Martha saith unto him, I know that he shall rise again in the resurrection at the last day.</p>
+<p><strong>John 11:26</strong> — And whosoever liveth and believeth in me shall never die. Believest thou this?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 11:25 (WEB)</strong> — Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 11:24</strong> — Martha said to him, “I know that he will rise again in the resurrection at the last day.”</p>
+<p><strong>John 11:26</strong> — Whoever lives and believes in me will never die. Do you believe this?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am the resurrection and the life
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ One of Jesus' greatest declarations
 ### Chapter Insight
 
 This chapter records the raising of Lazarus. The key verse declares Jesus to be the resurrection and the life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">John 12:32</div>
+::: {.key-verse}
+**John 12:32 (KJV)**
+:::
 
-<div class="identifier">If I be lifted up from the earth</div>
+::: {.scripture-text}
+> And I, if I be lifted up from the earth, will draw all \[men\] unto me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 12:31</strong> — Now is the judgment of this world: now shall the prince of this world be cast out.</p>
+<p><strong>John 12:33</strong> — This he said, signifying what death he should die.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 12:32 (WEB)</strong> — And I, if I am lifted up from the earth, will draw all people to myself.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 12:31</strong> — Now is the judgment of this world. Now the prince of this world will be cast out.</p>
+<p><strong>John 12:33</strong> — But he said this, signifying by what kind of death he should die.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If I be lifted up from the earth
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Crucifixion and salvation
 ### Chapter Insight
 
 This chapter marks the final public phase of Jesus' ministry. The key verse emphasizes faith in Christ as the means of receiving eternal life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">John 13:35</div>
+::: {.key-verse}
+**John 13:35 (KJV)**
+:::
 
-<div class="identifier">By this shall all men know that ye are My disciples</div>
+::: {.scripture-text}
+> By this shall all \[men\] know that ye are my disciples, if ye have love one to another.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 13:34</strong> — A new commandment I give unto you, That ye love one another; as I have loved you, that ye also love one another.</p>
+<p><strong>John 13:36</strong> — ¶ Simon Peter said unto him, Lord, whither goest thou? Jesus answered him, Whither I go, thou canst not follow me now; but thou shalt follow me afterwards.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 13:35 (WEB)</strong> — By this everyone will know that you are my disciples, if you have love for one another.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 13:34</strong> — A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.</p>
+<p><strong>John 13:36</strong> — Simon Peter said to him, “Lord, where are you going?” Jesus answered, “Where I am going, you can’t follow now, but you will follow afterwards.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* By this shall all men know that ye are My disciples
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Love as Christian witness
 ### Chapter Insight
 
 This chapter records Jesus washing the disciples' feet and giving a new commandment. The key verse teaches that love and humble service identify Christ's followers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">John 14:6</div>
+::: {.key-verse}
+**John 14:6 (KJV)**
+:::
 
-<div class="identifier">I am the way, the truth, and the life</div>
+::: {.scripture-text}
+> Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 14:5</strong> — Thomas saith unto him, Lord, we know not whither thou goest; and how can we know the way?</p>
+<p><strong>John 14:7</strong> — If ye had known me, ye should have known my Father also: and from henceforth ye know him, and have seen him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 14:6 (WEB)</strong> — Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 14:5</strong> — Thomas said to him, “Lord, we don’t know where you are going. How can we know the way?”</p>
+<p><strong>John 14:7</strong> — If you had known me, you would have known my Father also. From now on, you know him and have seen him.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am the way, the truth, and the life
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ One of the most cited verses in the Bible
 ### Chapter Insight
 
 This chapter begins the Upper Room Discourse. The key verse reveals Jesus as the exclusive way to the Father and promises the coming of the Holy Spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">John 15:5</div>
+::: {.key-verse}
+**John 15:5 (KJV)**
+:::
 
-<div class="identifier">I am the vine, ye are the branches</div>
+::: {.scripture-text}
+> I am the vine, ye \[are\] the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 15:4</strong> — Abide in me, and I in you. As the branch cannot bear fruit of itself, except it abide in the vine; no more can ye, except ye abide in me.</p>
+<p><strong>John 15:6</strong> — If a man abide not in me, he is cast forth as a branch, and is withered; and men gather them, and cast [them] into the fire, and they are burned.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 15:5 (WEB)</strong> — I am the vine. You are the branches. He who remains in me and I in him bears much fruit, for apart from me you can do nothing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 15:4</strong> — Remain in me, and I in you. As the branch can’t bear fruit by itself unless it remains in the vine, so neither can you, unless you remain in me.</p>
+<p><strong>John 15:6</strong> — If a man doesn’t remain in me, he is thrown out as a branch and is withered; and they gather them, throw them into the fire, and they are burned.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am the vine, ye are the branches
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Abiding in Christ
 ### Chapter Insight
 
 This chapter presents Jesus as the True Vine. The key verse emphasizes that spiritual fruitfulness comes only through abiding in Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">John 16:33</div>
+::: {.key-verse}
+**John 16:33 (KJV)**
+:::
 
-<div class="identifier">In the world ye shall have tribulation</div>
+::: {.scripture-text}
+> These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 16:32</strong> — Behold, the hour cometh, yea, is now come, that ye shall be scattered, every man to his own, and shall leave me alone: and yet I am not alone, because the Father is with me.</p>
+<p><strong>John 17:1</strong> — These words spake Jesus, and lifted up his eyes to heaven, and said, Father, the hour is come; glorify thy Son, that thy Son also may glorify thee:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 16:33 (WEB)</strong> — I have told you these things, that in me you may have peace. In the world you have trouble; but cheer up! I have overcome the world.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 16:32</strong> — Behold, the time is coming, yes, and has now come, that you will be scattered, everyone to his own place, and you will leave me alone. Yet I am not alone, because the Father is with me.</p>
+<p><strong>John 17:1</strong> — Jesus said these things, then lifting up his eyes to heaven, he said, “Father, the time has come. Glorify your Son, that your Son may also glorify you;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In the world ye shall have tribulation
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Peace through Christ
 ### Chapter Insight
 
 This chapter prepares the disciples for Jesus' departure and the coming of the Holy Spirit. The key verse promises that sorrow will ultimately be transformed into joy through Christ's victory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">John 17:17</div>
+::: {.key-verse}
+**John 17:17 (KJV)**
+:::
 
-<div class="identifier">Sanctify them through Thy truth</div>
+::: {.scripture-text}
+> Sanctify them through thy truth: thy word is truth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 17:16</strong> — They are not of the world, even as I am not of the world.</p>
+<p><strong>John 17:18</strong> — As thou hast sent me into the world, even so have I also sent them into the world.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 17:17 (WEB)</strong> — Sanctify them in your truth. Your word is truth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 17:16</strong> — They are not of the world, even as I am not of the world.</p>
+<p><strong>John 17:18</strong> — As you sent me into the world, even so I have sent them into the world.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Sanctify them through Thy truth
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ High Priestly Prayer
 ### Chapter Insight
 
 This chapter contains Jesus' High Priestly Prayer. The key verse highlights Jesus' desire for unity, sanctification, and eternal fellowship for His followers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">John 18:37</div>
+::: {.key-verse}
+**John 18:37 (KJV)**
+:::
 
-<div class="identifier">For this cause came I into the world, that I should bear witness unto the truth</div>
+::: {.scripture-text}
+> Pilate therefore said unto him, Art thou a king then? Jesus answered, Thou sayest that I am a king. To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 18:36</strong> — Jesus answered, My kingdom is not of this world: if my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence.</p>
+<p><strong>John 18:38</strong> — Pilate saith unto him, What is truth? And when he had said this, he went out again unto the Jews, and saith unto them, I find in him no fault [at all].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 18:37 (WEB)</strong> — Pilate therefore said to him, “Are you a king then?” Jesus answered, “You say that I am a king. For this reason I have been born, and for this reason I have come into the world, that I should testify to the truth. Everyone who is of the truth listens to my voice.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 18:36</strong> — Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.”</p>
+<p><strong>John 18:38</strong> — Pilate said to him, “What is truth?” When he had said this, he went out again to the Jews, and said to them, “I find no basis for a charge against him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For this cause came I into the world, that I should bear witness unto the truth
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Jesus before Pilate
 ### Chapter Insight
 
 This chapter records Jesus' arrest, trial, and Peter's denial. The key verse demonstrates Christ's willing submission to the Father's redemptive plan.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">John 19:30</div>
+::: {.key-verse}
+**John 19:30 (KJV)**
+:::
 
-<div class="identifier">It is finished</div>
+::: {.scripture-text}
+> When Jesus therefore had received the vinegar, he said, It is finished: and he bowed his head, and gave up the ghost.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 19:29</strong> — Now there was set a vessel full of vinegar: and they filled a spunge with vinegar, and put [it] upon hyssop, and put [it] to his mouth.</p>
+<p><strong>John 19:31</strong> — The Jews therefore, because it was the preparation, that the bodies should not remain upon the cross on the sabbath day, (for that sabbath day was an high day,) besought Pilate that their legs might be broken, and [that] they might be taken away.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 19:30 (WEB)</strong> — When Jesus therefore had received the vinegar, he said, “It is finished!” Then he bowed his head and gave up his spirit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 19:29</strong> — Now a vessel full of vinegar was set there; so they put a sponge full of the vinegar on hyssop, and held it at his mouth.</p>
+<p><strong>John 19:31</strong> — Therefore the Jews, because it was the Preparation Day, so that the bodies wouldn’t remain on the cross on the Sabbath (for that Sabbath was a special one), asked of Pilate that their legs might be broken and that they might be taken away.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* It is finished
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ One of Christ's final sayings
 ### Chapter Insight
 
 This chapter recounts Jesus' crucifixion, death, and burial. The key verse declares the completion of Christ's atoning work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">John 20:29</div>
+::: {.key-verse}
+**John 20:29 (KJV)**
+:::
 
-<div class="identifier">Blessed are they that have not seen, and yet have believed</div>
+::: {.scripture-text}
+> Jesus saith unto him, Thomas, because thou hast seen me, thou hast believed: blessed \[are\] they that have not seen, and \[yet\] have believed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 20:28</strong> — And Thomas answered and said unto him, My Lord and my God.</p>
+<p><strong>John 20:30</strong> — ¶ And many other signs truly did Jesus in the presence of his disciples, which are not written in this book:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 20:29 (WEB)</strong> — Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 20:28</strong> — Thomas answered him, “My Lord and my God!”</p>
+<p><strong>John 20:30</strong> — Therefore Jesus did many other signs in the presence of his disciples, which are not written in this book;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blessed are they that have not seen, and yet have believed
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Faith without sight
 ### Chapter Insight
 
 This chapter records the resurrection appearances of Jesus. The key verse reveals the purpose of John's Gospel: that people may believe and have life through Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">John 21:17</div>
+::: {.key-verse}
+**John 21:17 (KJV)**
+:::
 
-<div class="identifier">Lord, Thou knowest that I love Thee</div>
+::: {.scripture-text}
+> He saith unto him the third time, Simon, \[son\] of Jonas, lovest thou me? Peter was grieved because he said unto him the third time, Lovest thou me? And he said unto him, Lord, thou knowest all things; thou knowest that I love thee. Jesus saith unto him, Feed my sheep.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>John 21:16</strong> — He saith to him again the second time, Simon, [son] of Jonas, lovest thou me? He saith unto him, Yea, Lord; thou knowest that I love thee. He saith unto him, Feed my sheep.</p>
+<p><strong>John 21:18</strong> — Verily, verily, I say unto thee, When thou wast young, thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry [thee] whither thou wouldest not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>John 21:17 (WEB)</strong> — He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>John 21:16</strong> — He said to him again a second time, “Simon, son of Jonah, do you love me?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Tend my sheep.”</p>
+<p><strong>John 21:18</strong> — Most certainly I tell you, when you were young, you dressed yourself and walked where you wanted to. But when you are old, you will stretch out your hands, and another will dress you and carry you where you don’t want to go.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Lord, Thou knowest that I love Thee
 
 ### Why This Verse
 
@@ -344,5 +911,5 @@ Restoration of Peter
 ### Chapter Insight
 
 This chapter records Jesus' appearance by the Sea of Galilee and the restoration of Peter. The key verse emphasizes love for Christ expressed through faithful service.
-:::
+::::
 

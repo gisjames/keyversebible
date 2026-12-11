@@ -10,12 +10,39 @@ title: "Acts"
 Acts records the birth and expansion of the early church through the power of the Holy Spirit. The book teaches that Jesus continues His work through Spirit-empowered believers, advancing His kingdom to the ends of the earth.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Acts 1:8</div>
+::: {.key-verse}
+**Acts 1:8 (KJV)**
+:::
 
-<div class="identifier">Ye shall receive power</div>
+::: {.scripture-text}
+> But ye shall receive power, after that the Holy Ghost is come upon you: and ye shall be witnesses unto me both in Jerusalem, and in all Judæa, and in Samaria, and unto the uttermost part of the earth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 1:7</strong> — And he said unto them, It is not for you to know the times or the seasons, which the Father hath put in his own power.</p>
+<p><strong>Acts 1:9</strong> — And when he had spoken these things, while they beheld, he was taken up; and a cloud received him out of their sight.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 1:8 (WEB)</strong> — But you will receive power when the Holy Spirit has come upon you. You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 1:7</strong> — He said to them, “It isn’t for you to know times or seasons which the Father has set within his own authority.</p>
+<p><strong>Acts 1:9</strong> — When he had said these things, as they were looking, he was taken up, and a cloud received him out of their sight.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye shall receive power
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Foundational verse for the church's mission
 ### Chapter Insight
 
 This chapter records Jesus' ascension and the disciples' preparation for ministry. The key verse establishes the mission of witnessing to Christ throughout the world through the power of the Holy Spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Acts 2:38</div>
+::: {.key-verse}
+**Acts 2:38 (KJV)**
+:::
 
-<div class="identifier">Repent and be baptized</div>
+::: {.scripture-text}
+> Then Peter said unto them, Repent, and be baptized every one of you in the name of Jesus Christ for the remission of sins, and ye shall receive the gift of the Holy Ghost.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 2:37</strong> — ¶ Now when they heard [this], they were pricked in their heart, and said unto Peter and to the rest of the apostles, Men [and] brethren, what shall we do?</p>
+<p><strong>Acts 2:39</strong> — For the promise is unto you, and to your children, and to all that are afar off, [even] as many as the Lord our God shall call.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 2:38 (WEB)</strong> — Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 2:37</strong> — Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”</p>
+<p><strong>Acts 2:39</strong> — For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Repent and be baptized
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Pentecost response
 ### Chapter Insight
 
 This chapter records the coming of the Holy Spirit at Pentecost. The key verse highlights the birth of the church and the fulfillment of Joel's prophecy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Acts 3:19</div>
+::: {.key-verse}
+**Acts 3:19 (KJV)**
+:::
 
-<div class="identifier">Repent and be converted</div>
+::: {.scripture-text}
+> ¶ Repent ye therefore, and be converted, that your sins may be blotted out, when the times of refreshing shall come from the presence of the Lord;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 3:18</strong> — But those things, which God before had shewed by the mouth of all his prophets, that Christ should suffer, he hath so fulfilled.</p>
+<p><strong>Acts 3:20</strong> — And he shall send Jesus Christ, which before was preached unto you:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 3:19 (WEB)</strong> — “Repent therefore, and turn again, that your sins may be blotted out, so that there may come times of refreshing from the presence of the Lord,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 3:18</strong> — But the things which God announced by the mouth of all his prophets, that Christ should suffer, he thus fulfilled.</p>
+<p><strong>Acts 3:20</strong> — and that he may send Christ Jesus, who was ordained for you before,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Repent and be converted
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Call to salvation
 ### Chapter Insight
 
 This chapter recounts the healing of a lame man and Peter's sermon. The key verse calls people to repentance and spiritual renewal through Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Acts 4:12</div>
+::: {.key-verse}
+**Acts 4:12 (KJV)**
+:::
 
-<div class="identifier">Neither is there salvation in any other</div>
+::: {.scripture-text}
+> Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 4:11</strong> — This is the stone which was set at nought of you builders, which is become the head of the corner.</p>
+<p><strong>Acts 4:13</strong> — ¶ Now when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled; and they took knowledge of them, that they had been with Jesus.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 4:12 (WEB)</strong> — There is salvation in no one else, for there is no other name under heaven that is given among men, by which we must be saved!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 4:11</strong> — He is ‘the stone which was regarded as worthless by you, the builders, which has become the head of the corner.’</p>
+<p><strong>Acts 4:13</strong> — Now when they saw the boldness of Peter and John, and had perceived that they were unlearned and ignorant men, they marveled. They recognized that they had been with Jesus.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Neither is there salvation in any other
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Central gospel proclamation
 ### Chapter Insight
 
 This chapter records the apostles' boldness despite opposition. The key verse emphasizes salvation through Jesus Christ alone.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Acts 5:29</div>
+::: {.key-verse}
+**Acts 5:29 (KJV)**
+:::
 
-<div class="identifier">We ought to obey God rather than men</div>
+::: {.scripture-text}
+> ¶ Then Peter and the \[other\] apostles answered and said, We ought to obey God rather than men.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 5:28</strong> — Saying, Did not we straitly command you that ye should not teach in this name? and, behold, ye have filled Jerusalem with your doctrine, and intend to bring this man’s blood upon us.</p>
+<p><strong>Acts 5:30</strong> — The God of our fathers raised up Jesus, whom ye slew and hanged on a tree.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 5:29 (WEB)</strong> — But Peter and the apostles answered, “We must obey God rather than men.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 5:28</strong> — saying, “Didn’t we strictly command you not to teach in this name? Behold, you have filled Jerusalem with your teaching, and intend to bring this man’s blood on us.”</p>
+<p><strong>Acts 5:30</strong> — The God of our fathers raised up Jesus, whom you killed, hanging him on a tree.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We ought to obey God rather than men
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Famous statement of conviction
 ### Chapter Insight
 
 This chapter recounts Ananias and Sapphira and the growth of the church. The key verse demonstrates God's concern for holiness within His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Acts 6:3</div>
+::: {.key-verse}
+**Acts 6:3 (KJV)**
+:::
 
-<div class="identifier">Men of honest report, full of the Holy Ghost</div>
+::: {.scripture-text}
+> Wherefore, brethren, look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 6:2</strong> — Then the twelve called the multitude of the disciples [unto them], and said, It is not reason that we should leave the word of God, and serve tables.</p>
+<p><strong>Acts 6:4</strong> — But we will give ourselves continually to prayer, and to the ministry of the word.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 6:3 (WEB)</strong> — Therefore, select from among you, brothers, seven men of good report, full of the Holy Spirit and of wisdom, whom we may appoint over this business.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 6:2</strong> — The twelve summoned the multitude of the disciples and said, “It is not appropriate for us to forsake the word of God and serve tables.</p>
+<p><strong>Acts 6:4</strong> — But we will continue steadfastly in prayer and in the ministry of the word.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Men of honest report, full of the Holy Ghost
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Selection of the seven
 ### Chapter Insight
 
 This chapter introduces the first deacons and addresses practical ministry needs. The key verse highlights the importance of balancing spiritual leadership and service.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Acts 7:56</div>
+::: {.key-verse}
+**Acts 7:56 (KJV)**
+:::
 
-<div class="identifier">I see the heavens opened</div>
+::: {.scripture-text}
+> And said, Behold, I see the heavens opened, and the Son of man standing on the right hand of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 7:55</strong> — But he, being full of the Holy Ghost, looked up stedfastly into heaven, and saw the glory of God, and Jesus standing on the right hand of God,</p>
+<p><strong>Acts 7:57</strong> — Then they cried out with a loud voice, and stopped their ears, and ran upon him with one accord,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 7:56 (WEB)</strong> — and said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 7:55</strong> — But he, being full of the Holy Spirit, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God,</p>
+<p><strong>Acts 7:57</strong> — But they cried out with a loud voice and stopped their ears, then rushed at him with one accord.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I see the heavens opened
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Stephen's vision
 ### Chapter Insight
 
 This chapter contains Stephen's defense and martyrdom. The key verse reveals Stephen's faithfulness and vision of the exalted Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Acts 8:37</div>
+::: {.key-verse}
+**Acts 8:37 (KJV)**
+:::
 
-<div class="identifier">I believe that Jesus Christ is the Son of God</div>
+::: {.scripture-text}
+> And Philip said, If thou believest with all thine heart, thou mayest. And he answered and said, I believe that Jesus Christ is the Son of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 8:36</strong> — And as they went on [their] way, they came unto a certain water: and the eunuch said, See, [here is] water; what doth hinder me to be baptized?</p>
+<p><strong>Acts 8:38</strong> — And he commanded the chariot to stand still: and they went down both into the water, both Philip and the eunuch; and he baptized him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 8:37 (WEB)</strong> — No verse text in this edition; see KJV above.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 8:36</strong> — As they went on the way, they came to some water; and the eunuch said, “Behold, here is water. What is keeping me from being baptized?”</p>
+<p><strong>Acts 8:38</strong> — He commanded the chariot to stand still, and they both went down into the water, both Philip and the eunuch, and he baptized him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I believe that Jesus Christ is the Son of God
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Ethiopian eunuch's confession
 ### Chapter Insight
 
 This chapter records persecution, Philip's ministry, and the Ethiopian official's conversion. The key verse demonstrates the gospel's expansion beyond Jerusalem.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Acts 9:15</div>
+::: {.key-verse}
+**Acts 9:15 (KJV)**
+:::
 
-<div class="identifier">He is a chosen vessel unto Me</div>
+::: {.scripture-text}
+> But the Lord said unto him, Go thy way: for he is a chosen vessel unto me, to bear my name before the Gentiles, and kings, and the children of Israel:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 9:14</strong> — And here he hath authority from the chief priests to bind all that call on thy name.</p>
+<p><strong>Acts 9:16</strong> — For I will shew him how great things he must suffer for my name’s sake.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 9:15 (WEB)</strong> — But the Lord said to him, “Go your way, for he is my chosen vessel to bear my name before the nations and kings, and the children of Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 9:14</strong> — Here he has authority from the chief priests to bind all who call on your name.”</p>
+<p><strong>Acts 9:16</strong> — For I will show him how many things he must suffer for my name’s sake.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He is a chosen vessel unto Me
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Paul's calling
 ### Chapter Insight
 
 This chapter recounts Saul's dramatic conversion. The key verse highlights God's power to transform even the fiercest opponent into a faithful servant.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Acts 10:34</div>
+::: {.key-verse}
+**Acts 10:34 (KJV)**
+:::
 
-<div class="identifier">God is no respecter of persons</div>
+::: {.scripture-text}
+> ¶ Then Peter opened \[his\] mouth, and said, Of a truth I perceive that God is no respecter of persons:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 10:33</strong> — Immediately therefore I sent to thee; and thou hast well done that thou art come. Now therefore are we all here present before God, to hear all things that are commanded thee of God.</p>
+<p><strong>Acts 10:35</strong> — But in every nation he that feareth him, and worketh righteousness, is accepted with him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 10:34 (WEB)</strong> — Peter opened his mouth and said, “Truly I perceive that God doesn’t show favoritism;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 10:33</strong> — Therefore I sent to you at once, and it was good of you to come. Now therefore we are all here present in the sight of God to hear all things that have been commanded you by God.”</p>
+<p><strong>Acts 10:35</strong> — but in every nation he who fears him and works righteousness is acceptable to him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is no respecter of persons
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Inclusion of the Gentiles
 ### Chapter Insight
 
 This chapter records Peter's vision and Cornelius' conversion. The key verse reveals that the gospel is intended for all people, not just the Jews.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Acts 11:26</div>
+::: {.key-verse}
+**Acts 11:26 (KJV)**
+:::
 
-<div class="identifier">The disciples were called Christians first</div>
+::: {.scripture-text}
+> And when he had found him, he brought him unto Antioch. And it came to pass, that a whole year they assembled themselves with the church, and taught much people. And the disciples were called Christians first in Antioch.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 11:25</strong> — Then departed Barnabas to Tarsus, for to seek Saul:</p>
+<p><strong>Acts 11:27</strong> — ¶ And in these days came prophets from Jerusalem unto Antioch.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 11:26 (WEB)</strong> — When he had found him, he brought him to Antioch. For a whole year they were gathered together with the assembly, and taught many people. The disciples were first called Christians in Antioch.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 11:25</strong> — Barnabas went out to Tarsus to look for Saul.</p>
+<p><strong>Acts 11:27</strong> — Now in these days, prophets came down from Jerusalem to Antioch.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The disciples were called Christians first
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Origin of the name Christian
 ### Chapter Insight
 
 This chapter records the church's acceptance of Gentile believers and the founding of the church at Antioch. The key verse demonstrates that God's gift of salvation extends equally to all people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Acts 12:5</div>
+::: {.key-verse}
+**Acts 12:5 (KJV)**
+:::
 
-<div class="identifier">Prayer was made without ceasing</div>
+::: {.scripture-text}
+> Peter therefore was kept in prison: but prayer was made without ceasing of the church unto God for him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 12:4</strong> — And when he had apprehended him, he put [him] in prison, and delivered [him] to four quaternions of soldiers to keep him; intending after Easter to bring him forth to the people.</p>
+<p><strong>Acts 12:6</strong> — And when Herod would have brought him forth, the same night Peter was sleeping between two soldiers, bound with two chains: and the keepers before the door kept the prison.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 12:5 (WEB)</strong> — Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 12:4</strong> — When he had arrested him, he put him in prison and delivered him to four squads of four soldiers each to guard him, intending to bring him out to the people after the Passover.</p>
+<p><strong>Acts 12:6</strong> — The same night when Herod was about to bring him out, Peter was sleeping between two soldiers, bound with two chains. Guards in front of the door kept the prison.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Prayer was made without ceasing
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Church prayer emphasis
 ### Chapter Insight
 
 This chapter recounts Peter's imprisonment and miraculous deliverance. The key verse highlights God's power to protect and advance His purposes despite opposition.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Acts 13:38</div>
+::: {.key-verse}
+**Acts 13:38 (KJV)**
+:::
 
-<div class="identifier">Through this Man is preached forgiveness of sins</div>
+::: {.scripture-text}
+> ¶ Be it known unto you therefore, men \[and\] brethren, that through this man is preached unto you the forgiveness of sins:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 13:37</strong> — But he, whom God raised again, saw no corruption.</p>
+<p><strong>Acts 13:39</strong> — And by him all that believe are justified from all things, from which ye could not be justified by the law of Moses.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 13:38 (WEB)</strong> — Be it known to you therefore, brothers, that through this man is proclaimed to you remission of sins;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 13:37</strong> — But he whom God raised up saw no decay.</p>
+<p><strong>Acts 13:39</strong> — and by him everyone who believes is justified from all things, from which you could not be justified by the law of Moses.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Through this Man is preached forgiveness of sins
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Paul's gospel message
 ### Chapter Insight
 
 This chapter begins Paul's first missionary journey. The key verse emphasizes the church's role in sending missionaries under the guidance of the Holy Spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Acts 14:22</div>
+::: {.key-verse}
+**Acts 14:22 (KJV)**
+:::
 
-<div class="identifier">Through much tribulation enter the kingdom</div>
+::: {.scripture-text}
+> Confirming the souls of the disciples, \[and\] exhorting them to continue in the faith, and that we must through much tribulation enter into the kingdom of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 14:21</strong> — And when they had preached the gospel to that city, and had taught many, they returned again to Lystra, and [to] Iconium, and Antioch,</p>
+<p><strong>Acts 14:23</strong> — And when they had ordained them elders in every church, and had prayed with fasting, they commended them to the Lord, on whom they believed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 14:22 (WEB)</strong> — strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 14:21</strong> — When they had preached the Good News to that city and had made many disciples, they returned to Lystra, Iconium, and Antioch,</p>
+<p><strong>Acts 14:23</strong> — When they had appointed elders for them in every assembly, and had prayed with fasting, they commended them to the Lord on whom they had believed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Through much tribulation enter the kingdom
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Perseverance theme
 ### Chapter Insight
 
 This chapter continues Paul's missionary ministry and church planting. The key verse teaches that perseverance through trials is part of entering God's kingdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Acts 15:11</div>
+::: {.key-verse}
+**Acts 15:11 (KJV)**
+:::
 
-<div class="identifier">We believe through the grace of the Lord Jesus Christ we shall be saved</div>
+::: {.scripture-text}
+> But we believe that through the grace of the Lord Jesus Christ we shall be saved, even as they.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 15:10</strong> — Now therefore why tempt ye God, to put a yoke upon the neck of the disciples, which neither our fathers nor we were able to bear?</p>
+<p><strong>Acts 15:12</strong> — ¶ Then all the multitude kept silence, and gave audience to Barnabas and Paul, declaring what miracles and wonders God had wrought among the Gentiles by them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 15:11 (WEB)</strong> — But we believe that we are saved through the grace of the Lord Jesus, just as they are.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 15:10</strong> — Now therefore why do you tempt God, that you should put a yoke on the neck of the disciples which neither our fathers nor we were able to bear?</p>
+<p><strong>Acts 15:12</strong> — All the multitude kept silence, and they listened to Barnabas and Paul reporting what signs and wonders God had done among the nations through them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We believe through the grace of the Lord Jesus Christ we shall be saved
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Jerusalem Council
 ### Chapter Insight
 
 This chapter records the Jerusalem Council. The key verse affirms that salvation comes through grace rather than adherence to the Law.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Acts 16:31</div>
+::: {.key-verse}
+**Acts 16:31 (KJV)**
+:::
 
-<div class="identifier">Believe on the Lord Jesus Christ</div>
+::: {.scripture-text}
+> And they said, Believe on the Lord Jesus Christ, and thou shalt be saved, and thy house.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 16:30</strong> — And brought them out, and said, Sirs, what must I do to be saved?</p>
+<p><strong>Acts 16:32</strong> — And they spake unto him the word of the Lord, and to all that were in his house.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 16:31 (WEB)</strong> — They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 16:30</strong> — brought them out, and said, “Sirs, what must I do to be saved?”</p>
+<p><strong>Acts 16:32</strong> — They spoke the word of the Lord to him, and to all who were in his house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Believe on the Lord Jesus Christ
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ One of the most quoted salvation verses
 ### Chapter Insight
 
 This chapter begins Paul's second missionary journey and records the conversion of Lydia and the Philippian jailer. The key verse emphasizes faith in Jesus Christ as the means of salvation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Acts 17:11</div>
+::: {.key-verse}
+**Acts 17:11 (KJV)**
+:::
 
-<div class="identifier">They searched the Scriptures daily</div>
+::: {.scripture-text}
+> These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 17:10</strong> — ¶ And the brethren immediately sent away Paul and Silas by night unto Berea: who coming [thither] went into the synagogue of the Jews.</p>
+<p><strong>Acts 17:12</strong> — Therefore many of them believed; also of honourable women which were Greeks, and of men, not a few.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 17:11 (WEB)</strong> — Now these were more noble than those in Thessalonica, in that they received the word with all readiness of mind, examining the Scriptures daily to see whether these things were so.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 17:10</strong> — The brothers immediately sent Paul and Silas away by night to Beroea. When they arrived, they went into the Jewish synagogue.</p>
+<p><strong>Acts 17:12</strong> — Many of them therefore believed; also of the prominent Greek women, and not a few men.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They searched the Scriptures daily
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ The Bereans
 ### Chapter Insight
 
 This chapter recounts ministry in Thessalonica, Berea, and Athens. The key verse highlights the importance of examining Scripture and responding to truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Acts 18:10</div>
+::: {.key-verse}
+**Acts 18:10 (KJV)**
+:::
 
-<div class="identifier">I am with thee</div>
+::: {.scripture-text}
+> For I am with thee, and no man shall set on thee to hurt thee: for I have much people in this city.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 18:9</strong> — Then spake the Lord to Paul in the night by a vision, Be not afraid, but speak, and hold not thy peace:</p>
+<p><strong>Acts 18:11</strong> — And he continued [there] a year and six months, teaching the word of God among them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 18:10 (WEB)</strong> — for I am with you, and no one will attack you to harm you, for I have many people in this city.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 18:9</strong> — The Lord said to Paul in the night by a vision, “Don’t be afraid, but speak and don’t be silent;</p>
+<p><strong>Acts 18:11</strong> — He lived there a year and six months, teaching the word of God among them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am with thee
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Encouragement to Paul
 ### Chapter Insight
 
 This chapter records Paul's ministry in Corinth. The key verse demonstrates God's encouragement to remain faithful despite difficulties.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Acts 19:20</div>
+::: {.key-verse}
+**Acts 19:20 (KJV)**
+:::
 
-<div class="identifier">So mightily grew the word of God</div>
+::: {.scripture-text}
+> So mightily grew the word of God and prevailed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 19:19</strong> — Many of them also which used curious arts brought their books together, and burned them before all [men]: and they counted the price of them, and found [it] fifty thousand [pieces] of silver.</p>
+<p><strong>Acts 19:21</strong> — ¶ After these things were ended, Paul purposed in the spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, After I have been there, I must also see Rome.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 19:20 (WEB)</strong> — So the word of the Lord was growing and becoming mighty.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 19:19</strong> — Many of those who practiced magical arts brought their books together and burned them in the sight of all. They counted their price, and found it to be fifty thousand pieces of silver.</p>
+<p><strong>Acts 19:21</strong> — Now after these things had ended, Paul determined in the Spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, “After I have been there, I must also see Rome.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* So mightily grew the word of God
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Spread of the gospel
 ### Chapter Insight
 
 This chapter describes Paul's ministry in Ephesus. The key verse highlights the transforming power of the gospel over individuals and communities.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Acts 20:35</div>
+::: {.key-verse}
+**Acts 20:35 (KJV)**
+:::
 
-<div class="identifier">It is more blessed to give than to receive</div>
+::: {.scripture-text}
+> I have shewed you all things, how that so labouring ye ought to support the weak, and to remember the words of the Lord Jesus, how he said, It is more blessed to give than to receive.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 20:34</strong> — Yea, ye yourselves know, that these hands have ministered unto my necessities, and to them that were with me.</p>
+<p><strong>Acts 20:36</strong> — ¶ And when he had thus spoken, he kneeled down, and prayed with them all.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 20:35 (WEB)</strong> — In all things I gave you an example, that so laboring you ought to help the weak, and to remember the words of the Lord Jesus, that he himself said, ‘It is more blessed to give than to receive.’ ”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 20:34</strong> — You yourselves know that these hands served my necessities, and those who were with me.</p>
+<p><strong>Acts 20:36</strong> — When he had spoken these things, he knelt down and prayed with them all.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* It is more blessed to give than to receive
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Unique saying of Jesus
 ### Chapter Insight
 
 This chapter contains Paul's farewell to the Ephesian elders. The key verse emphasizes faithful shepherding and perseverance in ministry.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Acts 21:13</div>
+::: {.key-verse}
+**Acts 21:13 (KJV)**
+:::
 
-<div class="identifier">I am ready not to be bound only, but also to die</div>
+::: {.scripture-text}
+> Then Paul answered, What mean ye to weep and to break mine heart? for I am ready not to be bound only, but also to die at Jerusalem for the name of the Lord Jesus.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 21:12</strong> — And when we heard these things, both we, and they of that place, besought him not to go up to Jerusalem.</p>
+<p><strong>Acts 21:14</strong> — And when he would not be persuaded, we ceased, saying, The will of the Lord be done.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 21:13 (WEB)</strong> — Then Paul answered, “What are you doing, weeping and breaking my heart? For I am ready not only to be bound, but also to die at Jerusalem for the name of the Lord Jesus.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 21:12</strong> — When we heard these things, both we and the people of that place begged him not to go up to Jerusalem.</p>
+<p><strong>Acts 21:14</strong> — When he would not be persuaded, we ceased, saying, “The Lord’s will be done.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am ready not to be bound only, but also to die
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Paul's commitment
 ### Chapter Insight
 
 This chapter records Paul's journey to Jerusalem and his arrest. The key verse demonstrates Paul's willingness to suffer for the name of Jesus Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Acts 22:16</div>
+::: {.key-verse}
+**Acts 22:16 (KJV)**
+:::
 
-<div class="identifier">Arise, and be baptized</div>
+::: {.scripture-text}
+> And now why tarriest thou? arise, and be baptized, and wash away thy sins, calling on the name of the Lord.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 22:15</strong> — For thou shalt be his witness unto all men of what thou hast seen and heard.</p>
+<p><strong>Acts 22:17</strong> — And it came to pass, that, when I was come again to Jerusalem, even while I prayed in the temple, I was in a trance;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 22:16 (WEB)</strong> — Now why do you wait? Arise, be baptized, and wash away your sins, calling on the name of the Lord.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 22:15</strong> — For you will be a witness for him to all men of what you have seen and heard.</p>
+<p><strong>Acts 22:17</strong> — “When I had returned to Jerusalem and while I prayed in the temple, I fell into a trance</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Arise, and be baptized
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Paul's testimony
 ### Chapter Insight
 
 This chapter contains Paul's testimony before the crowd. The key verse highlights the transforming power of Christ revealed through Paul's conversion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Acts 23:11</div>
+::: {.key-verse}
+**Acts 23:11 (KJV)**
+:::
 
-<div class="identifier">Be of good cheer, Paul</div>
+::: {.scripture-text}
+> And the night following the Lord stood by him, and said, Be of good cheer, Paul: for as thou hast testified of me in Jerusalem, so must thou bear witness also at Rome.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 23:10</strong> — And when there arose a great dissension, the chief captain, fearing lest Paul should have been pulled in pieces of them, commanded the soldiers to go down, and to take him by force from among them, and to bring [him] into the castle.</p>
+<p><strong>Acts 23:12</strong> — And when it was day, certain of the Jews banded together, and bound themselves under a curse, saying that they would neither eat nor drink till they had killed Paul.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 23:11 (WEB)</strong> — The following night, the Lord stood by him and said, “Cheer up, Paul, for as you have testified about me at Jerusalem, so you must testify also at Rome.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 23:10</strong> — When a great argument arose, the commanding officer, fearing that Paul would be torn in pieces by them, commanded the soldiers to go down and take him by force from among them and bring him into the barracks.</p>
+<p><strong>Acts 23:12</strong> — When it was day, some of the Jews banded together and bound themselves under a curse, saying that they would neither eat nor drink until they had killed Paul.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be of good cheer, Paul
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Divine encouragement
 ### Chapter Insight
 
 This chapter records Paul's appearance before the Sanhedrin and God's encouragement. The key verse affirms that Paul will testify about Christ in Rome as well as Jerusalem.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Acts 24:16</div>
+::: {.key-verse}
+**Acts 24:16 (KJV)**
+:::
 
-<div class="identifier">A conscience void of offense</div>
+::: {.scripture-text}
+> And herein do I exercise myself, to have always a conscience void of offence toward God, and \[toward\] men.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 24:15</strong> — And have hope toward God, which they themselves also allow, that there shall be a resurrection of the dead, both of the just and unjust.</p>
+<p><strong>Acts 24:17</strong> — Now after many years I came to bring alms to my nation, and offerings.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 24:16 (WEB)</strong> — In this I also practice always having a conscience void of offense toward God and men.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 24:15</strong> — having hope toward God, which these also themselves look for, that there will be a resurrection of the dead, both of the just and unjust.</p>
+<p><strong>Acts 24:17</strong> — Now after some years, I came to bring gifts for the needy to my nation, and offerings;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A conscience void of offense
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Paul's integrity
 ### Chapter Insight
 
 This chapter recounts Paul's trial before Governor Felix. The key verse emphasizes righteousness, self-control, and coming judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Acts 25:11</div>
+::: {.key-verse}
+**Acts 25:11 (KJV)**
+:::
 
-<div class="identifier">I appeal unto Caesar</div>
+::: {.scripture-text}
+> For if I be an offender, or have committed any thing worthy of death, I refuse not to die: but if there be none of these things whereof these accuse me, no man may deliver me unto them. I appeal unto Cæsar.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 25:10</strong> — Then said Paul, I stand at Cæsar’s judgment seat, where I ought to be judged: to the Jews have I done no wrong, as thou very well knowest.</p>
+<p><strong>Acts 25:12</strong> — Then Festus, when he had conferred with the council, answered, Hast thou appealed unto Cæsar? unto Cæsar shalt thou go.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 25:11 (WEB)</strong> — For if I have done wrong and have committed anything worthy of death, I don’t refuse to die; but if none of those things is true that they accuse me of, no one can give me up to them. I appeal to Caesar!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 25:10</strong> — But Paul said, “I am standing before Caesar’s judgment seat, where I ought to be tried. I have done no wrong to the Jews, as you also know very well.</p>
+<p><strong>Acts 25:12</strong> — Then Festus, when he had conferred with the council, answered, “You have appealed to Caesar. To Caesar you shall go.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I appeal unto Caesar
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Historic legal appeal
 ### Chapter Insight
 
 This chapter records Paul's appeal to Caesar before Festus. The key verse demonstrates God's providence in advancing the gospel through legal proceedings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Acts 26:28</div>
+::: {.key-verse}
+**Acts 26:28 (KJV)**
+:::
 
-<div class="identifier">Almost thou persuadest me to be a Christian</div>
+::: {.scripture-text}
+> Then Agrippa said unto Paul, Almost thou persuadest me to be a Christian.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 26:27</strong> — King Agrippa, believest thou the prophets? I know that thou believest.</p>
+<p><strong>Acts 26:29</strong> — And Paul said, I would to God, that not only thou, but also all that hear me this day, were both almost, and altogether such as I am, except these bonds.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 26:28 (WEB)</strong> — Agrippa said to Paul, “With a little persuasion are you trying to make me a Christian?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 26:27</strong> — King Agrippa, do you believe the prophets? I know that you believe.”</p>
+<p><strong>Acts 26:29</strong> — Paul said, “I pray to God, that whether with little or with much, not only you, but also all that hear me today, might become such as I am, except for these bonds.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Almost thou persuadest me to be a Christian
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Famous response of Agrippa
 ### Chapter Insight
 
 This chapter contains Paul's defense before King Agrippa. The key verse highlights the centrality of Christ's death and resurrection in the gospel message.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Acts 27:25</div>
+::: {.key-verse}
+**Acts 27:25 (KJV)**
+:::
 
-<div class="identifier">I believe God</div>
+::: {.scripture-text}
+> Wherefore, sirs, be of good cheer: for I believe God, that it shall be even as it was told me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 27:24</strong> — Saying, Fear not, Paul; thou must be brought before Cæsar: and, lo, God hath given thee all them that sail with thee.</p>
+<p><strong>Acts 27:26</strong> — Howbeit we must be cast upon a certain island.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 27:25 (WEB)</strong> — Therefore, sirs, cheer up! For I believe God, that it will be just as it has been spoken to me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 27:24</strong> — saying, ‘Don’t be afraid, Paul. You must stand before Caesar. Behold, God has granted you all those who sail with you.’</p>
+<p><strong>Acts 27:26</strong> — But we must run aground on a certain island.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I believe God
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Faith during the storm
 ### Chapter Insight
 
 This chapter recounts Paul's voyage and shipwreck. The key verse demonstrates confidence in God's promises despite overwhelming circumstances.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Acts 28:31</div>
+::: {.key-verse}
+**Acts 28:31 (KJV)**
+:::
 
-<div class="identifier">Preaching the kingdom of God</div>
+::: {.scripture-text}
+> Preaching the kingdom of God, and teaching those things which concern the Lord Jesus Christ, with all confidence, no man forbidding him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Acts 28:30</strong> — And Paul dwelt two whole years in his own hired house, and received all that came in unto him,</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Acts 28:31 (WEB)</strong> — preaching God’s Kingdom and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Acts 28:30</strong> — Paul stayed two whole years in his own rented house and received all who were coming to him,</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Preaching the kingdom of God
 
 ### Why This Verse
 
@@ -456,5 +1212,5 @@ Closing summary of Acts
 ### Chapter Insight
 
 This chapter records Paul's ministry on Malta and in Rome. The key verse shows the gospel continuing to spread despite imprisonment and opposition.
-:::
+::::
 

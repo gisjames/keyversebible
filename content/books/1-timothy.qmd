@@ -10,12 +10,39 @@ title: "1 Timothy"
 1 Timothy provides pastoral instruction for church leadership, doctrine, worship, and Christian conduct, emphasizing sound doctrine and godly character.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 Timothy 1:15</div>
+::: {.key-verse}
+**1 Timothy 1:15 (KJV)**
+:::
 
-<div class="identifier">Christ Jesus came into the world to save sinners</div>
+::: {.scripture-text}
+> This \[is\] a faithful saying, and worthy of all acceptation, that Christ Jesus came into the world to save sinners; of whom I am chief.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Timothy 1:14</strong> — And the grace of our Lord was exceeding abundant with faith and love which is in Christ Jesus.</p>
+<p><strong>1 Timothy 1:16</strong> — Howbeit for this cause I obtained mercy, that in me first Jesus Christ might shew forth all longsuffering, for a pattern to them which should hereafter believe on him to life everlasting.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Timothy 1:15 (WEB)</strong> — The saying is faithful and worthy of all acceptance, that Christ Jesus came into the world to save sinners, of whom I am chief.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Timothy 1:14</strong> — The grace of our Lord abounded exceedingly with faith and love which is in Christ Jesus.</p>
+<p><strong>1 Timothy 1:16</strong> — However, for this cause I obtained mercy, that in me first, Jesus Christ might display all his patience for an example of those who were going to believe in him for eternal life.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Christ Jesus came into the world to save sinners
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Gospel summary
 ### Chapter Insight
 
 This chapter warns against false teaching and emphasizes the proper use of God's law. The key verse highlights God's grace in saving sinners and transforming lives.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 Timothy 2:5</div>
+::: {.key-verse}
+**1 Timothy 2:5 (KJV)**
+:::
 
-<div class="identifier">One mediator between God and men</div>
+::: {.scripture-text}
+> For \[there is\] one God, and one mediator between God and men, the man Christ Jesus;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Timothy 2:4</strong> — Who will have all men to be saved, and to come unto the knowledge of the truth.</p>
+<p><strong>1 Timothy 2:6</strong> — Who gave himself a ransom for all, to be testified in due time.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Timothy 2:5 (WEB)</strong> — For there is one God and one mediator between God and men, the man Christ Jesus,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Timothy 2:4</strong> — who desires all people to be saved and come to full knowledge of the truth.</p>
+<p><strong>1 Timothy 2:6</strong> — who gave himself as a ransom for all, the testimony at the proper time,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* One mediator between God and men
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Foundational doctrine
 ### Chapter Insight
 
 This chapter provides instruction concerning prayer, worship, and godly conduct. The key verse emphasizes God's desire for all people to be saved and come to the knowledge of the truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 Timothy 3:16</div>
+::: {.key-verse}
+**1 Timothy 3:16 (KJV)**
+:::
 
-<div class="identifier">Great is the mystery of godliness</div>
+::: {.scripture-text}
+> And without controversy great is the mystery of godliness: God was manifest in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Timothy 3:15</strong> — But if I tarry long, that thou mayest know how thou oughtest to behave thyself in the house of God, which is the church of the living God, the pillar and ground of the truth.</p>
+<p><strong>1 Timothy 4:1</strong> — Now the Spirit speaketh expressly, that in the latter times some shall depart from the faith, giving heed to seducing spirits, and doctrines of devils;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Timothy 3:16 (WEB)</strong> — Without controversy, the mystery of godliness is great: God was revealed in the flesh, justified in the spirit, seen by angels, preached among the nations, believed on in the world, and received up in glory.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Timothy 3:15</strong> — but if I wait long, that you may know how men ought to behave themselves in God’s house, which is the assembly of the living God, the pillar and ground of the truth.</p>
+<p><strong>1 Timothy 4:1</strong> — But the Spirit says expressly that in later times some will fall away from the faith, paying attention to seducing spirits and doctrines of demons,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Great is the mystery of godliness
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Christological statement
 ### Chapter Insight
 
 This chapter outlines qualifications for church leaders. The key verse highlights the church as the pillar and foundation of truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 Timothy 4:12</div>
+::: {.key-verse}
+**1 Timothy 4:12 (KJV)**
+:::
 
-<div class="identifier">Let no man despise thy youth</div>
+::: {.scripture-text}
+> Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Timothy 4:11</strong> — These things command and teach.</p>
+<p><strong>1 Timothy 4:13</strong> — Till I come, give attendance to reading, to exhortation, to doctrine.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Timothy 4:12 (WEB)</strong> — Let no man despise your youth; but be an example to those who believe, in word, in your way of life, in love, in spirit, in faith, and in purity.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Timothy 4:11</strong> — Command and teach these things.</p>
+<p><strong>1 Timothy 4:13</strong> — Until I come, pay attention to reading, to exhortation, and to teaching.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let no man despise thy youth
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Popular encouragement verse
 ### Chapter Insight
 
 This chapter warns of future apostasy and encourages spiritual discipline. The key verse emphasizes training oneself for godliness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 Timothy 5:8</div>
+::: {.key-verse}
+**1 Timothy 5:8 (KJV)**
+:::
 
-<div class="identifier">If any provide not for his own</div>
+::: {.scripture-text}
+> But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Timothy 5:7</strong> — And these things give in charge, that they may be blameless.</p>
+<p><strong>1 Timothy 5:9</strong> — Let not a widow be taken into the number under threescore years old, having been the wife of one man,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Timothy 5:8 (WEB)</strong> — But if anyone doesn’t provide for his own, and especially his own household, he has denied the faith and is worse than an unbeliever.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Timothy 5:7</strong> — Also command these things, that they may be without reproach.</p>
+<p><strong>1 Timothy 5:9</strong> — Let no one be enrolled as a widow under sixty years old, having been the wife of one man,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If any provide not for his own
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Family responsibility
 ### Chapter Insight
 
 This chapter provides guidance for relationships within the church and care for widows. The key verse stresses honoring and caring for those in genuine need.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">1 Timothy 6:10</div>
+::: {.key-verse}
+**1 Timothy 6:10 (KJV)**
+:::
 
-<div class="identifier">The love of money is the root of all kinds of evil</div>
+::: {.scripture-text}
+> For the love of money is the root of all evil: which while some coveted after, they have erred from the faith, and pierced themselves through with many sorrows.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Timothy 6:9</strong> — But they that will be rich fall into temptation and a snare, and [into] many foolish and hurtful lusts, which drown men in destruction and perdition.</p>
+<p><strong>1 Timothy 6:11</strong> — But thou, O man of God, flee these things; and follow after righteousness, godliness, faith, love, patience, meekness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Timothy 6:10 (WEB)</strong> — For the love of money is a root of all kinds of evil. Some have been led astray from the faith in their greed, and have pierced themselves through with many sorrows.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Timothy 6:9</strong> — But those who are determined to be rich fall into a temptation, a snare, and many foolish and harmful lusts, such as drown men in ruin and destruction.</p>
+<p><strong>1 Timothy 6:11</strong> — But you, man of God, flee these things, and follow after righteousness, godliness, faith, love, perseverance, and gentleness.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The love of money is the root of all kinds of evil
 
 ### Why This Verse
 
@@ -104,5 +266,5 @@ One of the most quoted pastoral verses
 ### Chapter Insight
 
 This chapter addresses contentment, wealth, and faithful stewardship. The key verse teaches that godliness with contentment is great gain.
-:::
+::::
 

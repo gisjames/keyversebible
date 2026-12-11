@@ -10,12 +10,39 @@ title: "Daniel"
 Daniel demonstrates God's sovereignty over earthly kingdoms through faithful servants living in exile. The book teaches that God's kingdom ultimately triumphs over every human empire.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Daniel 1:8</div>
+::: {.key-verse}
+**Daniel 1:8 (KJV)**
+:::
 
-<div class="identifier">Daniel purposed in his heart</div>
+::: {.scripture-text}
+> ¶ But Daniel purposed in his heart that he would not defile himself with the portion of the king’s meat, nor with the wine which he drank: therefore he requested of the prince of the eunuchs that he might not defile himself.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 1:7</strong> — Unto whom the prince of the eunuchs gave names: for he gave unto Daniel [the name] of Belteshazzar; and to Hananiah, of Shadrach; and to Mishael, of Meshach; and to Azariah, of Abed-nego.</p>
+<p><strong>Daniel 1:9</strong> — Now God had brought Daniel into favour and tender love with the prince of the eunuchs.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 1:8 (WEB)</strong> — But Daniel purposed in his heart that he would not defile himself with the king’s delicacies, nor with the wine which he drank. Therefore he requested of the prince of the eunuchs that he might not defile himself.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 1:7</strong> — The prince of the eunuchs gave names to them: to Daniel he gave the name Belteshazzar; to Hananiah, Shadrach; to Mishael, Meshach; and to Azariah, Abednego.</p>
+<p><strong>Daniel 1:9</strong> — Now God made Daniel find kindness and compassion in the sight of the prince of the eunuchs.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Daniel purposed in his heart
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Defining verse of Daniel's faithfulness
 ### Chapter Insight
 
 This chapter records Daniel's resolve to remain faithful in Babylon. The key verse highlights unwavering obedience despite cultural pressure.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Daniel 2:21</div>
+::: {.key-verse}
+**Daniel 2:21 (KJV)**
+:::
 
-<div class="identifier">He changes the times and the seasons</div>
+::: {.scripture-text}
+> And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 2:20</strong> — Daniel answered and said, Blessed be the name of God for ever and ever: for wisdom and might are his:</p>
+<p><strong>Daniel 2:22</strong> — He revealeth the deep and secret things: he knoweth what [is] in the darkness, and the light dwelleth with him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 2:21 (WEB)</strong> — He changes the times and the seasons. He removes kings and sets up kings. He gives wisdom to the wise, and knowledge to those who have understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 2:20</strong> — Daniel answered, “Blessed be the name of God forever and ever; for wisdom and might are his.</p>
+<p><strong>Daniel 2:22</strong> — He reveals the deep and secret things. He knows what is in the darkness, and the light dwells with him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He changes the times and the seasons
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ God's sovereignty over history
 ### Chapter Insight
 
 This chapter recounts Nebuchadnezzar's dream of successive kingdoms. The key verse reveals God's eternal kingdom that will outlast all earthly powers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Daniel 3:17</div>
+::: {.key-verse}
+**Daniel 3:17 (KJV)**
+:::
 
-<div class="identifier">Our God whom we serve is able to deliver us</div>
+::: {.scripture-text}
+> If it be \[so\], our God whom we serve is able to deliver us from the burning fiery furnace, and he will deliver \[us\] out of thine hand, O king.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 3:16</strong> — Shadrach, Meshach, and Abed-nego, answered and said to the king, O Nebuchadnezzar, we [are] not careful to answer thee in this matter.</p>
+<p><strong>Daniel 3:18</strong> — But if not, be it known unto thee, O king, that we will not serve thy gods, nor worship the golden image which thou hast set up.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 3:17 (WEB)</strong> — If it happens, our God whom we serve is able to deliver us from the burning fiery furnace; and he will deliver us out of your hand, O king.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 3:16</strong> — Shadrach, Meshach, and Abednego answered the king, “Nebuchadnezzar, we have no need to answer you in this matter.</p>
+<p><strong>Daniel 3:18</strong> — But if not, let it be known to you, O king, that we will not serve your gods or worship the golden image which you have set up.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Our God whom we serve is able to deliver us
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Faith in the fiery furnace
 ### Chapter Insight
 
 This chapter records the fiery furnace and God's deliverance. The key verse demonstrates faithfulness to God regardless of consequences.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Daniel 4:35</div>
+::: {.key-verse}
+**Daniel 4:35 (KJV)**
+:::
 
-<div class="identifier">None can stay His hand</div>
+::: {.scripture-text}
+> And all the inhabitants of the earth \[are\] reputed as nothing: and he doeth according to his will in the army of heaven, and \[among\] the inhabitants of the earth: and none can stay his hand, or say unto him, What doest thou?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 4:34</strong> — And at the end of the days I Nebuchadnezzar lifted up mine eyes unto heaven, and mine understanding returned unto me, and I blessed the most High, and I praised and honoured him that liveth for ever, whose dominion [is] an everlasting dominion, and his kingdom [is] from generation to generation:</p>
+<p><strong>Daniel 4:36</strong> — At the same time my reason returned unto me; and for the glory of my kingdom, mine honour and brightness returned unto me; and my counsellors and my lords sought unto me; and I was established in my kingdom, and excellent majesty was added unto me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 4:35 (WEB)</strong> — All the inhabitants of the earth are reputed as nothing; and he does according to his will in the army of heaven, and among the inhabitants of the earth; and no one can stop his hand, or ask him, “What are you doing?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 4:34</strong> — At the end of the days I, Nebuchadnezzar, lifted up my eyes to heaven, and my understanding returned to me; and I blessed the Most High, and I praised and honored him who lives forever, for his dominion is an everlasting dominion, and his kingdom from generation to generation.</p>
+<p><strong>Daniel 4:36</strong> — At the same time my understanding returned to me; and for the glory of my kingdom, my majesty and brightness returned to me. My counselors and my lords sought me; and I was established in my kingdom, and excellent greatness was added to me.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* None can stay His hand
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Nebuchadnezzar's confession
 ### Chapter Insight
 
 This chapter describes Nebuchadnezzar's humbling and restoration. The key verse emphasizes God's sovereignty over human rulers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Daniel 5:27</div>
+::: {.key-verse}
+**Daniel 5:27 (KJV)**
+:::
 
-<div class="identifier">Thou art weighed in the balances</div>
+::: {.scripture-text}
+> TEKEL; Thou art weighed in the balances, and art found wanting.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 5:26</strong> — This [is] the interpretation of the thing: MENE; God hath numbered thy kingdom, and finished it.</p>
+<p><strong>Daniel 5:28</strong> — PERES; Thy kingdom is divided, and given to the Medes and Persians.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 5:27 (WEB)</strong> — TEKEL: you are weighed in the balances, and are found wanting.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 5:26</strong> — “This is the interpretation of the thing: MENE: God has counted your kingdom, and brought it to an end.</p>
+<p><strong>Daniel 5:28</strong> — PERES: your kingdom is divided, and given to the Medes and Persians.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou art weighed in the balances
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Writing on the wall
 ### Chapter Insight
 
 This chapter records Belshazzar's feast and Babylon's fall. The key verse demonstrates that God judges pride and irreverence.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Daniel 6:10</div>
+::: {.key-verse}
+**Daniel 6:10 (KJV)**
+:::
 
-<div class="identifier">Daniel prayed as he did before</div>
+::: {.scripture-text}
+> ¶ Now when Daniel knew that the writing was signed, he went into his house; and his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God, as he did aforetime.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 6:9</strong> — Wherefore king Darius signed the writing and the decree.</p>
+<p><strong>Daniel 6:11</strong> — Then these men assembled, and found Daniel praying and making supplication before his God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 6:10 (WEB)</strong> — When Daniel knew that the writing was signed, he went into his house (now his windows were open in his room toward Jerusalem) and he kneeled on his knees three times a day, and prayed, and gave thanks before his God, as he did before.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 6:9</strong> — Therefore King Darius signed the writing and the decree.</p>
+<p><strong>Daniel 6:11</strong> — Then these men assembled together, and found Daniel making petition and supplication before his God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Daniel prayed as he did before
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Daniel in the lions' den
 ### Chapter Insight
 
 This chapter recounts Daniel in the lions' den. The key verse highlights steadfast faithfulness and God's power to save.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Daniel 7:14</div>
+::: {.key-verse}
+**Daniel 7:14 (KJV)**
+:::
 
-<div class="identifier">His dominion is an everlasting dominion</div>
+::: {.scripture-text}
+> And there was given him dominion, and glory, and a kingdom, that all people, nations, and languages, should serve him: his dominion \[is\] an everlasting dominion, which shall not pass away, and his kingdom \[that\] which shall not be destroyed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 7:13</strong> — I saw in the night visions, and, behold, [one] like the Son of man came with the clouds of heaven, and came to the Ancient of days, and they brought him near before him.</p>
+<p><strong>Daniel 7:15</strong> — ¶ I Daniel was grieved in my spirit in the midst of [my] body, and the visions of my head troubled me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 7:14 (WEB)</strong> — Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him. His dominion is an everlasting dominion, which will not pass away, and his kingdom one that will not be destroyed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 7:13</strong> — “I saw in the night visions, and behold, there came with the clouds of the sky one like a son of man, and he came even to the Ancient of Days, and they brought him near before him.</p>
+<p><strong>Daniel 7:15</strong> — “As for me, Daniel, my spirit was grieved within my body, and the visions of my head troubled me.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* His dominion is an everlasting dominion
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Messianic kingdom prophecy
 ### Chapter Insight
 
 This chapter contains Daniel's vision of four beasts. The key verse points to the everlasting kingdom of the Son of Man.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Daniel 8:14</div>
+::: {.key-verse}
+**Daniel 8:14 (KJV)**
+:::
 
-<div class="identifier">Unto two thousand and three hundred days</div>
+::: {.scripture-text}
+> And he said unto me, Unto two thousand and three hundred days; then shall the sanctuary be cleansed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 8:13</strong> — ¶ Then I heard one saint speaking, and another saint said unto that certain [saint] which spake, How long [shall be] the vision [concerning] the daily [sacrifice], and the transgression of desolation, to give both the sanctuary and the host to be trodden under foot?</p>
+<p><strong>Daniel 8:15</strong> — ¶ And it came to pass, when I, [even] I Daniel, had seen the vision, and sought for the meaning, then, behold, there stood before me as the appearance of a man.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 8:14 (WEB)</strong> — He said to me, “To two thousand and three hundred evenings and mornings. Then the sanctuary will be cleansed.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 8:13</strong> — Then I heard a holy one speaking; and another holy one said to that certain one who spoke, “How long will the vision about the continual burnt offering, and the disobedience that makes desolate, to give both the sanctuary and the army to be trodden under foot be?”</p>
+<p><strong>Daniel 8:15</strong> — When I, even I Daniel, had seen the vision, I sought to understand it. Then behold, there stood before me someone with the appearance of a man.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Unto two thousand and three hundred days
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Major prophetic verse
 ### Chapter Insight
 
 This chapter presents a vision of future empires and conflicts. The key verse demonstrates God's control of history before it unfolds.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Daniel 9:24</div>
+::: {.key-verse}
+**Daniel 9:24 (KJV)**
+:::
 
-<div class="identifier">Seventy weeks are determined</div>
+::: {.scripture-text}
+> Seventy weeks are determined upon thy people and upon thy holy city, to finish the transgression, and to make an end of sins, and to make reconciliation for iniquity, and to bring in everlasting righteousness, and to seal up the vision and prophecy, and to anoint the most Holy.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 9:23</strong> — At the beginning of thy supplications the commandment came forth, and I am come to shew [thee;] for thou [art] greatly beloved: therefore understand the matter, and consider the vision.</p>
+<p><strong>Daniel 9:25</strong> — Know therefore and understand, [that] from the going forth of the commandment to restore and to build Jerusalem unto the Messiah the Prince [shall be] seven weeks, and threescore and two weeks: the street shall be built again, and the wall, even in troublous times.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 9:24 (WEB)</strong> — “Seventy weeks are decreed on your people and on your holy city, to finish disobedience, to make an end of sins, to make reconciliation for iniquity, to bring in everlasting righteousness, to seal up vision and prophecy, and to anoint the most holy.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 9:23</strong> — At the beginning of your petitions the commandment went out, and I have come to tell you, for you are greatly beloved. Therefore consider the matter and understand the vision.</p>
+<p><strong>Daniel 9:25</strong> — “Know therefore and discern that from the going out of the commandment to restore and build Jerusalem to the Anointed One, the prince, will be seven weeks and sixty-two weeks. It will be built again, with street and moat, even in troubled times.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seventy weeks are determined
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ One of the most studied prophecies
 ### Chapter Insight
 
 This chapter records Daniel's prayer and the prophecy of the seventy weeks. The key verse emphasizes repentance and God's redemptive timetable.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Daniel 10:12</div>
+::: {.key-verse}
+**Daniel 10:12 (KJV)**
+:::
 
-<div class="identifier">Fear not, Daniel</div>
+::: {.scripture-text}
+> Then said he unto me, Fear not, Daniel: for from the first day that thou didst set thine heart to understand, and to chasten thyself before thy God, thy words were heard, and I am come for thy words.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 10:11</strong> — And he said unto me, O Daniel, a man greatly beloved, understand the words that I speak unto thee, and stand upright: for unto thee am I now sent. And when he had spoken this word unto me, I stood trembling.</p>
+<p><strong>Daniel 10:13</strong> — But the prince of the kingdom of Persia withstood me one and twenty days: but, lo, Michael, one of the chief princes, came to help me; and I remained there with the kings of Persia.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 10:12 (WEB)</strong> — Then he said to me, “Don’t be afraid, Daniel; for from the first day that you set your heart to understand, and to humble yourself before your God, your words were heard. I have come for your words’ sake.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 10:11</strong> — He said to me, “Daniel, you greatly beloved man, understand the words that I speak to you, and stand upright, for I have been sent to you, now.” When he had spoken this word to me, I stood trembling.</p>
+<p><strong>Daniel 10:13</strong> — But the prince of the kingdom of Persia withstood me twenty-one days; but, behold, Michael, one of the chief princes, came to help me because I remained there with the kings of Persia.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear not, Daniel
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Heavenly encouragement
 ### Chapter Insight
 
 This chapter reveals spiritual conflict behind earthly events. The key verse highlights God's encouragement to those who seek Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Daniel 11:32</div>
+::: {.key-verse}
+**Daniel 11:32 (KJV)**
+:::
 
-<div class="identifier">The people that do know their God shall be strong</div>
+::: {.scripture-text}
+> And such as do wickedly against the covenant shall he corrupt by flatteries: but the people that do know their God shall be strong, and do \[exploits\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 11:31</strong> — And arms shall stand on his part, and they shall pollute the sanctuary of strength, and shall take away the daily [sacrifice], and they shall place the abomination that maketh desolate.</p>
+<p><strong>Daniel 11:33</strong> — And they that understand among the people shall instruct many: yet they shall fall by the sword, and by flame, by captivity, and by spoil, [many] days.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 11:32 (WEB)</strong> — He will corrupt those who do wickedly against the covenant by flatteries; but the people who know their God will be strong and take action.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 11:31</strong> — “Forces from him will profane the sanctuary, even the fortress, and will take away the continual burnt offering. Then they will set up the abomination that makes desolate.</p>
+<p><strong>Daniel 11:33</strong> — “Those who are wise among the people will instruct many; yet they will fall by the sword and by flame, by captivity and by plunder, many days.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The people that do know their God shall be strong
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Frequently quoted encouragement
 ### Chapter Insight
 
 This chapter details future kingdoms and struggles. The key verse demonstrates the accuracy and certainty of God's prophetic word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Daniel 12:3</div>
+::: {.key-verse}
+**Daniel 12:3 (KJV)**
+:::
 
-<div class="identifier">They that be wise shall shine</div>
+::: {.scripture-text}
+> And they that be wise shall shine as the brightness of the firmament; and they that turn many to righteousness as the stars for ever and ever.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Daniel 12:2</strong> — And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to shame [and] everlasting contempt.</p>
+<p><strong>Daniel 12:4</strong> — But thou, O Daniel, shut up the words, and seal the book, [even] to the time of the end: many shall run to and fro, and knowledge shall be increased.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Daniel 12:3 (WEB)</strong> — Those who are wise will shine as the brightness of the expanse. Those who turn many to righteousness will shine as the stars forever and ever.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Daniel 12:2</strong> — Many of those who sleep in the dust of the earth will awake, some to everlasting life, and some to shame and everlasting contempt.</p>
+<p><strong>Daniel 12:4</strong> — But you, Daniel, shut up the words and seal the book, even to the time of the end. Many will run back and forth, and knowledge will be increased.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They that be wise shall shine
 
 ### Why This Verse
 
@@ -200,5 +524,5 @@ Resurrection and reward
 ### Chapter Insight
 
 This chapter concludes with promises of resurrection and final deliverance. The key verse offers hope beyond suffering through God's ultimate victory.
-:::
+::::
 

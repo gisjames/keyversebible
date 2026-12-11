@@ -10,12 +10,39 @@ title: "Habakkuk"
 Habakkuk wrestles with God's justice and learns to trust His sovereign purposes. The book teaches that the righteous live by faith even when circumstances remain confusing.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Habakkuk 1:5</div>
+::: {.key-verse}
+**Habakkuk 1:5 (KJV)**
+:::
 
-<div class="identifier">Behold among the nations, and wonder</div>
+::: {.scripture-text}
+> ¶ Behold ye among the heathen, and regard, and wonder marvellously: for \[I\] will work a work in your days, \[which\] ye will not believe, though it be told \[you\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Habakkuk 1:4</strong> — Therefore the law is slacked, and judgment doth never go forth: for the wicked doth compass about the righteous; therefore wrong judgment proceedeth.</p>
+<p><strong>Habakkuk 1:6</strong> — For, lo, I raise up the Chaldeans, [that] bitter and hasty nation, which shall march through the breadth of the land, to possess the dwellingplaces [that are] not theirs.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Habakkuk 1:5 (WEB)</strong> — “Look among the nations, watch, and wonder marvelously; for I am working a work in your days which you will not believe though it is told you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Habakkuk 1:4</strong> — Therefore the law is paralyzed, and justice never prevails; for the wicked surround the righteous; therefore justice comes out perverted.</p>
+<p><strong>Habakkuk 1:6</strong> — For, behold, I am raising up the Chaldeans, that bitter and hasty nation who march through the width of the earth, to possess dwelling places that are not theirs.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold among the nations, and wonder
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Quoted in Acts 13
 ### Chapter Insight
 
 This chapter records Habakkuk's questions about injustice and God's surprising answer. The key verse highlights the prophet's struggle to understand why God permits evil and how He chooses to address it.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Habakkuk 2:4</div>
+::: {.key-verse}
+**Habakkuk 2:4 (KJV)**
+:::
 
-<div class="identifier">The just shall live by faith</div>
+::: {.scripture-text}
+> Behold, his soul \[which\] is lifted up is not upright in him: but the just shall live by his faith.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Habakkuk 2:3</strong> — For the vision [is] yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.</p>
+<p><strong>Habakkuk 2:5</strong> — ¶ Yea also, because he transgresseth by wine, [he is] a proud man, neither keepeth at home, who enlargeth his desire as hell, and [is] as death, and cannot be satisfied, but gathereth unto him all nations, and heapeth unto him all people:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Habakkuk 2:4 (WEB)</strong> — Behold, his soul is puffed up. It is not upright in him, but the righteous will live by his faith.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Habakkuk 2:3</strong> — For the vision is yet for the appointed time, and it hurries toward the end, and won’t prove false. Though it takes time, wait for it, because it will surely come. It won’t delay.</p>
+<p><strong>Habakkuk 2:5</strong> — Yes, moreover, wine is treacherous: an arrogant man who doesn’t stay at home, who enlarges his desire as Sheol; he is like death and can’t be satisfied, but gathers to himself all nations and heaps to himself all peoples.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The just shall live by faith
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ One of the most important verses in the Bible
 ### Chapter Insight
 
 This chapter contains God's response concerning judgment and faith. The key verse teaches that the righteous live by faith, trusting God even when His plans are not fully understood.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Habakkuk 3:17</div>
+::: {.key-verse}
+**Habakkuk 3:17 (KJV)**
+:::
 
-<div class="identifier">Though the fig tree shall not blossom</div>
+::: {.scripture-text}
+> ¶ Although the fig tree shall not blossom, neither \[shall\] fruit \[be\] in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and \[there shall be\] no herd in the stalls:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Habakkuk 3:16</strong> — When I heard, my belly trembled; my lips quivered at the voice: rottenness entered into my bones, and I trembled in myself, that I might rest in the day of trouble: when he cometh up unto the people, he will invade them with his troops.</p>
+<p><strong>Habakkuk 3:18</strong> — Yet I will rejoice in the LORD, I will joy in the God of my salvation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Habakkuk 3:17 (WEB)</strong> — For even though the fig tree doesn’t flourish, nor fruit be in the vines, the labor of the olive fails, the fields yield no food, the flocks are cut off from the fold, and there is no herd in the stalls,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Habakkuk 3:16</strong> — I heard, and my body trembled. My lips quivered at the voice. Rottenness enters into my bones, and I tremble in my place because I must wait quietly for the day of trouble, for the coming up of the people who invade us.</p>
+<p><strong>Habakkuk 3:18</strong> — yet I will rejoice in Yahweh. I will be joyful in the God of my salvation!</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Though the fig tree shall not blossom
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ Famous declaration of faith
 ### Chapter Insight
 
 This chapter is Habakkuk's prayer of praise and trust. The key verse expresses steadfast faith in God despite the loss of every visible source of security and blessing.
-:::
+::::
 

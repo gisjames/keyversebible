@@ -1,9 +1,3 @@
----
-title: "Methodology | How Key Verses Were Selected"
-description: "Learn how representative key verses were selected for all 1,189 chapters of the Bible, including the criteria used for chapter insights and verse selection."
-lang: en
----
-
 # About This Guide {.unnumbered}
 
 The Bible contains **1,189 chapters**, and nearly every chapter includes multiple verses that are significant for doctrine, history, worship, wisdom, or personal devotion. Choosing a single verse to represent an entire chapter is therefore an interpretive exercise rather than a definitive judgment.
@@ -45,3 +39,11 @@ When multiple verses represented a chapter equally well, preference was often gi
 Reasonable readers will occasionally prefer a different verse. In many chapters there are several excellent candidates, each highlighting a different aspect of Scripture. Such differences reflect the richness of the biblical text.
 
 No single verse can fully communicate the depth of an entire chapter. Readers are encouraged to read each chapter in its complete literary context and to use this guide as a study companion rather than an authoritative ranking.
+
+## Scripture Text and Immediate Context (Version 3.2)
+
+The complete selected verse is presented in the King James Version (KJV). On the website, expand the surrounding verses to read the immediately preceding and following numbered verses in the same book, including across chapter boundaries. The World English Bible (WEB) is also available as an alternate reading with its own surrounding context. The PDF and EPUB use KJV for consistency and compactness.
+
+The original short identifiers and commentary are retained as editorial material, not presented as scripture quotations. The source text is taken from eBible.org's verse-per-line files for the standardized 1769 KJV and the 2020 stable WEB. Both datasets are limited here to the 66 books used in this guide. KJV is public domain outside the United Kingdom, where Crown rights apply; WEB is public domain, and its name is a trademark of eBible.org. The WEB edition leaves Acts 8:37 without verse text; the KJV selection is retained without substituting text into WEB.
+
+Sources: [KJV](https://www.ebible.org/find/show.php?id=eng-kjv) and [WEB](https://ebible.org/bible/details.php?id=eng-web). The verse-per-line source omits notes and formatting; source text and numbered references are retained. See the project's source notes for exact files and checksums.

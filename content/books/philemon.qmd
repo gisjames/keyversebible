@@ -10,12 +10,39 @@ title: "Philemon"
 Philemon demonstrates the transforming power of the gospel through forgiveness, reconciliation, and Christian brotherhood.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Philemon 1:16</div>
+::: {.key-verse}
+**Philemon 1:16 (KJV)**
+:::
 
-<div class="identifier">No longer as a servant, but above a servant, a brother beloved</div>
+::: {.scripture-text}
+> Not now as a servant, but above a servant, a brother beloved, specially to me, but how much more unto thee, both in the flesh, and in the Lord?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Philemon 1:15</strong> — For perhaps he therefore departed for a season, that thou shouldest receive him for ever;</p>
+<p><strong>Philemon 1:17</strong> — If thou count me therefore a partner, receive him as myself.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Philemon 1:16 (WEB)</strong> — no longer as a slave, but more than a slave, a beloved brother—especially to me, but how much rather to you, both in the flesh and in the Lord.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Philemon 1:15</strong> — For perhaps he was therefore separated from you for a while that you would have him forever,</p>
+<p><strong>Philemon 1:17</strong> — If then you count me a partner, receive him as you would receive me.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* No longer as a servant, but above a servant, a brother beloved
 
 ### Why This Verse
 
@@ -24,5 +51,5 @@ Central message of reconciliation
 ### Chapter Insight
 
 This chapter is Paul's personal appeal for Onesimus, a runaway slave who became a believer. The key verse emphasizes reconciliation, forgiveness, and receiving a fellow believer as a beloved brother in Christ.
-:::
+::::
 

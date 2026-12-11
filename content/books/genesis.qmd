@@ -10,12 +10,39 @@ title: "Genesis"
 Genesis records the beginnings of creation, humanity, sin, nations, and God's covenant relationship with His people. The book teaches that God is the sovereign Creator who initiates His plan of redemption through covenant promises, demonstrating His faithfulness despite human failure.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Genesis 1:1</div>
+::: {.key-verse}
+**Genesis 1:1 (KJV)**
+:::
 
-<div class="identifier">“In the beginning…”</div>
+::: {.scripture-text}
+> In the beginning God created the heaven and the earth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p class="context-boundary">No preceding verse in this book.</p>
+<p><strong>Genesis 1:2</strong> — And the earth was without form, and void; and darkness [was] upon the face of the deep. And the Spirit of God moved upon the face of the waters.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 1:1 (WEB)</strong> — In the beginning, God created the heavens and the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p class="context-boundary">No preceding verse in this book.</p>
+<p><strong>Genesis 1:2</strong> — The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* “In the beginning…”
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Creation foundation
 ### Chapter Insight
 
 This chapter records God's creation of the heavens, the earth, and all living things. The key verse establishes God as the sovereign Creator of everything that follows.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Genesis 2:24</div>
+::: {.key-verse}
+**Genesis 2:24 (KJV)**
+:::
 
-<div class="identifier">Marriage union</div>
+::: {.scripture-text}
+> Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 2:23</strong> — And Adam said, This [is] now bone of my bones, and flesh of my flesh: she shall be called Woman, because she was taken out of Man.</p>
+<p><strong>Genesis 2:25</strong> — And they were both naked, the man and his wife, and were not ashamed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 2:24 (WEB)</strong> — Therefore a man will leave his father and his mother, and will join with his wife, and they will be one flesh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 2:23</strong> — The man said, “This is now bone of my bones, and flesh of my flesh. She will be called ‘woman,’ because she was taken out of Man.”</p>
+<p><strong>Genesis 2:25</strong> — The man and his wife were both naked, and they were not ashamed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Marriage union
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Most cited doctrine of marriage
 ### Chapter Insight
 
 This chapter focuses on the creation of humanity and God's design for marriage. The key verse reveals the foundational principle of a man and woman becoming one flesh.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Genesis 3:15</div>
+::: {.key-verse}
+**Genesis 3:15 (KJV)**
+:::
 
-<div class="identifier">Serpent’s head bruised</div>
+::: {.scripture-text}
+> And I will put enmity between thee and the woman, and between thy seed and her seed; it shall bruise thy head, and thou shalt bruise his heel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 3:14</strong> — And the LORD God said unto the serpent, Because thou hast done this, thou [art] cursed above all cattle, and above every beast of the field; upon thy belly shalt thou go, and dust shalt thou eat all the days of thy life:</p>
+<p><strong>Genesis 3:16</strong> — Unto the woman he said, I will greatly multiply thy sorrow and thy conception; in sorrow thou shalt bring forth children; and thy desire [shall be] to thy husband, and he shall rule over thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 3:15 (WEB)</strong> — I will put hostility between you and the woman, and between your offspring and her offspring. He will bruise your head, and you will bruise his heel.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 3:14</strong> — Yahweh God said to the serpent, “Because you have done this, you are cursed above all livestock, and above every animal of the field. You shall go on your belly and you shall eat dust all the days of your life.</p>
+<p><strong>Genesis 3:16</strong> — To the woman he said, “I will greatly multiply your pain in childbirth. You will bear children in pain. Your desire will be for your husband, and he will rule over you.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Serpent’s head bruised
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Often called the first gospel promise
 ### Chapter Insight
 
 This chapter describes humanity's fall into sin and its consequences. The key verse contains the first promise of a coming Redeemer who will defeat evil.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Genesis 4:7</div>
+::: {.key-verse}
+**Genesis 4:7 (KJV)**
+:::
 
-<div class="identifier">Sin at the door</div>
+::: {.scripture-text}
+> If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee \[shall be\] his desire, and thou shalt rule over him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 4:6</strong> — And the LORD said unto Cain, Why art thou wroth? and why is thy countenance fallen?</p>
+<p><strong>Genesis 4:8</strong> — And Cain talked with Abel his brother: and it came to pass, when they were in the field, that Cain rose up against Abel his brother, and slew him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 4:7 (WEB)</strong> — If you do well, won’t it be lifted up? If you don’t do well, sin crouches at the door. Its desire is for you, but you are to rule over it.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 4:6</strong> — Yahweh said to Cain, “Why are you angry? Why has the expression of your face fallen?</p>
+<p><strong>Genesis 4:8</strong> — Cain said to Abel, his brother, “Let’s go into the field.” While they were in the field, Cain rose up against Abel, his brother, and killed him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Sin at the door
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Key Cain warning
 ### Chapter Insight
 
 This chapter contrasts acceptable and unacceptable worship through Cain and Abel. The key verse warns of sin's desire to control a person's life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Genesis 5:24</div>
+::: {.key-verse}
+**Genesis 5:24 (KJV)**
+:::
 
-<div class="identifier">Enoch walked with God</div>
+::: {.scripture-text}
+> And Enoch walked with God: and he \[was\] not; for God took him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 5:23</strong> — And all the days of Enoch were three hundred sixty and five years:</p>
+<p><strong>Genesis 5:25</strong> — And Methuselah lived an hundred eighty and seven years, and begat Lamech:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 5:24 (WEB)</strong> — Enoch walked with God, and he was not found, for God took him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 5:23</strong> — All the days of Enoch were three hundred sixty-five years.</p>
+<p><strong>Genesis 5:25</strong> — Methuselah lived one hundred eighty-seven years, then became the father of Lamech.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Enoch walked with God
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Memorable exception to genealogy
 ### Chapter Insight
 
 This chapter traces the godly line from Adam to Noah. The key verse highlights Enoch's unique relationship with God amid a fallen world.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Genesis 6:8</div>
+::: {.key-verse}
+**Genesis 6:8 (KJV)**
+:::
 
-<div class="identifier">Noah found grace</div>
+::: {.scripture-text}
+> But Noah found grace in the eyes of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 6:7</strong> — And the LORD said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping thing, and the fowls of the air; for it repenteth me that I have made them.</p>
+<p><strong>Genesis 6:9</strong> — ¶ These [are] the generations of Noah: Noah was a just man [and] perfect in his generations, [and] Noah walked with God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 6:8 (WEB)</strong> — But Noah found favor in Yahweh’s eyes.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 6:7</strong> — Yahweh said, “I will destroy man whom I have created from the surface of the ground—man, along with animals, creeping things, and birds of the sky—for I am sorry that I have made them.”</p>
+<p><strong>Genesis 6:9</strong> — This is the history of the generations of Noah: Noah was a righteous man, blameless among the people of his time. Noah walked with God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Noah found grace
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Turning point of flood story
 ### Chapter Insight
 
 This chapter explains the corruption of humanity before the Flood. The key verse introduces Noah as a recipient of God's grace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Genesis 7:23</div>
+::: {.key-verse}
+**Genesis 7:23 (KJV)**
+:::
 
-<div class="identifier">Flood judgment</div>
+::: {.scripture-text}
+> And every living substance was destroyed which was upon the face of the ground, both man, and cattle, and the creeping things, and the fowl of the heaven; and they were destroyed from the earth: and Noah only remained \[alive\], and they that \[were\] with him in the ark.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 7:22</strong> — All in whose nostrils [was] the breath of life, of all that [was] in the dry [land], died.</p>
+<p><strong>Genesis 7:24</strong> — And the waters prevailed upon the earth an hundred and fifty days.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 7:23 (WEB)</strong> — Every living thing was destroyed that was on the surface of the ground, including man, livestock, creeping things, and birds of the sky. They were destroyed from the earth. Only Noah was left, and those who were with him in the ship.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 7:22</strong> — All on the dry land, in whose nostrils was the breath of the spirit of life, died.</p>
+<p><strong>Genesis 7:24</strong> — The waters flooded the earth one hundred fifty days.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Flood judgment
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Summary of destruction
 ### Chapter Insight
 
 This chapter records God's judgment through the Flood and Noah's obedience. The key verse emphasizes Noah's complete obedience to God's instructions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Genesis 8:22</div>
+::: {.key-verse}
+**Genesis 8:22 (KJV)**
+:::
 
-<div class="identifier">Seedtime and harvest</div>
+::: {.scripture-text}
+> While the earth remaineth, seedtime and harvest, and cold and heat, and summer and winter, and day and night shall not cease.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 8:21</strong> — And the LORD smelled a sweet savour; and the LORD said in his heart, I will not again curse the ground any more for man’s sake; for the imagination of man’s heart [is] evil from his youth; neither will I again smite any more every thing living, as I have done.</p>
+<p><strong>Genesis 9:1</strong> — And God blessed Noah and his sons, and said unto them, Be fruitful, and multiply, and replenish the earth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 8:22 (WEB)</strong> — While the earth remains, seed time and harvest, and cold and heat, and summer and winter, and day and night will not cease.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 8:21</strong> — Yahweh smelled the pleasant aroma. Yahweh said in his heart, “I will not again curse the ground any more for man’s sake because the imagination of man’s heart is evil from his youth. I will never again strike every living thing, as I have done.</p>
+<p><strong>Genesis 9:1</strong> — God blessed Noah and his sons, and said to them, “Be fruitful, multiply, and replenish the earth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seedtime and harvest
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Post-flood promise
 ### Chapter Insight
 
 This chapter recounts the recession of the Flood waters and God's preservation of Noah. The key verse marks the beginning of restoration after judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Genesis 9:13</div>
+::: {.key-verse}
+**Genesis 9:13 (KJV)**
+:::
 
-<div class="identifier">Rainbow covenant</div>
+::: {.scripture-text}
+> I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 9:12</strong> — And God said, This [is] the token of the covenant which I make between me and you and every living creature that [is] with you, for perpetual generations:</p>
+<p><strong>Genesis 9:14</strong> — And it shall come to pass, when I bring a cloud over the earth, that the bow shall be seen in the cloud:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 9:13 (WEB)</strong> — I set my rainbow in the cloud, and it will be a sign of a covenant between me and the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 9:12</strong> — God said, “This is the token of the covenant which I make between me and you and every living creature that is with you, for perpetual generations:</p>
+<p><strong>Genesis 9:14</strong> — When I bring a cloud over the earth, that the rainbow will be seen in the cloud,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Rainbow covenant
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Sign of covenant
 ### Chapter Insight
 
 This chapter establishes God's covenant with Noah after the Flood. The key verse presents the rainbow as the sign of God's covenant faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Genesis 10:32</div>
+::: {.key-verse}
+**Genesis 10:32 (KJV)**
+:::
 
-<div class="identifier">Nations divided</div>
+::: {.scripture-text}
+> These \[are\] the families of the sons of Noah, after their generations, in their nations: and by these were the nations divided in the earth after the flood.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 10:31</strong> — These [are] the sons of Shem, after their families, after their tongues, in their lands, after their nations.</p>
+<p><strong>Genesis 11:1</strong> — And the whole earth was of one language, and of one speech.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 10:32 (WEB)</strong> — These are the families of the sons of Noah, by their generations, according to their nations. The nations divided from these on the earth after the flood.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 10:31</strong> — These are the sons of Shem, by their families, according to their languages, lands, and nations.</p>
+<p><strong>Genesis 11:1</strong> — The whole earth was of one language and of one speech.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Nations divided
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Summary of Table of Nations
 ### Chapter Insight
 
 This chapter traces the nations descended from Noah's sons. The key verse summarizes the spread of peoples and nations throughout the earth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Genesis 11:9</div>
+::: {.key-verse}
+**Genesis 11:9 (KJV)**
+:::
 
-<div class="identifier">Babel</div>
+::: {.scripture-text}
+> Therefore is the name of it called Babel; because the LORD did there confound the language of all the earth: and from thence did the LORD scatter them abroad upon the face of all the earth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 11:8</strong> — So the LORD scattered them abroad from thence upon the face of all the earth: and they left off to build the city.</p>
+<p><strong>Genesis 11:10</strong> — ¶ These [are] the generations of Shem: Shem [was] an hundred years old, and begat Arphaxad two years after the flood:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 11:9 (WEB)</strong> — Therefore its name was called Babel, because there Yahweh confused the language of all the earth. From there, Yahweh scattered them abroad on the surface of all the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 11:8</strong> — So Yahweh scattered them abroad from there on the surface of all the earth. They stopped building the city.</p>
+<p><strong>Genesis 11:10</strong> — This is the history of the generations of Shem: Shem was one hundred years old when he became the father of Arpachshad two years after the flood.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Babel
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Origin of scattered languages
 ### Chapter Insight
 
 This chapter records the Tower of Babel and the confusion of languages. The key verse reveals humanity's prideful attempt to establish its own greatness apart from God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Genesis 12:3</div>
+::: {.key-verse}
+**Genesis 12:3 (KJV)**
+:::
 
-<div class="identifier">All families blessed</div>
+::: {.scripture-text}
+> And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 12:2</strong> — And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:</p>
+<p><strong>Genesis 12:4</strong> — So Abram departed, as the LORD had spoken unto him; and Lot went with him: and Abram [was] seventy and five years old when he departed out of Haran.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 12:3 (WEB)</strong> — I will bless those who bless you, and I will curse him who treats you with contempt. All the families of the earth will be blessed through you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 12:2</strong> — I will make of you a great nation. I will bless you and make your name great. You will be a blessing.</p>
+<p><strong>Genesis 12:4</strong> — So Abram went, as Yahweh had told him. Lot went with him. Abram was seventy-five years old when he departed from Haran.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All families blessed
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Abrahamic promise
 ### Chapter Insight
 
 This chapter begins the story of Abraham and God's covenant promises. The key verse introduces the promise that all nations will be blessed through him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Genesis 13:15</div>
+::: {.key-verse}
+**Genesis 13:15 (KJV)**
+:::
 
-<div class="identifier">Land promise</div>
+::: {.scripture-text}
+> For all the land which thou seest, to thee will I give it, and to thy seed for ever.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 13:14</strong> — ¶ And the LORD said unto Abram, after that Lot was separated from him, Lift up now thine eyes, and look from the place where thou art northward, and southward, and eastward, and westward:</p>
+<p><strong>Genesis 13:16</strong> — And I will make thy seed as the dust of the earth: so that if a man can number the dust of the earth, [then] shall thy seed also be numbered.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 13:15 (WEB)</strong> — for I will give all the land which you see to you and to your offspring forever.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 13:14</strong> — Yahweh said to Abram, after Lot was separated from him, “Now, lift up your eyes, and look from the place where you are, northward and southward and eastward and westward,</p>
+<p><strong>Genesis 13:16</strong> — I will make your offspring as the dust of the earth, so that if a man can count the dust of the earth, then your offspring may also be counted.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Land promise
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Covenant land emphasis
 ### Chapter Insight
 
 This chapter contrasts the choices of Abram and Lot. The key verse reaffirms God's promise of the land to Abram.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Genesis 14:19</div>
+::: {.key-verse}
+**Genesis 14:19 (KJV)**
+:::
 
-<div class="identifier">Melchizedek blessing</div>
+::: {.scripture-text}
+> And he blessed him, and said, Blessed \[be\] Abram of the most high God, possessor of heaven and earth:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 14:18</strong> — And Melchizedek king of Salem brought forth bread and wine: and he [was] the priest of the most high God.</p>
+<p><strong>Genesis 14:20</strong> — And blessed be the most high God, which hath delivered thine enemies into thy hand. And he gave him tithes of all.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 14:19 (WEB)</strong> — He blessed him, and said, “Blessed be Abram of God Most High, possessor of heaven and earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 14:18</strong> — Melchizedek king of Salem brought out bread and wine. He was priest of God Most High.</p>
+<p><strong>Genesis 14:20</strong> — Blessed be God Most High, who has delivered your enemies into your hand.” Abram gave him a tenth of all.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Melchizedek blessing
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Major theological link
 ### Chapter Insight
 
 This chapter records Abram's rescue of Lot and encounter with Melchizedek. The key verse highlights Melchizedek's blessing and God's role in Abram's victory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Genesis 15:6</div>
+::: {.key-verse}
+**Genesis 15:6 (KJV)**
+:::
 
-<div class="identifier">Abram believed God</div>
+::: {.scripture-text}
+> And he believed in the LORD; and he counted it to him for righteousness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 15:5</strong> — And he brought him forth abroad, and said, Look now toward heaven, and tell the stars, if thou be able to number them: and he said unto him, So shall thy seed be.</p>
+<p><strong>Genesis 15:7</strong> — And he said unto him, I [am] the LORD that brought thee out of Ur of the Chaldees, to give thee this land to inherit it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 15:6 (WEB)</strong> — He believed in Yahweh, who credited it to him for righteousness.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 15:5</strong> — Yahweh brought him outside, and said, “Look now toward the sky, and count the stars, if you are able to count them.” He said to Abram, “So your offspring will be.”</p>
+<p><strong>Genesis 15:7</strong> — He said to Abram, “I am Yahweh who brought you out of Ur of the Chaldees, to give you this land to inherit it.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Abram believed God
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Foundational faith/righteousness text
 ### Chapter Insight
 
 This chapter formally establishes God's covenant with Abram. The key verse emphasizes that righteousness comes through faith.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Genesis 16:13</div>
+::: {.key-verse}
+**Genesis 16:13 (KJV)**
+:::
 
-<div class="identifier">“Thou God seest me”</div>
+::: {.scripture-text}
+> And she called the name of the LORD that spake unto her, Thou God seest me: for she said, Have I also here looked after him that seeth me?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 16:12</strong> — And he will be a wild man; his hand [will be] against every man, and every man’s hand against him; and he shall dwell in the presence of all his brethren.</p>
+<p><strong>Genesis 16:14</strong> — Wherefore the well was called Beer-lahai-roi; behold, [it is] between Kadesh and Bered.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 16:13 (WEB)</strong> — She called the name of Yahweh who spoke to her, “You are a God who sees,” for she said, “Have I even stayed alive after seeing him?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 16:12</strong> — He will be like a wild donkey among men. His hand will be against every man, and every man’s hand against him. He will live opposed to all of his brothers.”</p>
+<p><strong>Genesis 16:14</strong> — Therefore the well was called Beer Lahai Roi. Behold, it is between Kadesh and Bered.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* “Thou God seest me”
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Hagar’s key confession
 ### Chapter Insight
 
 This chapter records Abram and Sarai's attempt to fulfill God's promise through human means. The key verse reveals God as the One who sees and cares for the afflicted.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Genesis 17:7</div>
+::: {.key-verse}
+**Genesis 17:7 (KJV)**
+:::
 
-<div class="identifier">Everlasting covenant</div>
+::: {.scripture-text}
+> And I will establish my covenant between me and thee and thy seed after thee in their generations for an everlasting covenant, to be a God unto thee, and to thy seed after thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 17:6</strong> — And I will make thee exceeding fruitful, and I will make nations of thee, and kings shall come out of thee.</p>
+<p><strong>Genesis 17:8</strong> — And I will give unto thee, and to thy seed after thee, the land wherein thou art a stranger, all the land of Canaan, for an everlasting possession; and I will be their God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 17:7 (WEB)</strong> — I will establish my covenant between me and you and your offspring after you throughout their generations for an everlasting covenant, to be a God to you and to your offspring after you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 17:6</strong> — I will make you exceedingly fruitful, and I will make nations of you. Kings will come out of you.</p>
+<p><strong>Genesis 17:8</strong> — I will give to you, and to your offspring after you, the land where you are traveling, all the land of Canaan, for an everlasting possession. I will be their God.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Everlasting covenant
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Covenant centerpiece
 ### Chapter Insight
 
 This chapter expands God's covenant and introduces circumcision as its sign. The key verse changes Abram's name to Abraham, reflecting God's covenant purpose.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Genesis 18:14</div>
+::: {.key-verse}
+**Genesis 18:14 (KJV)**
+:::
 
-<div class="identifier">“Is anything too hard…”</div>
+::: {.scripture-text}
+> Is any thing too hard for the LORD? At the time appointed I will return unto thee, according to the time of life, and Sarah shall have a son.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 18:13</strong> — And the LORD said unto Abraham, Wherefore did Sarah laugh, saying, Shall I of a surety bear a child, which am old?</p>
+<p><strong>Genesis 18:15</strong> — Then Sarah denied, saying, I laughed not; for she was afraid. And he said, Nay; but thou didst laugh.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 18:14 (WEB)</strong> — Is anything too hard for Yahweh? At the set time I will return to you, when the season comes around, and Sarah will have a son.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 18:13</strong> — Yahweh said to Abraham, “Why did Sarah laugh, saying, ‘Will I really bear a child when I am old?’</p>
+<p><strong>Genesis 18:15</strong> — Then Sarah denied it, saying, “I didn’t laugh,” for she was afraid. He said, “No, but you did laugh.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* “Is anything too hard…”
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Divine possibility
 ### Chapter Insight
 
 This chapter contains God's promise of Isaac and Abraham's intercession for Sodom. The key verse affirms that nothing is too difficult for the Lord.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Genesis 19:26</div>
+::: {.key-verse}
+**Genesis 19:26 (KJV)**
+:::
 
-<div class="identifier">Lot’s wife</div>
+::: {.scripture-text}
+> ¶ But his wife looked back from behind him, and she became a pillar of salt.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 19:25</strong> — And he overthrew those cities, and all the plain, and all the inhabitants of the cities, and that which grew upon the ground.</p>
+<p><strong>Genesis 19:27</strong> — ¶ And Abraham gat up early in the morning to the place where he stood before the LORD:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 19:26 (WEB)</strong> — But Lot’s wife looked back from behind him, and she became a pillar of salt.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 19:25</strong> — He overthrew those cities, all the plain, all the inhabitants of the cities, and that which grew on the ground.</p>
+<p><strong>Genesis 19:27</strong> — Abraham went up early in the morning to the place where he had stood before Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Lot’s wife
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Famous warning image
 ### Chapter Insight
 
 This chapter records the destruction of Sodom and Gomorrah. The key verse highlights God's mercy in rescuing Lot before judgment fell.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Genesis 20:7</div>
+::: {.key-verse}
+**Genesis 20:7 (KJV)**
+:::
 
-<div class="identifier">Abraham a prophet</div>
+::: {.scripture-text}
+> Now therefore restore the man \[his\] wife; for he \[is\] a prophet, and he shall pray for thee, and thou shalt live: and if thou restore \[her\] not, know thou that thou shalt surely die, thou, and all that \[are\] thine.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 20:6</strong> — And God said unto him in a dream, Yea, I know that thou didst this in the integrity of thy heart; for I also withheld thee from sinning against me: therefore suffered I thee not to touch her.</p>
+<p><strong>Genesis 20:8</strong> — Therefore Abimelech rose early in the morning, and called all his servants, and told all these things in their ears: and the men were sore afraid.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 20:7 (WEB)</strong> — Now therefore, restore the man’s wife. For he is a prophet, and he will pray for you, and you will live. If you don’t restore her, know for sure that you will die, you, and all who are yours.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 20:6</strong> — God said to him in the dream, “Yes, I know that in the integrity of your heart you have done this, and I also withheld you from sinning against me. Therefore I didn’t allow you to touch her.</p>
+<p><strong>Genesis 20:8</strong> — Abimelech rose early in the morning, and called all his servants, and told all these things in their ear. The men were very scared.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Abraham a prophet
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Key identity statement
 ### Chapter Insight
 
 This chapter shows God's protection of Sarah despite Abraham's failure. The key verse demonstrates God's intervention to preserve His covenant plan.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Genesis 21:12</div>
+::: {.key-verse}
+**Genesis 21:12 (KJV)**
+:::
 
-<div class="identifier">In Isaac called</div>
+::: {.scripture-text}
+> ¶ And God said unto Abraham, Let it not be grievous in thy sight because of the lad, and because of thy bondwoman; in all that Sarah hath said unto thee, hearken unto her voice; for in Isaac shall thy seed be called.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 21:11</strong> — And the thing was very grievous in Abraham’s sight because of his son.</p>
+<p><strong>Genesis 21:13</strong> — And also of the son of the bondwoman will I make a nation, because he [is] thy seed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 21:12 (WEB)</strong> — God said to Abraham, “Don’t let it be grievous in your sight because of the boy, and because of your servant. In all that Sarah says to you, listen to her voice. For your offspring will be named through Isaac.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 21:11</strong> — The thing was very grievous in Abraham’s sight on account of his son.</p>
+<p><strong>Genesis 21:13</strong> — I will also make a nation of the son of the servant, because he is your child.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In Isaac called
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Covenant line clarified
 ### Chapter Insight
 
 This chapter celebrates Isaac's birth and God's fulfillment of His promise. The key verse records Sarah's joy at God's faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Genesis 22:18</div>
+::: {.key-verse}
+**Genesis 22:18 (KJV)**
+:::
 
-<div class="identifier">All nations blessed</div>
+::: {.scripture-text}
+> And in thy seed shall all the nations of the earth be blessed; because thou hast obeyed my voice.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 22:17</strong> — That in blessing I will bless thee, and in multiplying I will multiply thy seed as the stars of the heaven, and as the sand which [is] upon the sea shore; and thy seed shall possess the gate of his enemies;</p>
+<p><strong>Genesis 22:19</strong> — So Abraham returned unto his young men, and they rose up and went together to Beer-sheba; and Abraham dwelt at Beer-sheba.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 22:18 (WEB)</strong> — All the nations of the earth will be blessed by your offspring, because you have obeyed my voice.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 22:17</strong> — that I will bless you greatly, and I will multiply your offspring greatly like the stars of the heavens, and like the sand which is on the seashore. Your offspring will possess the gate of his enemies.</p>
+<p><strong>Genesis 22:19</strong> — So Abraham returned to his young men, and they rose up and went together to Beersheba. Abraham lived at Beersheba.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All nations blessed
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Climax of Abraham test
 ### Chapter Insight
 
 This chapter recounts Abraham's willingness to sacrifice Isaac. The key verse reveals God's provision of a substitute sacrifice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Genesis 23:19</div>
+::: {.key-verse}
+**Genesis 23:19 (KJV)**
+:::
 
-<div class="identifier">Sarah buried</div>
+::: {.scripture-text}
+> And after this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre: the same \[is\] Hebron in the land of Canaan.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 23:18</strong> — Unto Abraham for a possession in the presence of the children of Heth, before all that went in at the gate of his city.</p>
+<p><strong>Genesis 23:20</strong> — And the field, and the cave that [is] therein, were made sure unto Abraham for a possession of a buryingplace by the sons of Heth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 23:19 (WEB)</strong> — After this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre (that is, Hebron), in the land of Canaan.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 23:18</strong> — to Abraham for a possession in the presence of the children of Heth, before all who went in at the gate of his city.</p>
+<p><strong>Genesis 23:20</strong> — The field, and the cave that is in it, were deeded to Abraham by the children of Heth as a possession for a burial place.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Sarah buried
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Anchor event of chapter
 ### Chapter Insight
 
 This chapter records Sarah's death and Abraham's purchase of a burial place. The key verse marks Abraham's first legal possession in the promised land.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Genesis 24:27</div>
+::: {.key-verse}
+**Genesis 24:27 (KJV)**
+:::
 
-<div class="identifier">God led me</div>
+::: {.scripture-text}
+> And he said, Blessed \[be\] the LORD God of my master Abraham, who hath not left destitute my master of his mercy and his truth: I \[being\] in the way, the LORD led me to the house of my master’s brethren.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 24:26</strong> — And the man bowed down his head, and worshipped the LORD.</p>
+<p><strong>Genesis 24:28</strong> — And the damsel ran, and told [them of] her mother’s house these things.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 24:27 (WEB)</strong> — He said, “Blessed be Yahweh, the God of my master Abraham, who has not forsaken his loving kindness and his truth toward my master. As for me, Yahweh has led me on the way to the house of my master’s relatives.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 24:26</strong> — The man bowed his head, and worshiped Yahweh.</p>
+<p><strong>Genesis 24:28</strong> — The young lady ran, and told her mother’s house about these words.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God led me
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Providence in marriage story
 ### Chapter Insight
 
 This chapter describes the search for a wife for Isaac. The key verse emphasizes God's providential guidance in fulfilling His covenant promises.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Genesis 25:23</div>
+::: {.key-verse}
+**Genesis 25:23 (KJV)**
+:::
 
-<div class="identifier">Two nations</div>
+::: {.scripture-text}
+> And the LORD said unto her, Two nations \[are\] in thy womb, and two manner of people shall be separated from thy bowels; and \[the one\] people shall be stronger than \[the other\] people; and the elder shall serve the younger.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 25:22</strong> — And the children struggled together within her; and she said, If [it be] so, why [am] I thus? And she went to enquire of the LORD.</p>
+<p><strong>Genesis 25:24</strong> — ¶ And when her days to be delivered were fulfilled, behold, [there were] twins in her womb.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 25:23 (WEB)</strong> — Yahweh said to her, “Two nations are in your womb. Two peoples will be separated from your body. The one people will be stronger than the other people. The elder will serve the younger.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 25:22</strong> — The children struggled together within her. She said, “If it is like this, why do I live?” She went to inquire of Yahweh.</p>
+<p><strong>Genesis 25:24</strong> — When her days to be delivered were fulfilled, behold, there were twins in her womb.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Two nations
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Jacob/Esau prophecy
 ### Chapter Insight
 
 This chapter transitions from Abraham to Isaac and records the birth of Jacob and Esau. The key verse reveals God's sovereign choice before their birth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Genesis 26:4</div>
+::: {.key-verse}
+**Genesis 26:4 (KJV)**
+:::
 
-<div class="identifier">Nations blessed</div>
+::: {.scripture-text}
+> And I will make thy seed to multiply as the stars of heaven, and will give unto thy seed all these countries; and in thy seed shall all the nations of the earth be blessed;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 26:3</strong> — Sojourn in this land, and I will be with thee, and will bless thee; for unto thee, and unto thy seed, I will give all these countries, and I will perform the oath which I sware unto Abraham thy father;</p>
+<p><strong>Genesis 26:5</strong> — Because that Abraham obeyed my voice, and kept my charge, my commandments, my statutes, and my laws.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 26:4 (WEB)</strong> — I will multiply your offspring as the stars of the sky, and will give all these lands to your offspring. In your offspring all the nations of the earth will be blessed,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 26:3</strong> — Live in this land, and I will be with you, and will bless you. For I will give to you, and to your offspring, all these lands, and I will establish the oath which I swore to Abraham your father.</p>
+<p><strong>Genesis 26:5</strong> — because Abraham obeyed my voice, and kept my requirements, my commandments, my statutes, and my laws.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Nations blessed
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Covenant repeated to Isaac
 ### Chapter Insight
 
 This chapter highlights God's continued covenant blessings upon Isaac. The key verse confirms God's promises passed from Abraham to Isaac.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Genesis 27:29</div>
+::: {.key-verse}
+**Genesis 27:29 (KJV)**
+:::
 
-<div class="identifier">Blessing and curse</div>
+::: {.scripture-text}
+> Let people serve thee, and nations bow down to thee: be lord over thy brethren, and let thy mother’s sons bow down to thee: cursed \[be\] every one that curseth thee, and blessed \[be\] he that blesseth thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 27:28</strong> — Therefore God give thee of the dew of heaven, and the fatness of the earth, and plenty of corn and wine:</p>
+<p><strong>Genesis 27:30</strong> — ¶ And it came to pass, as soon as Isaac had made an end of blessing Jacob, and Jacob was yet scarce gone out from the presence of Isaac his father, that Esau his brother came in from his hunting.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 27:29 (WEB)</strong> — Let peoples serve you, and nations bow down to you. Be lord over your brothers. Let your mother’s sons bow down to you. Cursed be everyone who curses you. Blessed be everyone who blesses you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 27:28</strong> — God give you of the dew of the sky, of the fatness of the earth, and plenty of grain and new wine.</p>
+<p><strong>Genesis 27:30</strong> — As soon as Isaac had finished blessing Jacob, and Jacob had just gone out from the presence of Isaac his father, Esau his brother came in from his hunting.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blessing and curse
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Jacob receives blessing
 ### Chapter Insight
 
 This chapter records Jacob's deception to obtain the blessing. The key verse captures the pivotal transfer of the covenant blessing.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Genesis 28:15</div>
+::: {.key-verse}
+**Genesis 28:15 (KJV)**
+:::
 
-<div class="identifier">“I am with thee”</div>
+::: {.scripture-text}
+> And, behold, I \[am\] with thee, and will keep thee in all \[places\] whither thou goest, and will bring thee again into this land; for I will not leave thee, until I have done \[that\] which I have spoken to thee of.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 28:14</strong> — And thy seed shall be as the dust of the earth, and thou shalt spread abroad to the west, and to the east, and to the north, and to the south: and in thee and in thy seed shall all the families of the earth be blessed.</p>
+<p><strong>Genesis 28:16</strong> — ¶ And Jacob awaked out of his sleep, and he said, Surely the LORD is in this place; and I knew [it] not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 28:15 (WEB)</strong> — Behold, I am with you, and will keep you, wherever you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 28:14</strong> — Your offspring will be as the dust of the earth, and you will spread abroad to the west, and to the east, and to the north, and to the south. In you and in your offspring, all the families of the earth will be blessed.</p>
+<p><strong>Genesis 28:16</strong> — Jacob awakened out of his sleep, and he said, “Surely Yahweh is in this place, and I didn’t know it.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* “I am with thee”
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Bethel promise
 ### Chapter Insight
 
 This chapter contains Jacob's dream at Bethel. The key verse reassures Jacob of God's presence and protection.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Genesis 29:35</div>
+::: {.key-verse}
+**Genesis 29:35 (KJV)**
+:::
 
-<div class="identifier">Judah named</div>
+::: {.scripture-text}
+> And she conceived again, and bare a son: and she said, Now will I praise the LORD: therefore she called his name Judah; and left bearing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 29:34</strong> — And she conceived again, and bare a son; and said, Now this time will my husband be joined unto me, because I have born him three sons: therefore was his name called Levi.</p>
+<p><strong>Genesis 30:1</strong> — And when Rachel saw that she bare Jacob no children, Rachel envied her sister; and said unto Jacob, Give me children, or else I die.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 29:35 (WEB)</strong> — She conceived again, and bore a son. She said, “This time I will praise Yahweh.” Therefore she named him Judah. Then she stopped bearing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 29:34</strong> — She conceived again, and bore a son. She said, “Now this time my husband will be joined to me, because I have borne him three sons.” Therefore his name was called Levi.</p>
+<p><strong>Genesis 30:1</strong> — When Rachel saw that she bore Jacob no children, Rachel envied her sister. She said to Jacob, “Give me children, or else I will die.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Judah named
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Leads toward messianic line
 ### Chapter Insight
 
 This chapter records Jacob's arrival in Haran and marriages to Leah and Rachel. The key verse begins the family line through which Israel will emerge.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Genesis 30:22</div>
+::: {.key-verse}
+**Genesis 30:22 (KJV)**
+:::
 
-<div class="identifier">God remembered Rachel</div>
+::: {.scripture-text}
+> ¶ And God remembered Rachel, and God hearkened to her, and opened her womb.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 30:21</strong> — And afterwards she bare a daughter, and called her name Dinah.</p>
+<p><strong>Genesis 30:23</strong> — And she conceived, and bare a son; and said, God hath taken away my reproach:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 30:22 (WEB)</strong> — God remembered Rachel, and God listened to her, and opened her womb.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 30:21</strong> — Afterwards, she bore a daughter, and named her Dinah.</p>
+<p><strong>Genesis 30:23</strong> — She conceived, bore a son, and said, “God has taken away my reproach.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God remembered Rachel
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Turning point for Joseph’s birth
 ### Chapter Insight
 
 This chapter describes the growth of Jacob's family and prosperity. The key verse highlights God's blessing despite human rivalry and manipulation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Genesis 31:49</div>
+::: {.key-verse}
+**Genesis 31:49 (KJV)**
+:::
 
-<div class="identifier">Mizpah</div>
+::: {.scripture-text}
+> And Mizpah; for he said, The LORD watch between me and thee, when we are absent one from another.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 31:48</strong> — And Laban said, This heap [is] a witness between me and thee this day. Therefore was the name of it called Galeed;</p>
+<p><strong>Genesis 31:50</strong> — If thou shalt afflict my daughters, or if thou shalt take [other] wives beside my daughters, no man [is] with us; see, God [is] witness betwixt me and thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 31:49 (WEB)</strong> — and Mizpah, for he said, “Yahweh watch between me and you, when we are absent one from another.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 31:48</strong> — Laban said, “This heap is witness between me and you today.” Therefore it was named Galeed</p>
+<p><strong>Genesis 31:50</strong> — If you afflict my daughters, or if you take wives in addition to my daughters, no man is with us; behold, God is witness between me and you.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Mizpah
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Most quoted verse of chapter
 ### Chapter Insight
 
 This chapter records Jacob's departure from Laban. The key verse emphasizes God's faithfulness in protecting Jacob.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">Genesis 32:28</div>
+::: {.key-verse}
+**Genesis 32:28 (KJV)**
+:::
 
-<div class="identifier">Name changed to Israel</div>
+::: {.scripture-text}
+> And he said, Thy name shall be called no more Jacob, but Israel: for as a prince hast thou power with God and with men, and hast prevailed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 32:27</strong> — And he said unto him, What [is] thy name? And he said, Jacob.</p>
+<p><strong>Genesis 32:29</strong> — And Jacob asked [him], and said, Tell [me], I pray thee, thy name. And he said, Wherefore [is] it [that] thou dost ask after my name? And he blessed him there.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 32:28 (WEB)</strong> — He said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 32:27</strong> — He said to him, “What is your name?” He said, “Jacob”.</p>
+<p><strong>Genesis 32:29</strong> — Jacob asked him, “Please tell me your name.” He said, “Why is it that you ask what my name is?” So he blessed him there.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Name changed to Israel
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ Foundational identity moment
 ### Chapter Insight
 
 This chapter centers on Jacob's wrestling with God. The key verse marks Jacob's transformation and new identity as Israel.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">Genesis 33:4</div>
+::: {.key-verse}
+**Genesis 33:4 (KJV)**
+:::
 
-<div class="identifier">Esau embraced Jacob</div>
+::: {.scripture-text}
+> And Esau ran to meet him, and embraced him, and fell on his neck, and kissed him: and they wept.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 33:3</strong> — And he passed over before them, and bowed himself to the ground seven times, until he came near to his brother.</p>
+<p><strong>Genesis 33:5</strong> — And he lifted up his eyes, and saw the women and the children; and said, Who [are] those with thee? And he said, The children which God hath graciously given thy servant.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 33:4 (WEB)</strong> — Esau ran to meet him, embraced him, fell on his neck, kissed him, and they wept.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 33:3</strong> — He himself passed over in front of them, and bowed himself to the ground seven times, until he came near to his brother.</p>
+<p><strong>Genesis 33:5</strong> — He lifted up his eyes, and saw the women and the children; and said, “Who are these with you?” He said, “The children whom God has graciously given your servant.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Esau embraced Jacob
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ Reconciliation scene
 ### Chapter Insight
 
 This chapter recounts Jacob's reconciliation with Esau. The key verse reflects the restoration of a broken relationship through God's grace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">Genesis 34:31</div>
+::: {.key-verse}
+**Genesis 34:31 (KJV)**
+:::
 
-<div class="identifier">Dinah’s honor</div>
+::: {.scripture-text}
+> And they said, Should he deal with our sister as with an harlot?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 34:30</strong> — And Jacob said to Simeon and Levi, Ye have troubled me to make me to stink among the inhabitants of the land, among the Canaanites and the Perizzites: and I [being] few in number, they shall gather themselves together against me, and slay me; and I shall be destroyed, I and my house.</p>
+<p><strong>Genesis 35:1</strong> — And God said unto Jacob, Arise, go up to Beth-el, and dwell there: and make there an altar unto God, that appeared unto thee when thou fleddest from the face of Esau thy brother.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 34:31 (WEB)</strong> — They said, “Should he deal with our sister as with a prostitute?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 34:30</strong> — Jacob said to Simeon and Levi, “You have troubled me, to make me odious to the inhabitants of the land, among the Canaanites and the Perizzites. I am few in number. They will gather themselves together against me and strike me, and I will be destroyed, I and my house.”</p>
+<p><strong>Genesis 35:1</strong> — God said to Jacob, “Arise, go up to Bethel, and live there. Make there an altar to God, who appeared to you when you fled from the face of Esau your brother.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Dinah’s honor
 
 ### Why This Verse
 
@@ -552,14 +1470,41 @@ Chapter’s moral conflict
 ### Chapter Insight
 
 This chapter records the tragedy involving Dinah and the revenge of her brothers. The key verse reflects the family's dishonor and resulting conflict.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 35
 
-<div class="key-verse">Genesis 35:11</div>
+::: {.key-verse}
+**Genesis 35:11 (KJV)**
+:::
 
-<div class="identifier">“I am God Almighty”</div>
+::: {.scripture-text}
+> And God said unto him, I \[am\] God Almighty: be fruitful and multiply; a nation and a company of nations shall be of thee, and kings shall come out of thy loins;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 35:10</strong> — And God said unto him, Thy name [is] Jacob: thy name shall not be called any more Jacob, but Israel shall be thy name: and he called his name Israel.</p>
+<p><strong>Genesis 35:12</strong> — And the land which I gave Abraham and Isaac, to thee I will give it, and to thy seed after thee will I give the land.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 35:11 (WEB)</strong> — God said to him, “I am God Almighty. Be fruitful and multiply. A nation and a company of nations will be from you, and kings will come out of your body.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 35:10</strong> — God said to him, “Your name is Jacob. Your name shall not be Jacob any more, but your name will be Israel.” He named him Israel.</p>
+<p><strong>Genesis 35:12</strong> — The land which I gave to Abraham and Isaac, I will give it to you, and to your offspring after you I will give the land.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* “I am God Almighty”
 
 ### Why This Verse
 
@@ -568,14 +1513,41 @@ Covenant reaffirmed
 ### Chapter Insight
 
 This chapter describes Jacob's return to Bethel and covenant renewal. The key verse reaffirms God's promises and Jacob's new identity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 36
 
-<div class="key-verse">Genesis 36:43</div>
+::: {.key-verse}
+**Genesis 36:43 (KJV)**
+:::
 
-<div class="identifier">Edom genealogy summary</div>
+::: {.scripture-text}
+> Duke Magdiel, duke Iram: these \[be\] the dukes of Edom, according to their habitations in the land of their possession: he \[is\] Esau the father of the Edomites.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 36:42</strong> — Duke Kenaz, duke Teman, duke Mibzar,</p>
+<p><strong>Genesis 37:1</strong> — And Jacob dwelt in the land wherein his father was a stranger, in the land of Canaan.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 36:43 (WEB)</strong> — chief Magdiel, and chief Iram. These are the chiefs of Edom, according to their habitations in the land of their possession. This is Esau, the father of the Edomites.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 36:42</strong> — chief Kenaz, chief Teman, chief Mibzar,</p>
+<p><strong>Genesis 37:1</strong> — Jacob lived in the land of his father’s travels, in the land of Canaan.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Edom genealogy summary
 
 ### Why This Verse
 
@@ -584,14 +1556,41 @@ Chapter summary verse
 ### Chapter Insight
 
 This chapter traces the descendants of Esau. The key verse summarizes the origin of the Edomite nation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 37
 
-<div class="key-verse">Genesis 37:3</div>
+::: {.key-verse}
+**Genesis 37:3 (KJV)**
+:::
 
-<div class="identifier">Joseph loved by Israel</div>
+::: {.scripture-text}
+> Now Israel loved Joseph more than all his children, because he \[was\] the son of his old age: and he made him a coat of \[many\] colours.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 37:2</strong> — These [are] the generations of Jacob. Joseph, [being] seventeen years old, was feeding the flock with his brethren; and the lad [was] with the sons of Bilhah, and with the sons of Zilpah, his father’s wives: and Joseph brought unto his father their evil report.</p>
+<p><strong>Genesis 37:4</strong> — And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 37:3 (WEB)</strong> — Now Israel loved Joseph more than all his children, because he was the son of his old age, and he made him a tunic of many colors.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 37:2</strong> — This is the history of the generations of Jacob. Joseph, being seventeen years old, was feeding the flock with his brothers. He was a boy with the sons of Bilhah and Zilpah, his father’s wives. Joseph brought an evil report of them to their father.</p>
+<p><strong>Genesis 37:4</strong> — His brothers saw that their father loved him more than all his brothers, and they hated him, and couldn’t speak peaceably to him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Joseph loved by Israel
 
 ### Why This Verse
 
@@ -600,14 +1599,41 @@ Sets Joseph story in motion
 ### Chapter Insight
 
 This chapter begins Joseph's story through betrayal and suffering. The key verse reveals the jealousy that led to his sale into slavery.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 38
 
-<div class="key-verse">Genesis 38:26</div>
+::: {.key-verse}
+**Genesis 38:26 (KJV)**
+:::
 
-<div class="identifier">“More righteous than I”</div>
+::: {.scripture-text}
+> And Judah acknowledged \[them\], and said, She hath been more righteous than I; because that I gave her not to Shelah my son. And he knew her again no more.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 38:25</strong> — When she [was] brought forth, she sent to her father in law, saying, By the man, whose these [are, am] I with child: and she said, Discern, I pray thee, whose [are] these, the signet, and bracelets, and staff.</p>
+<p><strong>Genesis 38:27</strong> — ¶ And it came to pass in the time of her travail, that, behold, twins [were] in her womb.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 38:26 (WEB)</strong> — Judah acknowledged them, and said, “She is more righteous than I, because I didn’t give her to Shelah, my son.” He knew her again no more.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 38:25</strong> — When she was brought out, she sent to her father-in-law, saying, “I am with child by the man who owns these.” She also said, “Please discern whose these are—the signet, and the cords, and the staff.”</p>
+<p><strong>Genesis 38:27</strong> — In the time of her travail, behold, twins were in her womb.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* “More righteous than I”
 
 ### Why This Verse
 
@@ -616,14 +1642,41 @@ Judah’s confession
 ### Chapter Insight
 
 This chapter records Judah and Tamar's unusual story. The key verse highlights God's preservation of the covenant line despite human failure.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 39
 
-<div class="key-verse">Genesis 39:9</div>
+::: {.key-verse}
+**Genesis 39:9 (KJV)**
+:::
 
-<div class="identifier">Joseph resists sin</div>
+::: {.scripture-text}
+> \[There is\] none greater in this house than I; neither hath he kept back any thing from me but thee, because thou \[art\] his wife: how then can I do this great wickedness, and sin against God?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 39:8</strong> — But he refused, and said unto his master’s wife, Behold, my master wotteth not what [is] with me in the house, and he hath committed all that he hath to my hand;</p>
+<p><strong>Genesis 39:10</strong> — And it came to pass, as she spake to Joseph day by day, that he hearkened not unto her, to lie by her, [or] to be with her.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 39:9 (WEB)</strong> — No one is greater in this house than I am, and he has not kept back anything from me but you, because you are his wife. How then can I do this great wickedness, and sin against God?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 39:8</strong> — But he refused, and said to his master’s wife, “Behold, my master doesn’t know what is with me in the house, and he has put all that he has into my hand.</p>
+<p><strong>Genesis 39:10</strong> — As she spoke to Joseph day by day, he didn’t listen to her, to lie by her, or to be with her.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Joseph resists sin
 
 ### Why This Verse
 
@@ -632,14 +1685,41 @@ Famous integrity verse
 ### Chapter Insight
 
 This chapter demonstrates Joseph's faithfulness in Egypt. The key verse explains the source of Joseph's success: God's presence.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 40
 
-<div class="key-verse">Genesis 40:8</div>
+::: {.key-verse}
+**Genesis 40:8 (KJV)**
+:::
 
-<div class="identifier">Interpretations belong to God</div>
+::: {.scripture-text}
+> And they said unto him, We have dreamed a dream, and \[there is\] no interpreter of it. And Joseph said unto them, \[Do\] not interpretations \[belong\] to God? tell me \[them\], I pray you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 40:7</strong> — And he asked Pharaoh’s officers that [were] with him in the ward of his lord’s house, saying, Wherefore look ye [so] sadly to day?</p>
+<p><strong>Genesis 40:9</strong> — And the chief butler told his dream to Joseph, and said to him, In my dream, behold, a vine [was] before me;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 40:8 (WEB)</strong> — They said to him, “We have dreamed a dream, and there is no one who can interpret it.” Joseph said to them, “Don’t interpretations belong to God? Please tell it to me.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 40:7</strong> — He asked Pharaoh’s officers who were with him in custody in his master’s house, saying, “Why do you look so sad today?”</p>
+<p><strong>Genesis 40:9</strong> — The chief cup bearer told his dream to Joseph, and said to him, “In my dream, behold, a vine was in front of me,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Interpretations belong to God
 
 ### Why This Verse
 
@@ -648,14 +1728,41 @@ Joseph’s gift framed
 ### Chapter Insight
 
 This chapter records Joseph's interpretation of dreams in prison. The key verse reveals God's gifting that prepares Joseph for future leadership.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 41
 
-<div class="key-verse">Genesis 41:38</div>
+::: {.key-verse}
+**Genesis 41:38 (KJV)**
+:::
 
-<div class="identifier">Spirit of God in Joseph</div>
+::: {.scripture-text}
+> And Pharaoh said unto his servants, Can we find \[such a one\] as this \[is\], a man in whom the Spirit of God \[is\]?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 41:37</strong> — ¶ And the thing was good in the eyes of Pharaoh, and in the eyes of all his servants.</p>
+<p><strong>Genesis 41:39</strong> — And Pharaoh said unto Joseph, Forasmuch as God hath shewed thee all this, [there is] none so discreet and wise as thou [art:]</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 41:38 (WEB)</strong> — Pharaoh said to his servants, “Can we find such a one as this, a man in whom is the Spirit of God?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 41:37</strong> — The thing was good in the eyes of Pharaoh, and in the eyes of all his servants.</p>
+<p><strong>Genesis 41:39</strong> — Pharaoh said to Joseph, “Because God has shown you all of this, there is no one so discreet and wise as you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Spirit of God in Joseph
 
 ### Why This Verse
 
@@ -664,14 +1771,41 @@ Pharaoh recognizes Joseph
 ### Chapter Insight
 
 This chapter recounts Joseph's rise to power in Egypt. The key verse emphasizes God's wisdom given through Joseph.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 42
 
-<div class="key-verse">Genesis 42:21</div>
+::: {.key-verse}
+**Genesis 42:21 (KJV)**
+:::
 
-<div class="identifier">Brothers’ guilt</div>
+::: {.scripture-text}
+> ¶ And they said one to another, We \[are\] verily guilty concerning our brother, in that we saw the anguish of his soul, when he besought us, and we would not hear; therefore is this distress come upon us.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 42:20</strong> — But bring your youngest brother unto me; so shall your words be verified, and ye shall not die. And they did so.</p>
+<p><strong>Genesis 42:22</strong> — And Reuben answered them, saying, Spake I not unto you, saying, Do not sin against the child; and ye would not hear? therefore, behold, also his blood is required.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 42:21 (WEB)</strong> — They said to one another, “We are certainly guilty concerning our brother, in that we saw the distress of his soul, when he begged us, and we wouldn’t listen. Therefore this distress has come upon us.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 42:20</strong> — Bring your youngest brother to me; so will your words be verified, and you won’t die.” They did so.</p>
+<p><strong>Genesis 42:22</strong> — Reuben answered them, saying, “Didn’t I tell you, saying, ‘Don’t sin against the child,’ and you wouldn’t listen? Therefore also, behold, his blood is required.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Brothers’ guilt
 
 ### Why This Verse
 
@@ -680,14 +1814,41 @@ Moral reckoning begins
 ### Chapter Insight
 
 This chapter begins the reunion between Joseph and his brothers. The key verse reveals the brothers' growing awareness of their past sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 43
 
-<div class="key-verse">Genesis 43:14</div>
+::: {.key-verse}
+**Genesis 43:14 (KJV)**
+:::
 
-<div class="identifier">God Almighty give mercy</div>
+::: {.scripture-text}
+> And God Almighty give you mercy before the man, that he may send away your other brother, and Benjamin. If I be bereaved \[of my children\], I am bereaved.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 43:13</strong> — Take also your brother, and arise, go again unto the man:</p>
+<p><strong>Genesis 43:15</strong> — ¶ And the men took that present, and they took double money in their hand, and Benjamin; and rose up, and went down to Egypt, and stood before Joseph.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 43:14 (WEB)</strong> — May God Almighty give you mercy before the man, that he may release to you your other brother and Benjamin. If I am bereaved of my children, I am bereaved.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 43:13</strong> — Take your brother also, get up, and return to the man.</p>
+<p><strong>Genesis 43:15</strong> — The men took that present, and they took double money in their hand, and Benjamin; and got up, went down to Egypt, and stood before Joseph.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God Almighty give mercy
 
 ### Why This Verse
 
@@ -696,14 +1857,41 @@ Jacob’s surrender
 ### Chapter Insight
 
 This chapter records the brothers' return to Egypt with Benjamin. The key verse highlights Joseph's compassion despite concealed identity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 44
 
-<div class="key-verse">Genesis 44:33</div>
+::: {.key-verse}
+**Genesis 44:33 (KJV)**
+:::
 
-<div class="identifier">Judah offers himself</div>
+::: {.scripture-text}
+> Now therefore, I pray thee, let thy servant abide instead of the lad a bondman to my lord; and let the lad go up with his brethren.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 44:32</strong> — For thy servant became surety for the lad unto my father, saying, If I bring him not unto thee, then I shall bear the blame to my father for ever.</p>
+<p><strong>Genesis 44:34</strong> — For how shall I go up to my father, and the lad [be] not with me? lest peradventure I see the evil that shall come on my father.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 44:33 (WEB)</strong> — Now therefore, please let your servant stay instead of the boy, my lord’s slave; and let the boy go up with his brothers.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 44:32</strong> — For your servant became collateral for the boy to my father, saying, ‘If I don’t bring him to you, then I will bear the blame to my father forever.’</p>
+<p><strong>Genesis 44:34</strong> — For how will I go up to my father, if the boy isn’t with me?—lest I see the evil that will come on my father.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Judah offers himself
 
 ### Why This Verse
 
@@ -712,14 +1900,41 @@ Substitution theme
 ### Chapter Insight
 
 This chapter reaches a turning point through Judah's self-sacrifice. The key verse demonstrates Judah's transformed character and willingness to suffer for another.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 45
 
-<div class="key-verse">Genesis 45:5</div>
+::: {.key-verse}
+**Genesis 45:5 (KJV)**
+:::
 
-<div class="identifier">God sent me before you</div>
+::: {.scripture-text}
+> Now therefore be not grieved, nor angry with yourselves, that ye sold me hither: for God did send me before you to preserve life.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 45:4</strong> — And Joseph said unto his brethren, Come near to me, I pray you. And they came near. And he said, I [am] Joseph your brother, whom ye sold into Egypt.</p>
+<p><strong>Genesis 45:6</strong> — For these two years [hath] the famine [been] in the land: and yet [there are] five years, in the which [there shall] neither [be] earing nor harvest.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 45:5 (WEB)</strong> — Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 45:4</strong> — Joseph said to his brothers, “Come near to me, please.” They came near. He said, “I am Joseph, your brother, whom you sold into Egypt.</p>
+<p><strong>Genesis 45:6</strong> — For these two years the famine has been in the land, and there are yet five years, in which there will be no plowing and no harvest.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God sent me before you
 
 ### Why This Verse
 
@@ -728,14 +1943,41 @@ Providence over betrayal
 ### Chapter Insight
 
 This chapter reveals Joseph's identity to his brothers. The key verse interprets the entire story through God's sovereign purpose.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 46
 
-<div class="key-verse">Genesis 46:3</div>
+::: {.key-verse}
+**Genesis 46:3 (KJV)**
+:::
 
-<div class="identifier">Fear not to Egypt</div>
+::: {.scripture-text}
+> And he said, I \[am\] God, the God of thy father: fear not to go down into Egypt; for I will there make of thee a great nation:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 46:2</strong> — And God spake unto Israel in the visions of the night, and said, Jacob, Jacob. And he said, Here [am] I.</p>
+<p><strong>Genesis 46:4</strong> — I will go down with thee into Egypt; and I will also surely bring thee up [again:] and Joseph shall put his hand upon thine eyes.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 46:3 (WEB)</strong> — He said, “I am God, the God of your father. Don’t be afraid to go down into Egypt, for there I will make of you a great nation.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 46:2</strong> — God spoke to Israel in the visions of the night, and said, “Jacob, Jacob!” He said, “Here I am.”</p>
+<p><strong>Genesis 46:4</strong> — I will go down with you into Egypt. I will also surely bring you up again. Joseph’s hand will close your eyes.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear not to Egypt
 
 ### Why This Verse
 
@@ -744,14 +1986,41 @@ Divine reassurance
 ### Chapter Insight
 
 This chapter records Jacob's move to Egypt. The key verse reassures Jacob that God's covenant plan continues.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 47
 
-<div class="key-verse">Genesis 47:9</div>
+::: {.key-verse}
+**Genesis 47:9 (KJV)**
+:::
 
-<div class="identifier">Few and evil days</div>
+::: {.scripture-text}
+> And Jacob said unto Pharaoh, The days of the years of my pilgrimage \[are\] an hundred and thirty years: few and evil have the days of the years of my life been, and have not attained unto the days of the years of the life of my fathers in the days of their pilgrimage.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 47:8</strong> — And Pharaoh said unto Jacob, How old [art] thou?</p>
+<p><strong>Genesis 47:10</strong> — And Jacob blessed Pharaoh, and went out from before Pharaoh.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 47:9 (WEB)</strong> — Jacob said to Pharaoh, “The years of my pilgrimage are one hundred thirty years. The days of the years of my life have been few and evil. They have not attained to the days of the years of the life of my fathers in the days of their pilgrimage.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 47:8</strong> — Pharaoh said to Jacob, “How old are you?”</p>
+<p><strong>Genesis 47:10</strong> — Jacob blessed Pharaoh, and went out from the presence of Pharaoh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Few and evil days
 
 ### Why This Verse
 
@@ -760,14 +2029,41 @@ Jacob’s life summary
 ### Chapter Insight
 
 This chapter describes Israel's settlement in Egypt during the famine. The key verse highlights God's provision through Joseph's leadership.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 48
 
-<div class="key-verse">Genesis 48:15</div>
+::: {.key-verse}
+**Genesis 48:15 (KJV)**
+:::
 
-<div class="identifier">God shepherded me</div>
+::: {.scripture-text}
+> ¶ And he blessed Joseph, and said, God, before whom my fathers Abraham and Isaac did walk, the God which fed me all my life long unto this day,
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 48:14</strong> — And Israel stretched out his right hand, and laid [it] upon Ephraim’s head, who [was] the younger, and his left hand upon Manasseh’s head, guiding his hands wittingly; for Manasseh [was] the firstborn.</p>
+<p><strong>Genesis 48:16</strong> — The Angel which redeemed me from all evil, bless the lads; and let my name be named on them, and the name of my fathers Abraham and Isaac; and let them grow into a multitude in the midst of the earth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 48:15 (WEB)</strong> — He blessed Joseph, and said, “The God before whom my fathers Abraham and Isaac walked, the God who has fed me all my life long to this day,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 48:14</strong> — Israel stretched out his right hand, and laid it on Ephraim’s head, who was the younger, and his left hand on Manasseh’s head, guiding his hands knowingly, for Manasseh was the firstborn.</p>
+<p><strong>Genesis 48:16</strong> — the angel who has redeemed me from all evil, bless the lads, and let my name be named on them, and the name of my fathers Abraham and Isaac. Let them grow into a multitude upon the earth.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God shepherded me
 
 ### Why This Verse
 
@@ -776,14 +2072,41 @@ Jacob’s blessing confession
 ### Chapter Insight
 
 This chapter records Jacob's blessing of Ephraim and Manasseh. The key verse demonstrates God's sovereign choice over human expectations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 49
 
-<div class="key-verse">Genesis 49:10</div>
+::: {.key-verse}
+**Genesis 49:10 (KJV)**
+:::
 
-<div class="identifier">Scepter from Judah</div>
+::: {.scripture-text}
+> The sceptre shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him \[shall\] the gathering of the people \[be\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 49:9</strong> — Judah [is] a lion’s whelp: from the prey, my son, thou art gone up: he stooped down, he couched as a lion, and as an old lion; who shall rouse him up?</p>
+<p><strong>Genesis 49:11</strong> — Binding his foal unto the vine, and his ass’s colt unto the choice vine; he washed his garments in wine, and his clothes in the blood of grapes:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 49:10 (WEB)</strong> — The scepter will not depart from Judah, nor the ruler’s staff from between his feet, until he comes to whom it belongs. The obedience of the peoples will be to him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 49:9</strong> — Judah is a lion’s cub. From the prey, my son, you have gone up. He stooped down, he crouched as a lion, as a lioness. Who will rouse him up?</p>
+<p><strong>Genesis 49:11</strong> — Binding his foal to the vine, his donkey’s colt to the choice vine, he has washed his garments in wine, his robes in the blood of grapes.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Scepter from Judah
 
 ### Why This Verse
 
@@ -792,14 +2115,41 @@ Major messianic text
 ### Chapter Insight
 
 This chapter contains Jacob's prophetic blessings over his sons. The key verse points to the coming ruler from the tribe of Judah.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 50
 
-<div class="key-verse">Genesis 50:20</div>
+::: {.key-verse}
+**Genesis 50:20 (KJV)**
+:::
 
-<div class="identifier">Evil meant; God meant good</div>
+::: {.scripture-text}
+> But as for you, ye thought evil against me; \[but\] God meant it unto good, to bring to pass, as \[it is\] this day, to save much people alive.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Genesis 50:19</strong> — And Joseph said unto them, Fear not: for [am] I in the place of God?</p>
+<p><strong>Genesis 50:21</strong> — Now therefore fear ye not: I will nourish you, and your little ones. And he comforted them, and spake kindly unto them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Genesis 50:20 (WEB)</strong> — As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Genesis 50:19</strong> — Joseph said to them, “Don’t be afraid, for am I in the place of God?</p>
+<p><strong>Genesis 50:21</strong> — Now therefore don’t be afraid. I will provide for you and your little ones.” He comforted them, and spoke kindly to them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Evil meant; God meant good
 
 ### Why This Verse
 
@@ -808,5 +2158,5 @@ Classic providence verse
 ### Chapter Insight
 
 This chapter concludes Genesis with Joseph's forgiveness and faith. The key verse summarizes God's ability to bring good from human evil.
-:::
+::::
 

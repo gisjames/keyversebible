@@ -10,12 +10,39 @@ title: "Jonah"
 Jonah reveals God's compassion for all nations through the reluctant prophet's mission to Nineveh. The book teaches that God's mercy extends far beyond Israel.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Jonah 1:17</div>
+::: {.key-verse}
+**Jonah 1:17 (KJV)**
+:::
 
-<div class="identifier">The LORD prepared a great fish</div>
+::: {.scripture-text}
+> ¶ Now the LORD had prepared a great fish to swallow up Jonah. And Jonah was in the belly of the fish three days and three nights.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Jonah 1:16</strong> — Then the men feared the LORD exceedingly, and offered a sacrifice unto the LORD, and made vows.</p>
+<p><strong>Jonah 2:1</strong> — Then Jonah prayed unto the LORD his God out of the fish’s belly,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Jonah 1:17 (WEB)</strong> — Yahweh prepared a huge fish to swallow up Jonah, and Jonah was in the belly of the fish three days and three nights.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Jonah 1:16</strong> — Then the men feared Yahweh exceedingly; and they offered a sacrifice to Yahweh and made vows.</p>
+<p><strong>Jonah 2:1</strong> — Then Jonah prayed to Yahweh, his God, out of the fish’s belly.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD prepared a great fish
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Most recognized event in Jonah
 ### Chapter Insight
 
 This chapter records Jonah's attempt to flee from God's call. The key verse demonstrates that no one can escape God's presence or purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Jonah 2:9</div>
+::: {.key-verse}
+**Jonah 2:9 (KJV)**
+:::
 
-<div class="identifier">Salvation is of the LORD</div>
+::: {.scripture-text}
+> But I will sacrifice unto thee with the voice of thanksgiving; I will pay \[that\] that I have vowed. Salvation \[is\] of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Jonah 2:8</strong> — They that observe lying vanities forsake their own mercy.</p>
+<p><strong>Jonah 2:10</strong> — ¶ And the LORD spake unto the fish, and it vomited out Jonah upon the dry [land].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Jonah 2:9 (WEB)</strong> — But I will sacrifice to you with the voice of thanksgiving. I will pay that which I have vowed. Salvation belongs to Yahweh.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Jonah 2:8</strong> — Those who regard vain idols forsake their own mercy.</p>
+<p><strong>Jonah 2:10</strong> — Then Yahweh spoke to the fish, and it vomited out Jonah on the dry land.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Salvation is of the LORD
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Central theological statement
 ### Chapter Insight
 
 This chapter contains Jonah's prayer from inside the great fish. The key verse emphasizes that salvation and deliverance belong to the Lord alone.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Jonah 3:10</div>
+::: {.key-verse}
+**Jonah 3:10 (KJV)**
+:::
 
-<div class="identifier">God repented of the disaster</div>
+::: {.scripture-text}
+> ¶ And God saw their works, that they turned from their evil way; and God repented of the evil, that he had said that he would do unto them; and he did \[it\] not.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Jonah 3:9</strong> — Who can tell [if] God will turn and repent, and turn away from his fierce anger, that we perish not?</p>
+<p><strong>Jonah 4:1</strong> — But it displeased Jonah exceedingly, and he was very angry.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Jonah 3:10 (WEB)</strong> — God saw their works, that they turned from their evil way. God relented of the disaster which he said he would do to them, and he didn’t do it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Jonah 3:9</strong> — Who knows whether God will not turn and relent, and turn away from his fierce anger, so that we might not perish?”</p>
+<p><strong>Jonah 4:1</strong> — But it displeased Jonah exceedingly, and he was angry.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God repented of the disaster
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Nineveh's repentance
 ### Chapter Insight
 
 This chapter recounts Jonah's preaching in Nineveh and the city's repentance. The key verse highlights God's mercy toward those who genuinely turn from sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Jonah 4:2</div>
+::: {.key-verse}
+**Jonah 4:2 (KJV)**
+:::
 
-<div class="identifier">Gracious and merciful, slow to anger</div>
+::: {.scripture-text}
+> And he prayed unto the LORD, and said, I pray thee, O LORD, \[was\] not this my saying, when I was yet in my country? Therefore I fled before unto Tarshish: for I knew that thou \[art\] a gracious God, and merciful, slow to anger, and of great kindness, and repentest thee of the evil.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Jonah 4:1</strong> — But it displeased Jonah exceedingly, and he was very angry.</p>
+<p><strong>Jonah 4:3</strong> — Therefore now, O LORD, take, I beseech thee, my life from me; for [it is] better for me to die than to live.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Jonah 4:2 (WEB)</strong> — He prayed to Yahweh, and said, “Please, Yahweh, wasn’t this what I said when I was still in my own country? Therefore I hurried to flee to Tarshish, for I knew that you are a gracious God and merciful, slow to anger, and abundant in loving kindness, and you relent of doing harm.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Jonah 4:1</strong> — But it displeased Jonah exceedingly, and he was angry.</p>
+<p><strong>Jonah 4:3</strong> — Therefore now, Yahweh, take, I beg you, my life from me, for it is better for me to die than to live.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Gracious and merciful, slow to anger
 
 ### Why This Verse
 
@@ -72,5 +180,5 @@ Jonah's complaint and God's character
 ### Chapter Insight
 
 This chapter records Jonah's anger over God's compassion toward Nineveh. The key verse reveals God's concern for all people and His desire to show mercy.
-:::
+::::
 

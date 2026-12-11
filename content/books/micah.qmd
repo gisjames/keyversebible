@@ -10,12 +10,39 @@ title: "Micah"
 Micah alternates between judgment and hope while announcing the coming Messiah from Bethlehem. The book teaches that God desires justice, mercy, and humble fellowship with Him.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Micah 1:2</div>
+::: {.key-verse}
+**Micah 1:2 (KJV)**
+:::
 
-<div class="identifier">Hear, all ye people</div>
+::: {.scripture-text}
+> Hear, all ye people; hearken, O earth, and all that therein is: and let the Lord GOD be witness against you, the Lord from his holy temple.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 1:1</strong> — The word of the LORD that came to Micah the Morasthite in the days of Jotham, Ahaz, [and] Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.</p>
+<p><strong>Micah 1:3</strong> — For, behold, the LORD cometh forth out of his place, and will come down, and tread upon the high places of the earth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 1:2 (WEB)</strong> — Hear, you peoples, all of you! Listen, O earth, and all that is therein. Let the Lord Yahweh be witness against you, the Lord from his holy temple.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 1:1</strong> — Yahweh’s word that came to Micah of Morasheth in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.</p>
+<p><strong>Micah 1:3</strong> — For behold, Yahweh comes out of his place, and will come down and tread on the high places of the earth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Hear, all ye people
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Opening prophetic summons
 ### Chapter Insight
 
 This chapter announces God's judgment against Samaria and Jerusalem. The key verse emphasizes that God sees and responds to the sins of His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Micah 2:13</div>
+::: {.key-verse}
+**Micah 2:13 (KJV)**
+:::
 
-<div class="identifier">The breaker is come up before them</div>
+::: {.scripture-text}
+> The breaker is come up before them: they have broken up, and have passed through the gate, and are gone out by it: and their king shall pass before them, and the LORD on the head of them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 2:12</strong> — ¶ I will surely assemble, O Jacob, all of thee; I will surely gather the remnant of Israel; I will put them together as the sheep of Bozrah, as the flock in the midst of their fold: they shall make great noise by reason of [the multitude of] men.</p>
+<p><strong>Micah 3:1</strong> — And I said, Hear, I pray you, O heads of Jacob, and ye princes of the house of Israel; [Is it] not for you to know judgment?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 2:13 (WEB)</strong> — He who breaks open the way goes up before them. They break through the gate, and go out. Their king passes on before them, with Yahweh at their head.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 2:12</strong> — I will surely assemble all of you, Jacob. I will surely gather the remnant of Israel. I will put them together as the sheep of Bozrah, as a flock in the middle of their pasture. They will swarm with people.</p>
+<p><strong>Micah 3:1</strong> — I said, “Please listen, you heads of Jacob, and rulers of the house of Israel: Isn’t it for you to know justice?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The breaker is come up before them
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Messianic interpretation
 ### Chapter Insight
 
 This chapter condemns oppression, greed, and exploitation. The key verse highlights God's concern for justice and the protection of the vulnerable.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Micah 3:8</div>
+::: {.key-verse}
+**Micah 3:8 (KJV)**
+:::
 
-<div class="identifier">I am full of power by the Spirit of the LORD</div>
+::: {.scripture-text}
+> ¶ But truly I am full of power by the spirit of the LORD, and of judgment, and of might, to declare unto Jacob his transgression, and to Israel his sin.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 3:7</strong> — Then shall the seers be ashamed, and the diviners confounded: yea, they shall all cover their lips; for [there is] no answer of God.</p>
+<p><strong>Micah 3:9</strong> — Hear this, I pray you, ye heads of the house of Jacob, and princes of the house of Israel, that abhor judgment, and pervert all equity.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 3:8 (WEB)</strong> — But as for me, I am full of power by Yahweh’s Spirit, and of judgment, and of might, to declare to Jacob his disobedience, and to Israel his sin.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 3:7</strong> — The seers shall be disappointed, and the diviners confounded. Yes, they shall all cover their lips, for there is no answer from God.”</p>
+<p><strong>Micah 3:9</strong> — Please listen to this, you heads of the house of Jacob, and rulers of the house of Israel, who abhor justice, and pervert all equity,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am full of power by the Spirit of the LORD
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Prophetic authority
 ### Chapter Insight
 
 This chapter rebukes corrupt leaders, priests, and prophets. The key verse demonstrates that leadership without righteousness invites God's judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Micah 4:3</div>
+::: {.key-verse}
+**Micah 4:3 (KJV)**
+:::
 
-<div class="identifier">They shall beat their swords into plowshares</div>
+::: {.scripture-text}
+> ¶ And he shall judge among many people, and rebuke strong nations afar off; and they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up a sword against nation, neither shall they learn war any more.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 4:2</strong> — And many nations shall come, and say, Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths: for the law shall go forth of Zion, and the word of the LORD from Jerusalem.</p>
+<p><strong>Micah 4:4</strong> — But they shall sit every man under his vine and under his fig tree; and none shall make [them] afraid: for the mouth of the LORD of hosts hath spoken [it].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 4:3 (WEB)</strong> — and he will judge between many peoples, and will decide concerning strong nations afar off. They will beat their swords into plowshares, and their spears into pruning hooks. Nation will not lift up sword against nation, neither will they learn war any more.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 4:2</strong> — Many nations will go and say, “Come! Let’s go up to the mountain of Yahweh, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths.” For the law will go out of Zion, and Yahweh’s word from Jerusalem;</p>
+<p><strong>Micah 4:4</strong> — But every man will sit under his vine and under his fig tree. No one will make them afraid, for the mouth of Yahweh of Armies has spoken.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall beat their swords into plowshares
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Famous peace prophecy
 ### Chapter Insight
 
 This chapter promises future peace and restoration under God's reign. The key verse envisions the nations coming to the Lord and learning His ways.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Micah 5:2</div>
+::: {.key-verse}
+**Micah 5:2 (KJV)**
+:::
 
-<div class="identifier">Bethlehem Ephratah</div>
+::: {.scripture-text}
+> But thou, Beth-lehem Ephratah, \[though\] thou be little among the thousands of Judah, \[yet\] out of thee shall he come forth unto me \[that is\] to be ruler in Israel; whose goings forth \[have been\] from of old, from everlasting.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 5:1</strong> — Now gather thyself in troops, O daughter of troops: he hath laid siege against us: they shall smite the judge of Israel with a rod upon the cheek.</p>
+<p><strong>Micah 5:3</strong> — Therefore will he give them up, until the time [that] she which travaileth hath brought forth: then the remnant of his brethren shall return unto the children of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 5:2 (WEB)</strong> — But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 5:1</strong> — Now you shall gather yourself in troops, daughter of troops. He has laid siege against us. They will strike the judge of Israel with a rod on the cheek.</p>
+<p><strong>Micah 5:3</strong> — Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Bethlehem Ephratah
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Messianic prophecy quoted in Matthew
 ### Chapter Insight
 
 This chapter foretells the coming ruler from Bethlehem. The key verse points to the Messiah who will shepherd His people in peace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Micah 6:8</div>
+::: {.key-verse}
+**Micah 6:8 (KJV)**
+:::
 
-<div class="identifier">What doth the LORD require of thee?</div>
+::: {.scripture-text}
+> He hath shewed thee, O man, what \[is\] good; and what doth the LORD require of thee, but to do justly, and to love mercy, and to walk humbly with thy God?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 6:7</strong> — Will the LORD be pleased with thousands of rams, [or] with ten thousands of rivers of oil? shall I give my firstborn [for] my transgression, the fruit of my body [for] the sin of my soul?</p>
+<p><strong>Micah 6:9</strong> — The LORD’s voice crieth unto the city, and [the man of] wisdom shall see thy name: hear ye the rod, and who hath appointed it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 6:8 (WEB)</strong> — He has shown you, O man, what is good. What does Yahweh require of you, but to act justly, to love mercy, and to walk humbly with your God?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 6:7</strong> — Will Yahweh be pleased with thousands of rams? With tens of thousands of rivers of oil? Shall I give my firstborn for my disobedience? The fruit of my body for the sin of my soul?</p>
+<p><strong>Micah 6:9</strong> — Yahweh’s voice calls to the city— and wisdom fears your name— “Listen to the rod, and he who appointed it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What doth the LORD require of thee?
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of the most quoted verses in the OT
 ### Chapter Insight
 
 This chapter presents God's case against His people and calls for genuine obedience. The key verse summarizes God's desire for justice, mercy, and humble fellowship with Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Micah 7:8</div>
+::: {.key-verse}
+**Micah 7:8 (KJV)**
+:::
 
-<div class="identifier">Rejoice not against me, O mine enemy</div>
+::: {.scripture-text}
+> ¶ Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD \[shall be\] a light unto me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Micah 7:7</strong> — Therefore I will look unto the LORD; I will wait for the God of my salvation: my God will hear me.</p>
+<p><strong>Micah 7:9</strong> — I will bear the indignation of the LORD, because I have sinned against him, until he plead my cause, and execute judgment for me: he will bring me forth to the light, [and] I shall behold his righteousness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Micah 7:8 (WEB)</strong> — Don’t rejoice against me, my enemy. When I fall, I will arise. When I sit in darkness, Yahweh will be a light to me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Micah 7:7</strong> — But as for me, I will look to Yahweh. I will wait for the God of my salvation. My God will hear me.</p>
+<p><strong>Micah 7:9</strong> — I will bear the indignation of Yahweh, because I have sinned against him, until he pleads my case and executes judgment for me. He will bring me out to the light. I will see his righteousness.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Rejoice not against me, O mine enemy
 
 ### Why This Verse
 
@@ -120,5 +309,5 @@ Hope after failure
 ### Chapter Insight
 
 This chapter moves from lament over sin to confidence in God's forgiveness and restoration. The key verse celebrates God's unmatched mercy toward repentant people.
-:::
+::::
 

@@ -10,12 +10,39 @@ title: "Job"
 Job explores the mystery of suffering, the sovereignty of God, and the limits of human understanding. The book teaches that God's wisdom and purposes transcend human comprehension and remain worthy of trust.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Job 1:21</div>
+::: {.key-verse}
+**Job 1:21 (KJV)**
+:::
 
-<div class="identifier">The LORD gave, and the LORD hath taken away</div>
+::: {.scripture-text}
+> And said, Naked came I out of my mother’s womb, and naked shall I return thither: the LORD gave, and the LORD hath taken away; blessed be the name of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 1:20</strong> — Then Job arose, and rent his mantle, and shaved his head, and fell down upon the ground, and worshipped,</p>
+<p><strong>Job 1:22</strong> — In all this Job sinned not, nor charged God foolishly.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 1:21 (WEB)</strong> — He said, “Naked I came out of my mother’s womb, and naked will I return there. Yahweh gave, and Yahweh has taken away. Blessed be Yahweh’s name.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 1:20</strong> — Then Job arose, and tore his robe, and shaved his head, and fell down on the ground, and worshiped.</p>
+<p><strong>Job 1:22</strong> — In all this, Job didn’t sin, nor charge God with wrongdoing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD gave, and the LORD hath taken away
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Job's response to loss
 ### Chapter Insight
 
 This chapter introduces Job's righteousness and his sudden suffering. The key verse demonstrates unwavering worship despite devastating loss.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Job 2:10</div>
+::: {.key-verse}
+**Job 2:10 (KJV)**
+:::
 
-<div class="identifier">Shall we receive good and not evil?</div>
+::: {.scripture-text}
+> But he said unto her, Thou speakest as one of the foolish women speaketh. What? shall we receive good at the hand of God, and shall we not receive evil? In all this did not Job sin with his lips.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 2:9</strong> — ¶ Then said his wife unto him, Dost thou still retain thine integrity? curse God, and die.</p>
+<p><strong>Job 2:11</strong> — ¶ Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come to mourn with him and to comfort him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 2:10 (WEB)</strong> — But he said to her, “You speak as one of the foolish women would speak. What? Shall we receive good at the hand of God, and shall we not receive evil?” In all this Job didn’t sin with his lips.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 2:9</strong> — Then his wife said to him, “Do you still maintain your integrity? Renounce God, and die.”</p>
+<p><strong>Job 2:11</strong> — Now when Job’s three friends heard of all this evil that had come on him, they each came from his own place: Eliphaz the Temanite, Bildad the Shuhite, and Zophar the Naamathite; and they made an appointment together to come to sympathize with him and to comfort him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Shall we receive good and not evil?
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Job's perseverance
 ### Chapter Insight
 
 This chapter records Job's physical affliction and continued faithfulness. The key verse highlights perseverance when suffering intensifies.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Job 3:3</div>
+::: {.key-verse}
+**Job 3:3 (KJV)**
+:::
 
-<div class="identifier">Let the day perish wherein I was born</div>
+::: {.scripture-text}
+> Let the day perish wherein I was born, and the night \[in which\] it was said, There is a man child conceived.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 3:2</strong> — And Job spake, and said,</p>
+<p><strong>Job 3:4</strong> — Let that day be darkness; let not God regard it from above, neither let the light shine upon it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 3:3 (WEB)</strong> — “Let the day perish in which I was born, the night which said, ‘There is a boy conceived.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 3:2</strong> — Job answered:</p>
+<p><strong>Job 3:4</strong> — Let that day be darkness. Don’t let God from above seek for it, neither let the light shine on it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let the day perish wherein I was born
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Beginning of Job's lament
 ### Chapter Insight
 
 This chapter contains Job's lament over his suffering. The key verse expresses the depth of human anguish and confusion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Job 4:8</div>
+::: {.key-verse}
+**Job 4:8 (KJV)**
+:::
 
-<div class="identifier">They that plow iniquity reap the same</div>
+::: {.scripture-text}
+> Even as I have seen, they that plow iniquity, and sow wickedness, reap the same.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 4:7</strong> — Remember, I pray thee, who [ever] perished, being innocent? or where were the righteous cut off?</p>
+<p><strong>Job 4:9</strong> — By the blast of God they perish, and by the breath of his nostrils are they consumed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 4:8 (WEB)</strong> — According to what I have seen, those who plow iniquity and sow trouble, reap the same.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 4:7</strong> — “Remember, now, who ever perished, being innocent? Or where were the upright cut off?</p>
+<p><strong>Job 4:9</strong> — By the breath of God they perish. By the blast of his anger are they consumed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They that plow iniquity reap the same
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Eliphaz's theology
 ### Chapter Insight
 
 This chapter begins Eliphaz's first speech. The key verse reflects the mistaken belief that suffering is always the result of personal sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Job 5:17</div>
+::: {.key-verse}
+**Job 5:17 (KJV)**
+:::
 
-<div class="identifier">Happy is the man whom God correcteth</div>
+::: {.scripture-text}
+> Behold, happy \[is\] the man whom God correcteth: therefore despise not thou the chastening of the Almighty:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 5:16</strong> — So the poor hath hope, and iniquity stoppeth her mouth.</p>
+<p><strong>Job 5:18</strong> — For he maketh sore, and bindeth up: he woundeth, and his hands make whole.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 5:17 (WEB)</strong> — “Behold, happy is the man whom God corrects. Therefore do not despise the chastening of the Almighty.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 5:16</strong> — So the poor has hope, and injustice shuts her mouth.</p>
+<p><strong>Job 5:18</strong> — For he wounds and binds up. He injures and his hands make whole.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Happy is the man whom God correcteth
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Later quoted in Hebrews
 ### Chapter Insight
 
 This chapter continues Eliphaz's counsel. The key verse emphasizes God's discipline, though applied incorrectly to Job's situation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Job 6:24</div>
+::: {.key-verse}
+**Job 6:24 (KJV)**
+:::
 
-<div class="identifier">Teach me, and I will hold my tongue</div>
+::: {.scripture-text}
+> Teach me, and I will hold my tongue: and cause me to understand wherein I have erred.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 6:23</strong> — Or, Deliver me from the enemy’s hand? or, Redeem me from the hand of the mighty?</p>
+<p><strong>Job 6:25</strong> — How forcible are right words! but what doth your arguing reprove?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 6:24 (WEB)</strong> — “Teach me, and I will hold my peace. Cause me to understand my error.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 6:23</strong> — or, ‘Deliver me from the adversary’s hand’? or, ‘Redeem me from the hand of the oppressors’?</p>
+<p><strong>Job 6:25</strong> — How forcible are words of uprightness! But your reproof, what does it reprove?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Teach me, and I will hold my tongue
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Job seeks understanding
 ### Chapter Insight
 
 This chapter records Job's response to Eliphaz. The key verse reveals Job's desire for understanding and compassion amid suffering.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Job 7:17</div>
+::: {.key-verse}
+**Job 7:17 (KJV)**
+:::
 
-<div class="identifier">What is man, that Thou shouldest magnify him?</div>
+::: {.scripture-text}
+> What \[is\] man, that thou shouldest magnify him? and that thou shouldest set thine heart upon him?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 7:16</strong> — I loathe [it;] I would not live alway: let me alone; for my days [are] vanity.</p>
+<p><strong>Job 7:18</strong> — And [that] thou shouldest visit him every morning, [and] try him every moment?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 7:17 (WEB)</strong> — What is man, that you should magnify him, that you should set your mind on him,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 7:16</strong> — I loathe my life. I don’t want to live forever. Leave me alone, for my days are but a breath.</p>
+<p><strong>Job 7:18</strong> — that you should visit him every morning, and test him every moment?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What is man, that Thou shouldest magnify him?
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Famous reflection on humanity
 ### Chapter Insight
 
 This chapter expresses Job's weariness and questions. The key verse highlights the brevity and difficulty of life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Job 8:7</div>
+::: {.key-verse}
+**Job 8:7 (KJV)**
+:::
 
-<div class="identifier">Though thy beginning was small</div>
+::: {.scripture-text}
+> Though thy beginning was small, yet thy latter end should greatly increase.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 8:6</strong> — If thou [wert] pure and upright; surely now he would awake for thee, and make the habitation of thy righteousness prosperous.</p>
+<p><strong>Job 8:8</strong> — For enquire, I pray thee, of the former age, and prepare thyself to the search of their fathers:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 8:7 (WEB)</strong> — Though your beginning was small, yet your latter end would greatly increase.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 8:6</strong> — If you were pure and upright, surely now he would awaken for you, and make the habitation of your righteousness prosperous.</p>
+<p><strong>Job 8:8</strong> — “Please inquire of past generations. Find out about the learning of their fathers.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Though thy beginning was small
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Frequently quoted encouragement
 ### Chapter Insight
 
 This chapter contains Bildad's first speech. The key verse reflects confidence in traditional wisdom while misunderstanding Job's circumstances.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Job 9:2</div>
+::: {.key-verse}
+**Job 9:2 (KJV)**
+:::
 
-<div class="identifier">How should man be just with God?</div>
+::: {.scripture-text}
+> I know \[it is\] so of a truth: but how should man be just with God?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 9:1</strong> — Then Job answered and said,</p>
+<p><strong>Job 9:3</strong> — If he will contend with him, he cannot answer him one of a thousand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 9:2 (WEB)</strong> — “Truly I know that it is so, but how can man be just with God?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 9:1</strong> — Then Job answered,</p>
+<p><strong>Job 9:3</strong> — If he is pleased to contend with him, he can’t answer him one time in a thousand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* How should man be just with God?
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Central theological question
 ### Chapter Insight
 
 This chapter records Job's recognition of God's greatness. The key verse expresses humanity's need for a mediator before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Job 10:12</div>
+::: {.key-verse}
+**Job 10:12 (KJV)**
+:::
 
-<div class="identifier">Thou hast granted me life and favor</div>
+::: {.scripture-text}
+> Thou hast granted me life and favour, and thy visitation hath preserved my spirit.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 10:11</strong> — Thou hast clothed me with skin and flesh, and hast fenced me with bones and sinews.</p>
+<p><strong>Job 10:13</strong> — And these [things] hast thou hid in thine heart: I know that this [is] with thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 10:12 (WEB)</strong> — You have granted me life and loving kindness. Your visitation has preserved my spirit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 10:11</strong> — You have clothed me with skin and flesh, and knit me together with bones and sinews.</p>
+<p><strong>Job 10:13</strong> — Yet you hid these things in your heart. I know that this is with you:</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou hast granted me life and favor
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Job recalls God's care
 ### Chapter Insight
 
 This chapter continues Job's plea for understanding. The key verse reveals his struggle to reconcile suffering with God's purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Job 11:7</div>
+::: {.key-verse}
+**Job 11:7 (KJV)**
+:::
 
-<div class="identifier">Canst thou by searching find out God?</div>
+::: {.scripture-text}
+> Canst thou by searching find out God? canst thou find out the Almighty unto perfection?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 11:6</strong> — And that he would shew thee the secrets of wisdom, that [they are] double to that which is! Know therefore that God exacteth of thee [less] than thine iniquity [deserveth].</p>
+<p><strong>Job 11:8</strong> — [It is] as high as heaven; what canst thou do? deeper than hell; what canst thou know?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 11:7 (WEB)</strong> — “Can you fathom the mystery of God? Or can you probe the limits of the Almighty?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 11:6</strong> — that he would show you the secrets of wisdom! For true wisdom has two sides. Know therefore that God exacts of you less than your iniquity deserves.</p>
+<p><strong>Job 11:8</strong> — They are high as heaven. What can you do? They are deeper than Sheol. What can you know?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Canst thou by searching find out God?
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Zophar's challenge
 ### Chapter Insight
 
 This chapter contains Zophar's first speech. The key verse demonstrates the limitations of human understanding about God's ways.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Job 12:13</div>
+::: {.key-verse}
+**Job 12:13 (KJV)**
+:::
 
-<div class="identifier">With Him are wisdom and strength</div>
+::: {.scripture-text}
+> With him \[is\] wisdom and strength, he hath counsel and understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 12:12</strong> — With the ancient [is] wisdom; and in length of days understanding.</p>
+<p><strong>Job 12:14</strong> — Behold, he breaketh down, and it cannot be built again: he shutteth up a man, and there can be no opening.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 12:13 (WEB)</strong> — “With God is wisdom and might. He has counsel and understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 12:12</strong> — With aged men is wisdom, in length of days understanding.</p>
+<p><strong>Job 12:14</strong> — Behold, he breaks down, and it can’t be built again. He imprisons a man, and there can be no release.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* With Him are wisdom and strength
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ God's sovereignty
 ### Chapter Insight
 
 This chapter begins Job's response to his friends. The key verse affirms God's sovereignty over all creation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Job 13:15</div>
+::: {.key-verse}
+**Job 13:15 (KJV)**
+:::
 
-<div class="identifier">Though He slay me, yet will I trust Him</div>
+::: {.scripture-text}
+> Though he slay me, yet will I trust in him: but I will maintain mine own ways before him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 13:14</strong> — Wherefore do I take my flesh in my teeth, and put my life in mine hand?</p>
+<p><strong>Job 13:16</strong> — He also [shall be] my salvation: for an hypocrite shall not come before him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 13:15 (WEB)</strong> — Behold, he will kill me. I have no hope. Nevertheless, I will maintain my ways before him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 13:14</strong> — Why should I take my flesh in my teeth, and put my life in my hand?</p>
+<p><strong>Job 13:16</strong> — This also will be my salvation, that a godless man will not come before him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Though He slay me, yet will I trust Him
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ One of Job's most quoted verses
 ### Chapter Insight
 
 This chapter records Job's determination to trust God. The key verse expresses remarkable faith despite uncertainty.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Job 14:14</div>
+::: {.key-verse}
+**Job 14:14 (KJV)**
+:::
 
-<div class="identifier">If a man die, shall he live again?</div>
+::: {.scripture-text}
+> If a man die, shall he live \[again\]? all the days of my appointed time will I wait, till my change come.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 14:13</strong> — O that thou wouldest hide me in the grave, that thou wouldest keep me secret, until thy wrath be past, that thou wouldest appoint me a set time, and remember me!</p>
+<p><strong>Job 14:15</strong> — Thou shalt call, and I will answer thee: thou wilt have a desire to the work of thine hands.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 14:14 (WEB)</strong> — If a man dies, will he live again? I would wait all the days of my warfare, until my release should come.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 14:13</strong> — “Oh that you would hide me in Sheol, that you would keep me secret until your wrath is past, that you would appoint me a set time and remember me!</p>
+<p><strong>Job 14:15</strong> — You would call, and I would answer you. You would have a desire for the work of your hands.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If a man die, shall he live again?
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Hope beyond death
 ### Chapter Insight
 
 This chapter reflects on the frailty of human life. The key verse expresses hope beyond death.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Job 15:35</div>
+::: {.key-verse}
+**Job 15:35 (KJV)**
+:::
 
-<div class="identifier">They conceive mischief and bring forth vanity</div>
+::: {.scripture-text}
+> They conceive mischief, and bring forth vanity, and their belly prepareth deceit.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 15:34</strong> — For the congregation of hypocrites [shall be] desolate, and fire shall consume the tabernacles of bribery.</p>
+<p><strong>Job 16:1</strong> — Then Job answered and said,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 15:35 (WEB)</strong> — They conceive mischief and produce iniquity. Their heart prepares deceit.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 15:34</strong> — For the company of the godless will be barren, and fire will consume the tents of bribery.</p>
+<p><strong>Job 16:1</strong> — Then Job answered,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They conceive mischief and bring forth vanity
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Eliphaz's accusation
 ### Chapter Insight
 
 This chapter contains Eliphaz's second speech. The key verse continues the argument that suffering proves guilt.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Job 16:19</div>
+::: {.key-verse}
+**Job 16:19 (KJV)**
+:::
 
-<div class="identifier">My witness is in heaven</div>
+::: {.scripture-text}
+> Also now, behold, my witness \[is\] in heaven, and my record \[is\] on high.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 16:18</strong> — O earth, cover not thou my blood, and let my cry have no place.</p>
+<p><strong>Job 16:20</strong> — My friends scorn me: [but] mine eye poureth out [tears] unto God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 16:19 (WEB)</strong> — Even now, behold, my witness is in heaven. He who vouches for me is on high.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 16:18</strong> — “Earth, don’t cover my blood. Let my cry have no place to rest.</p>
+<p><strong>Job 16:20</strong> — My friends scoff at me. My eyes pour out tears to God,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My witness is in heaven
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Job's appeal
 ### Chapter Insight
 
 This chapter records Job's complaint against his friends. The key verse reveals his longing for an advocate in heaven.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Job 17:9</div>
+::: {.key-verse}
+**Job 17:9 (KJV)**
+:::
 
-<div class="identifier">The righteous shall hold on his way</div>
+::: {.scripture-text}
+> The righteous also shall hold on his way, and he that hath clean hands shall be stronger and stronger.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 17:8</strong> — Upright [men] shall be astonied at this, and the innocent shall stir up himself against the hypocrite.</p>
+<p><strong>Job 17:10</strong> — But as for you all, do ye return, and come now: for I cannot find [one] wise [man] among you.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 17:9 (WEB)</strong> — Yet the righteous will hold to his way. He who has clean hands will grow stronger and stronger.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 17:8</strong> — Upright men will be astonished at this. The innocent will stir himself up against the godless.</p>
+<p><strong>Job 17:10</strong> — But as for you all, come back. I will not find a wise man among you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The righteous shall hold on his way
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Perseverance
 ### Chapter Insight
 
 This chapter expresses Job's discouragement. The key verse highlights the struggle to maintain hope amid despair.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Job 18:21</div>
+::: {.key-verse}
+**Job 18:21 (KJV)**
+:::
 
-<div class="identifier">Such are the dwellings of the wicked</div>
+::: {.scripture-text}
+> Surely such \[are\] the dwellings of the wicked, and this \[is\] the place \[of him that\] knoweth not God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 18:20</strong> — They that come after [him] shall be astonied at his day, as they that went before were affrighted.</p>
+<p><strong>Job 19:1</strong> — Then Job answered and said,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 18:21 (WEB)</strong> — Surely such are the dwellings of the unrighteous. This is the place of him who doesn’t know God.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 18:20</strong> — Those who come after will be astonished at his day, as those who went before were frightened.</p>
+<p><strong>Job 19:1</strong> — Then Job answered,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Such are the dwellings of the wicked
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Bildad's conclusion
 ### Chapter Insight
 
 This chapter contains Bildad's second speech. The key verse reflects his conviction that the wicked inevitably suffer judgment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Job 19:25</div>
+::: {.key-verse}
+**Job 19:25 (KJV)**
+:::
 
-<div class="identifier">I know that my Redeemer liveth</div>
+::: {.scripture-text}
+> For I know \[that\] my redeemer liveth, and \[that\] he shall stand at the latter \[day\] upon the earth:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 19:24</strong> — That they were graven with an iron pen and lead in the rock for ever!</p>
+<p><strong>Job 19:26</strong> — And [though] after my skin [worms] destroy this [body], yet in my flesh shall I see God:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 19:25 (WEB)</strong> — But as for me, I know that my Redeemer lives. In the end, he will stand upon the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 19:24</strong> — That with an iron pen and lead they were engraved in the rock forever!</p>
+<p><strong>Job 19:26</strong> — After my skin is destroyed, then I will see God in my flesh,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I know that my Redeemer liveth
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Most famous verse in Job
 ### Chapter Insight
 
 This chapter records Job's declaration of faith. The key verse expresses hope in a living Redeemer despite present suffering.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Job 20:5</div>
+::: {.key-verse}
+**Job 20:5 (KJV)**
+:::
 
-<div class="identifier">The triumphing of the wicked is short</div>
+::: {.scripture-text}
+> That the triumphing of the wicked \[is\] short, and the joy of the hypocrite \[but\] for a moment?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 20:4</strong> — Knowest thou [not] this of old, since man was placed upon earth,</p>
+<p><strong>Job 20:6</strong> — Though his excellency mount up to the heavens, and his head reach unto the clouds;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 20:5 (WEB)</strong> — that the triumphing of the wicked is short, the joy of the godless but for a moment?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 20:4</strong> — Don’t you know this from old time, since man was placed on earth,</p>
+<p><strong>Job 20:6</strong> — Though his height mount up to the heavens, and his head reach to the clouds,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The triumphing of the wicked is short
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Zophar's argument
 ### Chapter Insight
 
 This chapter contains Zophar's second speech. The key verse emphasizes the temporary nature of wicked prosperity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Job 21:7</div>
+::: {.key-verse}
+**Job 21:7 (KJV)**
+:::
 
-<div class="identifier">Why do the wicked live?</div>
+::: {.scripture-text}
+> Wherefore do the wicked live, become old, yea, are mighty in power?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 21:6</strong> — Even when I remember I am afraid, and trembling taketh hold on my flesh.</p>
+<p><strong>Job 21:8</strong> — Their seed is established in their sight with them, and their offspring before their eyes.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 21:7 (WEB)</strong> — “Why do the wicked live, become old, yes, and grow mighty in power?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 21:6</strong> — When I remember, I am troubled. Horror takes hold of my flesh.</p>
+<p><strong>Job 21:8</strong> — Their child is established with them in their sight, their offspring before their eyes.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Why do the wicked live?
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Job challenges conventional wisdom
 ### Chapter Insight
 
 This chapter challenges simplistic views of suffering. The key verse observes that the wicked often prosper despite their rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Job 22:21</div>
+::: {.key-verse}
+**Job 22:21 (KJV)**
+:::
 
-<div class="identifier">Acquaint now thyself with Him, and be at peace</div>
+::: {.scripture-text}
+> Acquaint now thyself with him, and be at peace: thereby good shall come unto thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 22:20</strong> — Whereas our substance is not cut down, but the remnant of them the fire consumeth.</p>
+<p><strong>Job 22:22</strong> — Receive, I pray thee, the law from his mouth, and lay up his words in thine heart.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 22:21 (WEB)</strong> — “Acquaint yourself with him now, and be at peace. By it, good will come to you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 22:20</strong> — saying, ‘Surely those who rose up against us are cut off. The fire has consumed their remnant.’</p>
+<p><strong>Job 22:22</strong> — Please receive instruction from his mouth, and lay up his words in your heart.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Acquaint now thyself with Him, and be at peace
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Widely quoted counsel
 ### Chapter Insight
 
 This chapter contains Eliphaz's final speech. The key verse urges repentance, though wrongly assuming Job's guilt.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Job 23:10</div>
+::: {.key-verse}
+**Job 23:10 (KJV)**
+:::
 
-<div class="identifier">When He has tried me, I shall come forth as gold</div>
+::: {.scripture-text}
+> But he knoweth the way that I take: \[when\] he hath tried me, I shall come forth as gold.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 23:9</strong> — On the left hand, where he doth work, but I cannot behold [him:] he hideth himself on the right hand, that I cannot see [him:]</p>
+<p><strong>Job 23:11</strong> — My foot hath held his steps, his way have I kept, and not declined.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 23:10 (WEB)</strong> — But he knows the way that I take. When he has tried me, I will come out like gold.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 23:9</strong> — He works to the north, but I can’t see him. He turns south, but I can’t catch a glimpse of him.</p>
+<p><strong>Job 23:11</strong> — My foot has held fast to his steps. I have kept his way, and not turned away.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* When He has tried me, I shall come forth as gold
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Classic faith-under-trial verse
 ### Chapter Insight
 
 This chapter records Job's longing to present his case before God. The key verse expresses confidence in God's ultimate vindication.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Job 24:1</div>
+::: {.key-verse}
+**Job 24:1 (KJV)**
+:::
 
-<div class="identifier">Why are times not hidden from the Almighty?</div>
+::: {.scripture-text}
+> Why, seeing times are not hidden from the Almighty, do they that know him not see his days?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 23:17</strong> — Because I was not cut off before the darkness, [neither] hath he covered the darkness from my face.</p>
+<p><strong>Job 24:2</strong> — [Some] remove the landmarks; they violently take away flocks, and feed [thereof].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 24:1 (WEB)</strong> — “Why aren’t times laid up by the Almighty? Why don’t those who know him see his days?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 23:17</strong> — Because I was not cut off before the darkness, neither did he cover the thick darkness from my face.</p>
+<p><strong>Job 24:2</strong> — There are people who remove the landmarks. They violently take away flocks, and feed them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Why are times not hidden from the Almighty?
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Justice questioned
 ### Chapter Insight
 
 This chapter wrestles with apparent injustice in the world. The key verse questions why evil often goes unpunished.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Job 25:6</div>
+::: {.key-verse}
+**Job 25:6 (KJV)**
+:::
 
-<div class="identifier">Man is a worm</div>
+::: {.scripture-text}
+> How much less man, \[that is\] a worm? and the son of man, \[which is\] a worm?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 25:5</strong> — Behold even to the moon, and it shineth not; yea, the stars are not pure in his sight.</p>
+<p><strong>Job 26:1</strong> — But Job answered and said,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 25:6 (WEB)</strong> — How much less man, who is a worm, and the son of man, who is a worm!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 25:5</strong> — Behold, even the moon has no brightness, and the stars are not pure in his sight;</p>
+<p><strong>Job 26:1</strong> — Then Job answered,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Man is a worm
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Bildad's humility theme
 ### Chapter Insight
 
 This chapter contains Bildad's final remarks. The key verse emphasizes God's holiness and human weakness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Job 26:7</div>
+::: {.key-verse}
+**Job 26:7 (KJV)**
+:::
 
-<div class="identifier">He hangs the earth upon nothing</div>
+::: {.scripture-text}
+> He stretcheth out the north over the empty place, \[and\] hangeth the earth upon nothing.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 26:6</strong> — Hell [is] naked before him, and destruction hath no covering.</p>
+<p><strong>Job 26:8</strong> — He bindeth up the waters in his thick clouds; and the cloud is not rent under them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 26:7 (WEB)</strong> — He stretches out the north over empty space, and hangs the earth on nothing.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 26:6</strong> — Sheol is naked before God, and Abaddon has no covering.</p>
+<p><strong>Job 26:8</strong> — He binds up the waters in his thick clouds, and the cloud is not burst under them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He hangs the earth upon nothing
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Frequently cited scientific-sounding statement
 ### Chapter Insight
 
 This chapter celebrates God's majesty in creation. The key verse highlights the vastness of God's power beyond human comprehension.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Job 27:5</div>
+::: {.key-verse}
+**Job 27:5 (KJV)**
+:::
 
-<div class="identifier">Till I die I will not remove mine integrity</div>
+::: {.scripture-text}
+> God forbid that I should justify you: till I die I will not remove mine integrity from me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 27:4</strong> — My lips shall not speak wickedness, nor my tongue utter deceit.</p>
+<p><strong>Job 27:6</strong> — My righteousness I hold fast, and will not let it go: my heart shall not reproach [me] so long as I live.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 27:5 (WEB)</strong> — Far be it from me that I should justify you. Until I die I will not put away my integrity from me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 27:4</strong> — surely my lips will not speak unrighteousness, neither will my tongue utter deceit.</p>
+<p><strong>Job 27:6</strong> — I hold fast to my righteousness, and will not let it go. My heart will not reproach me so long as I live.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Till I die I will not remove mine integrity
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Job's resolve
 ### Chapter Insight
 
 This chapter records Job's continued defense of his integrity. The key verse demonstrates his commitment to righteousness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Job 28:28</div>
+::: {.key-verse}
+**Job 28:28 (KJV)**
+:::
 
-<div class="identifier">The fear of the Lord, that is wisdom</div>
+::: {.scripture-text}
+> And unto man he said, Behold, the fear of the Lord, that \[is\] wisdom; and to depart from evil \[is\] understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 28:27</strong> — Then did he see it, and declare it; he prepared it, yea, and searched it out.</p>
+<p><strong>Job 29:1</strong> — Moreover Job continued his parable, and said,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 28:28 (WEB)</strong> — To man he said, ‘Behold, the fear of the Lord, that is wisdom. To depart from evil is understanding.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 28:27</strong> — then he saw it, and declared it. He established it, yes, and searched it out.</p>
+<p><strong>Job 29:1</strong> — Job again took up his parable, and said,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The fear of the Lord, that is wisdom
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ One of Job's great themes
 ### Chapter Insight
 
 This chapter reflects on the nature of true wisdom. The key verse identifies reverence for God as the source of wisdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Job 29:14</div>
+::: {.key-verse}
+**Job 29:14 (KJV)**
+:::
 
-<div class="identifier">I put on righteousness</div>
+::: {.scripture-text}
+> I put on righteousness, and it clothed me: my judgment \[was\] as a robe and a diadem.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 29:13</strong> — The blessing of him that was ready to perish came upon me: and I caused the widow’s heart to sing for joy.</p>
+<p><strong>Job 29:15</strong> — I was eyes to the blind, and feet [was] I to the lame.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 29:14 (WEB)</strong> — I put on righteousness, and it clothed me. My justice was as a robe and a diadem.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 29:13</strong> — the blessing of him who was ready to perish came on me, and I caused the widow’s heart to sing for joy.</p>
+<p><strong>Job 29:15</strong> — I was eyes to the blind, and feet to the lame.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I put on righteousness
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Job remembers former honor
 ### Chapter Insight
 
 This chapter recalls Job's former blessings and influence. The key verse highlights the respect and honor he once enjoyed.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Job 30:20</div>
+::: {.key-verse}
+**Job 30:20 (KJV)**
+:::
 
-<div class="identifier">I cry unto Thee, and Thou dost not hear</div>
+::: {.scripture-text}
+> I cry unto thee, and thou dost not hear me: I stand up, and thou regardest me \[not\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 30:19</strong> — He hath cast me into the mire, and I am become like dust and ashes.</p>
+<p><strong>Job 30:21</strong> — Thou art become cruel to me: with thy strong hand thou opposest thyself against me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 30:20 (WEB)</strong> — I cry to you, and you do not answer me. I stand up, and you gaze at me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 30:19</strong> — He has cast me into the mire. I have become like dust and ashes.</p>
+<p><strong>Job 30:21</strong> — You have turned to be cruel to me. With the might of your hand you persecute me.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I cry unto Thee, and Thou dost not hear
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Job's anguish
 ### Chapter Insight
 
 This chapter contrasts Job's past honor with present suffering. The key verse expresses the depth of his humiliation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Job 31:1</div>
+::: {.key-verse}
+**Job 31:1 (KJV)**
+:::
 
-<div class="identifier">I made a covenant with mine eyes</div>
+::: {.scripture-text}
+> I made a covenant with mine eyes; why then should I think upon a maid?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 30:31</strong> — My harp also is [turned] to mourning, and my organ into the voice of them that weep.</p>
+<p><strong>Job 31:2</strong> — For what portion of God [is there] from above? and [what] inheritance of the Almighty from on high?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 31:1 (WEB)</strong> — “I made a covenant with my eyes; how then should I look lustfully at a young woman?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 30:31</strong> — Therefore my harp has turned to mourning, and my pipe into the voice of those who weep.</p>
+<p><strong>Job 31:2</strong> — For what is the portion from God above, and the heritage from the Almighty on high?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I made a covenant with mine eyes
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Frequently quoted purity verse
 ### Chapter Insight
 
 This chapter presents Job's final defense. The key verse demonstrates his commitment to personal integrity before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">Job 32:8</div>
+::: {.key-verse}
+**Job 32:8 (KJV)**
+:::
 
-<div class="identifier">There is a spirit in man</div>
+::: {.scripture-text}
+> But \[there is\] a spirit in man: and the inspiration of the Almighty giveth them understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 32:7</strong> — I said, Days should speak, and multitude of years should teach wisdom.</p>
+<p><strong>Job 32:9</strong> — Great men are not [always] wise: neither do the aged understand judgment.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 32:8 (WEB)</strong> — But there is a spirit in man, and the Spirit of the Almighty gives them understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 32:7</strong> — I said, ‘Days should speak, and multitude of years should teach wisdom.’</p>
+<p><strong>Job 32:9</strong> — It is not the great who are wise, nor the aged who understand justice.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is a spirit in man
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ Elihu begins speaking
 ### Chapter Insight
 
 This chapter introduces Elihu. The key verse highlights the importance of speaking with humility and discernment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">Job 33:4</div>
+::: {.key-verse}
+**Job 33:4 (KJV)**
+:::
 
-<div class="identifier">The Spirit of God hath made me</div>
+::: {.scripture-text}
+> The Spirit of God hath made me, and the breath of the Almighty hath given me life.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 33:3</strong> — My words [shall be of] the uprightness of my heart: and my lips shall utter knowledge clearly.</p>
+<p><strong>Job 33:5</strong> — If thou canst answer me, set [thy words] in order before me, stand up.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 33:4 (WEB)</strong> — The Spirit of God has made me, and the breath of the Almighty gives me life.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 33:3</strong> — My words will utter the uprightness of my heart. That which my lips know they will speak sincerely.</p>
+<p><strong>Job 33:5</strong> — If you can, answer me. Set your words in order before me, and stand up.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Spirit of God hath made me
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ Creation and life
 ### Chapter Insight
 
 This chapter contains Elihu's appeal to Job. The key verse emphasizes God's desire to communicate and redeem.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">Job 34:10</div>
+::: {.key-verse}
+**Job 34:10 (KJV)**
+:::
 
-<div class="identifier">Far be it from God to do wickedness</div>
+::: {.scripture-text}
+> Therefore hearken unto me, ye men of understanding: far be it from God, \[that he should do\] wickedness; and \[from\] the Almighty, \[that he should commit\] iniquity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 34:9</strong> — For he hath said, It profiteth a man nothing that he should delight himself with God.</p>
+<p><strong>Job 34:11</strong> — For the work of a man shall he render unto him, and cause every man to find according to [his] ways.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 34:10 (WEB)</strong> — “Therefore listen to me, you men of understanding: far be it from God, that he should do wickedness, from the Almighty, that he should commit iniquity.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 34:9</strong> — For he has said, ‘It profits a man nothing that he should delight himself with God.’</p>
+<p><strong>Job 34:11</strong> — For the work of a man he will give to him, and cause every man to find according to his ways.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Far be it from God to do wickedness
 
 ### Why This Verse
 
@@ -552,14 +1470,41 @@ Elihu on divine justice
 ### Chapter Insight
 
 This chapter defends God's justice. The key verse affirms that God always acts righteously.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 35
 
-<div class="key-verse">Job 35:10</div>
+::: {.key-verse}
+**Job 35:10 (KJV)**
+:::
 
-<div class="identifier">Where is God my Maker?</div>
+::: {.scripture-text}
+> But none saith, Where \[is\] God my maker, who giveth songs in the night;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 35:9</strong> — By reason of the multitude of oppressions they make [the oppressed] to cry: they cry out by reason of the arm of the mighty.</p>
+<p><strong>Job 35:11</strong> — Who teacheth us more than the beasts of the earth, and maketh us wiser than the fowls of heaven?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 35:10 (WEB)</strong> — But no one says, ‘Where is God my Maker, who gives songs in the night,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 35:9</strong> — “By reason of the multitude of oppressions they cry out. They cry for help by reason of the arm of the mighty.</p>
+<p><strong>Job 35:11</strong> — who teaches us more than the animals of the earth, and makes us wiser than the birds of the sky?’</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Where is God my Maker?
 
 ### Why This Verse
 
@@ -568,14 +1513,41 @@ Seeking God in suffering
 ### Chapter Insight
 
 This chapter discusses human righteousness and God's transcendence. The key verse highlights God's independence from human actions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 36
 
-<div class="key-verse">Job 36:26</div>
+::: {.key-verse}
+**Job 36:26 (KJV)**
+:::
 
-<div class="identifier">God is great, and we know Him not</div>
+::: {.scripture-text}
+> Behold, God \[is\] great, and we know \[him\] not, neither can the number of his years be searched out.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 36:25</strong> — Every man may see it; man may behold [it] afar off.</p>
+<p><strong>Job 36:27</strong> — For he maketh small the drops of water: they pour down rain according to the vapour thereof:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 36:26 (WEB)</strong> — Behold, God is great, and we don’t know him. The number of his years is unsearchable.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 36:25</strong> — All men have looked on it. Man sees it afar off.</p>
+<p><strong>Job 36:27</strong> — For he draws up the drops of water, which distill in rain from his vapor,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is great, and we know Him not
 
 ### Why This Verse
 
@@ -584,14 +1556,41 @@ Divine transcendence
 ### Chapter Insight
 
 This chapter continues Elihu's defense of God's ways. The key verse emphasizes God's greatness and wisdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 37
 
-<div class="key-verse">Job 37:14</div>
+::: {.key-verse}
+**Job 37:14 (KJV)**
+:::
 
-<div class="identifier">Stand still and consider the wondrous works of God</div>
+::: {.scripture-text}
+> Hearken unto this, O Job: stand still, and consider the wondrous works of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 37:13</strong> — He causeth it to come, whether for correction, or for his land, or for mercy.</p>
+<p><strong>Job 37:15</strong> — Dost thou know when God disposed them, and caused the light of his cloud to shine?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 37:14 (WEB)</strong> — “Listen to this, Job. Stand still, and consider the wondrous works of God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 37:13</strong> — whether it is for correction, or for his land, or for loving kindness, that he causes it to come.</p>
+<p><strong>Job 37:15</strong> — Do you know how God controls them, and causes the lightning of his cloud to shine?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Stand still and consider the wondrous works of God
 
 ### Why This Verse
 
@@ -600,14 +1599,41 @@ Preparation for God's appearance
 ### Chapter Insight
 
 This chapter points to God's majesty in nature. The key verse prepares the reader for God's direct response.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 38
 
-<div class="key-verse">Job 38:4</div>
+::: {.key-verse}
+**Job 38:4 (KJV)**
+:::
 
-<div class="identifier">Where wast thou when I laid the foundations of the earth?</div>
+::: {.scripture-text}
+> Where wast thou when I laid the foundations of the earth? declare, if thou hast understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 38:3</strong> — Gird up now thy loins like a man; for I will demand of thee, and answer thou me.</p>
+<p><strong>Job 38:5</strong> — Who hath laid the measures thereof, if thou knowest? or who hath stretched the line upon it?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 38:4 (WEB)</strong> — “Where were you when I laid the foundations of the earth? Declare, if you have understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 38:3</strong> — Brace yourself like a man, for I will question you, then you answer me!</p>
+<p><strong>Job 38:5</strong> — Who determined its measures, if you know? Or who stretched the line on it?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Where wast thou when I laid the foundations of the earth?
 
 ### Why This Verse
 
@@ -616,14 +1642,41 @@ God's first challenge
 ### Chapter Insight
 
 This chapter begins God's answer from the whirlwind. The key verse demonstrates the limits of human understanding compared to God's wisdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 39
 
-<div class="key-verse">Job 39:19</div>
+::: {.key-verse}
+**Job 39:19 (KJV)**
+:::
 
-<div class="identifier">Hast thou given the horse strength?</div>
+::: {.scripture-text}
+> Hast thou given the horse strength? hast thou clothed his neck with thunder?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 39:18</strong> — What time she lifteth up herself on high, she scorneth the horse and his rider.</p>
+<p><strong>Job 39:20</strong> — Canst thou make him afraid as a grasshopper? the glory of his nostrils [is] terrible.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 39:19 (WEB)</strong> — “Have you given the horse might? Have you clothed his neck with a quivering mane?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 39:18</strong> — When she lifts up herself on high, she scorns the horse and his rider.</p>
+<p><strong>Job 39:20</strong> — Have you made him to leap as a locust? The glory of his snorting is awesome.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Hast thou given the horse strength?
 
 ### Why This Verse
 
@@ -632,14 +1685,41 @@ God's wisdom in creation
 ### Chapter Insight
 
 This chapter continues God's questions concerning creation. The key verse emphasizes God's care and governance over all creatures.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 40
 
-<div class="key-verse">Job 40:4</div>
+::: {.key-verse}
+**Job 40:4 (KJV)**
+:::
 
-<div class="identifier">Behold, I am vile; what shall I answer Thee?</div>
+::: {.scripture-text}
+> Behold, I am vile; what shall I answer thee? I will lay mine hand upon my mouth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 40:3</strong> — ¶ Then Job answered the LORD, and said,</p>
+<p><strong>Job 40:5</strong> — Once have I spoken; but I will not answer: yea, twice; but I will proceed no further.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 40:4 (WEB)</strong> — “Behold, I am of small account. What will I answer you? I lay my hand on my mouth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 40:3</strong> — Then Job answered Yahweh,</p>
+<p><strong>Job 40:5</strong> — I have spoken once, and I will not answer; Yes, twice, but I will proceed no further.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold, I am vile; what shall I answer Thee?
 
 ### Why This Verse
 
@@ -648,14 +1728,41 @@ Job's humility
 ### Chapter Insight
 
 This chapter calls Job to humility before God. The key verse highlights the inadequacy of challenging God's wisdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 41
 
-<div class="key-verse">Job 41:1</div>
+::: {.key-verse}
+**Job 41:1 (KJV)**
+:::
 
-<div class="identifier">Canst thou draw out Leviathan?</div>
+::: {.scripture-text}
+> Canst thou draw out leviathan with an hook? or his tongue with a cord \[which\] thou lettest down?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 40:24</strong> — He taketh it with his eyes: [his] nose pierceth through snares.</p>
+<p><strong>Job 41:2</strong> — Canst thou put an hook into his nose? or bore his jaw through with a thorn?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 41:1 (WEB)</strong> — “Can you draw out Leviathan with a fish hook, or press down his tongue with a cord?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 40:24</strong> — Shall any take him when he is on the watch, or pierce through his nose with a snare?</p>
+<p><strong>Job 41:2</strong> — Can you put a rope into his nose, or pierce his jaw through with a hook?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Canst thou draw out Leviathan?
 
 ### Why This Verse
 
@@ -664,14 +1771,41 @@ Famous Leviathan passage
 ### Chapter Insight
 
 This chapter describes Leviathan. The key verse demonstrates God's unmatched power over forces beyond human control.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 42
 
-<div class="key-verse">Job 42:5</div>
+::: {.key-verse}
+**Job 42:5 (KJV)**
+:::
 
-<div class="identifier">I have heard of Thee, but now mine eye seeth Thee</div>
+::: {.scripture-text}
+> I have heard of thee by the hearing of the ear: but now mine eye seeth thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Job 42:4</strong> — Hear, I beseech thee, and I will speak: I will demand of thee, and declare thou unto me.</p>
+<p><strong>Job 42:6</strong> — Wherefore I abhor [myself], and repent in dust and ashes.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Job 42:5 (WEB)</strong> — I had heard of you by the hearing of the ear, but now my eye sees you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Job 42:4</strong> — You said, ‘Listen, now, and I will speak; I will question you, and you will answer me.’</p>
+<p><strong>Job 42:6</strong> — Therefore I abhor myself, and repent in dust and ashes.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have heard of Thee, but now mine eye seeth Thee
 
 ### Why This Verse
 
@@ -680,5 +1814,5 @@ Job's final realization
 ### Chapter Insight
 
 This chapter records Job's repentance, restoration, and vindication. The key verse reveals true wisdom through humility before God.
-:::
+::::
 

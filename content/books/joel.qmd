@@ -10,12 +10,39 @@ title: "Joel"
 Joel uses a devastating plague to call God's people to repentance while pointing toward the coming Day of the Lord and the outpouring of the Holy Spirit.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Joel 1:15</div>
+::: {.key-verse}
+**Joel 1:15 (KJV)**
+:::
 
-<div class="identifier">Alas for the day!</div>
+::: {.scripture-text}
+> Alas for the day! for the day of the LORD \[is\] at hand, and as a destruction from the Almighty shall it come.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Joel 1:14</strong> — ¶ Sanctify ye a fast, call a solemn assembly, gather the elders [and] all the inhabitants of the land [into] the house of the LORD your God, and cry unto the LORD,</p>
+<p><strong>Joel 1:16</strong> — Is not the meat cut off before our eyes, [yea], joy and gladness from the house of our God?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Joel 1:15 (WEB)</strong> — Alas for the day! For the day of Yahweh is at hand, and it will come as destruction from the Almighty.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Joel 1:14</strong> — Sanctify a fast. Call a solemn assembly. Gather the elders and all the inhabitants of the land to the house of Yahweh, your God, and cry to Yahweh.</p>
+<p><strong>Joel 1:16</strong> — Isn’t the food cut off before our eyes, joy and gladness from the house of our God?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Alas for the day!
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Introduction to the Day of the LORD
 ### Chapter Insight
 
 This chapter describes a devastating locust plague and calls the nation to mourn and repent. The key verse emphasizes recognizing God's warning through national calamity and turning back to Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Joel 2:28</div>
+::: {.key-verse}
+**Joel 2:28 (KJV)**
+:::
 
-<div class="identifier">I will pour out My Spirit upon all flesh</div>
+::: {.scripture-text}
+> ¶ And it shall come to pass afterward, \[that\] I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Joel 2:27</strong> — And ye shall know that I [am] in the midst of Israel, and [that] I [am] the LORD your God, and none else: and my people shall never be ashamed.</p>
+<p><strong>Joel 2:29</strong> — And also upon the servants and upon the handmaids in those days will I pour out my spirit.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Joel 2:28 (WEB)</strong> — “It will happen afterward, that I will pour out my Spirit on all flesh; and your sons and your daughters will prophesy. Your old men will dream dreams. Your young men will see visions.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Joel 2:27</strong> — You will know that I am among Israel, and that I am Yahweh, your God, and there is no one else; and my people will never again be disappointed.</p>
+<p><strong>Joel 2:29</strong> — And also on the servants and on the handmaids in those days, I will pour out my Spirit.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will pour out My Spirit upon all flesh
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Quoted by Peter in Acts 2
 ### Chapter Insight
 
 This chapter warns of the coming Day of the Lord while offering hope through repentance. The key verse reveals God's promise to pour out His Spirit upon all people and bring restoration.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Joel 3:14</div>
+::: {.key-verse}
+**Joel 3:14 (KJV)**
+:::
 
-<div class="identifier">Multitudes, multitudes in the valley of decision</div>
+::: {.scripture-text}
+> Multitudes, multitudes in the valley of decision: for the day of the LORD \[is\] near in the valley of decision.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Joel 3:13</strong> — Put ye in the sickle, for the harvest is ripe: come, get you down; for the press is full, the fats overflow; for their wickedness [is] great.</p>
+<p><strong>Joel 3:15</strong> — The sun and the moon shall be darkened, and the stars shall withdraw their shining.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Joel 3:14 (WEB)</strong> — Multitudes, multitudes in the valley of decision! For the day of Yahweh is near in the valley of decision.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Joel 3:13</strong> — Put in the sickle; for the harvest is ripe. Come, tread, for the wine press is full, the vats overflow, for their wickedness is great.”</p>
+<p><strong>Joel 3:15</strong> — The sun and the moon are darkened, and the stars withdraw their shining.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Multitudes, multitudes in the valley of decision
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ One of Joel's best-known verses
 ### Chapter Insight
 
 This chapter portrays God's judgment upon the nations and deliverance for His people. The key verse emphasizes God's role as refuge and protector of those who belong to Him.
-:::
+::::
 

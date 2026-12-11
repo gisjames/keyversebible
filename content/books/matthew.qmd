@@ -10,12 +10,39 @@ title: "Matthew"
 Matthew presents Jesus as the promised Messiah and King who fulfills the Old Testament. The book teaches that God's kingdom has come through Christ and calls people to faithful discipleship.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Matthew 1:23</div>
+::: {.key-verse}
+**Matthew 1:23 (KJV)**
+:::
 
-<div class="identifier">Behold, a virgin shall be with child</div>
+::: {.scripture-text}
+> Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 1:22</strong> — Now all this was done, that it might be fulfilled which was spoken of the Lord by the prophet, saying,</p>
+<p><strong>Matthew 1:24</strong> — Then Joseph being raised from sleep did as the angel of the Lord had bidden him, and took unto him his wife:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 1:23 (WEB)</strong> — “Behold, the virgin shall be with child, and shall give birth to a son. They shall call his name Immanuel,” which is, being interpreted, “God with us.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 1:22</strong> — Now all this has happened that it might be fulfilled which was spoken by the Lord through the prophet, saying,</p>
+<p><strong>Matthew 1:24</strong> — Joseph arose from his sleep, and did as the angel of the Lord commanded him, and took his wife to himself;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold, a virgin shall be with child
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Fulfillment of Isaiah 7:14
 ### Chapter Insight
 
 This chapter establishes Jesus' genealogy and miraculous birth. The key verse emphasizes Jesus as the promised Messiah and Savior.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Matthew 2:11</div>
+::: {.key-verse}
+**Matthew 2:11 (KJV)**
+:::
 
-<div class="identifier">They presented unto Him gifts</div>
+::: {.scripture-text}
+> ¶ And when they were come into the house, they saw the young child with Mary his mother, and fell down, and worshipped him: and when they had opened their treasures, they presented unto him gifts; gold, and frankincense, and myrrh.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 2:10</strong> — When they saw the star, they rejoiced with exceeding great joy.</p>
+<p><strong>Matthew 2:12</strong> — And being warned of God in a dream that they should not return to Herod, they departed into their own country another way.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 2:11 (WEB)</strong> — They came into the house and saw the young child with Mary, his mother, and they fell down and worshiped him. Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 2:10</strong> — When they saw the star, they rejoiced with exceedingly great joy.</p>
+<p><strong>Matthew 2:12</strong> — Being warned in a dream not to return to Herod, they went back to their own country another way.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They presented unto Him gifts
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Visit of the Magi
 ### Chapter Insight
 
 This chapter records the visit of the wise men and God's protection of the child Jesus. The key verse highlights God's sovereign fulfillment of prophecy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Matthew 3:2</div>
+::: {.key-verse}
+**Matthew 3:2 (KJV)**
+:::
 
-<div class="identifier">Repent ye: for the kingdom of heaven is at hand</div>
+::: {.scripture-text}
+> And saying, Repent ye: for the kingdom of heaven is at hand.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 3:1</strong> — In those days came John the Baptist, preaching in the wilderness of Judaea,</p>
+<p><strong>Matthew 3:3</strong> — For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 3:2 (WEB)</strong> — “Repent, for the Kingdom of Heaven is at hand!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 3:1</strong> — In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,</p>
+<p><strong>Matthew 3:3</strong> — For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Repent ye: for the kingdom of heaven is at hand
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ John the Baptist's message
 ### Chapter Insight
 
 This chapter introduces John the Baptist and Jesus' baptism. The key verse calls people to repentance in preparation for God's kingdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Matthew 4:4</div>
+::: {.key-verse}
+**Matthew 4:4 (KJV)**
+:::
 
-<div class="identifier">Man shall not live by bread alone</div>
+::: {.scripture-text}
+> But he answered and said, It is written, Man shall not live by bread alone, but by every word that proceedeth out of the mouth of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 4:3</strong> — And when the tempter came to him, he said, If thou be the Son of God, command that these stones be made bread.</p>
+<p><strong>Matthew 4:5</strong> — Then the devil taketh him up into the holy city, and setteth him on a pinnacle of the temple,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 4:4 (WEB)</strong> — But he answered, “It is written, ‘Man shall not live by bread alone, but by every word that proceeds out of God’s mouth.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 4:3</strong> — The tempter came and said to him, “If you are the Son of God, command that these stones become bread.”</p>
+<p><strong>Matthew 4:5</strong> — Then the devil took him into the holy city. He set him on the pinnacle of the temple,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Man shall not live by bread alone
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Jesus' response to temptation
 ### Chapter Insight
 
 This chapter records Jesus' temptation and the beginning of His ministry. The key verse demonstrates victory through obedience to God's Word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Matthew 5:16</div>
+::: {.key-verse}
+**Matthew 5:16 (KJV)**
+:::
 
-<div class="identifier">Let your light so shine before men</div>
+::: {.scripture-text}
+> Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 5:15</strong> — Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house.</p>
+<p><strong>Matthew 5:17</strong> — ¶ Think not that I am come to destroy the law, or the prophets: I am not come to destroy, but to fulfil.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 5:16 (WEB)</strong> — Even so, let your light shine before men, that they may see your good works and glorify your Father who is in heaven.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 5:15</strong> — Neither do you light a lamp and put it under a measuring basket, but on a stand; and it shines to all who are in the house.</p>
+<p><strong>Matthew 5:17</strong> — “Don’t think that I came to destroy the law or the prophets. I didn’t come to destroy, but to fulfill.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let your light so shine before men
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Sermon on the Mount highlight
 ### Chapter Insight
 
 This chapter begins the Sermon on the Mount. The key verse describes the character and values of God's kingdom citizens.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Matthew 6:33</div>
+::: {.key-verse}
+**Matthew 6:33 (KJV)**
+:::
 
-<div class="identifier">Seek ye first the kingdom of God</div>
+::: {.scripture-text}
+> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 6:32</strong> — (For after all these things do the Gentiles seek:) for your heavenly Father knoweth that ye have need of all these things.</p>
+<p><strong>Matthew 6:34</strong> — Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day [is] the evil thereof.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 6:33 (WEB)</strong> — But seek first God’s Kingdom and his righteousness; and all these things will be given to you as well.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 6:32</strong> — For the Gentiles seek after all these things; for your heavenly Father knows that you need all these things.</p>
+<p><strong>Matthew 6:34</strong> — Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seek ye first the kingdom of God
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of the most quoted verses in Matthew
 ### Chapter Insight
 
 This chapter teaches about prayer, giving, fasting, and trust. The key verse calls believers to seek first God's kingdom above earthly concerns.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Matthew 7:1</div>
+::: {.key-verse}
+**Matthew 7:1 (KJV)**
+:::
 
-<div class="identifier">Judge not, that ye be not judged</div>
+::: {.scripture-text}
+> Judge not, that ye be not judged.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 6:34</strong> — Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day [is] the evil thereof.</p>
+<p><strong>Matthew 7:2</strong> — For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 7:1 (WEB)</strong> — “Don’t judge, so that you won’t be judged.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 6:34</strong> — Therefore don’t be anxious for tomorrow, for tomorrow will be anxious for itself. Each day’s own evil is sufficient.</p>
+<p><strong>Matthew 7:2</strong> — For with whatever judgment you judge, you will be judged; and with whatever measure you measure, it will be measured to you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Judge not, that ye be not judged
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ One of the best-known verses in Scripture
 ### Chapter Insight
 
 This chapter concludes the Sermon on the Mount. The key verse emphasizes putting Jesus' teachings into practice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Matthew 8:8</div>
+::: {.key-verse}
+**Matthew 8:8 (KJV)**
+:::
 
-<div class="identifier">Speak the word only</div>
+::: {.scripture-text}
+> The centurion answered and said, Lord, I am not worthy that thou shouldest come under my roof: but speak the word only, and my servant shall be healed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 8:7</strong> — And Jesus saith unto him, I will come and heal him.</p>
+<p><strong>Matthew 8:9</strong> — For I am a man under authority, having soldiers under me: and I say to this [man], Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth [it].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 8:8 (WEB)</strong> — The centurion answered, “Lord, I’m not worthy for you to come under my roof. Just say the word, and my servant will be healed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 8:7</strong> — Jesus said to him, “I will come and heal him.”</p>
+<p><strong>Matthew 8:9</strong> — For I am also a man under authority, having under myself soldiers. I tell this one, ‘Go,’ and he goes; and tell another, ‘Come,’ and he comes; and tell my servant, ‘Do this,’ and he does it.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Speak the word only
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Centurion's faith
 ### Chapter Insight
 
 This chapter demonstrates Jesus' authority through miracles. The key verse highlights Christ's power over sickness, nature, and spiritual forces.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Matthew 9:37</div>
+::: {.key-verse}
+**Matthew 9:37 (KJV)**
+:::
 
-<div class="identifier">The harvest truly is plenteous</div>
+::: {.scripture-text}
+> Then saith he unto his disciples, The harvest truly \[is\] plenteous, but the labourers \[are\] few;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 9:36</strong> — ¶ But when he saw the multitudes, he was moved with compassion on them, because they fainted, and were scattered abroad, as sheep having no shepherd.</p>
+<p><strong>Matthew 9:38</strong> — Pray ye therefore the Lord of the harvest, that he will send forth labourers into his harvest.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 9:37 (WEB)</strong> — Then he said to his disciples, “The harvest indeed is plentiful, but the laborers are few.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 9:36</strong> — But when he saw the multitudes, he was moved with compassion for them because they were harassed and scattered, like sheep without a shepherd.</p>
+<p><strong>Matthew 9:38</strong> — Pray therefore that the Lord of the harvest will send out laborers into his harvest.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The harvest truly is plenteous
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Call for laborers
 ### Chapter Insight
 
 This chapter records additional miracles and Jesus' call to discipleship. The key verse reveals Jesus' mission to call sinners and show mercy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Matthew 10:16</div>
+::: {.key-verse}
+**Matthew 10:16 (KJV)**
+:::
 
-<div class="identifier">Wise as serpents and harmless as doves</div>
+::: {.scripture-text}
+> ¶ Behold, I send you forth as sheep in the midst of wolves: be ye therefore wise as serpents, and harmless as doves.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 10:15</strong> — Verily I say unto you, It shall be more tolerable for the land of Sodom and Gomorrha in the day of judgment, than for that city.</p>
+<p><strong>Matthew 10:17</strong> — But beware of men: for they will deliver you up to the councils, and they will scourge you in their synagogues;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 10:16 (WEB)</strong> — “Behold, I send you out as sheep among wolves. Therefore be wise as serpents and harmless as doves.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 10:15</strong> — Most certainly I tell you, it will be more tolerable for the land of Sodom and Gomorrah in the day of judgment than for that city.</p>
+<p><strong>Matthew 10:17</strong> — But beware of men, for they will deliver you up to councils, and in their synagogues they will scourge you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Wise as serpents and harmless as doves
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Discipleship instruction
 ### Chapter Insight
 
 This chapter commissions the twelve apostles for ministry. The key verse emphasizes faithful witness despite opposition and persecution.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Matthew 11:28</div>
+::: {.key-verse}
+**Matthew 11:28 (KJV)**
+:::
 
-<div class="identifier">Come unto Me, all ye that labor</div>
+::: {.scripture-text}
+> ¶ Come unto me, all \[ye\] that labour and are heavy laden, and I will give you rest.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 11:27</strong> — All things are delivered unto me of my Father: and no man knoweth the Son, but the Father; neither knoweth any man the Father, save the Son, and [he] to whomsoever the Son will reveal [him.]</p>
+<p><strong>Matthew 11:29</strong> — Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 11:28 (WEB)</strong> — “Come to me, all you who labor and are heavily burdened, and I will give you rest.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 11:27</strong> — All things have been delivered to me by my Father. No one knows the Son, except the Father; neither does anyone know the Father, except the Son and he to whom the Son desires to reveal him.</p>
+<p><strong>Matthew 11:29</strong> — Take my yoke upon you and learn from me, for I am gentle and humble in heart; and you will find rest for your souls.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Come unto Me, all ye that labor
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ One of Jesus' greatest invitations
 ### Chapter Insight
 
 This chapter records Jesus' response to John the Baptist and His invitation to find rest in Him. The key verse emphasizes the spiritual rest available through Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Matthew 12:34</div>
+::: {.key-verse}
+**Matthew 12:34 (KJV)**
+:::
 
-<div class="identifier">Out of the abundance of the heart the mouth speaks</div>
+::: {.scripture-text}
+> O generation of vipers, how can ye, being evil, speak good things? for out of the abundance of the heart the mouth speaketh.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 12:33</strong> — Either make the tree good, and his fruit good; or else make the tree corrupt, and his fruit corrupt: for the tree is known by [his] fruit.</p>
+<p><strong>Matthew 12:35</strong> — A good man out of the good treasure of the heart bringeth forth good things: and an evil man out of the evil treasure bringeth forth evil things.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 12:34 (WEB)</strong> — You offspring of vipers, how can you, being evil, speak good things? For out of the abundance of the heart, the mouth speaks.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 12:33</strong> — “Either make the tree good and its fruit good, or make the tree corrupt and its fruit corrupt; for the tree is known by its fruit.</p>
+<p><strong>Matthew 12:35</strong> — The good man out of his good treasure brings out good things, and the evil man out of his evil treasure brings out evil things.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Out of the abundance of the heart the mouth speaks
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Heart and speech
 ### Chapter Insight
 
 This chapter highlights growing opposition to Jesus and His authority over the Sabbath. The key verse reveals that mercy and righteousness are central to God's purposes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Matthew 13:44</div>
+::: {.key-verse}
+**Matthew 13:44 (KJV)**
+:::
 
-<div class="identifier">The kingdom of heaven is like treasure hidden in a field</div>
+::: {.scripture-text}
+> ¶ Again, the kingdom of heaven is like unto treasure hid in a field; the which when a man hath found, he hideth, and for joy thereof goeth and selleth all that he hath, and buyeth that field.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 13:43</strong> — Then shall the righteous shine forth as the sun in the kingdom of their Father. Who hath ears to hear, let him hear.</p>
+<p><strong>Matthew 13:45</strong> — ¶ Again, the kingdom of heaven is like unto a merchant man, seeking goodly pearls:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 13:44 (WEB)</strong> — “Again, the Kingdom of Heaven is like treasure hidden in the field, which a man found and hid. In his joy, he goes and sells all that he has and buys that field.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 13:43</strong> — Then the righteous will shine like the sun in the Kingdom of their Father. He who has ears to hear, let him hear.</p>
+<p><strong>Matthew 13:45</strong> — “Again, the Kingdom of Heaven is like a man who is a merchant seeking fine pearls,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The kingdom of heaven is like treasure hidden in a field
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Kingdom parable
 ### Chapter Insight
 
 This chapter contains the Parables of the Kingdom. The key verse explains that God's kingdom grows through the reception of His Word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Matthew 14:29</div>
+::: {.key-verse}
+**Matthew 14:29 (KJV)**
+:::
 
-<div class="identifier">Peter walked on the water</div>
+::: {.scripture-text}
+> And he said, Come. And when Peter was come down out of the ship, he walked on the water, to go to Jesus.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 14:28</strong> — And Peter answered him and said, Lord, if it be thou, bid me come unto thee on the water.</p>
+<p><strong>Matthew 14:30</strong> — But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 14:29 (WEB)</strong> — He said, “Come!” Peter stepped down from the boat and walked on the waters to come to Jesus.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 14:28</strong> — Peter answered him and said, “Lord, if it is you, command me to come to you on the waters.”</p>
+<p><strong>Matthew 14:30</strong> — But when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Peter walked on the water
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Famous faith narrative
 ### Chapter Insight
 
 This chapter records John the Baptist's death, the feeding of the five thousand, and Jesus walking on water. The key verse demonstrates Christ's compassion and divine power.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Matthew 15:8</div>
+::: {.key-verse}
+**Matthew 15:8 (KJV)**
+:::
 
-<div class="identifier">This people draweth nigh unto Me with their mouth</div>
+::: {.scripture-text}
+> This people draweth nigh unto me with their mouth, and honoureth me with \[their\] lips; but their heart is far from me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 15:7</strong> — [Ye] hypocrites, well did Esaias prophesy of you, saying,</p>
+<p><strong>Matthew 15:9</strong> — But in vain they do worship me, teaching [for] doctrines the commandments of men.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 15:8 (WEB)</strong> — ‘These people draw near to me with their mouth, and honor me with their lips; but their heart is far from me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 15:7</strong> — You hypocrites! Well did Isaiah prophesy of you, saying,</p>
+<p><strong>Matthew 15:9</strong> — And they worship me in vain, teaching as doctrine rules made by men.’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* This people draweth nigh unto Me with their mouth
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Quotation from Isaiah on true worship
 ### Chapter Insight
 
 This chapter contrasts human traditions with true obedience. The key verse teaches that the heart, not outward ritual, determines spiritual condition.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Matthew 16:18</div>
+::: {.key-verse}
+**Matthew 16:18 (KJV)**
+:::
 
-<div class="identifier">Upon this rock I will build My church</div>
+::: {.scripture-text}
+> And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 16:17</strong> — And Jesus answered and said unto him, Blessed art thou, Simon Bar-jona: for flesh and blood hath not revealed [it] unto thee, but my Father which is in heaven.</p>
+<p><strong>Matthew 16:19</strong> — And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 16:18 (WEB)</strong> — I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 16:17</strong> — Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.</p>
+<p><strong>Matthew 16:19</strong> — I will give to you the keys of the Kingdom of Heaven, and whatever you bind on earth will have been bound in heaven; and whatever you release on earth will have been released in heaven.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Upon this rock I will build My church
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Foundational church passage
 ### Chapter Insight
 
 This chapter records Peter's confession and Jesus' first prediction of His death. The key verse identifies Jesus as the Messiah, the Son of the living God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Matthew 17:20</div>
+::: {.key-verse}
+**Matthew 17:20 (KJV)**
+:::
 
-<div class="identifier">If ye have faith as a grain of mustard seed</div>
+::: {.scripture-text}
+> And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 17:19</strong> — Then came the disciples to Jesus apart, and said, Why could not we cast him out?</p>
+<p><strong>Matthew 17:21</strong> — Howbeit this kind goeth not out but by prayer and fasting.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 17:20 (WEB)</strong> — He said to them, “Because of your unbelief. For most certainly I tell you, if you have faith as a grain of mustard seed, you will tell this mountain, ‘Move from here to there,’ and it will move; and nothing will be impossible for you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 17:19</strong> — Then the disciples came to Jesus privately, and said, “Why weren’t we able to cast it out?”</p>
+<p><strong>Matthew 17:21</strong> — But this kind doesn’t go out except by prayer and fasting.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If ye have faith as a grain of mustard seed
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Famous teaching on faith
 ### Chapter Insight
 
 This chapter recounts the Transfiguration. The key verse reveals Jesus' divine glory and authority.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Matthew 18:20</div>
+::: {.key-verse}
+**Matthew 18:20 (KJV)**
+:::
 
-<div class="identifier">Where two or three are gathered in My name</div>
+::: {.scripture-text}
+> For where two or three are gathered together in my name, there am I in the midst of them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 18:19</strong> — Again I say unto you, That if two of you shall agree on earth as touching any thing that they shall ask, it shall be done for them of my Father which is in heaven.</p>
+<p><strong>Matthew 18:21</strong> — ¶ Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 18:20 (WEB)</strong> — For where two or three are gathered together in my name, there I am in the middle of them.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 18:19</strong> — Again, assuredly I tell you, that if two of you will agree on earth concerning anything that they will ask, it will be done for them by my Father who is in heaven.</p>
+<p><strong>Matthew 18:21</strong> — Then Peter came and said to him, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Where two or three are gathered in My name
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ One of the most quoted verses in Matthew
 ### Chapter Insight
 
 This chapter teaches humility, forgiveness, and relationships within God's kingdom. The key verse emphasizes childlike humility as essential for discipleship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Matthew 19:26</div>
+::: {.key-verse}
+**Matthew 19:26 (KJV)**
+:::
 
-<div class="identifier">With God all things are possible</div>
+::: {.scripture-text}
+> But Jesus beheld \[them\], and said unto them, With men this is impossible; but with God all things are possible.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 19:25</strong> — When his disciples heard [it], they were exceedingly amazed, saying, Who then can be saved?</p>
+<p><strong>Matthew 19:27</strong> — ¶ Then answered Peter and said unto him, Behold, we have forsaken all, and followed thee; what shall we have therefore?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 19:26 (WEB)</strong> — Looking at them, Jesus said, “With men this is impossible, but with God all things are possible.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 19:25</strong> — When the disciples heard it, they were exceedingly astonished, saying, “Who then can be saved?”</p>
+<p><strong>Matthew 19:27</strong> — Then Peter answered, “Behold, we have left everything and followed you. What then will we have?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* With God all things are possible
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Widely quoted encouragement
 ### Chapter Insight
 
 This chapter addresses marriage, wealth, and commitment to Christ. The key verse highlights the cost and reward of following Jesus.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Matthew 20:28</div>
+::: {.key-verse}
+**Matthew 20:28 (KJV)**
+:::
 
-<div class="identifier">The Son of man came not to be ministered unto, but to minister</div>
+::: {.scripture-text}
+> Even as the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 20:27</strong> — And whosoever will be chief among you, let him be your servant:</p>
+<p><strong>Matthew 20:29</strong> — And as they departed from Jericho, a great multitude followed him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 20:28 (WEB)</strong> — even as the Son of Man came not to be served, but to serve, and to give his life as a ransom for many.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 20:27</strong> — Whoever desires to be first among you shall be your bondservant,</p>
+<p><strong>Matthew 20:29</strong> — As they went out from Jericho, a great multitude followed him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Son of man came not to be ministered unto, but to minister
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Core statement of Christ's mission
 ### Chapter Insight
 
 This chapter teaches about grace, servanthood, and Jesus' sacrificial mission. The key verse declares that the Son of Man came to serve and give His life as a ransom for many.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Matthew 21:13</div>
+::: {.key-verse}
+**Matthew 21:13 (KJV)**
+:::
 
-<div class="identifier">My house shall be called the house of prayer</div>
+::: {.scripture-text}
+> And said unto them, It is written, My house shall be called the house of prayer; but ye have made it a den of thieves.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 21:12</strong> — ¶ And Jesus went into the temple of God, and cast out all them that sold and bought in the temple, and overthrew the tables of the moneychangers, and the seats of them that sold doves,</p>
+<p><strong>Matthew 21:14</strong> — And the blind and the lame came to him in the temple; and he healed them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 21:13 (WEB)</strong> — He said to them, “It is written, ‘My house shall be called a house of prayer,’ but you have made it a den of robbers!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 21:12</strong> — Jesus entered into the temple of God and drove out all of those who sold and bought in the temple, and overthrew the money changers’ tables and the seats of those who sold the doves.</p>
+<p><strong>Matthew 21:14</strong> — The lame and the blind came to him in the temple, and he healed them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My house shall be called the house of prayer
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Jesus cleanses the temple
 ### Chapter Insight
 
 This chapter records Jesus' triumphal entry into Jerusalem and cleansing of the Temple. The key verse presents Jesus as the promised King entering His city in fulfillment of prophecy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Matthew 22:37</div>
+::: {.key-verse}
+**Matthew 22:37 (KJV)**
+:::
 
-<div class="identifier">Thou shalt love the Lord thy God</div>
+::: {.scripture-text}
+> Jesus said unto him, Thou shalt love the Lord thy God with all thy heart, and with all thy soul, and with all thy mind.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 22:36</strong> — Master, which [is] the great commandment in the law?</p>
+<p><strong>Matthew 22:38</strong> — This is the first and great commandment.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 22:37 (WEB)</strong> — Jesus said to him, “‘You shall love the Lord your God with all your heart, with all your soul, and with all your mind.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 22:36</strong> — “Teacher, which is the greatest commandment in the law?”</p>
+<p><strong>Matthew 22:38</strong> — This is the first and great commandment.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou shalt love the Lord thy God
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ The Greatest Commandment
 ### Chapter Insight
 
 This chapter contains parables and confrontations with religious leaders. The key verse summarizes the greatest commandments as loving God and loving others.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Matthew 23:12</div>
+::: {.key-verse}
+**Matthew 23:12 (KJV)**
+:::
 
-<div class="identifier">He that shall humble himself shall be exalted</div>
+::: {.scripture-text}
+> And whosoever shall exalt himself shall be abased; and he that shall humble himself shall be exalted.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 23:11</strong> — But he that is greatest among you shall be your servant.</p>
+<p><strong>Matthew 23:13</strong> — ¶ But woe unto you, scribes and Pharisees, hypocrites! for ye shut up the kingdom of heaven against men: for ye neither go in [yourselves], neither suffer ye them that are entering to go in.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 23:12 (WEB)</strong> — Whoever exalts himself will be humbled, and whoever humbles himself will be exalted.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 23:11</strong> — But he who is greatest among you will be your servant.</p>
+<p><strong>Matthew 23:13</strong> — “Woe to you, scribes and Pharisees, hypocrites! For you devour widows’ houses, and as a pretense you make long prayers. Therefore you will receive greater condemnation.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that shall humble himself shall be exalted
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Central kingdom principle
 ### Chapter Insight
 
 This chapter pronounces woes upon the scribes and Pharisees. The key verse condemns hypocrisy and calls for genuine righteousness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Matthew 24:35</div>
+::: {.key-verse}
+**Matthew 24:35 (KJV)**
+:::
 
-<div class="identifier">Heaven and earth shall pass away, but My words shall not pass away</div>
+::: {.scripture-text}
+> Heaven and earth shall pass away, but my words shall not pass away.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 24:34</strong> — Verily I say unto you, This generation shall not pass, till all these things be fulfilled.</p>
+<p><strong>Matthew 24:36</strong> — ¶ But of that day and hour knoweth no [man], no, not the angels of heaven, but my Father only.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 24:35 (WEB)</strong> — Heaven and earth will pass away, but my words will not pass away.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 24:34</strong> — Most certainly I tell you, this generation will not pass away until all these things are accomplished.</p>
+<p><strong>Matthew 24:36</strong> — “But no one knows of that day and hour, not even the angels of heaven, but my Father only.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Heaven and earth shall pass away, but My words shall not pass away
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Enduring authority of Christ
 ### Chapter Insight
 
 This chapter contains the Olivet Discourse concerning future events. The key verse emphasizes readiness and faithfulness while awaiting Christ's return.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Matthew 25:40</div>
+::: {.key-verse}
+**Matthew 25:40 (KJV)**
+:::
 
-<div class="identifier">As ye have done it unto one of the least of these</div>
+::: {.scripture-text}
+> And the King shall answer and say unto them, Verily I say unto you, Inasmuch as ye have done \[it\] unto one of the least of these my brethren, ye have done \[it\] unto me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 25:39</strong> — Or when saw we thee sick, or in prison, and came unto thee?</p>
+<p><strong>Matthew 25:41</strong> — Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 25:40 (WEB)</strong> — “The King will answer them, ‘Most certainly I tell you, because you did it to one of the least of these my brothers, you did it to me.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 25:39</strong> — When did we see you sick or in prison and come to you?’</p>
+<p><strong>Matthew 25:41</strong> — Then he will say also to those on the left hand, ‘Depart from me, you cursed, into the eternal fire which is prepared for the devil and his angels;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As ye have done it unto one of the least of these
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Judgment and compassion
 ### Chapter Insight
 
 This chapter presents parables of preparedness, stewardship, and final judgment. The key verse teaches faithful service in anticipation of the King's return.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Matthew 26:41</div>
+::: {.key-verse}
+**Matthew 26:41 (KJV)**
+:::
 
-<div class="identifier">Watch and pray, that ye enter not into temptation</div>
+::: {.scripture-text}
+> Watch and pray, that ye enter not into temptation: the spirit indeed \[is\] willing, but the flesh \[is\] weak.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 26:40</strong> — And he cometh unto the disciples, and findeth them asleep, and saith unto Peter, What, could ye not watch with me one hour?</p>
+<p><strong>Matthew 26:42</strong> — He went away again the second time, and prayed, saying, O my Father, if this cup may not pass away from me, except I drink it, thy will be done.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 26:41 (WEB)</strong> — Watch and pray, that you don’t enter into temptation. The spirit indeed is willing, but the flesh is weak.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 26:40</strong> — He came to the disciples and found them sleeping, and said to Peter, “What, couldn’t you watch with me for one hour?</p>
+<p><strong>Matthew 26:42</strong> — Again, a second time he went away and prayed, saying, “My Father, if this cup can’t pass away from me unless I drink it, your desire be done.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Watch and pray, that ye enter not into temptation
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Gethsemane instruction
 ### Chapter Insight
 
 This chapter records the Last Supper, Gethsemane, and Jesus' arrest. The key verse reveals the establishment of the New Covenant through Christ's sacrifice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Matthew 27:46</div>
+::: {.key-verse}
+**Matthew 27:46 (KJV)**
+:::
 
-<div class="identifier">My God, My God, why hast Thou forsaken Me?</div>
+::: {.scripture-text}
+> And about the ninth hour Jesus cried with a loud voice, saying, Eli, Eli, lama sabachthani? that is to say, My God, my God, why hast thou forsaken me?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 27:45</strong> — Now from the sixth hour there was darkness over all the land unto the ninth hour.</p>
+<p><strong>Matthew 27:47</strong> — Some of them that stood there, when they heard [that], said, This [man] calleth for Elias.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 27:46 (WEB)</strong> — About the ninth hour Jesus cried with a loud voice, saying, “Eli, Eli, lima sabachthani?” That is, “My God, my God, why have you forsaken me?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 27:45</strong> — Now from the sixth hour there was darkness over all the land until the ninth hour.</p>
+<p><strong>Matthew 27:47</strong> — Some of them who stood there, when they heard it, said, “This man is calling Elijah.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My God, My God, why hast Thou forsaken Me?
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Christ's cry from the cross
 ### Chapter Insight
 
 This chapter recounts Jesus' trial, crucifixion, death, and burial. The key verse highlights Christ's sacrificial death for the sins of humanity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Matthew 28:19</div>
+::: {.key-verse}
+**Matthew 28:19 (KJV)**
+:::
 
-<div class="identifier">Go ye therefore, and teach all nations</div>
+::: {.scripture-text}
+> ¶ Go ye therefore, and teach all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Matthew 28:18</strong> — And Jesus came and spake unto them, saying, All power is given unto me in heaven and in earth.</p>
+<p><strong>Matthew 28:20</strong> — Teaching them to observe all things whatsoever I have commanded you: and, lo, I am with you alway, [even] unto the end of the world. Amen.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Matthew 28:19 (WEB)</strong> — Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Matthew 28:18</strong> — Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth.</p>
+<p><strong>Matthew 28:20</strong> — teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Go ye therefore, and teach all nations
 
 ### Why This Verse
 
@@ -456,5 +1212,5 @@ The Great Commission
 ### Chapter Insight
 
 This chapter records the resurrection and the Great Commission. The key verse commissions believers to make disciples of all nations under Christ's authority.
-:::
+::::
 

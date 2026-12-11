@@ -10,12 +10,39 @@ title: "Proverbs"
 Proverbs presents practical wisdom for godly living. The book teaches that the fear of the Lord is the foundation of true wisdom and righteous living.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Proverbs 1:7</div>
+::: {.key-verse}
+**Proverbs 1:7 (KJV)**
+:::
 
-<div class="identifier">The fear of the LORD is the beginning of knowledge</div>
+::: {.scripture-text}
+> ¶ The fear of the LORD \[is\] the beginning of knowledge: \[but\] fools despise wisdom and instruction.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 1:6</strong> — To understand a proverb, and the interpretation; the words of the wise, and their dark sayings.</p>
+<p><strong>Proverbs 1:8</strong> — My son, hear the instruction of thy father, and forsake not the law of thy mother:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 1:7 (WEB)</strong> — The fear of Yahweh is the beginning of knowledge, but the foolish despise wisdom and instruction.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 1:6</strong> — to understand a proverb and parables, the words and riddles of the wise.</p>
+<p><strong>Proverbs 1:8</strong> — My son, listen to your father’s instruction, and don’t forsake your mother’s teaching;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The fear of the LORD is the beginning of knowledge
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Foundation of Proverbs
 ### Chapter Insight
 
 This chapter introduces the purpose of Proverbs and warns against sinful influences. The key verse establishes reverence for God as the foundation of true knowledge.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Proverbs 2:6</div>
+::: {.key-verse}
+**Proverbs 2:6 (KJV)**
+:::
 
-<div class="identifier">The LORD gives wisdom</div>
+::: {.scripture-text}
+> For the LORD giveth wisdom: out of his mouth \[cometh\] knowledge and understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 2:5</strong> — Then shalt thou understand the fear of the LORD, and find the knowledge of God.</p>
+<p><strong>Proverbs 2:7</strong> — He layeth up sound wisdom for the righteous: [he is] a buckler to them that walk uprightly.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 2:6 (WEB)</strong> — For Yahweh gives wisdom. Out of his mouth comes knowledge and understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 2:5</strong> — then you will understand the fear of Yahweh, and find the knowledge of God.</p>
+<p><strong>Proverbs 2:7</strong> — He lays up sound wisdom for the upright. He is a shield to those who walk in integrity,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD gives wisdom
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Source of wisdom
 ### Chapter Insight
 
 This chapter encourages the pursuit of wisdom. The key verse emphasizes that wisdom is a gift from the Lord.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Proverbs 3:5</div>
+::: {.key-verse}
+**Proverbs 3:5 (KJV)**
+:::
 
-<div class="identifier">Trust in the LORD with all thine heart</div>
+::: {.scripture-text}
+> ¶ Trust in the LORD with all thine heart; and lean not unto thine own understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 3:4</strong> — So shalt thou find favour and good understanding in the sight of God and man.</p>
+<p><strong>Proverbs 3:6</strong> — In all thy ways acknowledge him, and he shall direct thy paths.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 3:5 (WEB)</strong> — Trust in Yahweh with all your heart, and don’t lean on your own understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 3:4</strong> — So you will find favor, and good understanding in the sight of God and man.</p>
+<p><strong>Proverbs 3:6</strong> — In all your ways acknowledge him, and he will make your paths straight.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Trust in the LORD with all thine heart
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ One of the most quoted verses in the Bible
 ### Chapter Insight
 
 This chapter teaches trust, obedience, and dependence upon God. The key verse calls believers to trust God rather than their own understanding.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Proverbs 4:23</div>
+::: {.key-verse}
+**Proverbs 4:23 (KJV)**
+:::
 
-<div class="identifier">Keep thy heart with all diligence</div>
+::: {.scripture-text}
+> ¶ Keep thy heart with all diligence; for out of it \[are\] the issues of life.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 4:22</strong> — For they [are] life unto those that find them, and health to all their flesh.</p>
+<p><strong>Proverbs 4:24</strong> — Put away from thee a froward mouth, and perverse lips put far from thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 4:23 (WEB)</strong> — Keep your heart with all diligence, for out of it is the wellspring of life.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 4:22</strong> — For they are life to those who find them, and health to their whole body.</p>
+<p><strong>Proverbs 4:24</strong> — Put away from yourself a perverse mouth. Put corrupt lips far from you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Keep thy heart with all diligence
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Core wisdom principle
 ### Chapter Insight
 
 This chapter urges wholehearted pursuit of wisdom. The key verse emphasizes guarding the heart because it shapes one's life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Proverbs 5:18</div>
+::: {.key-verse}
+**Proverbs 5:18 (KJV)**
+:::
 
-<div class="identifier">Rejoice with the wife of thy youth</div>
+::: {.scripture-text}
+> Let thy fountain be blessed: and rejoice with the wife of thy youth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 5:17</strong> — Let them be only thine own, and not strangers’ with thee.</p>
+<p><strong>Proverbs 5:19</strong> — [Let her be as] the loving hind and pleasant roe; let her breasts satisfy thee at all times; and be thou ravished always with her love.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 5:18 (WEB)</strong> — Let your spring be blessed. Rejoice in the wife of your youth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 5:17</strong> — Let them be for yourself alone, not for strangers with you.</p>
+<p><strong>Proverbs 5:19</strong> — A loving doe and a graceful deer— let her breasts satisfy you at all times. Be captivated always with her love.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Rejoice with the wife of thy youth
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Marriage fidelity
 ### Chapter Insight
 
 This chapter warns against sexual immorality. The key verse highlights faithfulness within marriage.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Proverbs 6:6</div>
+::: {.key-verse}
+**Proverbs 6:6 (KJV)**
+:::
 
-<div class="identifier">Go to the ant, thou sluggard</div>
+::: {.scripture-text}
+> ¶ Go to the ant, thou sluggard; consider her ways, and be wise:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 6:5</strong> — Deliver thyself as a roe from the hand [of the hunter], and as a bird from the hand of the fowler.</p>
+<p><strong>Proverbs 6:7</strong> — Which having no guide, overseer, or ruler,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 6:6 (WEB)</strong> — Go to the ant, you sluggard. Consider her ways, and be wise;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 6:5</strong> — Free yourself, like a gazelle from the hand of the hunter, like a bird from the snare of the fowler.</p>
+<p><strong>Proverbs 6:7</strong> — which having no chief, overseer, or ruler,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Go to the ant, thou sluggard
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Famous diligence proverb
 ### Chapter Insight
 
 This chapter addresses laziness, dishonesty, and adultery. The key verse warns against behaviors that God hates.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Proverbs 7:2</div>
+::: {.key-verse}
+**Proverbs 7:2 (KJV)**
+:::
 
-<div class="identifier">Keep my commandments and live</div>
+::: {.scripture-text}
+> Keep my commandments, and live; and my law as the apple of thine eye.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 7:1</strong> — My son, keep my words, and lay up my commandments with thee.</p>
+<p><strong>Proverbs 7:3</strong> — Bind them upon thy fingers, write them upon the table of thine heart.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 7:2 (WEB)</strong> — Keep my commandments and live! Guard my teaching as the apple of your eye.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 7:1</strong> — My son, keep my words. Lay up my commandments within you.</p>
+<p><strong>Proverbs 7:3</strong> — Bind them on your fingers. Write them on the tablet of your heart.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Keep my commandments and live
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Wisdom and protection
 ### Chapter Insight
 
 This chapter vividly warns against temptation and adultery. The key verse demonstrates the destructive consequences of yielding to temptation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Proverbs 8:35</div>
+::: {.key-verse}
+**Proverbs 8:35 (KJV)**
+:::
 
-<div class="identifier">He that finds me finds life</div>
+::: {.scripture-text}
+> For whoso findeth me findeth life, and shall obtain favour of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 8:34</strong> — Blessed [is] the man that heareth me, watching daily at my gates, waiting at the posts of my doors.</p>
+<p><strong>Proverbs 8:36</strong> — But he that sinneth against me wrongeth his own soul: all they that hate me love death.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 8:35 (WEB)</strong> — For whoever finds me finds life, and will obtain favor from Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 8:34</strong> — Blessed is the man who hears me, watching daily at my gates, waiting at my door posts.</p>
+<p><strong>Proverbs 8:36</strong> — But he who sins against me wrongs his own soul. All those who hate me love death.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that finds me finds life
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Wisdom personified
 ### Chapter Insight
 
 This chapter presents wisdom as calling out to humanity. The key verse highlights wisdom's value and its role in creation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Proverbs 9:10</div>
+::: {.key-verse}
+**Proverbs 9:10 (KJV)**
+:::
 
-<div class="identifier">Fear of the LORD is the beginning of wisdom</div>
+::: {.scripture-text}
+> The fear of the LORD \[is\] the beginning of wisdom: and the knowledge of the holy \[is\] understanding.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 9:9</strong> — Give [instruction] to a wise [man], and he will be yet wiser: teach a just [man], and he will increase in learning.</p>
+<p><strong>Proverbs 9:11</strong> — For by me thy days shall be multiplied, and the years of thy life shall be increased.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 9:10 (WEB)</strong> — The fear of Yahweh is the beginning of wisdom. The knowledge of the Holy One is understanding.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 9:9</strong> — Instruct a wise person, and he will be still wiser. Teach a righteous person, and he will increase in learning.</p>
+<p><strong>Proverbs 9:11</strong> — For by me your days will be multiplied. The years of your life will be increased.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear of the LORD is the beginning of wisdom
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Repeated foundational theme
 ### Chapter Insight
 
 This chapter contrasts the invitations of wisdom and folly. The key verse again establishes the fear of the Lord as the beginning of wisdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Proverbs 10:12</div>
+::: {.key-verse}
+**Proverbs 10:12 (KJV)**
+:::
 
-<div class="identifier">Love covers all sins</div>
+::: {.scripture-text}
+> Hatred stirreth up strifes: but love covereth all sins.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 10:11</strong> — The mouth of a righteous [man is] a well of life: but violence covereth the mouth of the wicked.</p>
+<p><strong>Proverbs 10:13</strong> — In the lips of him that hath understanding wisdom is found: but a rod [is] for the back of him that is void of understanding.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 10:12 (WEB)</strong> — Hatred stirs up strife, but love covers all wrongs.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 10:11</strong> — The mouth of the righteous is a spring of life, but violence covers the mouth of the wicked.</p>
+<p><strong>Proverbs 10:13</strong> — Wisdom is found on the lips of him who has discernment, but a rod is for the back of him who is void of understanding.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Love covers all sins
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Frequently quoted proverb
 ### Chapter Insight
 
 This chapter begins Solomon's collection of practical proverbs. The key verse contrasts righteousness and wickedness in daily life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Proverbs 11:25</div>
+::: {.key-verse}
+**Proverbs 11:25 (KJV)**
+:::
 
-<div class="identifier">The liberal soul shall be made fat</div>
+::: {.scripture-text}
+> The liberal soul shall be made fat: and he that watereth shall be watered also himself.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 11:24</strong> — There is that scattereth, and yet increaseth; and [there is] that withholdeth more than is meet, but [it tendeth] to poverty.</p>
+<p><strong>Proverbs 11:26</strong> — He that withholdeth corn, the people shall curse him: but blessing [shall be] upon the head of him that selleth [it].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 11:25 (WEB)</strong> — The liberal soul shall be made fat. He who waters shall be watered also himself.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 11:24</strong> — There is one who scatters, and increases yet more. There is one who withholds more than is appropriate, but gains poverty.</p>
+<p><strong>Proverbs 11:26</strong> — People curse someone who withholds grain, but blessing will be on the head of him who sells it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The liberal soul shall be made fat
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Generosity principle
 ### Chapter Insight
 
 This chapter emphasizes integrity, generosity, and humility. The key verse highlights the value of honest dealings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Proverbs 12:1</div>
+::: {.key-verse}
+**Proverbs 12:1 (KJV)**
+:::
 
-<div class="identifier">Whoever loves instruction loves knowledge</div>
+::: {.scripture-text}
+> Whoso loveth instruction loveth knowledge: but he that hateth reproof \[is\] brutish.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 11:31</strong> — Behold, the righteous shall be recompensed in the earth: much more the wicked and the sinner.</p>
+<p><strong>Proverbs 12:2</strong> — A good [man] obtaineth favour of the LORD: but a man of wicked devices will he condemn.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 12:1 (WEB)</strong> — Whoever loves correction loves knowledge, but he who hates reproof is stupid.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 11:31</strong> — Behold, the righteous shall be repaid on the earth, how much more the wicked and the sinner!</p>
+<p><strong>Proverbs 12:2</strong> — A good man shall obtain favor from Yahweh, but he will condemn a man of wicked plans.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Whoever loves instruction loves knowledge
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Teachable spirit
 ### Chapter Insight
 
 This chapter contrasts wisdom and foolishness. The key verse teaches that discipline is essential for growth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Proverbs 13:20</div>
+::: {.key-verse}
+**Proverbs 13:20 (KJV)**
+:::
 
-<div class="identifier">He that walks with wise men shall be wise</div>
+::: {.scripture-text}
+> He that walketh with wise \[men\] shall be wise: but a companion of fools shall be destroyed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 13:19</strong> — The desire accomplished is sweet to the soul: but [it is] abomination to fools to depart from evil.</p>
+<p><strong>Proverbs 13:21</strong> — Evil pursueth sinners: but to the righteous good shall be repayed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 13:20 (WEB)</strong> — One who walks with wise men grows wise, but a companion of fools suffers harm.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 13:19</strong> — Longing fulfilled is sweet to the soul, but fools detest turning from evil.</p>
+<p><strong>Proverbs 13:21</strong> — Misfortune pursues sinners, but prosperity rewards the righteous.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that walks with wise men shall be wise
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Influence principle
 ### Chapter Insight
 
 This chapter focuses on diligence, speech, and wise relationships. The key verse emphasizes the influence of companions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Proverbs 14:12</div>
+::: {.key-verse}
+**Proverbs 14:12 (KJV)**
+:::
 
-<div class="identifier">There is a way that seems right unto a man</div>
+::: {.scripture-text}
+> There is a way which seemeth right unto a man, but the end thereof \[are\] the ways of death.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 14:11</strong> — The house of the wicked shall be overthrown: but the tabernacle of the upright shall flourish.</p>
+<p><strong>Proverbs 14:13</strong> — Even in laughter the heart is sorrowful; and the end of that mirth [is] heaviness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 14:12 (WEB)</strong> — There is a way which seems right to a man, but in the end it leads to death.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 14:11</strong> — The house of the wicked will be overthrown, but the tent of the upright will flourish.</p>
+<p><strong>Proverbs 14:13</strong> — Even in laughter the heart may be sorrowful, and mirth may end in heaviness.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is a way that seems right unto a man
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ One of Proverbs' best-known warnings
 ### Chapter Insight
 
 This chapter contrasts wise and foolish living. The key verse teaches that reverence for God provides confidence and security.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Proverbs 15:1</div>
+::: {.key-verse}
+**Proverbs 15:1 (KJV)**
+:::
 
-<div class="identifier">A soft answer turns away wrath</div>
+::: {.scripture-text}
+> A soft answer turneth away wrath: but grievous words stir up anger.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 14:35</strong> — The king’s favour [is] toward a wise servant: but his wrath is [against] him that causeth shame.</p>
+<p><strong>Proverbs 15:2</strong> — The tongue of the wise useth knowledge aright: but the mouth of fools poureth out foolishness.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 15:1 (WEB)</strong> — A gentle answer turns away wrath, but a harsh word stirs up anger.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 14:35</strong> — The king’s favor is toward a servant who deals wisely, but his wrath is toward one who causes shame.</p>
+<p><strong>Proverbs 15:2</strong> — The tongue of the wise commends knowledge, but the mouths of fools gush out folly.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A soft answer turns away wrath
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Extremely popular proverb
 ### Chapter Insight
 
 This chapter highlights the power of words and humility. The key verse demonstrates how gentle speech can defuse conflict.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Proverbs 16:3</div>
+::: {.key-verse}
+**Proverbs 16:3 (KJV)**
+:::
 
-<div class="identifier">Commit thy works unto the LORD</div>
+::: {.scripture-text}
+> Commit thy works unto the LORD, and thy thoughts shall be established.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 16:2</strong> — All the ways of a man [are] clean in his own eyes; but the LORD weigheth the spirits.</p>
+<p><strong>Proverbs 16:4</strong> — The LORD hath made all [things] for himself: yea, even the wicked for the day of evil.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 16:3 (WEB)</strong> — Commit your deeds to Yahweh, and your plans shall succeed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 16:2</strong> — All the ways of a man are clean in his own eyes, but Yahweh weighs the motives.</p>
+<p><strong>Proverbs 16:4</strong> — Yahweh has made everything for its own end— yes, even the wicked for the day of evil.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Commit thy works unto the LORD
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Guidance and planning
 ### Chapter Insight
 
 This chapter emphasizes God's sovereignty over human plans. The key verse teaches believers to entrust their plans to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Proverbs 17:17</div>
+::: {.key-verse}
+**Proverbs 17:17 (KJV)**
+:::
 
-<div class="identifier">A friend loves at all times</div>
+::: {.scripture-text}
+> A friend loveth at all times, and a brother is born for adversity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 17:16</strong> — Wherefore [is there] a price in the hand of a fool to get wisdom, seeing [he hath] no heart [to it]?</p>
+<p><strong>Proverbs 17:18</strong> — A man void of understanding striketh hands, [and] becometh surety in the presence of his friend.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 17:17 (WEB)</strong> — A friend loves at all times; and a brother is born for adversity.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 17:16</strong> — Why is there money in the hand of a fool to buy wisdom, since he has no understanding?</p>
+<p><strong>Proverbs 17:18</strong> — A man void of understanding strikes hands, and becomes collateral in the presence of his neighbor.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A friend loves at all times
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Friendship
 ### Chapter Insight
 
 This chapter focuses on relationships and character. The key verse celebrates faithful friendship during adversity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Proverbs 18:21</div>
+::: {.key-verse}
+**Proverbs 18:21 (KJV)**
+:::
 
-<div class="identifier">Death and life are in the power of the tongue</div>
+::: {.scripture-text}
+> Death and life \[are\] in the power of the tongue: and they that love it shall eat the fruit thereof.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 18:20</strong> — A man’s belly shall be satisfied with the fruit of his mouth; [and] with the increase of his lips shall he be filled.</p>
+<p><strong>Proverbs 18:22</strong> — [Whoso] findeth a wife findeth a good [thing], and obtaineth favour of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 18:21 (WEB)</strong> — Death and life are in the power of the tongue; those who love it will eat its fruit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 18:20</strong> — A man’s stomach is filled with the fruit of his mouth. With the harvest of his lips he is satisfied.</p>
+<p><strong>Proverbs 18:22</strong> — Whoever finds a wife finds a good thing, and obtains favor of Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Death and life are in the power of the tongue
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Influence of speech
 ### Chapter Insight
 
 This chapter addresses wisdom in speech and relationships. The key verse highlights the power of words to influence life and death.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Proverbs 19:17</div>
+::: {.key-verse}
+**Proverbs 19:17 (KJV)**
+:::
 
-<div class="identifier">He that has pity on the poor lends to the LORD</div>
+::: {.scripture-text}
+> He that hath pity upon the poor lendeth unto the LORD; and that which he hath given will he pay him again.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 19:16</strong> — He that keepeth the commandment keepeth his own soul; [but] he that despiseth his ways shall die.</p>
+<p><strong>Proverbs 19:18</strong> — Chasten thy son while there is hope, and let not thy soul spare for his crying.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 19:17 (WEB)</strong> — He who has pity on the poor lends to Yahweh; he will reward him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 19:16</strong> — He who keeps the commandment keeps his soul, but he who is contemptuous in his ways shall die.</p>
+<p><strong>Proverbs 19:18</strong> — Discipline your son, for there is hope; don’t be a willing party to his death.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He that has pity on the poor lends to the LORD
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Compassion principle
 ### Chapter Insight
 
 This chapter stresses wisdom, compassion, and integrity. The key verse emphasizes God's direction over human plans.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Proverbs 20:1</div>
+::: {.key-verse}
+**Proverbs 20:1 (KJV)**
+:::
 
-<div class="identifier">Wine is a mocker</div>
+::: {.scripture-text}
+> Wine \[is\] a mocker, strong drink \[is\] raging: and whosoever is deceived thereby is not wise.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 19:29</strong> — Judgments are prepared for scorners, and stripes for the back of fools.</p>
+<p><strong>Proverbs 20:2</strong> — The fear of a king [is] as the roaring of a lion: [whoso] provoketh him to anger sinneth [against] his own soul.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 20:1 (WEB)</strong> — Wine is a mocker and beer is a brawler. Whoever is led astray by them is not wise.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 19:29</strong> — Penalties are prepared for scoffers, and beatings for the backs of fools.</p>
+<p><strong>Proverbs 20:2</strong> — The terror of a king is like the roaring of a lion. He who provokes him to anger forfeits his own life.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Wine is a mocker
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Well-known warning
 ### Chapter Insight
 
 This chapter discusses honesty, diligence, and justice. The key verse highlights the value of wise counsel.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Proverbs 21:3</div>
+::: {.key-verse}
+**Proverbs 21:3 (KJV)**
+:::
 
-<div class="identifier">To do justice and judgment</div>
+::: {.scripture-text}
+> To do justice and judgment \[is\] more acceptable to the LORD than sacrifice.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 21:2</strong> — Every way of a man [is] right in his own eyes: but the LORD pondereth the hearts.</p>
+<p><strong>Proverbs 21:4</strong> — An high look, and a proud heart, [and] the plowing of the wicked, [is] sin.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 21:3 (WEB)</strong> — To do righteousness and justice is more acceptable to Yahweh than sacrifice.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 21:2</strong> — Every way of a man is right in his own eyes, but Yahweh weighs the hearts.</p>
+<p><strong>Proverbs 21:4</strong> — A high look and a proud heart, the lamp of the wicked, is sin.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* To do justice and judgment
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Righteous living
 ### Chapter Insight
 
 This chapter emphasizes God's control over human affairs. The key verse demonstrates God's sovereignty even over kings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Proverbs 22:6</div>
+::: {.key-verse}
+**Proverbs 22:6 (KJV)**
+:::
 
-<div class="identifier">Train up a child in the way he should go</div>
+::: {.scripture-text}
+> Train up a child in the way he should go: and when he is old, he will not depart from it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 22:5</strong> — Thorns [and] snares [are] in the way of the froward: he that doth keep his soul shall be far from them.</p>
+<p><strong>Proverbs 22:7</strong> — The rich ruleth over the poor, and the borrower [is] servant to the lender.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 22:6 (WEB)</strong> — Train up a child in the way he should go, and when he is old he will not depart from it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 22:5</strong> — Thorns and snares are in the path of the wicked; whoever guards his soul stays far from them.</p>
+<p><strong>Proverbs 22:7</strong> — The rich rule over the poor. The borrower is servant to the lender.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Train up a child in the way he should go
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Most cited parenting proverb
 ### Chapter Insight
 
 This chapter contains practical wisdom for family and community life. The key verse emphasizes training children in godly ways.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Proverbs 23:7</div>
+::: {.key-verse}
+**Proverbs 23:7 (KJV)**
+:::
 
-<div class="identifier">As he thinks in his heart, so is he</div>
+::: {.scripture-text}
+> For as he thinketh in his heart, so \[is\] he: Eat and drink, saith he to thee; but his heart \[is\] not with thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 23:6</strong> — Eat thou not the bread of [him that hath] an evil eye, neither desire thou his dainty meats:</p>
+<p><strong>Proverbs 23:8</strong> — The morsel [which] thou hast eaten shalt thou vomit up, and lose thy sweet words.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 23:7 (WEB)</strong> — for as he thinks about the cost, so he is. “Eat and drink!” he says to you, but his heart is not with you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 23:6</strong> — Don’t eat the food of him who has a stingy eye, and don’t crave his delicacies,</p>
+<p><strong>Proverbs 23:8</strong> — You will vomit up the morsel which you have eaten and waste your pleasant words.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As he thinks in his heart, so is he
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Popular wisdom verse
 ### Chapter Insight
 
 This chapter warns against excess, greed, and foolishness. The key verse urges guarding the heart's desires and affections.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Proverbs 24:16</div>
+::: {.key-verse}
+**Proverbs 24:16 (KJV)**
+:::
 
-<div class="identifier">A just man falls seven times and rises again</div>
+::: {.scripture-text}
+> For a just \[man\] falleth seven times, and riseth up again: but the wicked shall fall into mischief.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 24:15</strong> — Lay not wait, O wicked [man], against the dwelling of the righteous; spoil not his resting place:</p>
+<p><strong>Proverbs 24:17</strong> — Rejoice not when thine enemy falleth, and let not thine heart be glad when he stumbleth:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 24:16 (WEB)</strong> — for a righteous man falls seven times and rises up again, but the wicked are overthrown by calamity.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 24:15</strong> — Don’t lay in wait, wicked man, against the habitation of the righteous. Don’t destroy his resting place;</p>
+<p><strong>Proverbs 24:17</strong> — Don’t rejoice when your enemy falls. Don’t let your heart be glad when he is overthrown,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A just man falls seven times and rises again
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Perseverance
 ### Chapter Insight
 
 This chapter praises wisdom and perseverance. The key verse encourages resilience after failure.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Proverbs 25:21</div>
+::: {.key-verse}
+**Proverbs 25:21 (KJV)**
+:::
 
-<div class="identifier">If thine enemy be hungry, give him bread</div>
+::: {.scripture-text}
+> If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 25:20</strong> — [As] he that taketh away a garment in cold weather, [and as] vinegar upon nitre, so [is] he that singeth songs to an heavy heart.</p>
+<p><strong>Proverbs 25:22</strong> — For thou shalt heap coals of fire upon his head, and the LORD shall reward thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 25:21 (WEB)</strong> — If your enemy is hungry, give him food to eat. If he is thirsty, give him water to drink;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 25:20</strong> — As one who takes away a garment in cold weather, or vinegar on soda, so is one who sings songs to a heavy heart.</p>
+<p><strong>Proverbs 25:22</strong> — for you will heap coals of fire on his head, and Yahweh will reward you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If thine enemy be hungry, give him bread
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Quoted in Romans 12
 ### Chapter Insight
 
 This chapter contains additional proverbs of Solomon. The key verse teaches self-control and humility.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Proverbs 26:11</div>
+::: {.key-verse}
+**Proverbs 26:11 (KJV)**
+:::
 
-<div class="identifier">As a dog returns to his vomit</div>
+::: {.scripture-text}
+> As a dog returneth to his vomit, \[so\] a fool returneth to his folly.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 26:10</strong> — The great [God] that formed all [things] both rewardeth the fool, and rewardeth transgressors.</p>
+<p><strong>Proverbs 26:12</strong> — Seest thou a man wise in his own conceit? [there is] more hope of a fool than of him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 26:11 (WEB)</strong> — As a dog that returns to his vomit, so is a fool who repeats his folly.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 26:10</strong> — As an archer who wounds all, so is he who hires a fool or he who hires those who pass by.</p>
+<p><strong>Proverbs 26:12</strong> — Do you see a man wise in his own eyes? There is more hope for a fool than for him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As a dog returns to his vomit
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Quoted in 2 Peter
 ### Chapter Insight
 
 This chapter warns against foolishness and laziness. The key verse highlights the danger of meddling in others' disputes.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Proverbs 27:17</div>
+::: {.key-verse}
+**Proverbs 27:17 (KJV)**
+:::
 
-<div class="identifier">Iron sharpens iron</div>
+::: {.scripture-text}
+> Iron sharpeneth iron; so a man sharpeneth the countenance of his friend.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 27:16</strong> — Whosoever hideth her hideth the wind, and the ointment of his right hand, [which] bewrayeth [itself].</p>
+<p><strong>Proverbs 27:18</strong> — Whoso keepeth the fig tree shall eat the fruit thereof: so he that waiteth on his master shall be honoured.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 27:17 (WEB)</strong> — Iron sharpens iron; so a man sharpens his friend’s countenance.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 27:16</strong> — restraining her is like restraining the wind, or like grasping oil in his right hand.</p>
+<p><strong>Proverbs 27:18</strong> — Whoever tends the fig tree shall eat its fruit. He who looks after his master shall be honored.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Iron sharpens iron
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ One of the most quoted Proverbs
 ### Chapter Insight
 
 This chapter emphasizes friendship, humility, and diligence. The key verse highlights the refining influence of godly relationships.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Proverbs 28:1</div>
+::: {.key-verse}
+**Proverbs 28:1 (KJV)**
+:::
 
-<div class="identifier">The righteous are bold as a lion</div>
+::: {.scripture-text}
+> The wicked flee when no man pursueth: but the righteous are bold as a lion.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 27:27</strong> — And [thou shalt have] goats’ milk enough for thy food, for the food of thy household, and [for] the maintenance for thy maidens.</p>
+<p><strong>Proverbs 28:2</strong> — For the transgression of a land many [are] the princes thereof: but by a man of understanding [and] knowledge the state [thereof] shall be prolonged.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 28:1 (WEB)</strong> — The wicked flee when no one pursues; but the righteous are as bold as a lion.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 27:27</strong> — There will be plenty of goats’ milk for your food, for your family’s food, and for the nourishment of your servant girls.</p>
+<p><strong>Proverbs 28:2</strong> — In rebellion, a land has many rulers, but order is maintained by a man of understanding and knowledge.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The righteous are bold as a lion
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Courage
 ### Chapter Insight
 
 This chapter contrasts the righteous and the wicked. The key verse emphasizes confession and forsaking sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Proverbs 29:18</div>
+::: {.key-verse}
+**Proverbs 29:18 (KJV)**
+:::
 
-<div class="identifier">Where there is no vision, the people perish</div>
+::: {.scripture-text}
+> Where \[there is\] no vision, the people perish: but he that keepeth the law, happy \[is\] he.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 29:17</strong> — Correct thy son, and he shall give thee rest; yea, he shall give delight unto thy soul.</p>
+<p><strong>Proverbs 29:19</strong> — A servant will not be corrected by words: for though he understand he will not answer.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 29:18 (WEB)</strong> — Where there is no revelation, the people cast off restraint; but one who keeps the law is blessed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 29:17</strong> — Correct your son, and he will give you peace; yes, he will bring delight to your soul.</p>
+<p><strong>Proverbs 29:19</strong> — A servant can’t be corrected by words. Though he understands, yet he will not respond.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Where there is no vision, the people perish
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Widely quoted leadership verse
 ### Chapter Insight
 
 This chapter focuses on leadership and discipline. The key verse stresses the necessity of God's revelation for moral direction.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Proverbs 30:5</div>
+::: {.key-verse}
+**Proverbs 30:5 (KJV)**
+:::
 
-<div class="identifier">Every word of God is pure</div>
+::: {.scripture-text}
+> Every word of God \[is\] pure: he \[is\] a shield unto them that put their trust in him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 30:4</strong> — Who hath ascended up into heaven, or descended? who hath gathered the wind in his fists? who hath bound the waters in a garment? who hath established all the ends of the earth? what [is] his name, and what [is] his son’s name, if thou canst tell?</p>
+<p><strong>Proverbs 30:6</strong> — Add thou not unto his words, lest he reprove thee, and thou be found a liar.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 30:5 (WEB)</strong> — “Every word of God is flawless. He is a shield to those who take refuge in him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 30:4</strong> — Who has ascended up into heaven, and descended? Who has gathered the wind in his fists? Who has bound the waters in his garment? Who has established all the ends of the earth? What is his name, and what is his son’s name, if you know?</p>
+<p><strong>Proverbs 30:6</strong> — Don’t you add to his words, lest he reprove you, and you be found a liar.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Every word of God is pure
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Trustworthiness of Scripture
 ### Chapter Insight
 
 This chapter records the sayings of Agur. The key verse expresses humility before God's wisdom and truth.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Proverbs 31:30</div>
+::: {.key-verse}
+**Proverbs 31:30 (KJV)**
+:::
 
-<div class="identifier">Charm is deceitful and beauty is vain</div>
+::: {.scripture-text}
+> Favour \[is\] deceitful, and beauty \[is\] vain: \[but\] a woman \[that\] feareth the LORD, she shall be praised.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Proverbs 31:29</strong> — Many daughters have done virtuously, but thou excellest them all.</p>
+<p><strong>Proverbs 31:31</strong> — Give her of the fruit of her hands; and let her own works praise her in the gates.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Proverbs 31:30 (WEB)</strong> — Charm is deceitful, and beauty is vain; but a woman who fears Yahweh, she shall be praised.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Proverbs 31:29</strong> — “Many women do noble things, but you excel them all.”</p>
+<p><strong>Proverbs 31:31</strong> — Give her of the fruit of her hands! Let her works praise her in the gates!</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Charm is deceitful and beauty is vain
 
 ### Why This Verse
 
@@ -504,5 +1341,5 @@ Virtuous woman passage
 ### Chapter Insight
 
 This chapter concludes with wisdom from King Lemuel and the virtuous woman. The key verse teaches that reverence for God is the highest measure of character.
-:::
+::::
 

@@ -10,12 +10,39 @@ title: "Hebrews"
 Hebrews presents Jesus Christ as superior to every aspect of the Old Covenant and calls believers to persevere in faith while fixing their eyes on Him.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Hebrews 1:3</div>
+::: {.key-verse}
+**Hebrews 1:3 (KJV)**
+:::
 
-<div class="identifier">The express image of His person</div>
+::: {.scripture-text}
+> Who being the brightness of \[his\] glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 1:2</strong> — Hath in these last days spoken unto us by [his] Son, whom he hath appointed heir of all things, by whom also he made the worlds;</p>
+<p><strong>Hebrews 1:4</strong> — Being made so much better than the angels, as he hath by inheritance obtained a more excellent name than they.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 1:3 (WEB)</strong> — His Son is the radiance of his glory, the very image of his substance, and upholding all things by the word of his power, who, when he had by himself purified us of our sins, sat down on the right hand of the Majesty on high,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 1:2</strong> — has at the end of these days spoken to us by his Son, whom he appointed heir of all things, through whom also he made the worlds.</p>
+<p><strong>Hebrews 1:4</strong> — having become as much better than the angels as the more excellent name he has inherited is better than theirs.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The express image of His person
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Christ's divine nature
 ### Chapter Insight
 
 This chapter presents the supremacy of Christ over the angels. The key verse emphasizes that Jesus is the exact representation of God's nature and sustains all things by His power.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Hebrews 2:18</div>
+::: {.key-verse}
+**Hebrews 2:18 (KJV)**
+:::
 
-<div class="identifier">He is able to help them that are tempted</div>
+::: {.scripture-text}
+> For in that he himself hath suffered being tempted, he is able to succour them that are tempted.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 2:17</strong> — Wherefore in all things it behoved him to be made like unto [his] brethren, that he might be a merciful and faithful high priest in things [pertaining] to God, to make reconciliation for the sins of the people.</p>
+<p><strong>Hebrews 3:1</strong> — Wherefore, holy brethren, partakers of the heavenly calling, consider the Apostle and High Priest of our profession, Christ Jesus;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 2:18 (WEB)</strong> — For in that he himself has suffered being tempted, he is able to help those who are tempted.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 2:17</strong> — Therefore he was obligated in all things to be made like his brothers, that he might become a merciful and faithful high priest in things pertaining to God, to make atonement for the sins of the people.</p>
+<p><strong>Hebrews 3:1</strong> — Therefore, holy brothers, partakers of a heavenly calling, consider the Apostle and High Priest of our confession: Jesus,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He is able to help them that are tempted
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Christ our helper
 ### Chapter Insight
 
 This chapter explains Christ's humanity and His role as Savior. The key verse highlights that Jesus became fully human to defeat death and help those who are tempted.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Hebrews 3:15</div>
+::: {.key-verse}
+**Hebrews 3:15 (KJV)**
+:::
 
-<div class="identifier">Today if ye will hear His voice</div>
+::: {.scripture-text}
+> While it is said, To day if ye will hear his voice, harden not your hearts, as in the provocation.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 3:14</strong> — For we are made partakers of Christ, if we hold the beginning of our confidence stedfast unto the end;</p>
+<p><strong>Hebrews 3:16</strong> — For some, when they had heard, did provoke: howbeit not all that came out of Egypt by Moses.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 3:15 (WEB)</strong> — while it is said, “Today if you will hear his voice, don’t harden your hearts, as in the rebellion.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 3:14</strong> — For we have become partakers of Christ, if we hold the beginning of our confidence firm to the end,</p>
+<p><strong>Hebrews 3:16</strong> — For who, when they heard, rebelled? Wasn’t it all those who came out of Egypt led by Moses?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Today if ye will hear His voice
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Warning against unbelief
 ### Chapter Insight
 
 This chapter compares Jesus to Moses and warns against unbelief. The key verse encourages believers to hold firmly to their confidence in Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Hebrews 4:12</div>
+::: {.key-verse}
+**Hebrews 4:12 (KJV)**
+:::
 
-<div class="identifier">The word of God is quick and powerful</div>
+::: {.scripture-text}
+> For the word of God \[is\] quick, and powerful, and sharper than any twoedged sword, piercing even to the dividing asunder of soul and spirit, and of the joints and marrow, and \[is\] a discerner of the thoughts and intents of the heart.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 4:11</strong> — Let us labour therefore to enter into that rest, lest any man fall after the same example of unbelief.</p>
+<p><strong>Hebrews 4:13</strong> — Neither is there any creature that is not manifest in his sight: but all things [are] naked and opened unto the eyes of him with whom we have to do.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 4:12 (WEB)</strong> — For the word of God is living and active, and sharper than any two-edged sword, piercing even to the dividing of soul and spirit, of both joints and marrow, and is able to discern the thoughts and intentions of the heart.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 4:11</strong> — Let’s therefore give diligence to enter into that rest, lest anyone fall after the same example of disobedience.</p>
+<p><strong>Hebrews 4:13</strong> — There is no creature that is hidden from his sight, but all things are naked and laid open before the eyes of him to whom we must give an account.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The word of God is quick and powerful
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ One of the most quoted Bible verses
 ### Chapter Insight
 
 This chapter describes God's promised rest and the power of His Word. The key verse emphasizes that God's Word discerns the thoughts and intentions of the heart.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Hebrews 5:8</div>
+::: {.key-verse}
+**Hebrews 5:8 (KJV)**
+:::
 
-<div class="identifier">Though He were a Son, yet learned He obedience</div>
+::: {.scripture-text}
+> Though he were a Son, yet learned he obedience by the things which he suffered;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 5:7</strong> — Who in the days of his flesh, when he had offered up prayers and supplications with strong crying and tears unto him that was able to save him from death, and was heard in that he feared;</p>
+<p><strong>Hebrews 5:9</strong> — And being made perfect, he became the author of eternal salvation unto all them that obey him;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 5:8 (WEB)</strong> — though he was a Son, yet learned obedience by the things which he suffered.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 5:7</strong> — He, in the days of his flesh, having offered up prayers and petitions with strong crying and tears to him who was able to save him from death, and having been heard for his godly fear,</p>
+<p><strong>Hebrews 5:9</strong> — Having been made perfect, he became to all of those who obey him the author of eternal salvation,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Though He were a Son, yet learned He obedience
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Christ's obedience
 ### Chapter Insight
 
 This chapter introduces Christ as the Great High Priest. The key verse highlights Jesus' obedience and qualification to represent humanity before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Hebrews 6:19</div>
+::: {.key-verse}
+**Hebrews 6:19 (KJV)**
+:::
 
-<div class="identifier">Which hope we have as an anchor of the soul</div>
+::: {.scripture-text}
+> Which \[hope\] we have as an anchor of the soul, both sure and stedfast, and which entereth into that within the veil;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 6:18</strong> — That by two immutable things, in which [it was] impossible for God to lie, we might have a strong consolation, who have fled for refuge to lay hold upon the hope set before us:</p>
+<p><strong>Hebrews 6:20</strong> — Whither the forerunner is for us entered, [even] Jesus, made an high priest for ever after the order of Melchisedec.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 6:19 (WEB)</strong> — This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 6:18</strong> — that by two immutable things, in which it is impossible for God to lie, we may have a strong encouragement, who have fled for refuge to take hold of the hope set before us.</p>
+<p><strong>Hebrews 6:20</strong> — where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Which hope we have as an anchor of the soul
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Famous hope metaphor
 ### Chapter Insight
 
 This chapter urges spiritual maturity and perseverance. The key verse encourages believers to hold firmly to the hope secured by God's promises.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Hebrews 7:25</div>
+::: {.key-verse}
+**Hebrews 7:25 (KJV)**
+:::
 
-<div class="identifier">He is able also to save them to the uttermost</div>
+::: {.scripture-text}
+> Wherefore he is able also to save them to the uttermost that come unto God by him, seeing he ever liveth to make intercession for them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 7:24</strong> — But this [man], because he continueth ever, hath an unchangeable priesthood.</p>
+<p><strong>Hebrews 7:26</strong> — For such an high priest became us, [who is] holy, harmless, undefiled, separate from sinners, and made higher than the heavens;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 7:25 (WEB)</strong> — Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 7:24</strong> — But he, because he lives forever, has his priesthood unchangeable.</p>
+<p><strong>Hebrews 7:26</strong> — For such a high priest was fitting for us: holy, guiltless, undefiled, separated from sinners, and made higher than the heavens;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He is able also to save them to the uttermost
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Christ's eternal priesthood
 ### Chapter Insight
 
 This chapter explains Christ's priesthood through the example of Melchizedek. The key verse teaches that Jesus serves as an eternal priest who completely saves those who come to God through Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Hebrews 8:12</div>
+::: {.key-verse}
+**Hebrews 8:12 (KJV)**
+:::
 
-<div class="identifier">Their sins and iniquities will I remember no more</div>
+::: {.scripture-text}
+> For I will be merciful to their unrighteousness, and their sins and their iniquities will I remember no more.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 8:11</strong> — And they shall not teach every man his neighbour, and every man his brother, saying, Know the Lord: for all shall know me, from the least to the greatest.</p>
+<p><strong>Hebrews 8:13</strong> — In that he saith, A new [covenant], he hath made the first old. Now that which decayeth and waxeth old [is] ready to vanish away.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 8:12 (WEB)</strong> — For I will be merciful to their unrighteousness. I will remember their sins and lawless deeds no more.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 8:11</strong> — They will not teach every man his fellow citizen and every man his brother, saying, ‘Know the Lord,’ for all will know me, from their least to their greatest.</p>
+<p><strong>Hebrews 8:13</strong> — In that he says, “A new covenant”, he has made the first obsolete. But that which is becoming obsolete and grows aged is near to vanishing away.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Their sins and iniquities will I remember no more
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ New Covenant promise
 ### Chapter Insight
 
 This chapter introduces the New Covenant established through Christ. The key verse emphasizes that Jesus mediates a better covenant founded on better promises.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Hebrews 9:27</div>
+::: {.key-verse}
+**Hebrews 9:27 (KJV)**
+:::
 
-<div class="identifier">It is appointed unto men once to die</div>
+::: {.scripture-text}
+> And as it is appointed unto men once to die, but after this the judgment:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 9:26</strong> — For then must he often have suffered since the foundation of the world: but now once in the end of the world hath he appeared to put away sin by the sacrifice of himself.</p>
+<p><strong>Hebrews 9:28</strong> — So Christ was once offered to bear the sins of many; and unto them that look for him shall he appear the second time without sin unto salvation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 9:27 (WEB)</strong> — Inasmuch as it is appointed for men to die once, and after this, judgment,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 9:26</strong> — or else he must have suffered often since the foundation of the world. But now once at the end of the ages, he has been revealed to put away sin by the sacrifice of himself.</p>
+<p><strong>Hebrews 9:28</strong> — so Christ also, having been offered once to bear the sins of many, will appear a second time, not to deal with sin, but to save those who are eagerly waiting for him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* It is appointed unto men once to die
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ One of Hebrews' best-known verses
 ### Chapter Insight
 
 This chapter explains Christ's superior sacrifice and heavenly ministry. The key verse teaches that Christ entered the heavenly sanctuary once for all to secure eternal redemption.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Hebrews 10:25</div>
+::: {.key-verse}
+**Hebrews 10:25 (KJV)**
+:::
 
-<div class="identifier">Not forsaking the assembling of ourselves together</div>
+::: {.scripture-text}
+> Not forsaking the assembling of ourselves together, as the manner of some \[is\]; but exhorting \[one another\]: and so much the more, as ye see the day approaching.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 10:24</strong> — And let us consider one another to provoke unto love and to good works:</p>
+<p><strong>Hebrews 10:26</strong> — For if we sin wilfully after that we have received the knowledge of the truth, there remaineth no more sacrifice for sins,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 10:25 (WEB)</strong> — not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 10:24</strong> — Let’s consider how to provoke one another to love and good works,</p>
+<p><strong>Hebrews 10:26</strong> — For if we sin willfully after we have received the knowledge of the truth, there remains no more a sacrifice for sins,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Not forsaking the assembling of ourselves together
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Christian fellowship
 ### Chapter Insight
 
 This chapter emphasizes the sufficiency of Christ's sacrifice. The key verse highlights that believers are sanctified through Jesus' once-for-all offering.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Hebrews 11:1</div>
+::: {.key-verse}
+**Hebrews 11:1 (KJV)**
+:::
 
-<div class="identifier">Faith is the substance of things hoped for</div>
+::: {.scripture-text}
+> Now faith is the substance of things hoped for, the evidence of things not seen.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 10:39</strong> — But we are not of them who draw back unto perdition; but of them that believe to the saving of the soul.</p>
+<p><strong>Hebrews 11:2</strong> — For by it the elders obtained a good report.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 11:1 (WEB)</strong> — Now faith is assurance of things hoped for, proof of things not seen.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 10:39</strong> — But we are not of those who shrink back to destruction, but of those who have faith to the saving of the soul.</p>
+<p><strong>Hebrews 11:2</strong> — For by this, the elders obtained approval.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Faith is the substance of things hoped for
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Definitive statement on faith
 ### Chapter Insight
 
 This chapter presents examples of faith from Israel's history. The key verse defines faith as confidence in God's promises and assurance of unseen realities.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Hebrews 12:2</div>
+::: {.key-verse}
+**Hebrews 12:2 (KJV)**
+:::
 
-<div class="identifier">Looking unto Jesus</div>
+::: {.scripture-text}
+> Looking unto Jesus the author and finisher of \[our\] faith; who for the joy that was set before him endured the cross, despising the shame, and is set down at the right hand of the throne of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 12:1</strong> — Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset [us], and let us run with patience the race that is set before us,</p>
+<p><strong>Hebrews 12:3</strong> — For consider him that endured such contradiction of sinners against himself, lest ye be wearied and faint in your minds.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 12:2 (WEB)</strong> — looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 12:1</strong> — Therefore let’s also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let’s run with perseverance the race that is set before us,</p>
+<p><strong>Hebrews 12:3</strong> — For consider him who has endured such contradiction of sinners against himself, that you don’t grow weary, fainting in your souls.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Looking unto Jesus
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ One of the most beloved encouragement verses
 ### Chapter Insight
 
 This chapter encourages perseverance, discipline, and holiness. The key verse calls believers to fix their eyes on Jesus, the author and finisher of faith.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Hebrews 13:8</div>
+::: {.key-verse}
+**Hebrews 13:8 (KJV)**
+:::
 
-<div class="identifier">Jesus Christ the same yesterday, and today, and forever</div>
+::: {.scripture-text}
+> Jesus Christ the same yesterday, and to day, and for ever.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Hebrews 13:7</strong> — Remember them which have the rule over you, who have spoken unto you the word of God: whose faith follow, considering the end of [their] conversation.</p>
+<p><strong>Hebrews 13:9</strong> — Be not carried about with divers and strange doctrines. For [it is] a good thing that the heart be established with grace; not with meats, which have not profited them that have been occupied therein.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Hebrews 13:8 (WEB)</strong> — Jesus Christ is the same yesterday, today, and forever.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Hebrews 13:7</strong> — Remember your leaders, men who spoke to you the word of God, and considering the results of their conduct, imitate their faith.</p>
+<p><strong>Hebrews 13:9</strong> — Don’t be carried away by various and strange teachings, for it is good that the heart be established by grace, not by foods, through which those who were so occupied were not benefited.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Jesus Christ the same yesterday, and today, and forever
 
 ### Why This Verse
 
@@ -216,5 +567,5 @@ Immutable Christ
 ### Chapter Insight
 
 This chapter provides practical instructions for Christian living. The key verse reminds believers that Jesus Christ remains unchanging throughout all generations.
-:::
+::::
 

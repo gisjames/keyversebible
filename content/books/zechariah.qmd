@@ -10,12 +10,39 @@ title: "Zechariah"
 Zechariah encourages God's people through visions of restoration and prophecies concerning the coming Messiah. The book teaches that God will complete His redemptive purposes.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Zechariah 1:3</div>
+::: {.key-verse}
+**Zechariah 1:3 (KJV)**
+:::
 
-<div class="identifier">Return unto Me, and I will return unto you</div>
+::: {.scripture-text}
+> Therefore say thou unto them, Thus saith the LORD of hosts; Turn ye unto me, saith the LORD of hosts, and I will turn unto you, saith the LORD of hosts.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 1:2</strong> — The LORD hath been sore displeased with your fathers.</p>
+<p><strong>Zechariah 1:4</strong> — Be ye not as your fathers, unto whom the former prophets have cried, saying, Thus saith the LORD of hosts; Turn ye now from your evil ways, and [from] your evil doings: but they did not hear, nor hearken unto me, saith the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 1:3 (WEB)</strong> — Therefore tell them, Yahweh of Armies says: ‘Return to me,’ says Yahweh of Armies, ‘and I will return to you,’ says Yahweh of Armies.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 1:2</strong> — “Yahweh was very displeased with your fathers.</p>
+<p><strong>Zechariah 1:4</strong> — Don’t you be like your fathers, to whom the former prophets proclaimed, saying: Yahweh of Armies says, ‘Return now from your evil ways and from your evil doings;’ but they didn’t hear nor listen to me, says Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Return unto Me, and I will return unto you
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Central restoration theme
 ### Chapter Insight
 
 This chapter calls the people to repentance and introduces Zechariah's night visions. The key verse emphasizes God's willingness to return to those who return to Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Zechariah 2:5</div>
+::: {.key-verse}
+**Zechariah 2:5 (KJV)**
+:::
 
-<div class="identifier">I will be unto her a wall of fire</div>
+::: {.scripture-text}
+> For I, saith the LORD, will be unto her a wall of fire round about, and will be the glory in the midst of her.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 2:4</strong> — And said unto him, Run, speak to this young man, saying, Jerusalem shall be inhabited [as] towns without walls for the multitude of men and cattle therein:</p>
+<p><strong>Zechariah 2:6</strong> — ¶ Ho, ho, [come forth], and flee from the land of the north, saith the LORD: for I have spread you abroad as the four winds of the heaven, saith the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 2:5 (WEB)</strong> — For I,’ says Yahweh, ‘will be to her a wall of fire around it, and I will be the glory in the middle of her.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 2:4</strong> — and said to him, “Run, speak to this young man, saying, ‘Jerusalem will be inhabited as villages without walls, because of the multitude of men and livestock in it.</p>
+<p><strong>Zechariah 2:6</strong> — Come! Come! Flee from the land of the north,’ says Yahweh; ‘for I have spread you abroad as the four winds of the sky,’ says Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will be unto her a wall of fire
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Divine protection
 ### Chapter Insight
 
 This chapter contains the vision of Jerusalem's future expansion and protection. The key verse highlights God's presence dwelling among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Zechariah 3:2</div>
+::: {.key-verse}
+**Zechariah 3:2 (KJV)**
+:::
 
-<div class="identifier">The LORD rebuke thee, O Satan</div>
+::: {.scripture-text}
+> And the LORD said unto Satan, The LORD rebuke thee, O Satan; even the LORD that hath chosen Jerusalem rebuke thee: \[is\] not this a brand plucked out of the fire?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 3:1</strong> — And he shewed me Joshua the high priest standing before the angel of the LORD, and Satan standing at his right hand to resist him.</p>
+<p><strong>Zechariah 3:3</strong> — Now Joshua was clothed with filthy garments, and stood before the angel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 3:2 (WEB)</strong> — Yahweh said to Satan, “Yahweh rebuke you, Satan! Yes, Yahweh who has chosen Jerusalem rebuke you! Isn’t this a burning stick plucked out of the fire?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 3:1</strong> — He showed me Joshua the high priest standing before Yahweh’s angel, and Satan standing at his right hand to be his adversary.</p>
+<p><strong>Zechariah 3:3</strong> — Now Joshua was clothed with filthy garments, and was standing before the angel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD rebuke thee, O Satan
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Quoted in Jude
 ### Chapter Insight
 
 This chapter presents Joshua the high priest being cleansed. The key verse reveals God's grace in removing sin and points to the coming Branch (Messiah).
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Zechariah 4:6</div>
+::: {.key-verse}
+**Zechariah 4:6 (KJV)**
+:::
 
-<div class="identifier">Not by might, nor by power, but by My Spirit</div>
+::: {.scripture-text}
+> Then he answered and spake unto me, saying, This \[is\] the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 4:5</strong> — Then the angel that talked with me answered and said unto me, Knowest thou not what these be? And I said, No, my lord.</p>
+<p><strong>Zechariah 4:7</strong> — Who [art] thou, O great mountain? before Zerubbabel [thou shalt become] a plain: and he shall bring forth the headstone [thereof with] shoutings, [crying], Grace, grace unto it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 4:6 (WEB)</strong> — Then he answered and spoke to me, saying, “This is Yahweh’s word to Zerubbabel, saying, ‘Not by might, nor by power, but by my Spirit,’ says Yahweh of Armies.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 4:5</strong> — Then the angel who talked with me answered me, “Don’t you know what these are?” I said, “No, my lord.”</p>
+<p><strong>Zechariah 4:7</strong> — Who are you, great mountain? Before Zerubbabel you are a plain; and he will bring out the capstone with shouts of ‘Grace, grace, to it!’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Not by might, nor by power, but by My Spirit
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ One of the most quoted prophetic verses
 ### Chapter Insight
 
 This chapter contains the vision of the lampstand and olive trees. The key verse teaches that God's work is accomplished by His Spirit rather than human strength.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Zechariah 5:1</div>
+::: {.key-verse}
+**Zechariah 5:1 (KJV)**
+:::
 
-<div class="identifier">I looked, and behold a flying roll</div>
+::: {.scripture-text}
+> Then I turned, and lifted up mine eyes, and looked, and behold a flying roll.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 4:14</strong> — Then said he, These [are] the two anointed ones, that stand by the Lord of the whole earth.</p>
+<p><strong>Zechariah 5:2</strong> — And he said unto me, What seest thou? And I answered, I see a flying roll; the length thereof [is] twenty cubits, and the breadth thereof ten cubits.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 5:1 (WEB)</strong> — Then again I lifted up my eyes and saw, and behold, a flying scroll.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 4:14</strong> — Then he said, “These are the two anointed ones who stand by the Lord of the whole earth.”</p>
+<p><strong>Zechariah 5:2</strong> — He said to me, “What do you see?” I answered, “I see a flying scroll; its length is twenty cubits, and its width ten cubits.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I looked, and behold a flying roll
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Memorable vision
 ### Chapter Insight
 
 This chapter contains visions of judgment against sin. The key verse emphasizes God's commitment to removing wickedness from among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Zechariah 6:12</div>
+::: {.key-verse}
+**Zechariah 6:12 (KJV)**
+:::
 
-<div class="identifier">Behold the man whose name is The BRANCH</div>
+::: {.scripture-text}
+> And speak unto him, saying, Thus speaketh the LORD of hosts, saying, Behold the man whose name \[is\] The BRANCH; and he shall grow up out of his place, and he shall build the temple of the LORD:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 6:11</strong> — Then take silver and gold, and make crowns, and set [them] upon the head of Joshua the son of Josedech, the high priest;</p>
+<p><strong>Zechariah 6:13</strong> — Even he shall build the temple of the LORD; and he shall bear the glory, and shall sit and rule upon his throne; and he shall be a priest upon his throne: and the counsel of peace shall be between them both.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 6:12 (WEB)</strong> — and speak to him, saying, ‘Yahweh of Armies says, “Behold, the man whose name is the Branch! He will grow up out of his place; and he will build Yahweh’s temple.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 6:11</strong> — Yes, take silver and gold, and make crowns, and set them on the head of Joshua the son of Jehozadak, the high priest;</p>
+<p><strong>Zechariah 6:13</strong> — He will build Yahweh’s temple. He will bear the glory, and will sit and rule on his throne. He will be a priest on his throne. The counsel of peace will be between them both.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Behold the man whose name is The BRANCH
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Messianic prophecy
 ### Chapter Insight
 
 This chapter concludes the night visions and symbolically crowns Joshua. The key verse points to the coming Priest-King who will build God's temple.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Zechariah 7:9</div>
+::: {.key-verse}
+**Zechariah 7:9 (KJV)**
+:::
 
-<div class="identifier">Execute true judgment</div>
+::: {.scripture-text}
+> Thus speaketh the LORD of hosts, saying, Execute true judgment, and shew mercy and compassions every man to his brother:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 7:8</strong> — ¶ And the word of the LORD came unto Zechariah, saying,</p>
+<p><strong>Zechariah 7:10</strong> — And oppress not the widow, nor the fatherless, the stranger, nor the poor; and let none of you imagine evil against his brother in your heart.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 7:9 (WEB)</strong> — “Thus has Yahweh of Armies spoken, saying, ‘Execute true judgment, and show kindness and compassion every man to his brother.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 7:8</strong> — Yahweh’s word came to Zechariah, saying,</p>
+<p><strong>Zechariah 7:10</strong> — Don’t oppress the widow, the fatherless, the foreigner, nor the poor; and let none of you devise evil against his brother in your heart.’</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Execute true judgment
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Justice and mercy
 ### Chapter Insight
 
 This chapter answers questions about fasting. The key verse emphasizes obedience, justice, and mercy over religious ritual.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Zechariah 8:23</div>
+::: {.key-verse}
+**Zechariah 8:23 (KJV)**
+:::
 
-<div class="identifier">We will go with you, for we have heard God is with you</div>
+::: {.scripture-text}
+> Thus saith the LORD of hosts; In those days \[it shall come to pass\], that ten men shall take hold out of all languages of the nations, even shall take hold of the skirt of him that is a Jew, saying, We will go with you: for we have heard \[that\] God \[is\] with you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 8:22</strong> — Yea, many people and strong nations shall come to seek the LORD of hosts in Jerusalem, and to pray before the LORD.</p>
+<p><strong>Zechariah 9:1</strong> — The burden of the word of the LORD in the land of Hadrach, and Damascus [shall be] the rest thereof: when the eyes of man, as of all the tribes of Israel, [shall be] toward the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 8:23 (WEB)</strong> — Yahweh of Armies says: “In those days, ten men out of all the languages of the nations will take hold of the skirt of him who is a Jew, saying, ‘We will go with you, for we have heard that God is with you.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 8:22</strong> — Yes, many peoples and strong nations will come to seek Yahweh of Armies in Jerusalem and to entreat the favor of Yahweh.”</p>
+<p><strong>Zechariah 9:1</strong> — A revelation. Yahweh’s word is against the land of Hadrach, and will rest upon Damascus— for the eye of man and of all the tribes of Israel is toward Yahweh—</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* We will go with you, for we have heard God is with you
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Nations drawn to God
 ### Chapter Insight
 
 This chapter promises Jerusalem's future blessing and restoration. The key verse reveals God's zeal for Zion and His intention to bless His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Zechariah 9:9</div>
+::: {.key-verse}
+**Zechariah 9:9 (KJV)**
+:::
 
-<div class="identifier">Thy King cometh unto thee</div>
+::: {.scripture-text}
+> ¶ Rejoice greatly, O daughter of Zion; shout, O daughter of Jerusalem: behold, thy King cometh unto thee: he \[is\] just, and having salvation; lowly, and riding upon an ass, and upon a colt the foal of an ass.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 9:8</strong> — And I will encamp about mine house because of the army, because of him that passeth by, and because of him that returneth: and no oppressor shall pass through them any more: for now have I seen with mine eyes.</p>
+<p><strong>Zechariah 9:10</strong> — And I will cut off the chariot from Ephraim, and the horse from Jerusalem, and the battle bow shall be cut off: and he shall speak peace unto the heathen: and his dominion [shall be] from sea [even] to sea, and from the river [even] to the ends of the earth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 9:9 (WEB)</strong> — Rejoice greatly, daughter of Zion! Shout, daughter of Jerusalem! Behold, your King comes to you! He is righteous, and having salvation; lowly, and riding on a donkey, even on a colt, the foal of a donkey.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 9:8</strong> — I will encamp around my house against the army, that no one pass through or return; and no oppressor will pass through them any more: for now I have seen with my eyes.</p>
+<p><strong>Zechariah 9:10</strong> — I will cut off the chariot from Ephraim and the horse from Jerusalem. The battle bow will be cut off; and he will speak peace to the nations. His dominion will be from sea to sea, and from the River to the ends of the earth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thy King cometh unto thee
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Triumphal entry prophecy
 ### Chapter Insight
 
 This chapter foretells judgment on Israel's enemies and the coming King. The key verse describes the Messiah entering Jerusalem humbly on a donkey.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Zechariah 10:1</div>
+::: {.key-verse}
+**Zechariah 10:1 (KJV)**
+:::
 
-<div class="identifier">Ask ye of the LORD rain</div>
+::: {.scripture-text}
+> Ask ye of the LORD rain in the time of the latter rain; \[so\] the LORD shall make bright clouds, and give them showers of rain, to every one grass in the field.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 9:17</strong> — For how great [is] his goodness, and how great [is] his beauty! corn shall make the young men cheerful, and new wine the maids.</p>
+<p><strong>Zechariah 10:2</strong> — For the idols have spoken vanity, and the diviners have seen a lie, and have told false dreams; they comfort in vain: therefore they went their way as a flock, they were troubled, because [there was] no shepherd.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 10:1 (WEB)</strong> — Ask of Yahweh rain in the spring time, Yahweh who makes storm clouds, and he gives rain showers to everyone for the plants in the field.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 9:17</strong> — For how great is his goodness, and how great is his beauty! Grain will make the young men flourish, and new wine the virgins.</p>
+<p><strong>Zechariah 10:2</strong> — For the teraphim have spoken vanity, and the diviners have seen a lie; and they have told false dreams. They comfort in vain. Therefore they go their way like sheep. They are oppressed, because there is no shepherd.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ask ye of the LORD rain
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Dependence on God
 ### Chapter Insight
 
 This chapter promises God's care and restoration for His people. The key verse portrays God as the Shepherd who gathers and strengthens His flock.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Zechariah 11:12</div>
+::: {.key-verse}
+**Zechariah 11:12 (KJV)**
+:::
 
-<div class="identifier">Thirty pieces of silver</div>
+::: {.scripture-text}
+> And I said unto them, If ye think good, give \[me\] my price; and if not, forbear. So they weighed for my price thirty \[pieces\] of silver.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 11:11</strong> — And it was broken in that day: and so the poor of the flock that waited upon me knew that it [was] the word of the LORD.</p>
+<p><strong>Zechariah 11:13</strong> — And the LORD said unto me, Cast it unto the potter: a goodly price that I was prised at of them. And I took the thirty [pieces] of silver, and cast them to the potter in the house of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 11:12 (WEB)</strong> — I said to them, “If you think it best, give me my wages; and if not, keep them.” So they weighed for my wages thirty pieces of silver.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 11:11</strong> — It was broken in that day; and thus the poor of the flock that listened to me knew that it was Yahweh’s word.</p>
+<p><strong>Zechariah 11:13</strong> — Yahweh said to me, “Throw it to the potter—the handsome price that I was valued at by them!” I took the thirty pieces of silver and threw them to the potter in Yahweh’s house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thirty pieces of silver
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Messianic prophecy
 ### Chapter Insight
 
 This chapter depicts the rejection of the Good Shepherd. The key verse prophetically foreshadows the betrayal of the Messiah for thirty pieces of silver.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Zechariah 12:10</div>
+::: {.key-verse}
+**Zechariah 12:10 (KJV)**
+:::
 
-<div class="identifier">They shall look upon Me whom they have pierced</div>
+::: {.scripture-text}
+> And I will pour upon the house of David, and upon the inhabitants of Jerusalem, the spirit of grace and of supplications: and they shall look upon me whom they have pierced, and they shall mourn for him, as one mourneth for \[his\] only \[son\], and shall be in bitterness for him, as one that is in bitterness for \[his\] firstborn.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 12:9</strong> — ¶ And it shall come to pass in that day, [that] I will seek to destroy all the nations that come against Jerusalem.</p>
+<p><strong>Zechariah 12:11</strong> — In that day shall there be a great mourning in Jerusalem, as the mourning of Hadadrimmon in the valley of Megiddon.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 12:10 (WEB)</strong> — I will pour on David’s house and on the inhabitants of Jerusalem the spirit of grace and of supplication. They will look to me whom they have pierced; and they shall mourn for him as one mourns for his only son, and will grieve bitterly for him as one grieves for his firstborn.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 12:9</strong> — It will happen in that day, that I will seek to destroy all the nations that come against Jerusalem.</p>
+<p><strong>Zechariah 12:11</strong> — In that day there will be a great mourning in Jerusalem, like the mourning of Hadadrimmon in the valley of Megiddo.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall look upon Me whom they have pierced
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Major messianic prophecy
 ### Chapter Insight
 
 This chapter foretells Jerusalem's future deliverance. The key verse points to a time when people will look upon the One they pierced and mourn.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Zechariah 13:1</div>
+::: {.key-verse}
+**Zechariah 13:1 (KJV)**
+:::
 
-<div class="identifier">A fountain opened for sin and uncleanness</div>
+::: {.scripture-text}
+> In that day there shall be a fountain opened to the house of David and to the inhabitants of Jerusalem for sin and for uncleanness.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 12:14</strong> — All the families that remain, every family apart, and their wives apart.</p>
+<p><strong>Zechariah 13:2</strong> — ¶ And it shall come to pass in that day, saith the LORD of hosts, [that] I will cut off the names of the idols out of the land, and they shall no more be remembered: and also I will cause the prophets and the unclean spirit to pass out of the land.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 13:1 (WEB)</strong> — “In that day there will be a fountain opened to David’s house and to the inhabitants of Jerusalem, for sin and for uncleanness.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 12:14</strong> — all the families who remain, every family apart, and their wives apart.</p>
+<p><strong>Zechariah 13:2</strong> — It will come to pass in that day, says Yahweh of Armies, that I will cut off the names of the idols out of the land, and they will be remembered no more. I will also cause the prophets and the spirit of impurity to pass out of the land.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A fountain opened for sin and uncleanness
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Redemption imagery
 ### Chapter Insight
 
 This chapter promises cleansing from sin and refining of God's people. The key verse foretells the striking of the Shepherd and the scattering of the sheep.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Zechariah 14:9</div>
+::: {.key-verse}
+**Zechariah 14:9 (KJV)**
+:::
 
-<div class="identifier">The LORD shall be King over all the earth</div>
+::: {.scripture-text}
+> And the LORD shall be king over all the earth: in that day shall there be one LORD, and his name one.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Zechariah 14:8</strong> — And it shall be in that day, [that] living waters shall go out from Jerusalem; half of them toward the former sea, and half of them toward the hinder sea: in summer and in winter shall it be.</p>
+<p><strong>Zechariah 14:10</strong> — All the land shall be turned as a plain from Geba to Rimmon south of Jerusalem: and it shall be lifted up, and inhabited in her place, from Benjamin’s gate unto the place of the first gate, unto the corner gate, and [from] the tower of Hananeel unto the king’s winepresses.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Zechariah 14:9 (WEB)</strong> — Yahweh will be King over all the earth. In that day Yahweh will be one, and his name one.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Zechariah 14:8</strong> — It will happen in that day that living waters will go out from Jerusalem, half of them toward the eastern sea, and half of them toward the western sea. It will be so in summer and in winter.</p>
+<p><strong>Zechariah 14:10</strong> — All the land will be made like the Arabah, from Geba to Rimmon south of Jerusalem; and she will be lifted up and will dwell in her place, from Benjamin’s gate to the place of the first gate, to the corner gate, and from the tower of Hananel to the king’s wine presses.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD shall be King over all the earth
 
 ### Why This Verse
 
@@ -232,5 +610,5 @@ Climactic kingdom promise
 ### Chapter Insight
 
 This chapter describes the Day of the Lord and God's final reign. The key verse declares that the Lord will be King over all the earth.
-:::
+::::
 

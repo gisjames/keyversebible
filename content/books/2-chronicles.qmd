@@ -10,12 +10,39 @@ title: "2 Chronicles"
 2 Chronicles focuses on Judah's kings and the Temple, emphasizing revival, repentance, and God's faithfulness. The book teaches that sincere repentance brings restoration.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Chronicles 1:10</div>
+::: {.key-verse}
+**2 Chronicles 1:10 (KJV)**
+:::
 
-<div class="identifier">Give me wisdom and knowledge</div>
+::: {.scripture-text}
+> Give me now wisdom and knowledge, that I may go out and come in before this people: for who can judge this thy people, \[that is so\] great?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 1:9</strong> — Now, O LORD God, let thy promise unto David my father be established: for thou hast made me king over a people like the dust of the earth in multitude.</p>
+<p><strong>2 Chronicles 1:11</strong> — And God said to Solomon, Because this was in thine heart, and thou hast not asked riches, wealth, or honour, nor the life of thine enemies, neither yet hast asked long life; but hast asked wisdom and knowledge for thyself, that thou mayest judge my people, over whom I have made thee king:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 1:10 (WEB)</strong> — Now give me wisdom and knowledge, that I may go out and come in before this people; for who can judge this great people of yours?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 1:9</strong> — Now, Yahweh God, let your promise to David my father be established; for you have made me king over a people like the dust of the earth in multitude.</p>
+<p><strong>2 Chronicles 1:11</strong> — God said to Solomon, “Because this was in your heart, and you have not asked riches, wealth, honor, or the life of those who hate you, nor yet have you asked for long life; but have asked for wisdom and knowledge for yourself, that you may judge my people, over whom I have made you king,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Give me wisdom and knowledge
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Solomon's request
 ### Chapter Insight
 
 This chapter records Solomon's request for wisdom. The key verse highlights the importance of seeking God's wisdom above personal gain.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Chronicles 2:6</div>
+::: {.key-verse}
+**2 Chronicles 2:6 (KJV)**
+:::
 
-<div class="identifier">Who is able to build Him a house?</div>
+::: {.scripture-text}
+> But who is able to build him an house, seeing the heaven and heaven of heavens cannot contain him? who \[am\] I then, that I should build him an house, save only to burn sacrifice before him?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 2:5</strong> — And the house which I build [is] great: for great [is] our God above all gods.</p>
+<p><strong>2 Chronicles 2:7</strong> — Send me now therefore a man cunning to work in gold, and in silver, and in brass, and in iron, and in purple, and crimson, and blue, and that can skill to grave with the cunning men that [are] with me in Judah and in Jerusalem, whom David my father did provide.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 2:6 (WEB)</strong> — But who is able to build him a house, since heaven and the heaven of heavens can’t contain him? Who am I then, that I should build him a house, except just to burn incense before him?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 2:5</strong> — “The house which I am building will be great, for our God is greater than all gods.</p>
+<p><strong>2 Chronicles 2:7</strong> — “Now therefore send me a man skillful to work in gold, in silver, in bronze, in iron, and in purple, crimson, and blue, and who knows how to engrave engravings, to be with the skillful men who are with me in Judah and in Jerusalem, whom David my father provided.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Who is able to build Him a house?
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ God's greatness emphasized
 ### Chapter Insight
 
 This chapter describes preparations for building the Temple. The key verse emphasizes worship as the central purpose of the kingdom.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Chronicles 3:1</div>
+::: {.key-verse}
+**2 Chronicles 3:1 (KJV)**
+:::
 
-<div class="identifier">Mount Moriah</div>
+::: {.scripture-text}
+> Then Solomon began to build the house of the LORD at Jerusalem in mount Moriah, where \[the Lord\] appeared unto David his father, in the place that David had prepared in the threshingfloor of Ornan the Jebusite.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 2:18</strong> — And he set threescore and ten thousand of them [to be] bearers of burdens, and fourscore thousand [to be] hewers in the mountain, and three thousand and six hundred overseers to set the people a work.</p>
+<p><strong>2 Chronicles 3:2</strong> — And he began to build in the second [day] of the second month, in the fourth year of his reign.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 3:1 (WEB)</strong> — Then Solomon began to build Yahweh’s house at Jerusalem on Mount Moriah, where Yahweh appeared to David his father, which he prepared in the place that David had appointed, on the threshing floor of Ornan the Jebusite.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 2:18</strong> — He set seventy thousand of them to bear burdens, eighty thousand who were stone cutters in the mountains, and three thousand six hundred overseers to assign the people their work.</p>
+<p><strong>2 Chronicles 3:2</strong> — He began to build in the second day of the second month, in the fourth year of his reign.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Mount Moriah
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Temple location identified
 ### Chapter Insight
 
 This chapter records the construction of the Temple. The key verse highlights the fulfillment of God's plan for a permanent place of worship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">2 Chronicles 4:11</div>
+::: {.key-verse}
+**2 Chronicles 4:11 (KJV)**
+:::
 
-<div class="identifier">Huram finished the work</div>
+::: {.scripture-text}
+> And Huram made the pots, and the shovels, and the basons. And Huram finished the work that he was to make for king Solomon for the house of God;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 4:10</strong> — And he set the sea on the right side of the east end, over against the south.</p>
+<p><strong>2 Chronicles 4:12</strong> — [To wit], the two pillars, and the pommels, and the chapiters [which were] on the top of the two pillars, and the two wreaths to cover the two pommels of the chapiters which [were] on the top of the pillars;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 4:11 (WEB)</strong> — Huram made the pots, the shovels, and the basins. So Huram finished doing the work that he did for King Solomon in God’s house:</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 4:10</strong> — He set the sea on the right side of the house eastward, toward the south.</p>
+<p><strong>2 Chronicles 4:12</strong> — the two pillars, the bowls, the two capitals which were on the top of the pillars, the two networks to cover the two bowls of the capitals that were on the top of the pillars,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Huram finished the work
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Temple furnishings completed
 ### Chapter Insight
 
 This chapter details the Temple furnishings. The key verse emphasizes the beauty and completeness of worship devoted to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">2 Chronicles 5:13</div>
+::: {.key-verse}
+**2 Chronicles 5:13 (KJV)**
+:::
 
-<div class="identifier">For He is good; His mercy endures forever</div>
+::: {.scripture-text}
+> It came even to pass, as the trumpeters and singers \[were\] as one, to make one sound to be heard in praising and thanking the LORD; and when they lifted up \[their\] voice with the trumpets and cymbals and instruments of musick, and praised the LORD, \[saying\], For \[he is\] good; for his mercy \[endureth\] for ever: that \[then\] the house was filled with a cloud, \[even\] the house of the LORD;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 5:12</strong> — Also the Levites [which were] the singers, all of them of Asaph, of Heman, of Jeduthun, with their sons and their brethren, [being] arrayed in white linen, having cymbals and psalteries and harps, stood at the east end of the altar, and with them an hundred and twenty priests sounding with trumpets:)</p>
+<p><strong>2 Chronicles 5:14</strong> — So that the priests could not stand to minister by reason of the cloud: for the glory of the LORD had filled the house of God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 5:13 (WEB)</strong> — when the trumpeters and singers were as one, to make one sound to be heard in praising and thanking Yahweh; and when they lifted up their voice with the trumpets and cymbals and instruments of music, and praised Yahweh, saying, “For he is good, for his loving kindness endures forever!” then the house was filled with a cloud, even Yahweh’s house,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 5:12</strong> — also the Levites who were the singers, all of them, even Asaph, Heman, Jeduthun, and their sons and their brothers, arrayed in fine linen, with cymbals and stringed instruments and harps, stood at the east end of the altar, and with them one hundred twenty priests sounding with trumpets);</p>
+<p><strong>2 Chronicles 5:14</strong> — so that the priests could not stand to minister by reason of the cloud; for Yahweh’s glory filled God’s house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For He is good; His mercy endures forever
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Glory fills the temple
 ### Chapter Insight
 
 This chapter records the ark being brought into the Temple. The key verse marks the manifestation of God's glory among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">2 Chronicles 6:14</div>
+::: {.key-verse}
+**2 Chronicles 6:14 (KJV)**
+:::
 
-<div class="identifier">There is no God like You</div>
+::: {.scripture-text}
+> And said, O LORD God of Israel, \[there is\] no God like thee in the heaven, nor in the earth; which keepest covenant, and \[shewest\] mercy unto thy servants, that walk before thee with all their hearts:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 6:13</strong> — For Solomon had made a brasen scaffold, of five cubits long, and five cubits broad, and three cubits high, and had set it in the midst of the court: and upon it he stood, and kneeled down upon his knees before all the congregation of Israel, and spread forth his hands toward heaven,</p>
+<p><strong>2 Chronicles 6:15</strong> — Thou which hast kept with thy servant David my father that which thou hast promised him; and spakest with thy mouth, and hast fulfilled [it] with thine hand, as [it is] this day.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 6:14 (WEB)</strong> — Then he said, “Yahweh, the God of Israel, there is no God like you in heaven or on earth—you who keep covenant and loving kindness with your servants who walk before you with all their heart;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 6:13</strong> — (for Solomon had made a bronze platform, five cubits long, five cubits wide, and three cubits high, and had set it in the middle of the court; and he stood on it, and knelt down on his knees before all the assembly of Israel, and spread out his hands toward heaven).</p>
+<p><strong>2 Chronicles 6:15</strong> — who have kept with your servant David my father that which you promised him. Yes, you spoke with your mouth, and have fulfilled it with your hand, as it is today.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is no God like You
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Solomon's prayer
 ### Chapter Insight
 
 This chapter contains Solomon's prayer of dedication. The key verse emphasizes God's faithfulness to His covenant promises.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">2 Chronicles 7:14</div>
+::: {.key-verse}
+**2 Chronicles 7:14 (KJV)**
+:::
 
-<div class="identifier">If My people who are called by My name</div>
+::: {.scripture-text}
+> If my people, which are called by my name, shall humble themselves, and pray, and seek my face, and turn from their wicked ways; then will I hear from heaven, and will forgive their sin, and will heal their land.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 7:13</strong> — If I shut up heaven that there be no rain, or if I command the locusts to devour the land, or if I send pestilence among my people;</p>
+<p><strong>2 Chronicles 7:15</strong> — Now mine eyes shall be open, and mine ears attent unto the prayer [that is made] in this place.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 7:14 (WEB)</strong> — if my people who are called by my name will humble themselves, pray, seek my face, and turn from their wicked ways, then I will hear from heaven, will forgive their sin, and will heal their land.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 7:13</strong> — “If I shut up the sky so that there is no rain, or if I command the locust to devour the land, or if I send pestilence among my people,</p>
+<p><strong>2 Chronicles 7:15</strong> — Now my eyes will be open and my ears attentive to prayer that is made in this place.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If My people who are called by My name
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ One of the most quoted verses in the OT
 ### Chapter Insight
 
 This chapter records God's response to Solomon. The key verse reveals God's promise of forgiveness and restoration through repentance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">2 Chronicles 8:16</div>
+::: {.key-verse}
+**2 Chronicles 8:16 (KJV)**
+:::
 
-<div class="identifier">All the work of Solomon was prepared</div>
+::: {.scripture-text}
+> Now all the work of Solomon was prepared unto the day of the foundation of the house of the LORD, and until it was finished. \[So\] the house of the LORD was perfected.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 8:15</strong> — And they departed not from the commandment of the king unto the priests and Levites concerning any matter, or concerning the treasures.</p>
+<p><strong>2 Chronicles 8:17</strong> — ¶ Then went Solomon to Ezion-geber, and to Eloth, at the sea side in the land of Edom.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 8:16 (WEB)</strong> — Now all the work of Solomon was accomplished from the day of the foundation of Yahweh’s house until it was finished. So Yahweh’s house was completed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 8:15</strong> — They didn’t depart from the commandment of the king to the priests and Levites concerning any matter or concerning the treasures.</p>
+<p><strong>2 Chronicles 8:17</strong> — Then Solomon went to Ezion Geber and to Eloth, on the seashore in the land of Edom.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All the work of Solomon was prepared
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Temple fully established
 ### Chapter Insight
 
 This chapter summarizes Solomon's accomplishments. The key verse highlights faithful completion of God's work.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">2 Chronicles 9:8</div>
+::: {.key-verse}
+**2 Chronicles 9:8 (KJV)**
+:::
 
-<div class="identifier">Blessed be the LORD thy God</div>
+::: {.scripture-text}
+> Blessed be the LORD thy God, which delighted in thee to set thee on his throne, \[to be\] king for the LORD thy God: because thy God loved Israel, to establish them for ever, therefore made he thee king over them, to do judgment and justice.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 9:7</strong> — Happy [are] thy men, and happy [are] these thy servants, which stand continually before thee, and hear thy wisdom.</p>
+<p><strong>2 Chronicles 9:9</strong> — And she gave the king an hundred and twenty talents of gold, and of spices great abundance, and precious stones: neither was there any such spice as the queen of Sheba gave king Solomon.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 9:8 (WEB)</strong> — Blessed be Yahweh your God, who delighted in you and set you on his throne to be king for Yahweh your God, because your God loved Israel, to establish them forever. Therefore he made you king over them, to do justice and righteousness.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 9:7</strong> — Happy are your men, and happy are these your servants, who stand continually before you and hear your wisdom.</p>
+<p><strong>2 Chronicles 9:9</strong> — She gave the king one hundred and twenty talents of gold, spices in great abundance, and precious stones. There was never before such spice as the queen of Sheba gave to King Solomon.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blessed be the LORD thy God
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Queen of Sheba's praise
 ### Chapter Insight
 
 This chapter records the visit of the Queen of Sheba and Solomon's greatness. The key verse demonstrates how God's blessing became a testimony to the nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">2 Chronicles 10:16</div>
+::: {.key-verse}
+**2 Chronicles 10:16 (KJV)**
+:::
 
-<div class="identifier">What portion have we in David?</div>
+::: {.scripture-text}
+> ¶ And when all Israel \[ saw\] that the king would not hearken unto them, the people answered the king, saying, What portion have we in David? and \[we have\] none inheritance in the son of Jesse: every man to your tents, O Israel: \[and\] now, David, see to thine own house. So all Israel went to their tents.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 10:15</strong> — So the king hearkened not unto the people: for the cause was of God, that the LORD might perform his word, which he spake by the hand of Ahijah the Shilonite to Jeroboam the son of Nebat.</p>
+<p><strong>2 Chronicles 10:17</strong> — But [as for] the children of Israel that dwelt in the cities of Judah, Rehoboam reigned over them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 10:16 (WEB)</strong> — When all Israel saw that the king didn’t listen to them, the people answered the king, saying, “What portion do we have in David? We don’t have an inheritance in the son of Jesse! Every man to your tents, Israel! Now see to your own house, David.” So all Israel departed to their tents.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 10:15</strong> — So the king didn’t listen to the people; for it was brought about by God, that Yahweh might establish his word, which he spoke by Ahijah the Shilonite to Jeroboam the son of Nebat.</p>
+<p><strong>2 Chronicles 10:17</strong> — But as for the children of Israel who lived in the cities of Judah, Rehoboam reigned over them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What portion have we in David?
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Kingdom divided
 ### Chapter Insight
 
 This chapter recounts the division of the kingdom. The key verse illustrates the consequences of pride and rejecting wise counsel.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">2 Chronicles 11:16</div>
+::: {.key-verse}
+**2 Chronicles 11:16 (KJV)**
+:::
 
-<div class="identifier">Those who set their hearts to seek the LORD</div>
+::: {.scripture-text}
+> And after them out of all the tribes of Israel such as set their hearts to seek the LORD God of Israel came to Jerusalem, to sacrifice unto the LORD God of their fathers.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 11:15</strong> — And he ordained him priests for the high places, and for the devils, and for the calves which he had made.</p>
+<p><strong>2 Chronicles 11:17</strong> — So they strengthened the kingdom of Judah, and made Rehoboam the son of Solomon strong, three years: for three years they walked in the way of David and Solomon.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 11:16 (WEB)</strong> — After them, out of all the tribes of Israel, those who set their hearts to seek Yahweh, the God of Israel, came to Jerusalem to sacrifice to Yahweh, the God of their fathers.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 11:15</strong> — He himself appointed priests for the high places, for the male goat and calf idols which he had made.</p>
+<p><strong>2 Chronicles 11:17</strong> — So they strengthened the kingdom of Judah and made Rehoboam the son of Solomon strong for three years, for they walked three years in the way of David and Solomon.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Those who set their hearts to seek the LORD
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Faithful remnant
 ### Chapter Insight
 
 This chapter records Rehoboam's early reforms and strengthening of Judah. The key verse emphasizes seeking God as the source of stability.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">2 Chronicles 12:6</div>
+::: {.key-verse}
+**2 Chronicles 12:6 (KJV)**
+:::
 
-<div class="identifier">The LORD is righteous</div>
+::: {.scripture-text}
+> Whereupon the princes of Israel and the king humbled themselves; and they said, The LORD \[is\] righteous.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 12:5</strong> — ¶ Then came Shemaiah the prophet to Rehoboam, and [to] the princes of Judah, that were gathered together to Jerusalem because of Shishak, and said unto them, Thus saith the LORD, Ye have forsaken me, and therefore have I also left you in the hand of Shishak.</p>
+<p><strong>2 Chronicles 12:7</strong> — And when the LORD saw that they humbled themselves, the word of the LORD came to Shemaiah, saying, They have humbled themselves; [therefore] I will not destroy them, but I will grant them some deliverance; and my wrath shall not be poured out upon Jerusalem by the hand of Shishak.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 12:6 (WEB)</strong> — Then the princes of Israel and the king humbled themselves; and they said, “Yahweh is righteous.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 12:5</strong> — Now Shemaiah the prophet came to Rehoboam and to the princes of Judah, who were gathered together to Jerusalem because of Shishak, and said to them, “Yahweh says, ‘You have forsaken me, therefore I have also left you in the hand of Shishak.’”</p>
+<p><strong>2 Chronicles 12:7</strong> — When Yahweh saw that they humbled themselves, Yahweh’s word came to Shemaiah, saying, “They have humbled themselves. I will not destroy them, but I will grant them some deliverance, and my wrath won’t be poured out on Jerusalem by the hand of Shishak.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD is righteous
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Rehoboam's humility
 ### Chapter Insight
 
 This chapter describes Rehoboam's decline and humiliation. The key verse demonstrates the dangers of forsaking God's law.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">2 Chronicles 13:12</div>
+::: {.key-verse}
+**2 Chronicles 13:12 (KJV)**
+:::
 
-<div class="identifier">God Himself is with us</div>
+::: {.scripture-text}
+> And, behold, God himself \[is\] with us for \[our\] captain, and his priests with sounding trumpets to cry alarm against you. O children of Israel, fight ye not against the LORD God of your fathers; for ye shall not prosper.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 13:11</strong> — And they burn unto the LORD every morning and every evening burnt sacrifices and sweet incense: the shewbread also [set they in order] upon the pure table; and the candlestick of gold with the lamps thereof, to burn every evening: for we keep the charge of the LORD our God; but ye have forsaken him.</p>
+<p><strong>2 Chronicles 13:13</strong> — ¶ But Jeroboam caused an ambushment to come about behind them: so they were before Judah, and the ambushment [was] behind them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 13:12 (WEB)</strong> — Behold, God is with us at our head, and his priests with the trumpets of alarm to sound an alarm against you. Children of Israel, don’t fight against Yahweh, the God of your fathers; for you will not prosper.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 13:11</strong> — They burn to Yahweh every morning and every evening burnt offerings and sweet incense. They also set the show bread in order on the pure table, and care for the gold lamp stand with its lamps, to burn every evening; for we keep the instruction of Yahweh our God, but you have forsaken him.</p>
+<p><strong>2 Chronicles 13:13</strong> — But Jeroboam caused an ambush to come about behind them; so they were before Judah, and the ambush was behind them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God Himself is with us
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Abijah's declaration
 ### Chapter Insight
 
 This chapter records Abijah's victory over Israel. The key verse highlights trust in God's covenant faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">2 Chronicles 14:11</div>
+::: {.key-verse}
+**2 Chronicles 14:11 (KJV)**
+:::
 
-<div class="identifier">It is nothing with Thee to help</div>
+::: {.scripture-text}
+> And Asa cried unto the LORD his God, and said, LORD, \[it is\] nothing with thee to help, whether with many, or with them that have no power: help us, O LORD our God; for we rest on thee, and in thy name we go against this multitude. O LORD, thou \[art\] our God; let not man prevail against thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 14:10</strong> — Then Asa went out against him, and they set the battle in array in the valley of Zephathah at Mareshah.</p>
+<p><strong>2 Chronicles 14:12</strong> — So the LORD smote the Ethiopians before Asa, and before Judah; and the Ethiopians fled.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 14:11 (WEB)</strong> — Asa cried to Yahweh his God, and said, “Yahweh, there is no one besides you to help, between the mighty and him who has no strength. Help us, Yahweh our God; for we rely on you, and in your name we have come against this multitude. Yahweh, you are our God. Don’t let man prevail against you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 14:10</strong> — Then Asa went out to meet him, and they set the battle in array in the valley of Zephathah at Mareshah.</p>
+<p><strong>2 Chronicles 14:12</strong> — So Yahweh struck the Ethiopians before Asa and before Judah; and the Ethiopians fled.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* It is nothing with Thee to help
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Asa's prayer of faith
 ### Chapter Insight
 
 This chapter recounts Asa's reforms and victory over Ethiopia. The key verse emphasizes reliance upon God rather than human strength.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">2 Chronicles 15:7</div>
+::: {.key-verse}
+**2 Chronicles 15:7 (KJV)**
+:::
 
-<div class="identifier">Be ye strong therefore</div>
+::: {.scripture-text}
+> Be ye strong therefore, and let not your hands be weak: for your work shall be rewarded.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 15:6</strong> — And nation was destroyed of nation, and city of city: for God did vex them with all adversity.</p>
+<p><strong>2 Chronicles 15:8</strong> — And when Asa heard these words, and the prophecy of Oded the prophet, he took courage, and put away the abominable idols out of all the land of Judah and Benjamin, and out of the cities which he had taken from mount Ephraim, and renewed the altar of the LORD, that [was] before the porch of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 15:7 (WEB)</strong> — But you be strong! Don’t let your hands be slack, for your work will be rewarded.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 15:6</strong> — They were broken in pieces, nation against nation, and city against city; for God troubled them with all adversity.</p>
+<p><strong>2 Chronicles 15:8</strong> — When Asa heard these words and the prophecy of Oded the prophet, he took courage, and put away the abominations out of all the land of Judah and Benjamin, and out of the cities which he had taken from the hill country of Ephraim; and he renewed Yahweh’s altar that was before Yahweh’s porch.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be ye strong therefore
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Encouragement to perseverance
 ### Chapter Insight
 
 This chapter records covenant renewal under Asa. The key verse calls God's people to seek Him wholeheartedly.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">2 Chronicles 16:9</div>
+::: {.key-verse}
+**2 Chronicles 16:9 (KJV)**
+:::
 
-<div class="identifier">The eyes of the LORD run to and fro</div>
+::: {.scripture-text}
+> For the eyes of the LORD run to and fro throughout the whole earth, to shew himself strong in the behalf of \[them\] whose heart \[is\] perfect toward him. Herein thou hast done foolishly: therefore from henceforth thou shalt have wars.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 16:8</strong> — Were not the Ethiopians and the Lubims a huge host, with very many chariots and horsemen? yet, because thou didst rely on the LORD, he delivered them into thine hand.</p>
+<p><strong>2 Chronicles 16:10</strong> — Then Asa was wroth with the seer, and put him in a prison house; for [he was] in a rage with him because of this [thing]. And Asa oppressed [some] of the people the same time.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 16:9 (WEB)</strong> — For Yahweh’s eyes run back and forth throughout the whole earth, to show himself strong in the behalf of them whose heart is perfect toward him. You have done foolishly in this; for from now on you will have wars.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 16:8</strong> — Weren’t the Ethiopians and the Lubim a huge army, with chariots and exceedingly many horsemen? Yet, because you relied on Yahweh, he delivered them into your hand.</p>
+<p><strong>2 Chronicles 16:10</strong> — Then Asa was angry with the seer, and put him in the prison; for he was in a rage with him because of this thing. Asa oppressed some of the people at the same time.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The eyes of the LORD run to and fro
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ One of Chronicles' most famous verses
 ### Chapter Insight
 
 This chapter describes Asa's later failures. The key verse teaches that God's eyes seek those fully devoted to Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">2 Chronicles 17:6</div>
+::: {.key-verse}
+**2 Chronicles 17:6 (KJV)**
+:::
 
-<div class="identifier">His heart was lifted up in the ways of the LORD</div>
+::: {.scripture-text}
+> And his heart was lifted up in the ways of the LORD: moreover he took away the high places and groves out of Judah.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 17:5</strong> — Therefore the LORD stablished the kingdom in his hand; and all Judah brought to Jehoshaphat presents; and he had riches and honour in abundance.</p>
+<p><strong>2 Chronicles 17:7</strong> — ¶ Also in the third year of his reign he sent to his princes, [even] to Ben-hail, and to Obadiah, and to Zechariah, and to Nethaneel, and to Michaiah, to teach in the cities of Judah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 17:6 (WEB)</strong> — His heart was lifted up in the ways of Yahweh. Furthermore, he took away the high places and the Asherah poles out of Judah.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 17:5</strong> — Therefore Yahweh established the kingdom in his hand. All Judah brought tribute to Jehoshaphat, and he had riches and honor in abundance.</p>
+<p><strong>2 Chronicles 17:7</strong> — Also in the third year of his reign he sent his princes, even Ben Hail, Obadiah, Zechariah, Nethanel, and Micaiah, to teach in the cities of Judah;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* His heart was lifted up in the ways of the LORD
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Jehoshaphat's devotion
 ### Chapter Insight
 
 This chapter highlights Jehoshaphat's faithfulness and prosperity. The key verse emphasizes obedience and trust in God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">2 Chronicles 18:13</div>
+::: {.key-verse}
+**2 Chronicles 18:13 (KJV)**
+:::
 
-<div class="identifier">What my God saith, that will I speak</div>
+::: {.scripture-text}
+> And Micaiah said, \[As\] the LORD liveth, even what my God saith, that will I speak.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 18:12</strong> — And the messenger that went to call Micaiah spake to him, saying, Behold, the words of the prophets [declare] good to the king with one assent; let thy word therefore, I pray thee, be like one of theirs, and speak thou good.</p>
+<p><strong>2 Chronicles 18:14</strong> — And when he was come to the king, the king said unto him, Micaiah, shall we go to Ramoth-gilead to battle, or shall I forbear? And he said, Go ye up, and prosper, and they shall be delivered into your hand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 18:13 (WEB)</strong> — Micaiah said, “As Yahweh lives, I will say what my God says.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 18:12</strong> — The messenger who went to call Micaiah spoke to him, saying, “Behold, the words of the prophets declare good to the king with one mouth. Let your word therefore, please be like one of theirs, and speak good.”</p>
+<p><strong>2 Chronicles 18:14</strong> — When he had come to the king, the king said to him, “Micaiah, shall we go to Ramoth Gilead to battle, or shall I forbear?” He said, “Go up, and prosper. They shall be delivered into your hand.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* What my God saith, that will I speak
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Micaiah's faithfulness
 ### Chapter Insight
 
 This chapter records Jehoshaphat's alliance with Ahab. The key verse warns against compromising with ungodly influences.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">2 Chronicles 19:7</div>
+::: {.key-verse}
+**2 Chronicles 19:7 (KJV)**
+:::
 
-<div class="identifier">There is no iniquity with the LORD</div>
+::: {.scripture-text}
+> Wherefore now let the fear of the LORD be upon you; take heed and do \[it:\] for \[there is\] no iniquity with the LORD our God, nor respect of persons, nor taking of gifts.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 19:6</strong> — And said to the judges, Take heed what ye do: for ye judge not for man, but for the LORD, who [is] with you in the judgment.</p>
+<p><strong>2 Chronicles 19:8</strong> — ¶ Moreover in Jerusalem did Jehoshaphat set of the Levites, and [of] the priests, and of the chief of the fathers of Israel, for the judgment of the LORD, and for controversies, when they returned to Jerusalem.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 19:7 (WEB)</strong> — Now therefore let the fear of Yahweh be on you. Take heed and do it; for there is no iniquity with Yahweh our God, nor respect of persons, nor taking of bribes.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 19:6</strong> — and said to the judges, “Consider what you do, for you don’t judge for man, but for Yahweh; and he is with you in the judgment.</p>
+<p><strong>2 Chronicles 19:8</strong> — Moreover in Jerusalem Jehoshaphat appointed certain Levites, priests, and heads of the fathers’ households of Israel to give judgment for Yahweh and for controversies. They returned to Jerusalem.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is no iniquity with the LORD
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Judicial integrity
 ### Chapter Insight
 
 This chapter recounts judicial reforms in Judah. The key verse emphasizes justice rooted in the fear of God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">2 Chronicles 20:15</div>
+::: {.key-verse}
+**2 Chronicles 20:15 (KJV)**
+:::
 
-<div class="identifier">The battle is not yours, but God's</div>
+::: {.scripture-text}
+> And he said, Hearken ye, all Judah, and ye inhabitants of Jerusalem, and thou king Jehoshaphat, Thus saith the LORD unto you, Be not afraid nor dismayed by reason of this great multitude; for the battle \[is\] not yours, but God’s.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 20:14</strong> — ¶ Then upon Jahaziel the son of Zechariah, the son of Benaiah, the son of Jeiel, the son of Mattaniah, a Levite of the sons of Asaph, came the Spirit of the LORD in the midst of the congregation;</p>
+<p><strong>2 Chronicles 20:16</strong> — To morrow go ye down against them: behold, they come up by the cliff of Ziz; and ye shall find them at the end of the brook, before the wilderness of Jeruel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 20:15 (WEB)</strong> — and he said, “Listen, all Judah, and you inhabitants of Jerusalem, and you, King Jehoshaphat. Yahweh says to you, ‘Don’t be afraid, and don’t be dismayed because of this great multitude; for the battle is not yours, but God’s.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 20:14</strong> — Then Yahweh’s Spirit came on Jahaziel the son of Zechariah, the son of Benaiah, the son of Jeiel, the son of Mattaniah, the Levite, of the sons of Asaph, in the middle of the assembly;</p>
+<p><strong>2 Chronicles 20:16</strong> — Tomorrow, go down against them. Behold, they are coming up by the ascent of Ziz. You will find them at the end of the valley, before the wilderness of Jeruel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The battle is not yours, but God's
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ One of the Bible's best-known promises
 ### Chapter Insight
 
 This chapter records Judah's deliverance from overwhelming enemies. The key verse teaches that victory belongs to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">2 Chronicles 21:20</div>
+::: {.key-verse}
+**2 Chronicles 21:20 (KJV)**
+:::
 
-<div class="identifier">He departed without being desired</div>
+::: {.scripture-text}
+> Thirty and two years old was he when he began to reign, and he reigned in Jerusalem eight years, and departed without being desired. Howbeit they buried him in the city of David, but not in the sepulchres of the kings.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 21:19</strong> — And it came to pass, that in process of time, after the end of two years, his bowels fell out by reason of his sickness: so he died of sore diseases. And his people made no burning for him, like the burning of his fathers.</p>
+<p><strong>2 Chronicles 22:1</strong> — And the inhabitants of Jerusalem made Ahaziah his youngest son king in his stead: for the band of men that came with the Arabians to the camp had slain all the eldest. So Ahaziah the son of Jehoram king of Judah reigned.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 21:20 (WEB)</strong> — He was thirty-two years old when he began to reign, and he reigned in Jerusalem eight years. He departed with no one’s regret. They buried him in David’s city, but not in the tombs of the kings.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 21:19</strong> — In process of time, at the end of two years, his bowels fell out by reason of his sickness, and he died of severe diseases. His people made no burning for him, like the burning of his fathers.</p>
+<p><strong>2 Chronicles 22:1</strong> — The inhabitants of Jerusalem made Ahaziah his youngest son king in his place, because the band of men who came with the Arabians to the camp had slain all the oldest. So Ahaziah the son of Jehoram king of Judah reigned.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He departed without being desired
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Judgment on Jehoram
 ### Chapter Insight
 
 This chapter describes Jehoram's wicked reign. The key verse illustrates the consequences of abandoning God's ways.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">2 Chronicles 22:7</div>
+::: {.key-verse}
+**2 Chronicles 22:7 (KJV)**
+:::
 
-<div class="identifier">The destruction of Ahaziah was of God</div>
+::: {.scripture-text}
+> And the destruction of Ahaziah was of God by coming to Joram: for when he was come, he went out with Jehoram against Jehu the son of Nimshi, whom the LORD had anointed to cut off the house of Ahab.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 22:6</strong> — And he returned to be healed in Jezreel because of the wounds which were given him at Ramah, when he fought with Hazael king of Syria. And Azariah the son of Jehoram king of Judah went down to see Jehoram the son of Ahab at Jezreel, because he was sick.</p>
+<p><strong>2 Chronicles 22:8</strong> — And it came to pass, that, when Jehu was executing judgment upon the house of Ahab, and found the princes of Judah, and the sons of the brethren of Ahaziah, that ministered to Ahaziah, he slew them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 22:7 (WEB)</strong> — Now the destruction of Ahaziah was of God, in that he went to Joram; for when he had come, he went out with Jehoram against Jehu the son of Nimshi, whom Yahweh had anointed to cut off Ahab’s house.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 22:6</strong> — He returned to be healed in Jezreel of the wounds which they had given him at Ramah, when he fought against Hazael king of Syria. Azariah the son of Jehoram, king of Judah, went down to see Jehoram the son of Ahab in Jezreel, because he was sick.</p>
+<p><strong>2 Chronicles 22:8</strong> — When Jehu was executing judgment on Ahab’s house, he found the princes of Judah and the sons of the brothers of Ahaziah serving Ahaziah, and killed them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The destruction of Ahaziah was of God
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Divine sovereignty
 ### Chapter Insight
 
 This chapter records Ahaziah's brief and corrupt reign. The key verse demonstrates the destructive influence of ungodly counsel.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">2 Chronicles 23:16</div>
+::: {.key-verse}
+**2 Chronicles 23:16 (KJV)**
+:::
 
-<div class="identifier">Jehoiada made a covenant</div>
+::: {.scripture-text}
+> ¶ And Jehoiada made a covenant between him, and between all the people, and between the king, that they should be the LORD’s people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 23:15</strong> — So they laid hands on her; and when she was come to the entering of the horse gate by the king’s house, they slew her there.</p>
+<p><strong>2 Chronicles 23:17</strong> — Then all the people went to the house of Baal, and brake it down, and brake his altars and his images in pieces, and slew Mattan the priest of Baal before the altars.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 23:16 (WEB)</strong> — Jehoiada made a covenant between himself, all the people, and the king, that they should be Yahweh’s people.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 23:15</strong> — So they made way for her. She went to the entrance of the horse gate to the king’s house; and they killed her there.</p>
+<p><strong>2 Chronicles 23:17</strong> — All the people went to the house of Baal, broke it down, broke his altars and his images in pieces, and killed Mattan the priest of Baal before the altars.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Jehoiada made a covenant
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ National renewal
 ### Chapter Insight
 
 This chapter recounts the preservation and coronation of Joash. The key verse highlights God's faithfulness to the Davidic covenant.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">2 Chronicles 24:20</div>
+::: {.key-verse}
+**2 Chronicles 24:20 (KJV)**
+:::
 
-<div class="identifier">Why transgress the commandments of the LORD?</div>
+::: {.scripture-text}
+> And the Spirit of God came upon Zechariah the son of Jehoiada the priest, which stood above the people, and said unto them, Thus saith God, Why transgress ye the commandments of the LORD, that ye cannot prosper? because ye have forsaken the LORD, he hath also forsaken you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 24:19</strong> — Yet he sent prophets to them, to bring them again unto the LORD; and they testified against them: but they would not give ear.</p>
+<p><strong>2 Chronicles 24:21</strong> — And they conspired against him, and stoned him with stones at the commandment of the king in the court of the house of the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 24:20 (WEB)</strong> — The Spirit of God came on Zechariah the son of Jehoiada the priest; and he stood above the people, and said to them, “God says, ‘Why do you disobey Yahweh’s commandments, so that you can’t prosper? Because you have forsaken Yahweh, he has also forsaken you.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 24:19</strong> — Yet he sent prophets to them to bring them again to Yahweh, and they testified against them; but they would not listen.</p>
+<p><strong>2 Chronicles 24:21</strong> — They conspired against him, and stoned him with stones at the commandment of the king in the court of Yahweh’s house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Why transgress the commandments of the LORD?
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Zechariah's rebuke
 ### Chapter Insight
 
 This chapter records Joash's reforms and later apostasy. The key verse emphasizes the danger of abandoning God after early faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">2 Chronicles 25:9</div>
+::: {.key-verse}
+**2 Chronicles 25:9 (KJV)**
+:::
 
-<div class="identifier">The LORD is able to give thee much more than this</div>
+::: {.scripture-text}
+> And Amaziah said to the man of God, But what shall we do for the hundred talents which I have given to the army of Israel? And the man of God answered, The LORD is able to give thee much more than this.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 25:8</strong> — But if thou wilt go, do [it], be strong for the battle: God shall make thee fall before the enemy: for God hath power to help, and to cast down.</p>
+<p><strong>2 Chronicles 25:10</strong> — Then Amaziah separated them, [to wit], the army that was come to him out of Ephraim, to go home again: wherefore their anger was greatly kindled against Judah, and they returned home in great anger.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 25:9 (WEB)</strong> — Amaziah said to the man of God, “But what shall we do for the hundred talents which I have given to the army of Israel?” The man of God answered, “Yahweh is able to give you much more than this.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 25:8</strong> — But if you will go, take action, and be strong for the battle. God will overthrow you before the enemy; for God has power to help, and to overthrow.”</p>
+<p><strong>2 Chronicles 25:10</strong> — Then Amaziah separated them, the army that had come to him out of Ephraim, to go home again. Therefore their anger was greatly kindled against Judah, and they returned home in fierce anger.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD is able to give thee much more than this
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Trust over financial loss
 ### Chapter Insight
 
 This chapter describes Amaziah's successes and failures. The key verse warns against pride following victory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">2 Chronicles 26:16</div>
+::: {.key-verse}
+**2 Chronicles 26:16 (KJV)**
+:::
 
-<div class="identifier">When he was strong, his heart was lifted up</div>
+::: {.scripture-text}
+> ¶ But when he was strong, his heart was lifted up to \[his\] destruction: for he transgressed against the LORD his God, and went into the temple of the LORD to burn incense upon the altar of incense.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 26:15</strong> — And he made in Jerusalem engines, invented by cunning men, to be on the towers and upon the bulwarks, to shoot arrows and great stones withal. And his name spread far abroad; for he was marvellously helped, till he was strong.</p>
+<p><strong>2 Chronicles 26:17</strong> — And Azariah the priest went in after him, and with him fourscore priests of the LORD, [that were] valiant men:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 26:16 (WEB)</strong> — But when he was strong, his heart was lifted up, so that he did corruptly and he trespassed against Yahweh his God, for he went into Yahweh’s temple to burn incense on the altar of incense.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 26:15</strong> — In Jerusalem, he made devices, invented by skillful men, to be on the towers and on the battlements, with which to shoot arrows and great stones. His name spread far abroad, because he was marvelously helped until he was strong.</p>
+<p><strong>2 Chronicles 26:17</strong> — Azariah the priest went in after him, and with him eighty priests of Yahweh, who were valiant men.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* When he was strong, his heart was lifted up
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Uzziah's downfall
 ### Chapter Insight
 
 This chapter recounts Uzziah's prosperous reign and downfall. The key verse demonstrates that pride can destroy even successful leaders.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">2 Chronicles 27:6</div>
+::: {.key-verse}
+**2 Chronicles 27:6 (KJV)**
+:::
 
-<div class="identifier">Jotham became mighty because he prepared his ways</div>
+::: {.scripture-text}
+> So Jotham became mighty, because he prepared his ways before the LORD his God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 27:5</strong> — ¶ He fought also with the king of the Ammonites, and prevailed against them. And the children of Ammon gave him the same year an hundred talents of silver, and ten thousand measures of wheat, and ten thousand of barley. So much did the children of Ammon pay unto him, both the second year, and the third.</p>
+<p><strong>2 Chronicles 27:7</strong> — ¶ Now the rest of the acts of Jotham, and all his wars, and his ways, lo, they [are] written in the book of the kings of Israel and Judah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 27:6 (WEB)</strong> — So Jotham became mighty, because he ordered his ways before Yahweh his God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 27:5</strong> — He also fought with the king of the children of Ammon, and prevailed against them. The children of Ammon gave him the same year one hundred talents of silver, ten thousand cors of wheat, and ten thousand cors of barley. The children of Ammon also gave that much to him in the second year, and in the third.</p>
+<p><strong>2 Chronicles 27:7</strong> — Now the rest of the acts of Jotham, and all his wars and his ways, behold, they are written in the book of the kings of Israel and Judah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Jotham became mighty because he prepared his ways
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Leadership principle
 ### Chapter Insight
 
 This chapter records Jotham's faithful reign. The key verse highlights steady obedience and personal faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">2 Chronicles 28:22</div>
+::: {.key-verse}
+**2 Chronicles 28:22 (KJV)**
+:::
 
-<div class="identifier">In the time of his distress he trespassed yet more</div>
+::: {.scripture-text}
+> ¶ And in the time of his distress did he trespass yet more against the LORD: this \[is that\] king Ahaz.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 28:21</strong> — For Ahaz took away a portion [out] of the house of the LORD, and [out] of the house of the king, and of the princes, and gave [it] unto the king of Assyria: but he helped him not.</p>
+<p><strong>2 Chronicles 28:23</strong> — For he sacrificed unto the gods of Damascus, which smote him: and he said, Because the gods of the kings of Syria help them, [therefore] will I sacrifice to them, that they may help me. But they were the ruin of him, and of all Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 28:22 (WEB)</strong> — In the time of his distress, he trespassed yet more against Yahweh, this same King Ahaz.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 28:21</strong> — For Ahaz took away a portion out of Yahweh’s house, and out of the house of the king and of the princes, and gave it to the king of Assyria; but it didn’t help him.</p>
+<p><strong>2 Chronicles 28:23</strong> — For he sacrificed to the gods of Damascus which had defeated him. He said, “Because the gods of the kings of Syria helped them, I will sacrifice to them, that they may help me.” But they were the ruin of him and of all Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* In the time of his distress he trespassed yet more
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Ahaz's apostasy
 ### Chapter Insight
 
 This chapter describes Ahaz's wickedness and idolatry. The key verse reveals the consequences of trusting false gods.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">2 Chronicles 29:36</div>
+::: {.key-verse}
+**2 Chronicles 29:36 (KJV)**
+:::
 
-<div class="identifier">God had prepared the people</div>
+::: {.scripture-text}
+> And Hezekiah rejoiced, and all the people, that God had prepared the people: for the thing was \[done\] suddenly.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 29:35</strong> — And also the burnt offerings [were] in abundance, with the fat of the peace offerings, and the drink offerings for [every] burnt offering. So the service of the house of the LORD was set in order.</p>
+<p><strong>2 Chronicles 30:1</strong> — And Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to the house of the LORD at Jerusalem, to keep the passover unto the LORD God of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 29:36 (WEB)</strong> — Hezekiah and all the people rejoiced because of that which God had prepared for the people; for the thing was done suddenly.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 29:35</strong> — Also the burnt offerings were in abundance, with the fat of the peace offerings and with the drink offerings for every burnt offering. So the service of Yahweh’s house was set in order.</p>
+<p><strong>2 Chronicles 30:1</strong> — Hezekiah sent to all Israel and Judah, and wrote letters also to Ephraim and Manasseh, that they should come to Yahweh’s house at Jerusalem, to keep the Passover to Yahweh, the God of Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God had prepared the people
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Hezekiah's revival
 ### Chapter Insight
 
 This chapter records Hezekiah's cleansing of the Temple. The key verse emphasizes spiritual renewal through returning to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">2 Chronicles 30:9</div>
+::: {.key-verse}
+**2 Chronicles 30:9 (KJV)**
+:::
 
-<div class="identifier">The LORD is gracious and merciful</div>
+::: {.scripture-text}
+> For if ye turn again unto the LORD, your brethren and your children \[shall find\] compassion before them that lead them captive, so that they shall come again into this land: for the LORD your God \[is\] gracious and merciful, and will not turn away \[his\] face from you, if ye return unto him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 30:8</strong> — Now be ye not stiffnecked, as your fathers [were, but] yield yourselves unto the LORD, and enter into his sanctuary, which he hath sanctified for ever: and serve the LORD your God, that the fierceness of his wrath may turn away from you.</p>
+<p><strong>2 Chronicles 30:10</strong> — So the posts passed from city to city through the country of Ephraim and Manasseh even unto Zebulun: but they laughed them to scorn, and mocked them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 30:9 (WEB)</strong> — For if you turn again to Yahweh, your brothers and your children will find compassion with those who led them captive, and will come again into this land, because Yahweh your God is gracious and merciful, and will not turn away his face from you if you return to him.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 30:8</strong> — Now don’t be stiff-necked, as your fathers were, but yield yourselves to Yahweh, and enter into his sanctuary, which he has sanctified forever, and serve Yahweh your God, that his fierce anger may turn away from you.</p>
+<p><strong>2 Chronicles 30:10</strong> — So the couriers passed from city to city through the country of Ephraim and Manasseh, even to Zebulun, but people ridiculed them and mocked them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD is gracious and merciful
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Call to repentance
 ### Chapter Insight
 
 This chapter describes Hezekiah's Passover celebration. The key verse highlights God's willingness to forgive those who seek Him sincerely.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">2 Chronicles 31:21</div>
+::: {.key-verse}
+**2 Chronicles 31:21 (KJV)**
+:::
 
-<div class="identifier">He prospered because he sought God</div>
+::: {.scripture-text}
+> And in every work that he began in the service of the house of God, and in the law, and in the commandments, to seek his God, he did \[it\] with all his heart, and prospered.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 31:20</strong> — ¶ And thus did Hezekiah throughout all Judah, and wrought [that which was] good and right and truth before the LORD his God.</p>
+<p><strong>2 Chronicles 32:1</strong> — After these things, and the establishment thereof, Sennacherib king of Assyria came, and entered into Judah, and encamped against the fenced cities, and thought to win them for himself.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 31:21 (WEB)</strong> — In every work that he began in the service of God’s house, in the law, and in the commandments, to seek his God, he did it with all his heart and prospered.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 31:20</strong> — Hezekiah did so throughout all Judah; and he did that which was good, right, and faithful before Yahweh his God.</p>
+<p><strong>2 Chronicles 32:1</strong> — After these things and this faithfulness, Sennacherib king of Assyria came, entered into Judah, encamped against the fortified cities, and intended to win them for himself.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He prospered because he sought God
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Hezekiah's success
 ### Chapter Insight
 
 This chapter records reforms supporting worship and the priesthood. The key verse demonstrates the blessings of faithful stewardship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">2 Chronicles 32:7</div>
+::: {.key-verse}
+**2 Chronicles 32:7 (KJV)**
+:::
 
-<div class="identifier">Be strong and courageous</div>
+::: {.scripture-text}
+> Be strong and courageous, be not afraid nor dismayed for the king of Assyria, nor for all the multitude that \[is\] with him: for \[there be\] more with us than with him:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 32:6</strong> — And he set captains of war over the people, and gathered them together to him in the street of the gate of the city, and spake comfortably to them, saying,</p>
+<p><strong>2 Chronicles 32:8</strong> — With him [is] an arm of flesh; but with us [is] the LORD our God to help us, and to fight our battles. And the people rested themselves upon the words of Hezekiah king of Judah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 32:7 (WEB)</strong> — “Be strong and courageous. Don’t be afraid or dismayed because of the king of Assyria, nor for all the multitude who is with him; for there is a greater one with us than with him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 32:6</strong> — He set captains of war over the people, gathered them together to him in the wide place at the gate of the city, and spoke encouragingly to them, saying,</p>
+<p><strong>2 Chronicles 32:8</strong> — An arm of flesh is with him, but Yahweh our God is with us to help us and to fight our battles.” The people rested themselves on the words of Hezekiah king of Judah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be strong and courageous
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ Hezekiah encourages Judah
 ### Chapter Insight
 
 This chapter recounts God's deliverance from Assyria. The key verse emphasizes trust in God's power rather than fear of enemies.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">2 Chronicles 33:13</div>
+::: {.key-verse}
+**2 Chronicles 33:13 (KJV)**
+:::
 
-<div class="identifier">He prayed unto Him, and He was entreated</div>
+::: {.scripture-text}
+> And prayed unto him: and he was intreated of him, and heard his supplication, and brought him again to Jerusalem into his kingdom. Then Manasseh knew that the LORD he \[was\] God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 33:12</strong> — And when he was in affliction, he besought the LORD his God, and humbled himself greatly before the God of his fathers,</p>
+<p><strong>2 Chronicles 33:14</strong> — Now after this he built a wall without the city of David, on the west side of Gihon, in the valley, even to the entering in at the fish gate, and compassed about Ophel, and raised it up a very great height, and put captains of war in all the fenced cities of Judah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 33:13 (WEB)</strong> — He prayed to him; and he was entreated by him, and heard his supplication, and brought him again to Jerusalem into his kingdom. Then Manasseh knew that Yahweh was God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 33:12</strong> — When he was in distress, he begged Yahweh his God, and humbled himself greatly before the God of his fathers.</p>
+<p><strong>2 Chronicles 33:14</strong> — Now after this, he built an outer wall to David’s city on the west side of Gihon, in the valley, even to the entrance at the fish gate. He encircled Ophel with it, and raised it up to a very great height; and he put valiant captains in all the fortified cities of Judah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He prayed unto Him, and He was entreated
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ Manasseh's repentance
 ### Chapter Insight
 
 This chapter records Manasseh's wickedness and later repentance. The key verse demonstrates the depth of God's mercy toward the repentant.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">2 Chronicles 34:31</div>
+::: {.key-verse}
+**2 Chronicles 34:31 (KJV)**
+:::
 
-<div class="identifier">The king stood and made a covenant</div>
+::: {.scripture-text}
+> And the king stood in his place, and made a covenant before the LORD, to walk after the LORD, and to keep his commandments, and his testimonies, and his statutes, with all his heart, and with all his soul, to perform the words of the covenant which are written in this book.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 34:30</strong> — And the king went up into the house of the LORD, and all the men of Judah, and the inhabitants of Jerusalem, and the priests, and the Levites, and all the people, great and small: and he read in their ears all the words of the book of the covenant that was found in the house of the LORD.</p>
+<p><strong>2 Chronicles 34:32</strong> — And he caused all that were present in Jerusalem and Benjamin to stand [to it]. And the inhabitants of Jerusalem did according to the covenant of God, the God of their fathers.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 34:31 (WEB)</strong> — The king stood in his place and made a covenant before Yahweh, to walk after Yahweh, and to keep his commandments, his testimonies, and his statutes with all his heart and with all his soul, to perform the words of the covenant that were written in this book.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 34:30</strong> — The king went up to Yahweh’s house with all the men of Judah and the inhabitants of Jerusalem—the priests, the Levites, and all the people, both great and small—and he read in their hearing all the words of the book of the covenant that was found in Yahweh’s house.</p>
+<p><strong>2 Chronicles 34:32</strong> — He caused all who were found in Jerusalem and Benjamin to stand. The inhabitants of Jerusalem did according to the covenant of God, the God of their fathers.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The king stood and made a covenant
 
 ### Why This Verse
 
@@ -552,14 +1470,41 @@ Josiah's reform
 ### Chapter Insight
 
 This chapter describes Josiah's reforms and the rediscovery of the Law. The key verse highlights the transforming power of God's word.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 35
 
-<div class="key-verse">2 Chronicles 35:21</div>
+::: {.key-verse}
+**2 Chronicles 35:21 (KJV)**
+:::
 
-<div class="identifier">God commanded me to make haste</div>
+::: {.scripture-text}
+> But he sent ambassadors to him, saying, What have I to do with thee, thou king of Judah? \[I come\] not against thee this day, but against the house wherewith I have war: for God commanded me to make haste: forbear thee from \[meddling with\] God, who \[is\] with me, that he destroy thee not.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 35:20</strong> — ¶ After all this, when Josiah had prepared the temple, Necho king of Egypt came up to fight against Carchemish by Euphrates: and Josiah went out against him.</p>
+<p><strong>2 Chronicles 35:22</strong> — Nevertheless Josiah would not turn his face from him, but disguised himself, that he might fight with him, and hearkened not unto the words of Necho from the mouth of God, and came to fight in the valley of Megiddo.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 35:21 (WEB)</strong> — But he sent ambassadors to him, saying, “What have I to do with you, you king of Judah? I come not against you today, but against the house with which I have war. God has commanded me to make haste. Beware that it is God who is with me, that he not destroy you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 35:20</strong> — After all this, when Josiah had prepared the temple, Neco king of Egypt went up to fight against Carchemish by the Euphrates, and Josiah went out against him.</p>
+<p><strong>2 Chronicles 35:22</strong> — Nevertheless Josiah would not turn his face from him, but disguised himself, that he might fight with him, and didn’t listen to the words of Neco from the mouth of God, and came to fight in the valley of Megiddo.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God commanded me to make haste
 
 ### Why This Verse
 
@@ -568,14 +1513,41 @@ Josiah and Necho
 ### Chapter Insight
 
 This chapter records Josiah's Passover and death. The key verse emphasizes devotion to worship and covenant faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 36
 
-<div class="key-verse">2 Chronicles 36:23</div>
+::: {.key-verse}
+**2 Chronicles 36:23 (KJV)**
+:::
 
-<div class="identifier">Who is among you of all His people? Let him go up</div>
+::: {.scripture-text}
+> Thus saith Cyrus king of Persia, All the kingdoms of the earth hath the LORD God of heaven given me; and he hath charged me to build him an house in Jerusalem, which \[is\] in Judah. Who \[is there\] among you of all his people? The LORD his God \[be\] with him, and let him go up.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Chronicles 36:22</strong> — ¶ Now in the first year of Cyrus king of Persia, that the word of the LORD [spoken] by the mouth of Jeremiah might be accomplished, the LORD stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and [put it] also in writing, saying,</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Chronicles 36:23 (WEB)</strong> — “Cyrus king of Persia says, ‘Yahweh, the God of heaven, has given all the kingdoms of the earth to me; and he has commanded me to build him a house in Jerusalem, which is in Judah. Whoever there is among you of all his people, Yahweh his God be with him, and let him go up.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Chronicles 36:22</strong> — Now in the first year of Cyrus king of Persia, that Yahweh’s word by the mouth of Jeremiah might be accomplished, Yahweh stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying,</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Who is among you of all His people? Let him go up
 
 ### Why This Verse
 
@@ -584,5 +1556,5 @@ Closing call to r
 ### Chapter Insight
 
 This chapter recounts Judah's fall and the beginning of restoration. The key verse demonstrates God's faithfulness even in judgment by preserving hope for return.
-:::
+::::
 

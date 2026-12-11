@@ -10,12 +10,39 @@ title: "2 Corinthians"
 2 Corinthians reveals Paul's heart as a pastor and apostle while defending his ministry. The book teaches that God's power is displayed through human weakness, His grace sustains believers through suffering, and Christians are called to live as transformed ambassadors of reconciliation.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Corinthians 1:3</div>
+::: {.key-verse}
+**2 Corinthians 1:3 (KJV)**
+:::
 
-<div class="identifier">The Father of mercies and God of all comfort</div>
+::: {.scripture-text}
+> Blessed \[be\] God, even the Father of our Lord Jesus Christ, the Father of mercies, and the God of all comfort;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 1:2</strong> — Grace [be] to you and peace from God our Father, and [from] the Lord Jesus Christ.</p>
+<p><strong>2 Corinthians 1:4</strong> — Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 1:3 (WEB)</strong> — Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 1:2</strong> — Grace to you and peace from God our Father and the Lord Jesus Christ.</p>
+<p><strong>2 Corinthians 1:4</strong> — who comforts us in all our affliction, that we may be able to comfort those who are in any affliction, through the comfort with which we ourselves are comforted by God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Father of mercies and God of all comfort
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Comfort in affliction
 ### Chapter Insight
 
 This chapter emphasizes God's comfort in suffering and Paul's integrity in ministry. The key verse reveals that God comforts believers so they can comfort others.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Corinthians 2:14</div>
+::: {.key-verse}
+**2 Corinthians 2:14 (KJV)**
+:::
 
-<div class="identifier">Thanks be unto God, which always causes us to triumph</div>
+::: {.scripture-text}
+> Now thanks \[be\] unto God, which always causeth us to triumph in Christ, and maketh manifest the savour of his knowledge by us in every place.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 2:13</strong> — I had no rest in my spirit, because I found not Titus my brother: but taking my leave of them, I went from thence into Macedonia.</p>
+<p><strong>2 Corinthians 2:15</strong> — For we are unto God a sweet savour of Christ, in them that are saved, and in them that perish:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 2:14 (WEB)</strong> — Now thanks be to God who always leads us in triumph in Christ, and reveals through us the sweet aroma of his knowledge in every place.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 2:13</strong> — I had no relief for my spirit, because I didn’t find Titus my brother, but taking my leave of them, I went out into Macedonia.</p>
+<p><strong>2 Corinthians 2:15</strong> — For we are a sweet aroma of Christ to God in those who are being saved and in those who perish:</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thanks be unto God, which always causes us to triumph
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Victory in Christ
 ### Chapter Insight
 
 This chapter encourages forgiveness and restoration within the church. The key verse highlights the importance of extending grace to repentant believers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Corinthians 3:17</div>
+::: {.key-verse}
+**2 Corinthians 3:17 (KJV)**
+:::
 
-<div class="identifier">Where the Spirit of the Lord is, there is liberty</div>
+::: {.scripture-text}
+> Now the Lord is that Spirit: and where the Spirit of the Lord \[is\], there \[is\] liberty.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 3:16</strong> — Nevertheless when it shall turn to the Lord, the vail shall be taken away.</p>
+<p><strong>2 Corinthians 3:18</strong> — But we all, with open face beholding as in a glass the glory of the Lord, are changed into the same image from glory to glory, [even] as by the Spirit of the Lord.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 3:17 (WEB)</strong> — Now the Lord is the Spirit; and where the Spirit of the Lord is, there is liberty.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 3:16</strong> — But whenever someone turns to the Lord, the veil is taken away.</p>
+<p><strong>2 Corinthians 3:18</strong> — But we all, with unveiled face seeing the glory of the Lord as in a mirror, are transformed into the same image from glory to glory, even as from the Lord, the Spirit.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Where the Spirit of the Lord is, there is liberty
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ One of the most quoted Pauline verses
 ### Chapter Insight
 
 This chapter contrasts the Old Covenant and the New Covenant. The key verse teaches that transformation comes through the Spirit of the Lord.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">2 Corinthians 4:18</div>
+::: {.key-verse}
+**2 Corinthians 4:18 (KJV)**
+:::
 
-<div class="identifier">Look not at the things which are seen</div>
+::: {.scripture-text}
+> While we look not at the things which are seen, but at the things which are not seen: for the things which are seen \[are\] temporal; but the things which are not seen \[are\] eternal.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 4:17</strong> — For our light affliction, which is but for a moment, worketh for us a far more exceeding [and] eternal weight of glory;</p>
+<p><strong>2 Corinthians 5:1</strong> — For we know that if our earthly house of [this] tabernacle were dissolved, we have a building of God, an house not made with hands, eternal in the heavens.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 4:18 (WEB)</strong> — while we don’t look at the things which are seen, but at the things which are not seen. For the things which are seen are temporal, but the things which are not seen are eternal.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 4:17</strong> — For our light affliction, which is for the moment, works for us more and more exceedingly an eternal weight of glory,</p>
+<p><strong>2 Corinthians 5:1</strong> — For we know that if the earthly house of our tent is dissolved, we have a building from God, a house not made with hands, eternal, in the heavens.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Look not at the things which are seen
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Eternal perspective
 ### Chapter Insight
 
 This chapter focuses on perseverance in ministry despite hardship. The key verse emphasizes that temporary afflictions produce eternal glory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">2 Corinthians 5:17</div>
+::: {.key-verse}
+**2 Corinthians 5:17 (KJV)**
+:::
 
-<div class="identifier">If any man be in Christ, he is a new creature</div>
+::: {.scripture-text}
+> Therefore if any man \[be\] in Christ, \[he is\] a new creature: old things are passed away; behold, all things are become new.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 5:16</strong> — Wherefore henceforth know we no man after the flesh: yea, though we have known Christ after the flesh, yet now henceforth know we [him] no more.</p>
+<p><strong>2 Corinthians 5:18</strong> — And all things [are] of God, who hath reconciled us to himself by Jesus Christ, and hath given to us the ministry of reconciliation;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 5:17 (WEB)</strong> — Therefore if anyone is in Christ, he is a new creation. The old things have passed away. Behold, all things have become new.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 5:16</strong> — Therefore we know no one according to the flesh from now on. Even though we have known Christ according to the flesh, yet now we know him so no more.</p>
+<p><strong>2 Corinthians 5:18</strong> — But all things are of God, who reconciled us to himself through Jesus Christ, and gave to us the ministry of reconciliation;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* If any man be in Christ, he is a new creature
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ One of the most cited verses in the NT
 ### Chapter Insight
 
 This chapter discusses eternal hope and the ministry of reconciliation. The key verse declares that anyone in Christ is a new creation.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">2 Corinthians 6:2</div>
+::: {.key-verse}
+**2 Corinthians 6:2 (KJV)**
+:::
 
-<div class="identifier">Now is the accepted time</div>
+::: {.scripture-text}
+> (For he saith, I have heard thee in a time accepted, and in the day of salvation have I succoured thee: behold, now \[is\] the accepted time; behold, now \[is\] the day of salvation.)
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 6:1</strong> — We then, [as] workers together [with him], beseech [you] also that ye receive not the grace of God in vain.</p>
+<p><strong>2 Corinthians 6:3</strong> — Giving no offence in any thing, that the ministry be not blamed:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 6:2 (WEB)</strong> — For he says, “At an acceptable time I listened to you. In a day of salvation I helped you.” Behold, now is the acceptable time. Behold, now is the day of salvation.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 6:1</strong> — Working together, we entreat also that you do not receive the grace of God in vain.</p>
+<p><strong>2 Corinthians 6:3</strong> — We give no occasion of stumbling in anything, that our service may not be blamed,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Now is the accepted time
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Salvation appeal
 ### Chapter Insight
 
 This chapter calls believers to wholehearted devotion and separation from sinful influences. The key verse urges Christians not to receive God's grace in vain.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">2 Corinthians 7:10</div>
+::: {.key-verse}
+**2 Corinthians 7:10 (KJV)**
+:::
 
-<div class="identifier">Godly sorrow worketh repentance</div>
+::: {.scripture-text}
+> For godly sorrow worketh repentance to salvation not to be repented of: but the sorrow of the world worketh death.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 7:9</strong> — Now I rejoice, not that ye were made sorry, but that ye sorrowed to repentance: for ye were made sorry after a godly manner, that ye might receive damage by us in nothing.</p>
+<p><strong>2 Corinthians 7:11</strong> — For behold this selfsame thing, that ye sorrowed after a godly sort, what carefulness it wrought in you, yea, [what] clearing of yourselves, yea, [what] indignation, yea, [what] fear, yea, [what] vehement desire, yea, [what] zeal, yea, [what] revenge! In all [things] ye have approved yourselves to be clear in this matter.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 7:10 (WEB)</strong> — For godly sorrow produces repentance leading to salvation, which brings no regret. But the sorrow of the world produces death.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 7:9</strong> — I now rejoice, not that you were grieved, but that you were grieved to repentance. For you were grieved in a godly way, that you might suffer loss by us in nothing.</p>
+<p><strong>2 Corinthians 7:11</strong> — For behold, this same thing, that you were grieved in a godly way, what earnest care it worked in you. Yes, what defense, indignation, fear, longing, zeal, and vindication! In everything you demonstrated yourselves to be pure in the matter.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Godly sorrow worketh repentance
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Repentance defined
 ### Chapter Insight
 
 This chapter highlights godly sorrow that leads to repentance. The key verse contrasts worldly grief with repentance that brings life.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">2 Corinthians 8:9</div>
+::: {.key-verse}
+**2 Corinthians 8:9 (KJV)**
+:::
 
-<div class="identifier">Though He was rich, yet for your sakes He became poor</div>
+::: {.scripture-text}
+> For ye know the grace of our Lord Jesus Christ, that, though he was rich, yet for your sakes he became poor, that ye through his poverty might be rich.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 8:8</strong> — I speak not by commandment, but by occasion of the forwardness of others, and to prove the sincerity of your love.</p>
+<p><strong>2 Corinthians 8:10</strong> — And herein I give [my] advice: for this is expedient for you, who have begun before, not only to do, but also to be forward a year ago.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 8:9 (WEB)</strong> — For you know the grace of our Lord Jesus Christ, that though he was rich, yet for your sakes he became poor, that you through his poverty might become rich.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 8:8</strong> — I speak not by way of commandment, but as proving through the earnestness of others the sincerity also of your love.</p>
+<p><strong>2 Corinthians 8:10</strong> — I give advice in this: it is expedient for you who were the first to start a year ago, not only to do, but also to be willing.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Though He was rich, yet for your sakes He became poor
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Grace and generosity
 ### Chapter Insight
 
 This chapter encourages generous giving through the example of Christ and the Macedonian churches. The key verse emphasizes sacrificial generosity motivated by grace.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">2 Corinthians 9:7</div>
+::: {.key-verse}
+**2 Corinthians 9:7 (KJV)**
+:::
 
-<div class="identifier">God loveth a cheerful giver</div>
+::: {.scripture-text}
+> Every man according as he purposeth in his heart, \[so let him give\]; not grudgingly, or of necessity: for God loveth a cheerful giver.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 9:6</strong> — But this [I say], He which soweth sparingly shall reap also sparingly; and he which soweth bountifully shall reap also bountifully.</p>
+<p><strong>2 Corinthians 9:8</strong> — And God [is] able to make all grace abound toward you; that ye, always having all sufficiency in all [things], may abound to every good work:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 9:7 (WEB)</strong> — Let each man give according as he has determined in his heart, not grudgingly or under compulsion, for God loves a cheerful giver.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 9:6</strong> — Remember this: he who sows sparingly will also reap sparingly. He who sows bountifully will also reap bountifully.</p>
+<p><strong>2 Corinthians 9:8</strong> — And God is able to make all grace abound to you, that you, always having all sufficiency in everything, may abound to every good work.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God loveth a cheerful giver
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Giving
 ### Chapter Insight
 
 This chapter continues the teaching on giving. The key verse teaches that God loves a cheerful giver.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">2 Corinthians 10:5</div>
+::: {.key-verse}
+**2 Corinthians 10:5 (KJV)**
+:::
 
-<div class="identifier">Bringing into captivity every thought</div>
+::: {.scripture-text}
+> Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 10:4</strong> — (For the weapons of our warfare [are] not carnal, but mighty through God to the pulling down of strong holds;)</p>
+<p><strong>2 Corinthians 10:6</strong> — And having in a readiness to revenge all disobedience, when your obedience is fulfilled.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 10:5 (WEB)</strong> — throwing down imaginations and every high thing that is exalted against the knowledge of God and bringing every thought into captivity to the obedience of Christ,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 10:4</strong> — for the weapons of our warfare are not of the flesh, but mighty before God to the throwing down of strongholds,</p>
+<p><strong>2 Corinthians 10:6</strong> — and being in readiness to avenge all disobedience when your obedience is made full.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Bringing into captivity every thought
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Spiritual warfare
 ### Chapter Insight
 
 This chapter defends Paul's apostolic authority. The key verse reminds believers that spiritual battles are fought with spiritual weapons.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">2 Corinthians 11:14</div>
+::: {.key-verse}
+**2 Corinthians 11:14 (KJV)**
+:::
 
-<div class="identifier">Satan himself is transformed into an angel of light</div>
+::: {.scripture-text}
+> And no marvel; for Satan himself is transformed into an angel of light.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 11:13</strong> — For such [are] false apostles, deceitful workers, transforming themselves into the apostles of Christ.</p>
+<p><strong>2 Corinthians 11:15</strong> — Therefore [it is] no great thing if his ministers also be transformed as the ministers of righteousness; whose end shall be according to their works.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 11:14 (WEB)</strong> — And no wonder, for even Satan masquerades as an angel of light.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 11:13</strong> — For such men are false apostles, deceitful workers, masquerading as Christ’s apostles.</p>
+<p><strong>2 Corinthians 11:15</strong> — It is no great thing therefore if his servants also masquerade as servants of righteousness, whose end will be according to their works.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Satan himself is transformed into an angel of light
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Discernment
 ### Chapter Insight
 
 This chapter warns against false apostles and recounts Paul's sufferings. The key verse highlights Paul's willingness to endure hardship for Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">2 Corinthians 12:9</div>
+::: {.key-verse}
+**2 Corinthians 12:9 (KJV)**
+:::
 
-<div class="identifier">My grace is sufficient for thee</div>
+::: {.scripture-text}
+> And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness. Most gladly therefore will I rather glory in my infirmities, that the power of Christ may rest upon me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 12:8</strong> — For this thing I besought the Lord thrice, that it might depart from me.</p>
+<p><strong>2 Corinthians 12:10</strong> — Therefore I take pleasure in infirmities, in reproaches, in necessities, in persecutions, in distresses for Christ’s sake: for when I am weak, then am I strong.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 12:9 (WEB)</strong> — He has said to me, “My grace is sufficient for you, for my power is made perfect in weakness.” Most gladly therefore I will rather glory in my weaknesses, that the power of Christ may rest on me.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 12:8</strong> — Concerning this thing, I begged the Lord three times that it might depart from me.</p>
+<p><strong>2 Corinthians 12:10</strong> — Therefore I take pleasure in weaknesses, in injuries, in necessities, in persecutions, and in distresses, for Christ’s sake. For when I am weak, then am I strong.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My grace is sufficient for thee
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ One of Paul's most beloved verses
 ### Chapter Insight
 
 This chapter records Paul's vision and the thorn in the flesh. The key verse teaches that God's grace is sufficient and His power is perfected in weakness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">2 Corinthians 13:14</div>
+::: {.key-verse}
+**2 Corinthians 13:14 (KJV)**
+:::
 
-<div class="identifier">The grace of the Lord Jesus Christ</div>
+::: {.scripture-text}
+> The grace of the Lord Jesus Christ, and the love of God, and the communion of the Holy Ghost, \[be\] with you all. Amen.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Corinthians 13:13</strong> — All the saints salute you.</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Corinthians 13:14 (WEB)</strong> — The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Corinthians 13:13</strong> — All the saints greet you.</p>
+<p class="context-boundary">No following verse in this book.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The grace of the Lord Jesus Christ
 
 ### Why This Verse
 
@@ -216,5 +567,5 @@ Classic apostolic benediction
 ### Chapter Insight
 
 This chapter concludes with final exhortations and blessings. The key verse calls believers to examine themselves and pursue spiritual maturity.
-:::
+::::
 

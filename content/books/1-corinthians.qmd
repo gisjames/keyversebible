@@ -10,12 +10,39 @@ title: "1 Corinthians"
 1 Corinthians addresses practical problems within a growing church while emphasizing unity, holiness, love, worship, and sound doctrine. The book teaches that the gospel of Christ should transform every area of life.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 Corinthians 1:18</div>
+::: {.key-verse}
+**1 Corinthians 1:18 (KJV)**
+:::
 
-<div class="identifier">The preaching of the cross</div>
+::: {.scripture-text}
+> For the preaching of the cross is to them that perish foolishness; but unto us which are saved it is the power of God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 1:17</strong> — For Christ sent me not to baptize, but to preach the gospel: not with wisdom of words, lest the cross of Christ should be made of none effect.</p>
+<p><strong>1 Corinthians 1:19</strong> — For it is written, I will destroy the wisdom of the wise, and will bring to nothing the understanding of the prudent.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 1:18 (WEB)</strong> — For the word of the cross is foolishness to those who are dying, but to us who are being saved it is the power of God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 1:17</strong> — For Christ sent me not to baptize, but to preach the Good News—not in wisdom of words, so that the cross of Christ wouldn’t be made void.</p>
+<p><strong>1 Corinthians 1:19</strong> — For it is written, “I will destroy the wisdom of the wise. I will bring the discernment of the discerning to nothing.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The preaching of the cross
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Core gospel message
 ### Chapter Insight
 
 This chapter addresses divisions within the church and emphasizes Christ as the center of unity. The key verse highlights the power and wisdom of God revealed through the message of the cross.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 Corinthians 2:9</div>
+::: {.key-verse}
+**1 Corinthians 2:9 (KJV)**
+:::
 
-<div class="identifier">Eye hath not seen</div>
+::: {.scripture-text}
+> But as it is written, Eye hath not seen, nor ear heard, neither have entered into the heart of man, the things which God hath prepared for them that love him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 2:8</strong> — Which none of the princes of this world knew: for had they known [it], they would not have crucified the Lord of glory.</p>
+<p><strong>1 Corinthians 2:10</strong> — But God hath revealed [them] unto us by his Spirit: for the Spirit searcheth all things, yea, the deep things of God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 2:9 (WEB)</strong> — But as it is written, “Things which an eye didn’t see, and an ear didn’t hear, which didn’t enter into the heart of man, these God has prepared for those who love him.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 2:8</strong> — which none of the rulers of this world has known. For had they known it, they wouldn’t have crucified the Lord of glory.</p>
+<p><strong>1 Corinthians 2:10</strong> — But to us, God revealed them through the Spirit. For the Spirit searches all things, yes, the deep things of God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Eye hath not seen
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Frequently quoted promise
 ### Chapter Insight
 
 This chapter contrasts human wisdom with spiritual wisdom. The key verse teaches that spiritual truth is understood through the Holy Spirit.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 Corinthians 3:16</div>
+::: {.key-verse}
+**1 Corinthians 3:16 (KJV)**
+:::
 
-<div class="identifier">Ye are the temple of God</div>
+::: {.scripture-text}
+> Know ye not that ye are the temple of God, and \[that\] the Spirit of God dwelleth in you?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 3:15</strong> — If any man’s work shall be burned, he shall suffer loss: but he himself shall be saved; yet so as by fire.</p>
+<p><strong>1 Corinthians 3:17</strong> — If any man defile the temple of God, him shall God destroy; for the temple of God is holy, which [temple] ye are.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 3:16 (WEB)</strong> — Don’t you know that you are God’s temple and that God’s Spirit lives in you?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 3:15</strong> — If any man’s work is burned, he will suffer loss, but he himself will be saved, but as through fire.</p>
+<p><strong>1 Corinthians 3:17</strong> — If anyone destroys God’s temple, God will destroy him; for God’s temple is holy, which you are.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye are the temple of God
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Identity of believers
 ### Chapter Insight
 
 This chapter rebukes spiritual immaturity and factionalism. The key verse reminds believers that they are God's temple and that God dwells among them.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 Corinthians 4:2</div>
+::: {.key-verse}
+**1 Corinthians 4:2 (KJV)**
+:::
 
-<div class="identifier">It is required in stewards that a man be found faithful</div>
+::: {.scripture-text}
+> Moreover it is required in stewards, that a man be found faithful.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 4:1</strong> — Let a man so account of us, as of the ministers of Christ, and stewards of the mysteries of God.</p>
+<p><strong>1 Corinthians 4:3</strong> — But with me it is a very small thing that I should be judged of you, or of man’s judgment: yea, I judge not mine own self.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 4:2 (WEB)</strong> — Here, moreover, it is required of stewards that they be found faithful.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 4:1</strong> — So let a man think of us as Christ’s servants and stewards of God’s mysteries.</p>
+<p><strong>1 Corinthians 4:3</strong> — But with me it is a very small thing that I should be judged by you, or by a human court. Yes, I don’t even judge my own self.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* It is required in stewards that a man be found faithful
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Stewardship principle
 ### Chapter Insight
 
 This chapter discusses faithful stewardship in ministry. The key verse emphasizes humility and accountability before God rather than seeking human approval.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 Corinthians 5:7</div>
+::: {.key-verse}
+**1 Corinthians 5:7 (KJV)**
+:::
 
-<div class="identifier">Christ our Passover is sacrificed for us</div>
+::: {.scripture-text}
+> Purge out therefore the old leaven, that ye may be a new lump, as ye are unleavened. For even Christ our passover is sacrificed for us:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 5:6</strong> — Your glorying [is] not good. Know ye not that a little leaven leaveneth the whole lump?</p>
+<p><strong>1 Corinthians 5:8</strong> — Therefore let us keep the feast, not with old leaven, neither with the leaven of malice and wickedness; but with the unleavened [bread] of sincerity and truth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 5:7 (WEB)</strong> — Purge out the old yeast, that you may be a new lump, even as you are unleavened. For indeed Christ, our Passover, has been sacrificed in our place.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 5:6</strong> — Your boasting is not good. Don’t you know that a little yeast leavens the whole lump?</p>
+<p><strong>1 Corinthians 5:8</strong> — Therefore let’s keep the feast, not with old yeast, neither with the yeast of malice and wickedness, but with the unleavened bread of sincerity and truth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Christ our Passover is sacrificed for us
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Christological significance
 ### Chapter Insight
 
 This chapter confronts serious sin within the church. The key verse stresses the necessity of holiness and discipline within the Christian community.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">1 Corinthians 6:19</div>
+::: {.key-verse}
+**1 Corinthians 6:19 (KJV)**
+:::
 
-<div class="identifier">Your body is the temple of the Holy Ghost</div>
+::: {.scripture-text}
+> What? know ye not that your body is the temple of the Holy Ghost \[which is\] in you, which ye have of God, and ye are not your own?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 6:18</strong> — Flee fornication. Every sin that a man doeth is without the body; but he that committeth fornication sinneth against his own body.</p>
+<p><strong>1 Corinthians 6:20</strong> — For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God’s.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 6:19 (WEB)</strong> — Or don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 6:18</strong> — Flee sexual immorality! “Every sin that a man does is outside the body,” but he who commits sexual immorality sins against his own body.</p>
+<p><strong>1 Corinthians 6:20</strong> — for you were bought with a price. Therefore glorify God in your body and in your spirit, which are God’s.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Your body is the temple of the Holy Ghost
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of Paul's most quoted teachings
 ### Chapter Insight
 
 This chapter addresses lawsuits among believers and sexual morality. The key verse teaches that believers should glorify God with their bodies because they belong to Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">1 Corinthians 7:17</div>
+::: {.key-verse}
+**1 Corinthians 7:17 (KJV)**
+:::
 
-<div class="identifier">As God hath distributed to every man</div>
+::: {.scripture-text}
+> But as God hath distributed to every man, as the Lord hath called every one, so let him walk. And so ordain I in all churches.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 7:16</strong> — For what knowest thou, O wife, whether thou shalt save [thy] husband? or how knowest thou, O man, whether thou shalt save [thy] wife?</p>
+<p><strong>1 Corinthians 7:18</strong> — Is any man called being circumcised? let him not become uncircumcised. Is any called in uncircumcision? let him not be circumcised.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 7:17 (WEB)</strong> — Only, as the Lord has distributed to each man, as God has called each, so let him walk. So I command in all the assemblies.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 7:16</strong> — For how do you know, wife, whether you will save your husband? Or how do you know, husband, whether you will save your wife?</p>
+<p><strong>1 Corinthians 7:18</strong> — Was anyone called having been circumcised? Let him not become uncircumcised. Has anyone been called in uncircumcision? Let him not be circumcised.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As God hath distributed to every man
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Calling and contentment
 ### Chapter Insight
 
 This chapter provides instruction regarding marriage, singleness, and contentment. The key verse emphasizes faithfulness to God in whatever situation one finds oneself.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">1 Corinthians 8:9</div>
+::: {.key-verse}
+**1 Corinthians 8:9 (KJV)**
+:::
 
-<div class="identifier">Take heed lest your liberty become a stumbling block</div>
+::: {.scripture-text}
+> But take heed lest by any means this liberty of yours become a stumblingblock to them that are weak.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 8:8</strong> — But meat commendeth us not to God: for neither, if we eat, are we the better; neither, if we eat not, are we the worse.</p>
+<p><strong>1 Corinthians 8:10</strong> — For if any man see thee which hast knowledge sit at meat in the idol’s temple, shall not the conscience of him which is weak be emboldened to eat those things which are offered to idols;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 8:9 (WEB)</strong> — But be careful that by no means does this liberty of yours become a stumbling block to the weak.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 8:8</strong> — But food will not commend us to God. For neither, if we don’t eat are we the worse, nor if we eat are we the better.</p>
+<p><strong>1 Corinthians 8:10</strong> — For if a man sees you who have knowledge sitting in an idol’s temple, won’t his conscience, if he is weak, be emboldened to eat things sacrificed to idols?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Take heed lest your liberty become a stumbling block
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Christian liberty
 ### Chapter Insight
 
 This chapter discusses Christian liberty and responsibility. The key verse teaches that love should govern the exercise of personal freedoms.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">1 Corinthians 9:24</div>
+::: {.key-verse}
+**1 Corinthians 9:24 (KJV)**
+:::
 
-<div class="identifier">Run that ye may obtain</div>
+::: {.scripture-text}
+> Know ye not that they which run in a race run all, but one receiveth the prize? So run, that ye may obtain.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 9:23</strong> — And this I do for the gospel’s sake, that I might be partaker thereof with [you].</p>
+<p><strong>1 Corinthians 9:25</strong> — And every man that striveth for the mastery is temperate in all things. Now they [do it] to obtain a corruptible crown; but we an incorruptible.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 9:24 (WEB)</strong> — Don’t you know that those who run in a race all run, but one receives the prize? Run like that, so that you may win.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 9:23</strong> — Now I do this for the sake of the Good News, that I may be a joint partaker of it.</p>
+<p><strong>1 Corinthians 9:25</strong> — Every man who strives in the games exercises self-control in all things. Now they do it to receive a corruptible crown, but we an incorruptible.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Run that ye may obtain
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Spiritual discipline
 ### Chapter Insight
 
 This chapter explains Paul's willingness to sacrifice personal rights for the sake of the gospel. The key verse emphasizes becoming all things to all people in order to lead some to Christ.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">1 Corinthians 10:13</div>
+::: {.key-verse}
+**1 Corinthians 10:13 (KJV)**
+:::
 
-<div class="identifier">God is faithful, who will not suffer you to be tempted above that ye are able</div>
+::: {.scripture-text}
+> There hath no temptation taken you but such as is common to man: but God \[is\] faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear \[it.\]
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 10:12</strong> — Wherefore let him that thinketh he standeth take heed lest he fall.</p>
+<p><strong>1 Corinthians 10:14</strong> — Wherefore, my dearly beloved, flee from idolatry.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 10:13 (WEB)</strong> — No temptation has taken you except what is common to man. God is faithful, who will not allow you to be tempted above what you are able, but will with the temptation also make the way of escape, that you may be able to endure it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 10:12</strong> — Therefore let him who thinks he stands be careful that he doesn’t fall.</p>
+<p><strong>1 Corinthians 10:14</strong> — Therefore, my beloved, flee from idolatry.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is faithful, who will not suffer you to be tempted above that ye are able
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ One of the most memorized verses
 ### Chapter Insight
 
 This chapter warns against spiritual complacency and idolatry. The key verse teaches believers to do everything for the glory of God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">1 Corinthians 11:1</div>
+::: {.key-verse}
+**1 Corinthians 11:1 (KJV)**
+:::
 
-<div class="identifier">Be ye followers of me, even as I also am of Christ</div>
+::: {.scripture-text}
+> Be ye followers of me, even as I also \[am\] of Christ.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 10:33</strong> — Even as I please all [men] in all [things], not seeking mine own profit, but the [profit] of many, that they may be saved.</p>
+<p><strong>1 Corinthians 11:2</strong> — Now I praise you, brethren, that ye remember me in all things, and keep the ordinances, as I delivered [them] to you.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 11:1 (WEB)</strong> — Be imitators of me, even as I also am of Christ.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 10:33</strong> — even as I also please all men in all things, not seeking my own profit, but the profit of the many, that they may be saved.</p>
+<p><strong>1 Corinthians 11:2</strong> — Now I praise you, brothers, that you remember me in all things, and hold firm the traditions, even as I delivered them to you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be ye followers of me, even as I also am of Christ
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Discipleship
 ### Chapter Insight
 
 This chapter addresses worship practices and the Lord's Supper. The key verse emphasizes remembering Christ's sacrifice through communion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">1 Corinthians 12:27</div>
+::: {.key-verse}
+**1 Corinthians 12:27 (KJV)**
+:::
 
-<div class="identifier">Ye are the body of Christ</div>
+::: {.scripture-text}
+> Now ye are the body of Christ, and members in particular.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 12:26</strong> — And whether one member suffer, all the members suffer with it; or one member be honoured, all the members rejoice with it.</p>
+<p><strong>1 Corinthians 12:28</strong> — And God hath set some in the church, first apostles, secondarily prophets, thirdly teachers, after that miracles, then gifts of healings, helps, governments, diversities of tongues.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 12:27 (WEB)</strong> — Now you are the body of Christ, and members individually.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 12:26</strong> — When one member suffers, all the members suffer with it. When one member is honored, all the members rejoice with it.</p>
+<p><strong>1 Corinthians 12:28</strong> — God has set some in the assembly: first apostles, second prophets, third teachers, then miracle workers, then gifts of healings, helps, governments, and various kinds of languages.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ye are the body of Christ
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Spiritual gifts and unity
 ### Chapter Insight
 
 This chapter teaches about spiritual gifts and the unity of the body of Christ. The key verse highlights that all believers are essential members of one body.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">1 Corinthians 13:13</div>
+::: {.key-verse}
+**1 Corinthians 13:13 (KJV)**
+:::
 
-<div class="identifier">Faith, hope, charity; but the greatest of these is charity</div>
+::: {.scripture-text}
+> And now abideth faith, hope, charity, these three; but the greatest of these \[is\] charity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 13:12</strong> — For now we see through a glass, darkly; but then face to face: now I know in part; but then shall I know even as also I am known.</p>
+<p><strong>1 Corinthians 14:1</strong> — Follow after charity, and desire spiritual [gifts], but rather that ye may prophesy.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 13:13 (WEB)</strong> — But now faith, hope, and love remain—these three. The greatest of these is love.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 13:12</strong> — For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known.</p>
+<p><strong>1 Corinthians 14:1</strong> — Follow after love and earnestly desire spiritual gifts, but especially that you may prophesy.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Faith, hope, charity; but the greatest of these is charity
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Famous "love chapter" conclusion
 ### Chapter Insight
 
 This chapter celebrates the supremacy of love. The key verse teaches that love is the greatest Christian virtue and the foundation for all ministry.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">1 Corinthians 14:40</div>
+::: {.key-verse}
+**1 Corinthians 14:40 (KJV)**
+:::
 
-<div class="identifier">Let all things be done decently and in order</div>
+::: {.scripture-text}
+> Let all things be done decently and in order.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 14:39</strong> — Wherefore, brethren, covet to prophesy, and forbid not to speak with tongues.</p>
+<p><strong>1 Corinthians 15:1</strong> — Moreover, brethren, I declare unto you the gospel which I preached unto you, which also ye have received, and wherein ye stand;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 14:40 (WEB)</strong> — Let all things be done decently and in order.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 14:39</strong> — Therefore, brothers, desire earnestly to prophesy, and don’t forbid speaking with other languages.</p>
+<p><strong>1 Corinthians 15:1</strong> — Now I declare to you, brothers, the Good News which I preached to you, which also you received, in which you also stand,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let all things be done decently and in order
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Church order
 ### Chapter Insight
 
 This chapter provides instruction regarding orderly worship and spiritual gifts. The key verse emphasizes edification and clarity within the church.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">1 Corinthians 15:58</div>
+::: {.key-verse}
+**1 Corinthians 15:58 (KJV)**
+:::
 
-<div class="identifier">Be ye steadfast, unmovable</div>
+::: {.scripture-text}
+> Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 15:57</strong> — But thanks [be] to God, which giveth us the victory through our Lord Jesus Christ.</p>
+<p><strong>1 Corinthians 16:1</strong> — Now concerning the collection for the saints, as I have given order to the churches of Galatia, even so do ye.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 15:58 (WEB)</strong> — Therefore, my beloved brothers, be steadfast, immovable, always abounding in the Lord’s work, because you know that your labor is not in vain in the Lord.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 15:57</strong> — But thanks be to God, who gives us the victory through our Lord Jesus Christ.</p>
+<p><strong>1 Corinthians 16:1</strong> — Now concerning the collection for the saints: as I commanded the assemblies of Galatia, you do likewise.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be ye steadfast, unmovable
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Resurrection chapter climax
 ### Chapter Insight
 
 This chapter presents the resurrection of Christ and believers. The key verse declares Christ's resurrection as the foundation of Christian faith and hope.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">1 Corinthians 16:14</div>
+::: {.key-verse}
+**1 Corinthians 16:14 (KJV)**
+:::
 
-<div class="identifier">Let all your things be done with charity</div>
+::: {.scripture-text}
+> Let all your things be done with charity.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Corinthians 16:13</strong> — Watch ye, stand fast in the faith, quit you like men, be strong.</p>
+<p><strong>1 Corinthians 16:15</strong> — I beseech you, brethren, (ye know the house of Stephanas, that it is the firstfruits of Achaia, and [that] they have addicted themselves to the ministry of the saints,)</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Corinthians 16:14 (WEB)</strong> — Let all that you do be done in love.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Corinthians 16:13</strong> — Watch! Stand firm in the faith! Be courageous! Be strong!</p>
+<p><strong>1 Corinthians 16:15</strong> — Now I beg you, brothers—you know the house of Stephanas, that it is the first fruits of Achaia, and that they have set themselves to serve the saints—</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let all your things be done with charity
 
 ### Why This Verse
 
@@ -264,5 +696,5 @@ Final exhortation
 ### Chapter Insight
 
 This chapter contains final instructions, greetings, and encouragement. The key verse calls believers to remain steadfast, courageous, and strong in the Lord.
-:::
+::::
 

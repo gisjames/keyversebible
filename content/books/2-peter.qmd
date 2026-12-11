@@ -10,12 +10,39 @@ title: "2 Peter"
 2 Peter urges believers to pursue spiritual maturity, reject false teaching, and live in anticipation of Christ's return.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 Peter 1:21</div>
+::: {.key-verse}
+**2 Peter 1:21 (KJV)**
+:::
 
-<div class="identifier">Holy men of God spake as moved by the Holy Ghost</div>
+::: {.scripture-text}
+> For the prophecy came not in old time by the will of man: but holy men of God spake \[as they were\] moved by the Holy Ghost.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Peter 1:20</strong> — Knowing this first, that no prophecy of the scripture is of any private interpretation.</p>
+<p><strong>2 Peter 2:1</strong> — But there were false prophets also among the people, even as there shall be false teachers among you, who privily shall bring in damnable heresies, even denying the Lord that bought them, and bring upon themselves swift destruction.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Peter 1:21 (WEB)</strong> — For no prophecy ever came by the will of man, but holy men of God spoke, being moved by the Holy Spirit.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Peter 1:20</strong> — knowing this first, that no prophecy of Scripture is of private interpretation.</p>
+<p><strong>2 Peter 2:1</strong> — But false prophets also arose among the people, as false teachers will also be among you, who will secretly bring in destructive heresies, denying even the Master who bought them, bringing on themselves swift destruction.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Holy men of God spake as moved by the Holy Ghost
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Inspiration of Scripture
 ### Chapter Insight
 
 This chapter encourages spiritual growth and confidence in God's promises. The key verse emphasizes diligently developing godly character as evidence of a fruitful faith.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">2 Peter 2:9</div>
+::: {.key-verse}
+**2 Peter 2:9 (KJV)**
+:::
 
-<div class="identifier">The Lord knows how to deliver the godly</div>
+::: {.scripture-text}
+> The Lord knoweth how to deliver the godly out of temptations, and to reserve the unjust unto the day of judgment to be punished:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Peter 2:8</strong> — (For that righteous man dwelling among them, in seeing and hearing, vexed [his] righteous soul from day to day with [their] unlawful deeds;)</p>
+<p><strong>2 Peter 2:10</strong> — But chiefly them that walk after the flesh in the lust of uncleanness, and despise government. Presumptuous [are they], selfwilled, they are not afraid to speak evil of dignities.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Peter 2:9 (WEB)</strong> — then the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Peter 2:8</strong> — (for that righteous man dwelling among them was tormented in his righteous soul from day to day with seeing and hearing lawless deeds),</p>
+<p><strong>2 Peter 2:10</strong> — but chiefly those who walk after the flesh in the lust of defilement and despise authority. Daring, self-willed, they are not afraid to speak evil of dignitaries,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Lord knows how to deliver the godly
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Preservation
 ### Chapter Insight
 
 This chapter warns against false teachers and their destructive influence. The key verse highlights God's certainty in judging wickedness while preserving the righteous.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">2 Peter 3:9</div>
+::: {.key-verse}
+**2 Peter 3:9 (KJV)**
+:::
 
-<div class="identifier">The Lord is not willing that any should perish</div>
+::: {.scripture-text}
+> The Lord is not slack concerning his promise, as some men count slackness; but is longsuffering to us-ward, not willing that any should perish, but that all should come to repentance.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 Peter 3:8</strong> — But, beloved, be not ignorant of this one thing, that one day [is] with the Lord as a thousand years, and a thousand years as one day.</p>
+<p><strong>2 Peter 3:10</strong> — But the day of the Lord will come as a thief in the night; in the which the heavens shall pass away with a great noise, and the elements shall melt with fervent heat, the earth also and the works that are therein shall be burned up.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 Peter 3:9 (WEB)</strong> — The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 Peter 3:8</strong> — But don’t forget this one thing, beloved, that one day is with the Lord as a thousand years, and a thousand years as one day.</p>
+<p><strong>2 Peter 3:10</strong> — But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise, and the elements will be dissolved with fervent heat; and the earth and the works that are in it will be burned up.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Lord is not willing that any should perish
 
 ### Why This Verse
 
@@ -56,5 +137,5 @@ One of the most quoted verses in the epistle
 ### Chapter Insight
 
 This chapter addresses Christ's return and the coming judgment. The key verse explains that God's apparent delay is an expression of patience, giving people opportunity to repent.
-:::
+::::
 

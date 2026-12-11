@@ -10,13 +10,46 @@ title: "{{ book }}"
 {{ summary }}
 :::
 
+{% macro context(p, translation) %}
+<details class="verse-context">
+<summary>{{ translation }} — surrounding verses</summary>
+{% for neighbor in [p.before,p.after] %}
+{% if neighbor %}
+<p><strong>{{ neighbor.reference | html_text }}</strong> — {{ (neighbor.text or 'No verse text in this edition.') | html_text }}</p>
+{% else %}
+<p class="context-boundary">No {{ 'preceding' if loop.first else 'following' }} verse in this book.</p>
+{% endif %}
+{% endfor %}
+</details>
+{% endmacro %}
 {% for c in chapters %}
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter {{ c.chapter }}
 
-<div class="key-verse">{{ c.verse }}</div>
+::: {.key-verse}
+**{{ c.verse }} (KJV)**
+:::
 
-<div class="identifier">{{ c.identifier }}</div>
+::: {.scripture-text}
+{% for v in c.kjv.key %}
+> {{ v.text | scripture_md }}
+{% endfor %}
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+{{ context(c.kjv, 'KJV') }}
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+{% for v in c.web.key %}
+<p class="web-key"><strong>{{ v.reference | html_text }} (WEB)</strong> — {{ (v.text or 'No verse text in this edition; see KJV above.') | html_text }}</p>
+{% endfor %}
+{{ context(c.web, 'WEB') }}
+</details>
+```
+:::
+
+*Short identifier:* {{ c.identifier }}
 
 ### Why This Verse
 
@@ -25,6 +58,6 @@ title: "{{ book }}"
 ### Chapter Insight
 
 {{ c.insight }}
-:::
+::::
 
 {% endfor %}

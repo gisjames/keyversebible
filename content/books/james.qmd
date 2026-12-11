@@ -10,12 +10,39 @@ title: "James"
 James emphasizes practical Christian living, teaching that authentic faith produces visible obedience, wisdom, humility, and perseverance.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">James 1:22</div>
+::: {.key-verse}
+**James 1:22 (KJV)**
+:::
 
-<div class="identifier">Be ye doers of the word</div>
+::: {.scripture-text}
+> But be ye doers of the word, and not hearers only, deceiving your own selves.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>James 1:21</strong> — Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls.</p>
+<p><strong>James 1:23</strong> — For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>James 1:22 (WEB)</strong> — But be doers of the word, and not only hearers, deluding your own selves.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>James 1:21</strong> — Therefore, putting away all filthiness and overflowing of wickedness, receive with humility the implanted word, which is able to save your souls.</p>
+<p><strong>James 1:23</strong> — For if anyone is a hearer of the word and not a doer, he is like a man looking at his natural face in a mirror;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be ye doers of the word
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Core message of James
 ### Chapter Insight
 
 This chapter teaches perseverance through trials and the importance of obedient faith. The key verse emphasizes being doers of God's Word rather than merely hearers.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">James 2:17</div>
+::: {.key-verse}
+**James 2:17 (KJV)**
+:::
 
-<div class="identifier">Faith without works is dead</div>
+::: {.scripture-text}
+> Even so faith, if it hath not works, is dead, being alone.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>James 2:16</strong> — And one of you say unto them, Depart in peace, be [ye] warmed and filled; notwithstanding ye give them not those things which are needful to the body; what [doth it] profit?</p>
+<p><strong>James 2:18</strong> — Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>James 2:17 (WEB)</strong> — Even so faith, if it has no works, is dead in itself.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>James 2:16</strong> — and one of you tells them, “Go in peace. Be warmed and filled;” yet you didn’t give them the things the body needs, what good is it?</p>
+<p><strong>James 2:18</strong> — Yes, a man will say, “You have faith, and I have works.” Show me your faith without works, and I will show you my faith by my works.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Faith without works is dead
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ One of the most discussed NT verses
 ### Chapter Insight
 
 This chapter condemns favoritism and explains the relationship between faith and works. The key verse teaches that genuine faith demonstrates itself through action.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">James 3:17</div>
+::: {.key-verse}
+**James 3:17 (KJV)**
+:::
 
-<div class="identifier">The wisdom that is from above</div>
+::: {.scripture-text}
+> But the wisdom that is from above is first pure, then peaceable, gentle, \[and\] easy to be intreated, full of mercy and good fruits, without partiality, and without hypocrisy.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>James 3:16</strong> — For where envying and strife [is], there [is] confusion and every evil work.</p>
+<p><strong>James 3:18</strong> — And the fruit of righteousness is sown in peace of them that make peace.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>James 3:17 (WEB)</strong> — But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>James 3:16</strong> — For where jealousy and selfish ambition are, there is confusion and every evil deed.</p>
+<p><strong>James 3:18</strong> — Now the fruit of righteousness is sown in peace by those who make peace.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The wisdom that is from above
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Godly wisdom
 ### Chapter Insight
 
 This chapter addresses the power of the tongue and the nature of true wisdom. The key verse highlights the need for self-control in speech and wisdom from above.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">James 4:7</div>
+::: {.key-verse}
+**James 4:7 (KJV)**
+:::
 
-<div class="identifier">Submit yourselves therefore to God</div>
+::: {.scripture-text}
+> Submit yourselves therefore to God. Resist the devil, and he will flee from you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>James 4:6</strong> — But he giveth more grace. Wherefore he saith, God resisteth the proud, but giveth grace unto the humble.</p>
+<p><strong>James 4:8</strong> — Draw nigh to God, and he will draw nigh to you. Cleanse [your] hands, [ye] sinners; and purify [your] hearts, [ye] double minded.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>James 4:7 (WEB)</strong> — Be subject therefore to God. Resist the devil, and he will flee from you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>James 4:6</strong> — But he gives more grace. Therefore it says, “God resists the proud, but gives grace to the humble.”</p>
+<p><strong>James 4:8</strong> — Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Submit yourselves therefore to God
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Spiritual warfare and humility
 ### Chapter Insight
 
 This chapter warns against worldliness, pride, and self-reliance. The key verse calls believers to submit themselves humbly to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">James 5:16</div>
+::: {.key-verse}
+**James 5:16 (KJV)**
+:::
 
-<div class="identifier">The effectual fervent prayer of a righteous man availeth much</div>
+::: {.scripture-text}
+> Confess \[your\] faults one to another, and pray one for another, that ye may be healed. The effectual fervent prayer of a righteous man availeth much.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>James 5:15</strong> — And the prayer of faith shall save the sick, and the Lord shall raise him up; and if he have committed sins, they shall be forgiven him.</p>
+<p><strong>James 5:17</strong> — Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain: and it rained not on the earth by the space of three years and six months.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>James 5:16 (WEB)</strong> — Confess your sins to one another and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>James 5:15</strong> — and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.</p>
+<p><strong>James 5:17</strong> — Elijah was a man with a nature like ours, and he prayed earnestly that it might not rain, and it didn’t rain on the earth for three years and six months.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The effectual fervent prayer of a righteous man availeth much
 
 ### Why This Verse
 
@@ -88,5 +223,5 @@ Famous prayer verse
 ### Chapter Insight
 
 This chapter addresses wealth, patience, prayer, and restoration. The key verse emphasizes the effectiveness of fervent, righteous prayer.
-:::
+::::
 

@@ -10,12 +10,39 @@ title: "2 John"
 2 John emphasizes that Christian love must always be guided by truth and sound doctrine.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">2 John 1:6</div>
+::: {.key-verse}
+**2 John 1:6 (KJV)**
+:::
 
-<div class="identifier">This is love, that we walk after His commandments</div>
+::: {.scripture-text}
+> And this is love, that we walk after his commandments. This is the commandment, That, as ye have heard from the beginning, ye should walk in it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>2 John 1:5</strong> — And now I beseech thee, lady, not as though I wrote a new commandment unto thee, but that which we had from the beginning, that we love one another.</p>
+<p><strong>2 John 1:7</strong> — For many deceivers are entered into the world, who confess not that Jesus Christ is come in the flesh. This is a deceiver and an antichrist.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>2 John 1:6 (WEB)</strong> — This is love, that we should walk according to his commandments. This is the commandment, even as you heard from the beginning, that you should walk in it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>2 John 1:5</strong> — Now I beg you, dear lady, not as though I wrote to you a new commandment, but that which we had from the beginning, that we love one another.</p>
+<p><strong>2 John 1:7</strong> — For many deceivers have gone out into the world, those who don’t confess that Jesus Christ came in the flesh. This is the deceiver and the Antichrist.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* This is love, that we walk after His commandments
 
 ### Why This Verse
 
@@ -24,5 +51,5 @@ Central message of the letter
 ### Chapter Insight
 
 This chapter encourages believers to walk in truth and love while warning against false teachers. The key verse emphasizes that genuine Christian love is expressed through obedience to God's commands and commitment to His truth.
-:::
+::::
 

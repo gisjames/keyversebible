@@ -10,12 +10,39 @@ title: "Leviticus"
 Leviticus teaches how a holy God can dwell among His covenant people through sacrifice, priesthood, worship, and holy living. The recurring theme is found throughout the book: "Be holy, for I am holy." (Leviticus 11:44; 19:2; 20:26).
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Leviticus 1:3</div>
+::: {.key-verse}
+**Leviticus 1:3 (KJV)**
+:::
 
-<div class="identifier">Burnt offering without blemish</div>
+::: {.scripture-text}
+> If his offering \[be\] a burnt sacrifice of the herd, let him offer a male without blemish: he shall offer it of his own voluntary will at the door of the tabernacle of the congregation before the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 1:2</strong> — Speak unto the children of Israel, and say unto them, If any man of you bring an offering unto the LORD, ye shall bring your offering of the cattle, [even] of the herd, and of the flock.</p>
+<p><strong>Leviticus 1:4</strong> — And he shall put his hand upon the head of the burnt offering; and it shall be accepted for him to make atonement for him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 1:3 (WEB)</strong> — “‘If his offering is a burnt offering from the herd, he shall offer a male without defect. He shall offer it at the door of the Tent of Meeting, that he may be accepted before Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 1:2</strong> — “Speak to the children of Israel, and tell them, ‘When anyone of you offers an offering to Yahweh, you shall offer your offering of the livestock, from the herd and from the flock.</p>
+<p><strong>Leviticus 1:4</strong> — He shall lay his hand on the head of the burnt offering, and it shall be accepted for him to make atonement for him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Burnt offering without blemish
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Defines acceptable sacrifice
 ### Chapter Insight
 
 This chapter introduces the burnt offering as an act of complete dedication to God. The key verse emphasizes worship through voluntary sacrifice and atonement.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Leviticus 2:13</div>
+::: {.key-verse}
+**Leviticus 2:13 (KJV)**
+:::
 
-<div class="identifier">Salt of the covenant</div>
+::: {.scripture-text}
+> And every oblation of thy meat offering shalt thou season with salt; neither shalt thou suffer the salt of the covenant of thy God to be lacking from thy meat offering: with all thine offerings thou shalt offer salt.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 2:12</strong> — ¶ As for the oblation of the firstfruits, ye shall offer them unto the LORD: but they shall not be burnt on the altar for a sweet savour.</p>
+<p><strong>Leviticus 2:14</strong> — And if thou offer a meat offering of thy firstfruits unto the LORD, thou shalt offer for the meat offering of thy firstfruits green ears of corn dried by the fire, [even] corn beaten out of full ears.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 2:13 (WEB)</strong> — Every offering of your meal offering you shall season with salt. You shall not allow the salt of the covenant of your God to be lacking from your meal offering. With all your offerings you shall offer salt.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 2:12</strong> — As an offering of first fruits you shall offer them to Yahweh, but they shall not rise up as a pleasant aroma on the altar.</p>
+<p><strong>Leviticus 2:14</strong> — “‘If you offer a meal offering of first fruits to Yahweh, you shall offer for the meal offering of your first fruits fresh heads of grain parched with fire and crushed.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Salt of the covenant
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Frequently cited covenant symbol
 ### Chapter Insight
 
 This chapter describes the grain offering as an expression of gratitude and devotion. The key verse highlights offering the best of one's labor to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Leviticus 3:17</div>
+::: {.key-verse}
+**Leviticus 3:17 (KJV)**
+:::
 
-<div class="identifier">Neither fat nor blood</div>
+::: {.scripture-text}
+> \[It shall be\] a perpetual statute for your generations throughout all your dwellings, that ye eat neither fat nor blood.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 3:16</strong> — And the priest shall burn them upon the altar: [it is] the food of the offering made by fire for a sweet savour: all the fat [is] the LORD’s.</p>
+<p><strong>Leviticus 4:1</strong> — And the LORD spake unto Moses, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 3:17 (WEB)</strong> — “‘It shall be a perpetual statute throughout your generations in all your dwellings, that you shall eat neither fat nor blood.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 3:16</strong> — The priest shall burn them on the altar: it is the food of the offering made by fire, for a pleasant aroma; all the fat is Yahweh’s.</p>
+<p><strong>Leviticus 4:1</strong> — Yahweh spoke to Moses, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Neither fat nor blood
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Permanent ordinance emphasis
 ### Chapter Insight
 
 This chapter explains the fellowship (peace) offering. The key verse emphasizes reconciliation and communion with God through sacrifice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Leviticus 4:35</div>
+::: {.key-verse}
+**Leviticus 4:35 (KJV)**
+:::
 
-<div class="identifier">Atonement shall be made</div>
+::: {.scripture-text}
+> And he shall take away all the fat thereof, as the fat of the lamb is taken away from the sacrifice of the peace offerings; and the priest shall burn them upon the altar, according to the offerings made by fire unto the LORD: and the priest shall make an atonement for his sin that he hath committed, and it shall be forgiven him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 4:34</strong> — And the priest shall take of the blood of the sin offering with his finger, and put [it] upon the horns of the altar of burnt offering, and shall pour out all the blood thereof at the bottom of the altar:</p>
+<p><strong>Leviticus 5:1</strong> — And if a soul sin, and hear the voice of swearing, and [is] a witness, whether he hath seen or known [of it;] if he do not utter [it], then he shall bear his iniquity.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 4:35 (WEB)</strong> — He shall remove all its fat, like the fat of the lamb is removed from the sacrifice of peace offerings. The priest shall burn them on the altar, on the offerings of Yahweh made by fire. The priest shall make atonement for him concerning his sin that he has sinned, and he will be forgiven.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 4:34</strong> — The priest shall take some of the blood of the sin offering with his finger, and put it on the horns of the altar of burnt offering; and all the rest of its blood he shall pour out at the base of the altar.</p>
+<p><strong>Leviticus 5:1</strong> — “‘If anyone sins, in that he hears a public adjuration to testify, he being a witness, whether he has seen or known, if he doesn’t report it, then he shall bear his iniquity.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Atonement shall be made
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Central sin-offering theme
 ### Chapter Insight
 
 This chapter establishes procedures for sin offerings. The key verse demonstrates God's provision for dealing with unintentional sin.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Leviticus 5:5</div>
+::: {.key-verse}
+**Leviticus 5:5 (KJV)**
+:::
 
-<div class="identifier">Confess the sin committed</div>
+::: {.scripture-text}
+> And it shall be, when he shall be guilty in one of these \[things\], that he shall confess that he hath sinned in that \[thing:\]
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 5:4</strong> — Or if a soul swear, pronouncing with [his] lips to do evil, or to do good, whatsoever [it be] that a man shall pronounce with an oath, and it be hid from him; when he knoweth [of it], then he shall be guilty in one of these.</p>
+<p><strong>Leviticus 5:6</strong> — And he shall bring his trespass offering unto the LORD for his sin which he hath sinned, a female from the flock, a lamb or a kid of the goats, for a sin offering; and the priest shall make an atonement for him concerning his sin.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 5:5 (WEB)</strong> — It shall be, when he is guilty of one of these, he shall confess that in which he has sinned;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 5:4</strong> — “‘Or if anyone swears rashly with his lips to do evil or to do good—whatever it is that a man might utter rashly with an oath, and it is hidden from him—when he knows of it, then he will be guilty of one of these.</p>
+<p><strong>Leviticus 5:6</strong> — and he shall bring his trespass offering to Yahweh for his sin which he has sinned: a female from the flock, a lamb or a goat, for a sin offering; and the priest shall make atonement for him concerning his sin.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Confess the sin committed
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Foundational confession text
 ### Chapter Insight
 
 This chapter continues instructions concerning sin and guilt offerings. The key verse stresses confession and accountability before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Leviticus 6:13</div>
+::: {.key-verse}
+**Leviticus 6:13 (KJV)**
+:::
 
-<div class="identifier">Fire shall never go out</div>
+::: {.scripture-text}
+> The fire shall ever be burning upon the altar; it shall never go out.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 6:12</strong> — And the fire upon the altar shall be burning in it; it shall not be put out: and the priest shall burn wood on it every morning, and lay the burnt offering in order upon it; and he shall burn thereon the fat of the peace offerings.</p>
+<p><strong>Leviticus 6:14</strong> — ¶ And this [is] the law of the meat offering: the sons of Aaron shall offer it before the LORD, before the altar.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 6:13 (WEB)</strong> — Fire shall be kept burning on the altar continually; it shall not go out.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 6:12</strong> — The fire on the altar shall be kept burning on it, it shall not go out; and the priest shall burn wood on it every morning. He shall lay the burnt offering in order upon it, and shall burn on it the fat of the peace offerings.</p>
+<p><strong>Leviticus 6:14</strong> — “‘This is the law of the meal offering: the sons of Aaron shall offer it before Yahweh, before the altar.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fire shall never go out
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ One of Leviticus' most quoted verses
 ### Chapter Insight
 
 This chapter provides further regulations for offerings and priestly duties. The key verse emphasizes continual devotion symbolized by the ever-burning fire.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Leviticus 7:37</div>
+::: {.key-verse}
+**Leviticus 7:37 (KJV)**
+:::
 
-<div class="identifier">Law of the offerings</div>
+::: {.scripture-text}
+> This \[is\] the law of the burnt offering, of the meat offering, and of the sin offering, and of the trespass offering, and of the consecrations, and of the sacrifice of the peace offerings;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 7:36</strong> — Which the LORD commanded to be given them of the children of Israel, in the day that he anointed them, [by] a statute for ever throughout their generations.</p>
+<p><strong>Leviticus 7:38</strong> — Which the LORD commanded Moses in mount Sinai, in the day that he commanded the children of Israel to offer their oblations unto the LORD, in the wilderness of Sinai.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 7:37 (WEB)</strong> — This is the law of the burnt offering, the meal offering, the sin offering, the trespass offering, the consecration, and the sacrifice of peace offerings</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 7:36</strong> — which Yahweh commanded to be given them of the children of Israel, in the day that he anointed them. It is their portion forever throughout their generations.</p>
+<p><strong>Leviticus 7:38</strong> — which Yahweh commanded Moses in Mount Sinai in the day that he commanded the children of Israel to offer their offerings to Yahweh, in the wilderness of Sinai.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Law of the offerings
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ Summary of sacrificial system
 ### Chapter Insight
 
 This chapter concludes the laws regarding sacrifices. The key verse underscores the holiness of worship and proper participation in sacred offerings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Leviticus 8:33</div>
+::: {.key-verse}
+**Leviticus 8:33 (KJV)**
+:::
 
-<div class="identifier">Seven days of consecration</div>
+::: {.scripture-text}
+> And ye shall not go out of the door of the tabernacle of the congregation \[in\] seven days, until the days of your consecration be at an end: for seven days shall he consecrate you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 8:32</strong> — And that which remaineth of the flesh and of the bread shall ye burn with fire.</p>
+<p><strong>Leviticus 8:34</strong> — As he hath done this day, [so] the LORD hath commanded to do, to make an atonement for you.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 8:33 (WEB)</strong> — You shall not go out from the door of the Tent of Meeting for seven days, until the days of your consecration are fulfilled: for he shall consecrate you seven days.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 8:32</strong> — What remains of the meat and of the bread you shall burn with fire.</p>
+<p><strong>Leviticus 8:34</strong> — What has been done today, so Yahweh has commanded to do, to make atonement for you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Seven days of consecration
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Priesthood inauguration emphasis
 ### Chapter Insight
 
 This chapter records the consecration of Aaron and his sons as priests. The key verse highlights obedience to God's appointed process for ministry.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Leviticus 9:24</div>
+::: {.key-verse}
+**Leviticus 9:24 (KJV)**
+:::
 
-<div class="identifier">Fire came from before the LORD</div>
+::: {.scripture-text}
+> And there came a fire out from before the LORD, and consumed upon the altar the burnt offering and the fat: \[which\] when all the people saw, they shouted, and fell on their faces.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 9:23</strong> — And Moses and Aaron went into the tabernacle of the congregation, and came out, and blessed the people: and the glory of the LORD appeared unto all the people.</p>
+<p><strong>Leviticus 10:1</strong> — And Nadab and Abihu, the sons of Aaron, took either of them his censer, and put fire therein, and put incense thereon, and offered strange fire before the LORD, which he commanded them not.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 9:24 (WEB)</strong> — Fire came out from before Yahweh, and consumed the burnt offering and the fat upon the altar. When all the people saw it, they shouted, and fell on their faces.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 9:23</strong> — Moses and Aaron went into the Tent of Meeting, and came out, and blessed the people; and Yahweh’s glory appeared to all the people.</p>
+<p><strong>Leviticus 10:1</strong> — Nadab and Abihu, the sons of Aaron, each took his censer, and put fire in it, and laid incense on it, and offered strange fire before Yahweh, which he had not commanded them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fire came from before the LORD
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Divine acceptance of worship
 ### Chapter Insight
 
 This chapter describes the beginning of priestly service and God's acceptance of the offerings. The key verse marks God's visible approval through His glory.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Leviticus 10:3</div>
+::: {.key-verse}
+**Leviticus 10:3 (KJV)**
+:::
 
-<div class="identifier">I will be sanctified in them that come near Me</div>
+::: {.scripture-text}
+> Then Moses said unto Aaron, This \[is it\] that the LORD spake, saying, I will be sanctified in them that come nigh me, and before all the people I will be glorified. And Aaron held his peace.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 10:2</strong> — And there went out fire from the LORD, and devoured them, and they died before the LORD.</p>
+<p><strong>Leviticus 10:4</strong> — And Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said unto them, Come near, carry your brethren from before the sanctuary out of the camp.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 10:3 (WEB)</strong> — Then Moses said to Aaron, “This is what Yahweh spoke of, saying, ‘I will show myself holy to those who come near me, and before all the people I will be glorified.’” Aaron held his peace.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 10:2</strong> — Fire came out from before Yahweh, and devoured them, and they died before Yahweh.</p>
+<p><strong>Leviticus 10:4</strong> — Moses called Mishael and Elzaphan, the sons of Uzziel the uncle of Aaron, and said to them, “Draw near, carry your brothers from before the sanctuary out of the camp.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will be sanctified in them that come near Me
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Holiness principle
 ### Chapter Insight
 
 This chapter records the judgment of Nadab and Abihu for unauthorized worship. The key verse teaches the seriousness of approaching God with reverence.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Leviticus 11:44</div>
+::: {.key-verse}
+**Leviticus 11:44 (KJV)**
+:::
 
-<div class="identifier">Be holy, for I am holy</div>
+::: {.scripture-text}
+> For I \[am\] the LORD your God: ye shall therefore sanctify yourselves, and ye shall be holy; for I \[am\] holy: neither shall ye defile yourselves with any manner of creeping thing that creepeth upon the earth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 11:43</strong> — Ye shall not make yourselves abominable with any creeping thing that creepeth, neither shall ye make yourselves unclean with them, that ye should be defiled thereby.</p>
+<p><strong>Leviticus 11:45</strong> — For I [am] the LORD that bringeth you up out of the land of Egypt, to be your God: ye shall therefore be holy, for I [am] holy.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 11:44 (WEB)</strong> — For I am Yahweh your God. Sanctify yourselves therefore, and be holy; for I am holy. You shall not defile yourselves with any kind of creeping thing that moves on the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 11:43</strong> — You shall not make yourselves abominable with any creeping thing that creeps. You shall not make yourselves unclean with them, that you should be defiled by them.</p>
+<p><strong>Leviticus 11:45</strong> — For I am Yahweh who brought you up out of the land of Egypt, to be your God. You shall therefore be holy, for I am holy.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be holy, for I am holy
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Major biblical holiness text
 ### Chapter Insight
 
 This chapter establishes dietary laws distinguishing clean and unclean animals. The key verse connects holiness with daily living and obedience.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Leviticus 12:8</div>
+::: {.key-verse}
+**Leviticus 12:8 (KJV)**
+:::
 
-<div class="identifier">Provision for the poor</div>
+::: {.scripture-text}
+> And if she be not able to bring a lamb, then she shall bring two turtles, or two young pigeons; the one for the burnt offering, and the other for a sin offering: and the priest shall make an atonement for her, and she shall be clean.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 12:7</strong> — Who shall offer it before the LORD, and make an atonement for her; and she shall be cleansed from the issue of her blood. This [is] the law for her that hath born a male or a female.</p>
+<p><strong>Leviticus 13:1</strong> — And the LORD spake unto Moses and Aaron, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 12:8 (WEB)</strong> — If she cannot afford a lamb, then she shall take two turtledoves or two young pigeons: the one for a burnt offering, and the other for a sin offering. The priest shall make atonement for her, and she shall be clean.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 12:7</strong> — He shall offer it before Yahweh, and make atonement for her; then she shall be cleansed from the fountain of her blood. “‘This is the law for her who bears, whether a male or a female.</p>
+<p><strong>Leviticus 13:1</strong> — Yahweh spoke to Moses and to Aaron, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Provision for the poor
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Frequently noted sacrificial exception
 ### Chapter Insight
 
 This chapter provides purification regulations after childbirth. The key verse emphasizes ceremonial cleansing and restoration to worship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Leviticus 13:45</div>
+::: {.key-verse}
+**Leviticus 13:45 (KJV)**
+:::
 
-<div class="identifier">Unclean person isolated</div>
+::: {.scripture-text}
+> And the leper in whom the plague \[is\], his clothes shall be rent, and his head bare, and he shall put a covering upon his upper lip, and shall cry, Unclean, unclean.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 13:44</strong> — He is a leprous man, he [is] unclean: the priest shall pronounce him utterly unclean; his plague [is] in his head.</p>
+<p><strong>Leviticus 13:46</strong> — All the days wherein the plague [shall be] in him he shall be defiled; he [is] unclean: he shall dwell alone; without the camp [shall] his habitation [be].</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 13:45 (WEB)</strong> — “The leper in whom the plague is shall wear torn clothes, and the hair of his head shall hang loose. He shall cover his upper lip, and shall cry, ‘Unclean! Unclean!’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 13:44</strong> — he is a leprous man. He is unclean. The priest shall surely pronounce him unclean. His plague is on his head.</p>
+<p><strong>Leviticus 13:46</strong> — All the days in which the plague is in him he shall be unclean. He is unclean. He shall dwell alone. His dwelling shall be outside of the camp.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Unclean person isolated
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Most recognized leprosy regulation
 ### Chapter Insight
 
 This chapter outlines laws concerning skin diseases and ceremonial uncleanness. The key verse highlights the need to identify and address impurity.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Leviticus 14:57</div>
+::: {.key-verse}
+**Leviticus 14:57 (KJV)**
+:::
 
-<div class="identifier">To teach when it is clean or unclean</div>
+::: {.scripture-text}
+> To teach when \[it is\] unclean, and when \[it is\] clean: this \[is\] the law of leprosy.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 14:56</strong> — And for a rising, and for a scab, and for a bright spot:</p>
+<p><strong>Leviticus 15:1</strong> — And the LORD spake unto Moses and to Aaron, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 14:57 (WEB)</strong> — to teach when it is unclean, and when it is clean. This is the law of leprosy.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 14:56</strong> — and for a swelling, and for a scab, and for a bright spot;</p>
+<p><strong>Leviticus 15:1</strong> — Yahweh spoke to Moses and to Aaron, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* To teach when it is clean or unclean
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Purpose statement
 ### Chapter Insight
 
 This chapter explains the cleansing of those healed from leprosy. The key verse demonstrates God's provision for restoration and reintegration.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Leviticus 15:31</div>
+::: {.key-verse}
+**Leviticus 15:31 (KJV)**
+:::
 
-<div class="identifier">Separate from uncleanness</div>
+::: {.scripture-text}
+> Thus shall ye separate the children of Israel from their uncleanness; that they die not in their uncleanness, when they defile my tabernacle that \[is\] among them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 15:30</strong> — And the priest shall offer the one [for] a sin offering, and the other [for] a burnt offering; and the priest shall make an atonement for her before the LORD for the issue of her uncleanness.</p>
+<p><strong>Leviticus 15:32</strong> — This [is] the law of him that hath an issue, and [of him] whose seed goeth from him, and is defiled therewith;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 15:31 (WEB)</strong> — “‘Thus you shall separate the children of Israel from their uncleanness, so they will not die in their uncleanness when they defile my tabernacle that is among them.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 15:30</strong> — The priest shall offer the one for a sin offering, and the other for a burnt offering; and the priest shall make atonement for her before Yahweh for the uncleanness of her discharge.</p>
+<p><strong>Leviticus 15:32</strong> — This is the law of him who has a discharge, and of him who has an emission of semen, so that he is unclean by it;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Separate from uncleanness
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Summary principle
 ### Chapter Insight
 
 This chapter addresses bodily discharges and ceremonial purity. The key verse reinforces the importance of holiness before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Leviticus 16:30</div>
+::: {.key-verse}
+**Leviticus 16:30 (KJV)**
+:::
 
-<div class="identifier">On this day atonement shall be made</div>
+::: {.scripture-text}
+> For on that day shall \[the priest\] make an atonement for you, to cleanse you, \[that\] ye may be clean from all your sins before the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 16:29</strong> — ¶ And [this] shall be a statute for ever unto you: [that] in the seventh month, on the tenth [day] of the month, ye shall afflict your souls, and do no work at all, [whether it be] one of your own country, or a stranger that sojourneth among you:</p>
+<p><strong>Leviticus 16:31</strong> — It [shall be] a sabbath of rest unto you, and ye shall afflict your souls, by a statute for ever.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 16:30 (WEB)</strong> — for on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 16:29</strong> — “It shall be a statute to you forever: in the seventh month, on the tenth day of the month, you shall afflict your souls, and shall do no kind of work, whether native-born or a stranger who lives as a foreigner among you;</p>
+<p><strong>Leviticus 16:31</strong> — It is a Sabbath of solemn rest to you, and you shall afflict your souls. It is a statute forever.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* On this day atonement shall be made
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Central Day of Atonement verse
 ### Chapter Insight
 
 This chapter establishes the Day of Atonement. The key verse presents the central annual act of atonement for Israel's sins.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Leviticus 17:11</div>
+::: {.key-verse}
+**Leviticus 17:11 (KJV)**
+:::
 
-<div class="identifier">Life of the flesh is in the blood</div>
+::: {.scripture-text}
+> For the life of the flesh \[is\] in the blood: and I have given it to you upon the altar to make an atonement for your souls: for it \[is\] the blood \[that\] maketh an atonement for the soul.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 17:10</strong> — ¶ And whatsoever man [there be] of the house of Israel, or of the strangers that sojourn among you, that eateth any manner of blood; I will even set my face against that soul that eateth blood, and will cut him off from among his people.</p>
+<p><strong>Leviticus 17:12</strong> — Therefore I said unto the children of Israel, No soul of you shall eat blood, neither shall any stranger that sojourneth among you eat blood.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 17:11 (WEB)</strong> — For the life of the flesh is in the blood. I have given it to you on the altar to make atonement for your souls; for it is the blood that makes atonement by reason of the life.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 17:10</strong> — “‘Any man of the house of Israel, or of the strangers who live as foreigners among them, who eats any kind of blood, I will set my face against that soul who eats blood, and will cut him off from among his people.</p>
+<p><strong>Leviticus 17:12</strong> — Therefore I have said to the children of Israel, “No person among you may eat blood, nor may any stranger who lives as a foreigner among you eat blood.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Life of the flesh is in the blood
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Foundational atonement theology
 ### Chapter Insight
 
 This chapter regulates sacrifices and the sanctity of blood. The key verse teaches that life is in the blood and that atonement comes through sacrifice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Leviticus 18:22</div>
+::: {.key-verse}
+**Leviticus 18:22 (KJV)**
+:::
 
-<div class="identifier">Thou shalt not lie with mankind</div>
+::: {.scripture-text}
+> Thou shalt not lie with mankind, as with womankind: it \[is\] abomination.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 18:21</strong> — And thou shalt not let any of thy seed pass through [the fire] to Molech, neither shalt thou profane the name of thy God: I [am] the LORD.</p>
+<p><strong>Leviticus 18:23</strong> — Neither shalt thou lie with any beast to defile thyself therewith: neither shall any woman stand before a beast to lie down thereto: it [is] confusion.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 18:22 (WEB)</strong> — “‘You shall not lie with a man as with a woman. That is detestable.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 18:21</strong> — “‘You shall not give any of your children as a sacrifice to Molech. You shall not profane the name of your God. I am Yahweh.</p>
+<p><strong>Leviticus 18:23</strong> — “‘You shall not lie with any animal to defile yourself with it. No woman may give herself to an animal, to lie down with it: it is a perversion.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thou shalt not lie with mankind
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Most cited verse in chapter
 ### Chapter Insight
 
 This chapter prohibits immoral sexual practices. The key verse calls God's people to distinct holiness from surrounding nations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Leviticus 19:18</div>
+::: {.key-verse}
+**Leviticus 19:18 (KJV)**
+:::
 
-<div class="identifier">Love thy neighbor as thyself</div>
+::: {.scripture-text}
+> ¶ Thou shalt not avenge, nor bear any grudge against the children of thy people, but thou shalt love thy neighbour as thyself: I \[am\] the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 19:17</strong> — ¶ Thou shalt not hate thy brother in thine heart: thou shalt in any wise rebuke thy neighbour, and not suffer sin upon him.</p>
+<p><strong>Leviticus 19:19</strong> — ¶ Ye shall keep my statutes. Thou shalt not let thy cattle gender with a diverse kind: thou shalt not sow thy field with mingled seed: neither shall a garment mingled of linen and woollen come upon thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 19:18 (WEB)</strong> — “‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 19:17</strong> — “‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.</p>
+<p><strong>Leviticus 19:19</strong> — “‘You shall keep my statutes. “‘You shall not cross-breed different kinds of animals. “‘You shall not sow your field with two kinds of seed; “‘Don’t wear a garment made of two kinds of material.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Love thy neighbor as thyself
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ One of the most quoted verses in the Bible
 ### Chapter Insight
 
 This chapter applies holiness to everyday relationships and conduct. The key verse summarizes the chapter's ethical teaching through love of neighbor.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Leviticus 20:26</div>
+::: {.key-verse}
+**Leviticus 20:26 (KJV)**
+:::
 
-<div class="identifier">Be holy unto Me</div>
+::: {.scripture-text}
+> And ye shall be holy unto me: for I the LORD \[am\] holy, and have severed you from \[other\] people, that ye should be mine.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 20:25</strong> — Ye shall therefore put difference between clean beasts and unclean, and between unclean fowls and clean: and ye shall not make your souls abominable by beast, or by fowl, or by any manner of living thing that creepeth on the ground, which I have separated from you as unclean.</p>
+<p><strong>Leviticus 20:27</strong> — ¶ A man also or woman that hath a familiar spirit, or that is a wizard, shall surely be put to death: they shall stone them with stones: their blood [shall be] upon them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 20:26 (WEB)</strong> — You shall be holy to me, for I, Yahweh, am holy, and have set you apart from the peoples, that you should be mine.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 20:25</strong> — “‘You shall therefore make a distinction between the clean animal and the unclean, and between the unclean fowl and the clean. You shall not make yourselves abominable by animal, or by bird, or by anything with which the ground teems, which I have separated from you as unclean for you.</p>
+<p><strong>Leviticus 20:27</strong> — “‘A man or a woman that is a medium or is a wizard shall surely be put to death. They shall be stoned with stones. Their blood shall be upon themselves.’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be holy unto Me
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Covenant holiness
 ### Chapter Insight
 
 This chapter outlines penalties for serious sins and idolatry. The key verse emphasizes God's call for His people to be holy.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Leviticus 21:8</div>
+::: {.key-verse}
+**Leviticus 21:8 (KJV)**
+:::
 
-<div class="identifier">He shall be holy unto thee</div>
+::: {.scripture-text}
+> Thou shalt sanctify him therefore; for he offereth the bread of thy God: he shall be holy unto thee: for I the LORD, which sanctify you, \[am\] holy.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 21:7</strong> — They shall not take a wife [that is] a whore, or profane; neither shall they take a woman put away from her husband: for he [is] holy unto his God.</p>
+<p><strong>Leviticus 21:9</strong> — ¶ And the daughter of any priest, if she profane herself by playing the whore, she profaneth her father: she shall be burnt with fire.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 21:8 (WEB)</strong> — Therefore you shall sanctify him, for he offers the bread of your God. He shall be holy to you, for I Yahweh, who sanctify you, am holy.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 21:7</strong> — “‘They shall not marry a woman who is a prostitute, or profane. A priest shall not marry a woman divorced from her husband; for he is holy to his God.</p>
+<p><strong>Leviticus 21:9</strong> — “‘The daughter of any priest, if she profanes herself by playing the prostitute, she profanes her father. She shall be burned with fire.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He shall be holy unto thee
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Priestly holiness
 ### Chapter Insight
 
 This chapter sets standards for priestly holiness. The key verse highlights the priest's unique responsibility to represent God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Leviticus 22:31</div>
+::: {.key-verse}
+**Leviticus 22:31 (KJV)**
+:::
 
-<div class="identifier">Keep My commandments and do them</div>
+::: {.scripture-text}
+> Therefore shall ye keep my commandments, and do them: I \[am\] the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 22:30</strong> — On the same day it shall be eaten up; ye shall leave none of it until the morrow: I [am] the LORD.</p>
+<p><strong>Leviticus 22:32</strong> — Neither shall ye profane my holy name; but I will be hallowed among the children of Israel: I [am] the LORD which hallow you,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 22:31 (WEB)</strong> — “Therefore you shall keep my commandments, and do them. I am Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 22:30</strong> — It shall be eaten on the same day; you shall leave none of it until the morning. I am Yahweh.</p>
+<p><strong>Leviticus 22:32</strong> — You shall not profane my holy name, but I will be made holy among the children of Israel. I am Yahweh who makes you holy,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Keep My commandments and do them
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Obedience emphasis
 ### Chapter Insight
 
 This chapter regulates the handling of holy offerings. The key verse stresses reverence for God's holy name.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Leviticus 23:3</div>
+::: {.key-verse}
+**Leviticus 23:3 (KJV)**
+:::
 
-<div class="identifier">Sabbath of solemn rest</div>
+::: {.scripture-text}
+> Six days shall work be done: but the seventh day \[is\] the sabbath of rest, an holy convocation; ye shall do no work \[therein:\] it \[is\] the sabbath of the LORD in all your dwellings.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 23:2</strong> — Speak unto the children of Israel, and say unto them, [Concerning] the feasts of the LORD, which ye shall proclaim [to be] holy convocations, [even] these [are] my feasts.</p>
+<p><strong>Leviticus 23:4</strong> — ¶ These [are] the feasts of the LORD, [even] holy convocations, which ye shall proclaim in their seasons.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 23:3 (WEB)</strong> — “‘Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, a holy convocation; you shall do no kind of work. It is a Sabbath to Yahweh in all your dwellings.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 23:2</strong> — “Speak to the children of Israel, and tell them, ‘The set feasts of Yahweh, which you shall proclaim to be holy convocations, even these are my set feasts.</p>
+<p><strong>Leviticus 23:4</strong> — “‘These are the set feasts of Yahweh, even holy convocations, which you shall proclaim in their appointed season.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Sabbath of solemn rest
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Foundation of sacred calendar
 ### Chapter Insight
 
 This chapter establishes Israel's sacred feasts and appointed times. The key verse emphasizes worship through remembrance of God's works.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Leviticus 24:22</div>
+::: {.key-verse}
+**Leviticus 24:22 (KJV)**
+:::
 
-<div class="identifier">One law for stranger and native</div>
+::: {.scripture-text}
+> Ye shall have one manner of law, as well for the stranger, as for one of your own country: for I \[am\] the LORD your God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 24:21</strong> — And he that killeth a beast, he shall restore it: and he that killeth a man, he shall be put to death.</p>
+<p><strong>Leviticus 24:23</strong> — ¶ And Moses spake to the children of Israel, that they should bring forth him that had cursed out of the camp, and stone him with stones. And the children of Israel did as the LORD commanded Moses.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 24:22 (WEB)</strong> — You shall have one kind of law for the foreigner as well as the native-born; for I am Yahweh your God.’”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 24:21</strong> — He who kills an animal shall make it good; and he who kills a man shall be put to death.</p>
+<p><strong>Leviticus 24:23</strong> — Moses spoke to the children of Israel; and they brought him who had cursed out of the camp, and stoned him with stones. The children of Israel did as Yahweh commanded Moses.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* One law for stranger and native
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Equality before the law
 ### Chapter Insight
 
 This chapter addresses worship practices and justice within the community. The key verse presents the principle of equal justice and accountability.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Leviticus 25:10</div>
+::: {.key-verse}
+**Leviticus 25:10 (KJV)**
+:::
 
-<div class="identifier">Proclaim liberty throughout the land</div>
+::: {.scripture-text}
+> And ye shall hallow the fiftieth year, and proclaim liberty throughout \[all\] the land unto all the inhabitants thereof: it shall be a jubile unto you; and ye shall return every man unto his possession, and ye shall return every man unto his family.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 25:9</strong> — Then shalt thou cause the trumpet of the jubile to sound on the tenth [day] of the seventh month, in the day of atonement shall ye make the trumpet sound throughout all your land.</p>
+<p><strong>Leviticus 25:11</strong> — A jubile shall that fiftieth year be unto you: ye shall not sow, neither reap that which groweth of itself in it, nor gather [the grapes] in it of thy vine undressed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 25:10 (WEB)</strong> — You shall make the fiftieth year holy, and proclaim liberty throughout the land to all its inhabitants. It shall be a jubilee to you; and each of you shall return to his own property, and each of you shall return to his family.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 25:9</strong> — Then you shall sound the loud trumpet on the tenth day of the seventh month. On the Day of Atonement you shall sound the trumpet throughout all your land.</p>
+<p><strong>Leviticus 25:11</strong> — That fiftieth year shall be a jubilee to you. In it you shall not sow, neither reap that which grows of itself, nor gather from the undressed vines.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Proclaim liberty throughout the land
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Famous Jubilee verse (on the Liberty Bell)
 ### Chapter Insight
 
 This chapter introduces the Sabbath Year and Year of Jubilee. The key verse teaches that the land and people ultimately belong to God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Leviticus 26:12</div>
+::: {.key-verse}
+**Leviticus 26:12 (KJV)**
+:::
 
-<div class="identifier">I will walk among you and be your God</div>
+::: {.scripture-text}
+> And I will walk among you, and will be your God, and ye shall be my people.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 26:11</strong> — And I will set my tabernacle among you: and my soul shall not abhor you.</p>
+<p><strong>Leviticus 26:13</strong> — I [am] the LORD your God, which brought you forth out of the land of Egypt, that ye should not be their bondmen; and I have broken the bands of your yoke, and made you go upright.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 26:12 (WEB)</strong> — I will walk among you, and will be your God, and you will be my people.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 26:11</strong> — I will set my tent among you, and my soul won’t abhor you.</p>
+<p><strong>Leviticus 26:13</strong> — I am Yahweh your God, who brought you out of the land of Egypt, that you should not be their slaves. I have broken the bars of your yoke, and made you walk upright.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will walk among you and be your God
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Covenant blessing climax
 ### Chapter Insight
 
 This chapter presents blessings for obedience and consequences for disobedience. The key verse expresses God's desire to dwell among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Leviticus 27:30</div>
+::: {.key-verse}
+**Leviticus 27:30 (KJV)**
+:::
 
-<div class="identifier">The tithe is the LORD's</div>
+::: {.scripture-text}
+> And all the tithe of the land, \[whether\] of the seed of the land, \[or\] of the fruit of the tree, \[is\] the LORD’s: \[it is\] holy unto the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Leviticus 27:29</strong> — None devoted, which shall be devoted of men, shall be redeemed; [but] shall surely be put to death.</p>
+<p><strong>Leviticus 27:31</strong> — And if a man will at all redeem [ought] of his tithes, he shall add thereto the fifth [part] thereof.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Leviticus 27:30 (WEB)</strong> — “‘All the tithe of the land, whether of the seed of the land or of the fruit of the trees, is Yahweh’s. It is holy to Yahweh.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Leviticus 27:29</strong> — “‘No one devoted to destruction, who shall be devoted from among men, shall be ransomed. He shall surely be put to death.</p>
+<p><strong>Leviticus 27:31</strong> — If a man redeems anything of his tithe, he shall add a fifth part to it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The tithe is the LORD's
 
 ### Why This Verse
 
@@ -440,5 +1169,5 @@ Most cited verse on tithing in the chapter
 ### Chapter Insight
 
 This chapter concludes Leviticus with laws concerning vows and dedications. The key verse emphasizes honoring commitments made to God.
-:::
+::::
 

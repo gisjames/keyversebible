@@ -5,6 +5,13 @@
 - Books: 66 / 66
 - Chapters: 1189 / 1,189
 - Errors: 0
-- Warnings: 0
+- Warnings: 1
 
-No validation issues were found.
+## Scripture datasets
+
+- KJV: 31,102 numbered records across 66 books
+- WEB: 31,103 numbered records across 66 books
+
+## Warnings
+
+- WEB: Acts 8:37 has no verse text in this edition.

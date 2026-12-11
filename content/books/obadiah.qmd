@@ -10,12 +10,39 @@ title: "Obadiah"
 Obadiah announces judgment upon Edom for pride and mistreatment of God's people. The book teaches that God's justice ultimately prevails over arrogant nations.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Obadiah 1:3</div>
+::: {.key-verse}
+**Obadiah 1:3 (KJV)**
+:::
 
-<div class="identifier">The pride of thine heart hath deceived thee</div>
+::: {.scripture-text}
+> ¶ The pride of thine heart hath deceived thee, thou that dwellest in the clefts of the rock, whose habitation \[is\] high; that saith in his heart, Who shall bring me down to the ground?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Obadiah 1:2</strong> — Behold, I have made thee small among the heathen: thou art greatly despised.</p>
+<p><strong>Obadiah 1:4</strong> — Though thou exalt [thyself] as the eagle, and though thou set thy nest among the stars, thence will I bring thee down, saith the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Obadiah 1:3 (WEB)</strong> — The pride of your heart has deceived you, you who dwell in the clefts of the rock, whose habitation is high, who says in his heart, ‘Who will bring me down to the ground?’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Obadiah 1:2</strong> — Behold, I have made you small among the nations. You are greatly despised.</p>
+<p><strong>Obadiah 1:4</strong> — Though you mount on high as the eagle, and though your nest is set among the stars, I will bring you down from there,” says Yahweh.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The pride of thine heart hath deceived thee
 
 ### Why This Verse
 
@@ -24,5 +51,5 @@ Most quoted verse in the book
 ### Chapter Insight
 
 This chapter pronounces judgment against Edom for its pride and mistreatment of Judah while promising the ultimate restoration and victory of God's people. The key verse emphasizes that pride and false security inevitably lead to downfall before God.
-:::
+::::
 

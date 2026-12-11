@@ -10,12 +10,39 @@ title: "1 Samuel"
 1 Samuel records Israel's transition from judges to kings, highlighting the rise of Samuel, Saul, and David. The book teaches that God looks upon the heart and raises leaders according to His purposes.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">1 Samuel 1:27</div>
+::: {.key-verse}
+**1 Samuel 1:27 (KJV)**
+:::
 
-<div class="identifier">For this child I prayed</div>
+::: {.scripture-text}
+> For this child I prayed; and the LORD hath given me my petition which I asked of him:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 1:26</strong> — And she said, Oh my lord, [as] thy soul liveth, my lord, I [am] the woman that stood by thee here, praying unto the LORD.</p>
+<p><strong>1 Samuel 1:28</strong> — Therefore also I have lent him to the LORD; as long as he liveth he shall be lent to the LORD. And he worshipped the LORD there.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 1:27 (WEB)</strong> — I prayed for this child, and Yahweh has given me my petition which I asked of him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 1:26</strong> — She said, “Oh, my lord, as your soul lives, my lord, I am the woman who stood by you here, praying to Yahweh.</p>
+<p><strong>1 Samuel 1:28</strong> — Therefore I have also given him to Yahweh. As long as he lives he is given to Yahweh.” He worshiped Yahweh there.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* For this child I prayed
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Hannah's testimony
 ### Chapter Insight
 
 This chapter records Hannah's prayer and the birth of Samuel. The key verse highlights God's ability to answer prayer and reverse impossible circumstances.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">1 Samuel 2:30</div>
+::: {.key-verse}
+**1 Samuel 2:30 (KJV)**
+:::
 
-<div class="identifier">Them that honor Me I will honor</div>
+::: {.scripture-text}
+> Wherefore the LORD God of Israel saith, I said indeed \[that\] thy house, and the house of thy father, should walk before me for ever: but now the LORD saith, Be it far from me; for them that honour me I will honour, and they that despise me shall be lightly esteemed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 2:29</strong> — Wherefore kick ye at my sacrifice and at mine offering, which I have commanded [in my] habitation; and honourest thy sons above me, to make yourselves fat with the chiefest of all the offerings of Israel my people?</p>
+<p><strong>1 Samuel 2:31</strong> — Behold, the days come, that I will cut off thine arm, and the arm of thy father’s house, that there shall not be an old man in thine house.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 2:30 (WEB)</strong> — Therefore Yahweh, the God of Israel, says, ‘I said indeed that your house and the house of your father should walk before me forever.’ But now Yahweh says, ‘Far be it from me; for those who honor me I will honor, and those who despise me will be cursed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 2:29</strong> — Why do you kick at my sacrifice and at my offering, which I have commanded in my habitation, and honor your sons above me, to make yourselves fat with the best of all the offerings of Israel my people?’</p>
+<p><strong>1 Samuel 2:31</strong> — Behold, the days come that I will cut off your arm and the arm of your father’s house, that there will not be an old man in your house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Them that honor Me I will honor
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Major theological statement
 ### Chapter Insight
 
 This chapter contains Hannah's song and contrasts faithful and corrupt leadership. The key verse reveals God's sovereignty in exalting the humble and humbling the proud.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">1 Samuel 3:10</div>
+::: {.key-verse}
+**1 Samuel 3:10 (KJV)**
+:::
 
-<div class="identifier">Speak, LORD, for thy servant heareth</div>
+::: {.scripture-text}
+> And the LORD came, and stood, and called as at other times, Samuel, Samuel. Then Samuel answered, Speak; for thy servant heareth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 3:9</strong> — Therefore Eli said unto Samuel, Go, lie down: and it shall be, if he call thee, that thou shalt say, Speak, LORD; for thy servant heareth. So Samuel went and lay down in his place.</p>
+<p><strong>1 Samuel 3:11</strong> — ¶ And the LORD said to Samuel, Behold, I will do a thing in Israel, at which both the ears of every one that heareth it shall tingle.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 3:10 (WEB)</strong> — Yahweh came, and stood, and called as at other times, “Samuel! Samuel!” Then Samuel said, “Speak; for your servant hears.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 3:9</strong> — Therefore Eli said to Samuel, “Go, lie down. It shall be, if he calls you, that you shall say, ‘Speak, Yahweh; for your servant hears.’” So Samuel went and lay down in his place.</p>
+<p><strong>1 Samuel 3:11</strong> — Yahweh said to Samuel, “Behold, I will do a thing in Israel at which both the ears of everyone who hears it will tingle.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Speak, LORD, for thy servant heareth
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Samuel's call
 ### Chapter Insight
 
 This chapter recounts God's call of Samuel. The key verse emphasizes the importance of listening and responding to God's voice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">1 Samuel 4:21</div>
+::: {.key-verse}
+**1 Samuel 4:21 (KJV)**
+:::
 
-<div class="identifier">Ichabod</div>
+::: {.scripture-text}
+> And she named the child I-chabod, saying, The glory is departed from Israel: because the ark of God was taken, and because of her father in law and her husband.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 4:20</strong> — And about the time of her death the women that stood by her said unto her, Fear not; for thou hast born a son. But she answered not, neither did she regard [it].</p>
+<p><strong>1 Samuel 4:22</strong> — And she said, The glory is departed from Israel: for the ark of God is taken.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 4:21 (WEB)</strong> — She named the child Ichabod, saying, “The glory has departed from Israel!” because God’s ark was taken, and because of her father-in-law and her husband.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 4:20</strong> — About the time of her death the women who stood by her said to her, “Don’t be afraid, for you have given birth to a son.” But she didn’t answer, neither did she regard it.</p>
+<p><strong>1 Samuel 4:22</strong> — She said, “The glory has departed from Israel; for God’s ark has been taken.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ichabod
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ The glory has departed
 ### Chapter Insight
 
 This chapter records Israel's defeat and the capture of the ark. The key verse demonstrates that God's presence cannot be manipulated through religious symbols.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">1 Samuel 5:3</div>
+::: {.key-verse}
+**1 Samuel 5:3 (KJV)**
+:::
 
-<div class="identifier">Dagon fallen before the ark</div>
+::: {.scripture-text}
+> ¶ And when they of Ashdod arose early on the morrow, behold, Dagon \[was\] fallen upon his face to the earth before the ark of the LORD. And they took Dagon, and set him in his place again.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 5:2</strong> — When the Philistines took the ark of God, they brought it into the house of Dagon, and set it by Dagon.</p>
+<p><strong>1 Samuel 5:4</strong> — And when they arose early on the morrow morning, behold, Dagon [was] fallen upon his face to the ground before the ark of the LORD; and the head of Dagon and both the palms of his hands [were] cut off upon the threshold; only [the stump of] Dagon was left to him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 5:3 (WEB)</strong> — When the people of Ashdod arose early on the next day, behold, Dagon had fallen on his face to the ground before Yahweh’s ark. They took Dagon and set him in his place again.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 5:2</strong> — The Philistines took God’s ark, and brought it into the house of Dagon and set it by Dagon.</p>
+<p><strong>1 Samuel 5:4</strong> — When they arose early on the following morning, behold, Dagon had fallen on his face to the ground before Yahweh’s ark; and the head of Dagon and both the palms of his hands were cut off on the threshold. Only Dagon’s torso was intact.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Dagon fallen before the ark
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Famous demonstration of God's supremacy
 ### Chapter Insight
 
 This chapter shows God's power over the Philistine god Dagon. The key verse reveals God's supremacy over all false gods.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">1 Samuel 6:20</div>
+::: {.key-verse}
+**1 Samuel 6:20 (KJV)**
+:::
 
-<div class="identifier">Who is able to stand before the LORD?</div>
+::: {.scripture-text}
+> And the men of Beth-shemesh said, Who is able to stand before this holy LORD God? and to whom shall he go up from us?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 6:19</strong> — ¶ And he smote the men of Beth-shemesh, because they had looked into the ark of the LORD, even he smote of the people fifty thousand and threescore and ten men: and the people lamented, because the LORD had smitten [many] of the people with a great slaughter.</p>
+<p><strong>1 Samuel 6:21</strong> — ¶ And they sent messengers to the inhabitants of Kirjath-jearim, saying, The Philistines have brought again the ark of the LORD; come ye down, [and] fetch it up to you.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 6:20 (WEB)</strong> — The men of Beth Shemesh said, “Who is able to stand before Yahweh, this holy God? To whom shall he go up from us?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 6:19</strong> — He struck of the men of Beth Shemesh, because they had looked into Yahweh’s ark, he struck fifty thousand seventy of the men. Then the people mourned, because Yahweh had struck the people with a great slaughter.</p>
+<p><strong>1 Samuel 6:21</strong> — They sent messengers to the inhabitants of Kiriath Jearim, saying, “The Philistines have brought back Yahweh’s ark. Come down and bring it up to yourselves.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Who is able to stand before the LORD?
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Response to divine holiness
 ### Chapter Insight
 
 This chapter records the return of the ark to Israel. The key verse highlights God's holiness and the need to approach Him with reverence.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">1 Samuel 7:12</div>
+::: {.key-verse}
+**1 Samuel 7:12 (KJV)**
+:::
 
-<div class="identifier">Ebenezer</div>
+::: {.scripture-text}
+> Then Samuel took a stone, and set \[it\] between Mizpeh and Shen, and called the name of it Eben-ezer, saying, Hitherto hath the LORD helped us.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 7:11</strong> — And the men of Israel went out of Mizpeh, and pursued the Philistines, and smote them, until [they came] under Beth-car.</p>
+<p><strong>1 Samuel 7:13</strong> — ¶ So the Philistines were subdued, and they came no more into the coast of Israel: and the hand of the LORD was against the Philistines all the days of Samuel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 7:12 (WEB)</strong> — Then Samuel took a stone and set it between Mizpah and Shen, and called its name Ebenezer, saying, “Yahweh helped us until now.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 7:11</strong> — The men of Israel went out of Mizpah and pursued the Philistines, and struck them until they came under Beth Kar.</p>
+<p><strong>1 Samuel 7:13</strong> — So the Philistines were subdued, and they stopped coming within the border of Israel. Yahweh’s hand was against the Philistines all the days of Samuel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Ebenezer
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ This chapter records the return of the ark to Israel. The key verse highlights G
 ### Chapter Insight
 
 This chapter describes Israel's repentance and victory at Mizpah. The key verse commemorates God's help and faithfulness through the Ebenezer stone.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">1 Samuel 8:7</div>
+::: {.key-verse}
+**1 Samuel 8:7 (KJV)**
+:::
 
-<div class="identifier">They have rejected Me from reigning over them</div>
+::: {.scripture-text}
+> And the LORD said unto Samuel, Hearken unto the voice of the people in all that they say unto thee: for they have not rejected thee, but they have rejected me, that I should not reign over them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 8:6</strong> — ¶ But the thing displeased Samuel, when they said, Give us a king to judge us. And Samuel prayed unto the LORD.</p>
+<p><strong>1 Samuel 8:8</strong> — According to all the works which they have done since the day that I brought them up out of Egypt even unto this day, wherewith they have forsaken me, and served other gods, so do they also unto thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 8:7 (WEB)</strong> — Yahweh said to Samuel, “Listen to the voice of the people in all that they tell you; for they have not rejected you, but they have rejected me as the king over them.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 8:6</strong> — But the thing displeased Samuel when they said, “Give us a king to judge us.” Samuel prayed to Yahweh.</p>
+<p><strong>1 Samuel 8:8</strong> — According to all the works which they have done since the day that I brought them up out of Egypt even to this day, in that they have forsaken me and served other gods, so they also do to you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They have rejected Me from reigning over them
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Israel demands a king
 ### Chapter Insight
 
 This chapter records Israel's request for a king. The key verse reveals that Israel's demand reflected a rejection of God's kingship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">1 Samuel 9:6</div>
+::: {.key-verse}
+**1 Samuel 9:6 (KJV)**
+:::
 
-<div class="identifier">There is a man of God in this city</div>
+::: {.scripture-text}
+> And he said unto him, Behold now, \[there is\] in this city a man of God, and \[he is\] an honourable man; all that he saith cometh surely to pass: now let us go thither; peradventure he can shew us our way that we should go.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 9:5</strong> — [And] when they were come to the land of Zuph, Saul said to his servant that [was] with him, Come, and let us return; lest my father leave [caring] for the asses, and take thought for us.</p>
+<p><strong>1 Samuel 9:7</strong> — Then said Saul to his servant, But, behold, [if] we go, what shall we bring the man? for the bread is spent in our vessels, and [there is] not a present to bring to the man of God: what have we?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 9:6 (WEB)</strong> — The servant said to him, “Behold now, there is a man of God in this city, and he is a man who is held in honor. All that he says surely happens. Now let’s go there. Perhaps he can tell us which way to go.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 9:5</strong> — When they had come to the land of Zuph, Saul said to his servant who was with him, “Come! Let’s return, lest my father stop caring about the donkeys and be anxious for us.”</p>
+<p><strong>1 Samuel 9:7</strong> — Then Saul said to his servant, “But behold, if we go, what should we bring the man? For the bread is spent in our sacks, and there is not a present to bring to the man of God. What do we have?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is a man of God in this city
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Saul seeks Samuel
 ### Chapter Insight
 
 This chapter introduces Saul and God's preparation of him as king. The key verse demonstrates God's sovereign direction of seemingly ordinary events.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">1 Samuel 10:9</div>
+::: {.key-verse}
+**1 Samuel 10:9 (KJV)**
+:::
 
-<div class="identifier">God gave him another heart</div>
+::: {.scripture-text}
+> ¶ And it was \[so\], that when he had turned his back to go from Samuel, God gave him another heart: and all those signs came to pass that day.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 10:8</strong> — And thou shalt go down before me to Gilgal; and, behold, I will come down unto thee, to offer burnt offerings, [and] to sacrifice sacrifices of peace offerings: seven days shalt thou tarry, till I come to thee, and shew thee what thou shalt do.</p>
+<p><strong>1 Samuel 10:10</strong> — And when they came thither to the hill, behold, a company of prophets met him; and the Spirit of God came upon him, and he prophesied among them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 10:9 (WEB)</strong> — It was so, that when he had turned his back to go from Samuel, God gave him another heart; and all those signs happened that day.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 10:8</strong> — “Go down ahead of me to Gilgal; and behold, I will come down to you to offer burnt offerings and to sacrifice sacrifices of peace offerings. Wait seven days, until I come to you and show you what you are to do.”</p>
+<p><strong>1 Samuel 10:10</strong> — When they came there to the hill, behold, a band of prophets met him; and the Spirit of God came mightily on him, and he prophesied among them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God gave him another heart
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Saul's transformation
 ### Chapter Insight
 
 This chapter records Saul's anointing and public selection as king. The key verse emphasizes that leadership comes from God's appointment.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">1 Samuel 11:13</div>
+::: {.key-verse}
+**1 Samuel 11:13 (KJV)**
+:::
 
-<div class="identifier">The LORD has wrought salvation in Israel</div>
+::: {.scripture-text}
+> And Saul said, There shall not a man be put to death this day: for to day the LORD hath wrought salvation in Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 11:12</strong> — ¶ And the people said unto Samuel, Who [is] he that said, Shall Saul reign over us? bring the men, that we may put them to death.</p>
+<p><strong>1 Samuel 11:14</strong> — Then said Samuel to the people, Come, and let us go to Gilgal, and renew the kingdom there.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 11:13 (WEB)</strong> — Saul said, “No man shall be put to death today; for today Yahweh has rescued Israel.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 11:12</strong> — The people said to Samuel, “Who is he who said, ‘Shall Saul reign over us?’ Bring those men, that we may put them to death!”</p>
+<p><strong>1 Samuel 11:14</strong> — Then Samuel said to the people, “Come! Let’s go to Gilgal, and renew the kingdom there.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD has wrought salvation in Israel
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Saul's early success
 ### Chapter Insight
 
 This chapter recounts Saul's early victory over the Ammonites. The key verse highlights God's deliverance through the king He provided.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">1 Samuel 12:24</div>
+::: {.key-verse}
+**1 Samuel 12:24 (KJV)**
+:::
 
-<div class="identifier">Fear the LORD and serve Him faithfully</div>
+::: {.scripture-text}
+> Only fear the LORD, and serve him in truth with all your heart: for consider how great \[things\] he hath done for you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 12:23</strong> — Moreover as for me, God forbid that I should sin against the LORD in ceasing to pray for you: but I will teach you the good and the right way:</p>
+<p><strong>1 Samuel 12:25</strong> — But if ye shall still do wickedly, ye shall be consumed, both ye and your king.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 12:24 (WEB)</strong> — Only fear Yahweh, and serve him in truth with all your heart; for consider what great things he has done for you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 12:23</strong> — Moreover, as for me, far be it from me that I should sin against Yahweh in ceasing to pray for you; but I will instruct you in the good and the right way.</p>
+<p><strong>1 Samuel 12:25</strong> — But if you keep doing evil, you will be consumed, both you and your king.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Fear the LORD and serve Him faithfully
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Samuel's farewell exhortation
 ### Chapter Insight
 
 This chapter contains Samuel's farewell address. The key verse calls Israel to fear the Lord and serve Him faithfully.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">1 Samuel 13:14</div>
+::: {.key-verse}
+**1 Samuel 13:14 (KJV)**
+:::
 
-<div class="identifier">A man after His own heart</div>
+::: {.scripture-text}
+> But now thy kingdom shall not continue: the LORD hath sought him a man after his own heart, and the LORD hath commanded him \[to be\] captain over his people, because thou hast not kept \[that\] which the LORD commanded thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 13:13</strong> — And Samuel said to Saul, Thou hast done foolishly: thou hast not kept the commandment of the LORD thy God, which he commanded thee: for now would the LORD have established thy kingdom upon Israel for ever.</p>
+<p><strong>1 Samuel 13:15</strong> — And Samuel arose, and gat him up from Gilgal unto Gibeah of Benjamin. And Saul numbered the people [that were] present with him, about six hundred men.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 13:14 (WEB)</strong> — But now your kingdom will not continue. Yahweh has sought for himself a man after his own heart, and Yahweh has appointed him to be prince over his people, because you have not kept that which Yahweh commanded you.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 13:13</strong> — Samuel said to Saul, “You have done foolishly. You have not kept the commandment of Yahweh your God, which he commanded you; for now Yahweh would have established your kingdom on Israel forever.</p>
+<p><strong>1 Samuel 13:15</strong> — Samuel arose, and went from Gilgal to Gibeah of Benjamin. Saul counted the people who were present with him, about six hundred men.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A man after His own heart
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Defining description of David
 ### Chapter Insight
 
 This chapter records Saul's unlawful sacrifice and disobedience. The key verse demonstrates that obedience is more important than expediency.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">1 Samuel 14:6</div>
+::: {.key-verse}
+**1 Samuel 14:6 (KJV)**
+:::
 
-<div class="identifier">Nothing restrains the LORD from saving</div>
+::: {.scripture-text}
+> And Jonathan said to the young man that bare his armour, Come, and let us go over unto the garrison of these uncircumcised: it may be that the LORD will work for us: for \[there is\] no restraint to the LORD to save by many or by few.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 14:5</strong> — The forefront of the one [was] situate northward over against Michmash, and the other southward over against Gibeah.</p>
+<p><strong>1 Samuel 14:7</strong> — And his armourbearer said unto him, Do all that [is] in thine heart: turn thee; behold, I [am] with thee according to thy heart.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 14:6 (WEB)</strong> — Jonathan said to the young man who bore his armor, “Come! Let’s go over to the garrison of these uncircumcised. It may be that Yahweh will work for us, for there is no restraint on Yahweh to save by many or by few.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 14:5</strong> — The one crag rose up on the north in front of Michmash, and the other on the south in front of Geba.</p>
+<p><strong>1 Samuel 14:7</strong> — His armor bearer said to him, “Do all that is in your heart. Go, and behold, I am with you according to your heart.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Nothing restrains the LORD from saving
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Jonathan's faith
 ### Chapter Insight
 
 This chapter recounts Jonathan's faith-driven victory over the Philistines. The key verse teaches that God can save regardless of human resources.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">1 Samuel 15:22</div>
+::: {.key-verse}
+**1 Samuel 15:22 (KJV)**
+:::
 
-<div class="identifier">To obey is better than sacrifice</div>
+::: {.scripture-text}
+> And Samuel said, Hath the LORD \[as great\] delight in burnt offerings and sacrifices, as in obeying the voice of the LORD? Behold, to obey \[is\] better than sacrifice, \[and\] to hearken than the fat of rams.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 15:21</strong> — But the people took of the spoil, sheep and oxen, the chief of the things which should have been utterly destroyed, to sacrifice unto the LORD thy God in Gilgal.</p>
+<p><strong>1 Samuel 15:23</strong> — For rebellion [is as] the sin of witchcraft, and stubbornness [is as] iniquity and idolatry. Because thou hast rejected the word of the LORD, he hath also rejected thee from [being] king.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 15:22 (WEB)</strong> — Samuel said, “Has Yahweh as great delight in burnt offerings and sacrifices, as in obeying Yahweh’s voice? Behold, to obey is better than sacrifice, and to listen than the fat of rams.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 15:21</strong> — But the people took of the plunder, sheep and cattle, the best of the devoted things, to sacrifice to Yahweh your God in Gilgal.”</p>
+<p><strong>1 Samuel 15:23</strong> — For rebellion is as the sin of witchcraft, and stubbornness is as idolatry and teraphim. Because you have rejected Yahweh’s word, he has also rejected you from being king.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* To obey is better than sacrifice
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ One of the most quoted verses in Samuel
 ### Chapter Insight
 
 This chapter records Saul's rejection as king. The key verse emphasizes that obedience is better than sacrifice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">1 Samuel 16:7</div>
+::: {.key-verse}
+**1 Samuel 16:7 (KJV)**
+:::
 
-<div class="identifier">Man looks on the outward appearance</div>
+::: {.scripture-text}
+> But the LORD said unto Samuel, Look not on his countenance, or on the height of his stature; because I have refused him: for \[the Lord seeth\] not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 16:6</strong> — ¶ And it came to pass, when they were come, that he looked on Eliab, and said, Surely the LORD’s anointed [is] before him.</p>
+<p><strong>1 Samuel 16:8</strong> — Then Jesse called Abinadab, and made him pass before Samuel. And he said, Neither hath the LORD chosen this.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 16:7 (WEB)</strong> — But Yahweh said to Samuel, “Don’t look on his face, or on the height of his stature, because I have rejected him; for I don’t see as man sees. For man looks at the outward appearance, but Yahweh looks at the heart.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 16:6</strong> — When they had come, he looked at Eliab, and said, “Surely Yahweh’s anointed is before him.”</p>
+<p><strong>1 Samuel 16:8</strong> — Then Jesse called Abinadab, and made him pass before Samuel. He said, “Yahweh has not chosen this one, either.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Man looks on the outward appearance
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ God chooses David
 ### Chapter Insight
 
 This chapter describes David's anointing. The key verse reveals that God looks at the heart rather than outward appearance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">1 Samuel 17:45</div>
+::: {.key-verse}
+**1 Samuel 17:45 (KJV)**
+:::
 
-<div class="identifier">I come in the name of the LORD</div>
+::: {.scripture-text}
+> Then said David to the Philistine, Thou comest to me with a sword, and with a spear, and with a shield: but I come to thee in the name of the LORD of hosts, the God of the armies of Israel, whom thou hast defied.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 17:44</strong> — And the Philistine said to David, Come to me, and I will give thy flesh unto the fowls of the air, and to the beasts of the field.</p>
+<p><strong>1 Samuel 17:46</strong> — This day will the LORD deliver thee into mine hand; and I will smite thee, and take thine head from thee; and I will give the carcases of the host of the Philistines this day unto the fowls of the air, and to the wild beasts of the earth; that all the earth may know that there is a God in Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 17:45 (WEB)</strong> — Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 17:44</strong> — The Philistine said to David, “Come to me, and I will give your flesh to the birds of the sky and to the animals of the field.”</p>
+<p><strong>1 Samuel 17:46</strong> — Today, Yahweh will deliver you into my hand. I will strike you and take your head from off you. I will give the dead bodies of the army of the Philistines today to the birds of the sky and to the wild animals of the earth, that all the earth may know that there is a God in Israel,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I come in the name of the LORD
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ David before Goliath
 ### Chapter Insight
 
 This chapter records David's victory over Goliath. The key verse highlights faith in God's power rather than confidence in human strength.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">1 Samuel 18:1</div>
+::: {.key-verse}
+**1 Samuel 18:1 (KJV)**
+:::
 
-<div class="identifier">The soul of Jonathan was knit to David</div>
+::: {.scripture-text}
+> And it came to pass, when he had made an end of speaking unto Saul, that the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 17:58</strong> — And Saul said to him, Whose son [art] thou, [thou] young man? And David answered, I [am] the son of thy servant Jesse the Beth-lehemite.</p>
+<p><strong>1 Samuel 18:2</strong> — And Saul took him that day, and would let him go no more home to his father’s house.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 18:1 (WEB)</strong> — When he had finished speaking to Saul, the soul of Jonathan was knit with the soul of David, and Jonathan loved him as his own soul.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 17:58</strong> — Saul said to him, “Whose son are you, you young man?” David answered, “I am the son of your servant Jesse the Bethlehemite.”</p>
+<p><strong>1 Samuel 18:2</strong> — Saul took him that day, and wouldn’t let him go home to his father’s house any more.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The soul of Jonathan was knit to David
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Famous friendship passage
 ### Chapter Insight
 
 This chapter describes David's rise and Saul's growing jealousy. The key verse shows how God's favor distinguished David.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">1 Samuel 19:23</div>
+::: {.key-verse}
+**1 Samuel 19:23 (KJV)**
+:::
 
-<div class="identifier">The Spirit of God came upon him</div>
+::: {.scripture-text}
+> And he went thither to Naioth in Ramah: and the Spirit of God was upon him also, and he went on, and prophesied, until he came to Naioth in Ramah.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 19:22</strong> — Then went he also to Ramah, and came to a great well that [is] in Sechu: and he asked and said, Where [are] Samuel and David? And [one] said, Behold, [they be] at Naioth in Ramah.</p>
+<p><strong>1 Samuel 19:24</strong> — And he stripped off his clothes also, and prophesied before Samuel in like manner, and lay down naked all that day and all that night. Wherefore they say, [Is] Saul also among the prophets?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 19:23 (WEB)</strong> — He went there to Naioth in Ramah. Then God’s Spirit came on him also, and he went on, and prophesied, until he came to Naioth in Ramah.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 19:22</strong> — Then he also went to Ramah, and came to the great well that is in Secu: and he asked, “Where are Samuel and David?” One said, “Behold, they are at Naioth in Ramah.”</p>
+<p><strong>1 Samuel 19:24</strong> — He also stripped off his clothes. He also prophesied before Samuel and lay down naked all that day and all that night. Therefore they say, “Is Saul also among the prophets?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The Spirit of God came upon him
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Saul among the prophets again
 ### Chapter Insight
 
 This chapter records Saul's increasing attempts to kill David. The key verse demonstrates God's protection of His chosen servant.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">1 Samuel 20:42</div>
+::: {.key-verse}
+**1 Samuel 20:42 (KJV)**
+:::
 
-<div class="identifier">The LORD be between me and thee</div>
+::: {.scripture-text}
+> And Jonathan said to David, Go in peace, forasmuch as we have sworn both of us in the name of the LORD, saying, The LORD be between me and thee, and between my seed and thy seed for ever. And he arose and departed: and Jonathan went into the city.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 20:41</strong> — ¶ [And] as soon as the lad was gone, David arose out of [a place] toward the south, and fell on his face to the ground, and bowed himself three times: and they kissed one another, and wept one with another, until David exceeded.</p>
+<p><strong>1 Samuel 21:1</strong> — Then came David to Nob to Ahimelech the priest: and Ahimelech was afraid at the meeting of David, and said unto him, Why [art] thou alone, and no man with thee?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 20:42 (WEB)</strong> — Jonathan said to David, “Go in peace, because we have both sworn in Yahweh’s name, saying, ‘Yahweh is between me and you, and between my offspring and your offspring, forever.’” He arose and departed; and Jonathan went into the city.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 20:41</strong> — As soon as the boy was gone, David arose out of the south, and fell on his face to the ground, and bowed himself three times. They kissed one another and wept with one another, and David wept the most.</p>
+<p><strong>1 Samuel 21:1</strong> — Then David came to Nob to Ahimelech the priest. Ahimelech came to meet David trembling, and said to him, “Why are you alone, and no man with you?”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD be between me and thee
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ David and Jonathan covenant
 ### Chapter Insight
 
 This chapter highlights the covenant friendship between David and Jonathan. The key verse emphasizes loyalty, love, and faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">1 Samuel 21:9</div>
+::: {.key-verse}
+**1 Samuel 21:9 (KJV)**
+:::
 
-<div class="identifier">There is none like that</div>
+::: {.scripture-text}
+> And the priest said, The sword of Goliath the Philistine, whom thou slewest in the valley of Elah, behold, it \[is here\] wrapped in a cloth behind the ephod: if thou wilt take that, take \[it:\] for \[there is\] no other save that here. And David said, \[There is\] none like that; give it me.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 21:8</strong> — ¶ And David said unto Ahimelech, And is there not here under thine hand spear or sword? for I have neither brought my sword nor my weapons with me, because the king’s business required haste.</p>
+<p><strong>1 Samuel 21:10</strong> — ¶ And David arose, and fled that day for fear of Saul, and went to Achish the king of Gath.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 21:9 (WEB)</strong> — The priest said, “Behold, the sword of Goliath the Philistine, whom you killed in the valley of Elah, is here wrapped in a cloth behind the ephod. If you would like to take that, take it, for there is no other except that here.” David said, “There is none like that. Give it to me.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 21:8</strong> — David said to Ahimelech, “Isn’t there here under your hand spear or sword? For I haven’t brought my sword or my weapons with me, because the king’s business required haste.”</p>
+<p><strong>1 Samuel 21:10</strong> — David arose and fled that day for fear of Saul, and went to Achish the king of Gath.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* There is none like that
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Goliath's sword
 ### Chapter Insight
 
 This chapter records David's flight from Saul. The key verse demonstrates God's provision during seasons of hardship.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">1 Samuel 22:2</div>
+::: {.key-verse}
+**1 Samuel 22:2 (KJV)**
+:::
 
-<div class="identifier">Everyone in distress gathered to him</div>
+::: {.scripture-text}
+> And every one \[that was\] in distress, and every one that \[was\] in debt, and every one \[that was\] discontented, gathered themselves unto him; and he became a captain over them: and there were with him about four hundred men.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 22:1</strong> — David therefore departed thence, and escaped to the cave Adullam: and when his brethren and all his father’s house heard [it], they went down thither to him.</p>
+<p><strong>1 Samuel 22:3</strong> — ¶ And David went thence to Mizpeh of Moab: and he said unto the king of Moab, Let my father and my mother, I pray thee, come forth, [and be] with you, till I know what God will do for me.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 22:2 (WEB)</strong> — Everyone who was in distress, everyone who was in debt, and everyone who was discontented gathered themselves to him; and he became captain over them. There were with him about four hundred men.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 22:1</strong> — David therefore departed from there and escaped to Adullam’s cave. When his brothers and all his father’s house heard it, they went down there to him.</p>
+<p><strong>1 Samuel 22:3</strong> — David went from there to Mizpeh of Moab; and he said to the king of Moab, “Please let my father and my mother come out to you, until I know what God will do for me.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Everyone in distress gathered to him
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Beginning of David's mighty men
 ### Chapter Insight
 
 This chapter recounts Saul's massacre of the priests. The key verse illustrates the tragic consequences of unchecked jealousy and rebellion.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">1 Samuel 23:16</div>
+::: {.key-verse}
+**1 Samuel 23:16 (KJV)**
+:::
 
-<div class="identifier">Jonathan strengthened his hand in God</div>
+::: {.scripture-text}
+> ¶ And Jonathan Saul’s son arose, and went to David into the wood, and strengthened his hand in God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 23:15</strong> — And David saw that Saul was come out to seek his life: and David [was] in the wilderness of Ziph in a wood.</p>
+<p><strong>1 Samuel 23:17</strong> — And he said unto him, Fear not: for the hand of Saul my father shall not find thee; and thou shalt be king over Israel, and I shall be next unto thee; and that also Saul my father knoweth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 23:16 (WEB)</strong> — Jonathan, Saul’s son, arose and went to David into the woods, and strengthened his hand in God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 23:15</strong> — David saw that Saul had come out to seek his life. David was in the wilderness of Ziph in the woods.</p>
+<p><strong>1 Samuel 23:17</strong> — He said to him, “Don’t be afraid, for the hand of Saul my father won’t find you; and you will be king over Israel, and I will be next to you; and Saul my father knows that also.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Jonathan strengthened his hand in God
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Encouragement in adversity
 ### Chapter Insight
 
 This chapter records David's protection of Keilah and continued flight. The key verse emphasizes seeking God's guidance in difficult decisions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">1 Samuel 24:6</div>
+::: {.key-verse}
+**1 Samuel 24:6 (KJV)**
+:::
 
-<div class="identifier">I will not stretch forth my hand</div>
+::: {.scripture-text}
+> And he said unto his men, The LORD forbid that I should do this thing unto my master, the LORD’s anointed, to stretch forth mine hand against him, seeing he \[is\] the anointed of the LORD.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 24:5</strong> — And it came to pass afterward, that David’s heart smote him, because he had cut off Saul’s skirt.</p>
+<p><strong>1 Samuel 24:7</strong> — So David stayed his servants with these words, and suffered them not to rise against Saul. But Saul rose up out of the cave, and went on [his] way.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 24:6 (WEB)</strong> — He said to his men, “Yahweh forbid that I should do this thing to my lord, Yahweh’s anointed, to stretch out my hand against him, since he is Yahweh’s anointed.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 24:5</strong> — Afterward, David’s heart struck him because he had cut off Saul’s skirt.</p>
+<p><strong>1 Samuel 24:7</strong> — So David checked his men with these words, and didn’t allow them to rise against Saul. Saul rose up out of the cave, and went on his way.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I will not stretch forth my hand
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ David spares Saul
 ### Chapter Insight
 
 This chapter recounts David sparing Saul's life. The key verse demonstrates respect for God's authority despite personal injustice.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">1 Samuel 25:32</div>
+::: {.key-verse}
+**1 Samuel 25:32 (KJV)**
+:::
 
-<div class="identifier">Blessed be the LORD who sent thee</div>
+::: {.scripture-text}
+> ¶ And David said to Abigail, Blessed \[be\] the LORD God of Israel, which sent thee this day to meet me:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 25:31</strong> — That this shall be no grief unto thee, nor offence of heart unto my lord, either that thou hast shed blood causeless, or that my lord hath avenged himself: but when the LORD shall have dealt well with my lord, then remember thine handmaid.</p>
+<p><strong>1 Samuel 25:33</strong> — And blessed [be] thy advice, and blessed [be] thou, which hast kept me this day from coming to [shed] blood, and from avenging myself with mine own hand.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 25:32 (WEB)</strong> — David said to Abigail, “Blessed is Yahweh, the God of Israel, who sent you today to meet me!</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 25:31</strong> — that this shall be no grief to you, nor offense of heart to my lord, either that you have shed blood without cause, or that my lord has avenged himself. When Yahweh has dealt well with my lord, then remember your servant.”</p>
+<p><strong>1 Samuel 25:33</strong> — Blessed is your discretion, and blessed are you, who have kept me today from blood guiltiness, and from avenging myself with my own hand.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blessed be the LORD who sent thee
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Abigail's wisdom
 ### Chapter Insight
 
 This chapter records David, Nabal, and Abigail. The key verse highlights wisdom and restraint in preventing needless vengeance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">1 Samuel 26:23</div>
+::: {.key-verse}
+**1 Samuel 26:23 (KJV)**
+:::
 
-<div class="identifier">The LORD renders to every man</div>
+::: {.scripture-text}
+> The LORD render to every man his righteousness and his faithfulness: for the LORD delivered thee into \[my\] hand to day, but I would not stretch forth mine hand against the LORD’s anointed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 26:22</strong> — And David answered and said, Behold the king’s spear! and let one of the young men come over and fetch it.</p>
+<p><strong>1 Samuel 26:24</strong> — And, behold, as thy life was much set by this day in mine eyes, so let my life be much set by in the eyes of the LORD, and let him deliver me out of all tribulation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 26:23 (WEB)</strong> — Yahweh will give to every man his righteousness and his faithfulness; because Yahweh delivered you into my hand today, and I wouldn’t stretch out my hand against Yahweh’s anointed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 26:22</strong> — David answered, “Behold the spear, O king! Let one of the young men come over and get it.</p>
+<p><strong>1 Samuel 26:24</strong> — Behold, as your life was respected today in my eyes, so let my life be respected in Yahweh’s eyes, and let him deliver me out of all oppression.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD renders to every man
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ David's integrity
 ### Chapter Insight
 
 This chapter again shows David sparing Saul. The key verse reinforces David's trust in God rather than taking matters into his own hands.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">1 Samuel 27:1</div>
+::: {.key-verse}
+**1 Samuel 27:1 (KJV)**
+:::
 
-<div class="identifier">David said in his heart</div>
+::: {.scripture-text}
+> And David said in his heart, I shall now perish one day by the hand of Saul: \[there is\] nothing better for me than that I should speedily escape into the land of the Philistines; and Saul shall despair of me, to seek me any more in any coast of Israel: so shall I escape out of his hand.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 26:25</strong> — Then Saul said to David, Blessed [be] thou, my son David: thou shalt both do great [things], and also shalt still prevail. So David went on his way, and Saul returned to his place.</p>
+<p><strong>1 Samuel 27:2</strong> — And David arose, and he passed over with the six hundred men that [were] with him unto Achish, the son of Maoch, king of Gath.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 27:1 (WEB)</strong> — David said in his heart, “I will now perish one day by the hand of Saul. There is nothing better for me than that I should escape into the land of the Philistines; and Saul will despair of me, to seek me any more in all the borders of Israel. So I will escape out of his hand.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 26:25</strong> — Then Saul said to David, “You are blessed, my son David. You will both do mightily, and will surely prevail.” So David went his way, and Saul returned to his place.</p>
+<p><strong>1 Samuel 27:2</strong> — David arose and passed over, he and the six hundred men who were with him, to Achish the son of Maoch, king of Gath.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David said in his heart
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Turning point toward Philistine refuge
 ### Chapter Insight
 
 This chapter records David's refuge among the Philistines. The key verse reveals the complexity of living by faith during uncertainty.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">1 Samuel 28:15</div>
+::: {.key-verse}
+**1 Samuel 28:15 (KJV)**
+:::
 
-<div class="identifier">Why hast thou disturbed me?</div>
+::: {.scripture-text}
+> ¶ And Samuel said to Saul, Why hast thou disquieted me, to bring me up? And Saul answered, I am sore distressed; for the Philistines make war against me, and God is departed from me, and answereth me no more, neither by prophets, nor by dreams: therefore I have called thee, that thou mayest make known unto me what I shall do.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 28:14</strong> — And he said unto her, What form [is] he of? And she said, An old man cometh up; and he [is] covered with a mantle. And Saul perceived that it [was] Samuel, and he stooped with [his] face to the ground, and bowed himself.</p>
+<p><strong>1 Samuel 28:16</strong> — Then said Samuel, Wherefore then dost thou ask of me, seeing the LORD is departed from thee, and is become thine enemy?</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 28:15 (WEB)</strong> — Samuel said to Saul, “Why have you disturbed me, to bring me up?” Saul answered, “I am very distressed; for the Philistines make war against me, and God has departed from me, and answers me no more, by prophets, or by dreams. Therefore I have called you, that you may make known to me what I shall do.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 28:14</strong> — He said to her, “What does he look like?” She said, “An old man comes up. He is covered with a robe.” Saul perceived that it was Samuel, and he bowed with his face to the ground, and showed respect.</p>
+<p><strong>1 Samuel 28:16</strong> — Samuel said, “Why then do you ask me, since Yahweh has departed from you and has become your adversary?</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Why hast thou disturbed me?
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Samuel and Saul at Endor
 ### Chapter Insight
 
 This chapter recounts Saul's visit to the medium of Endor. The key verse demonstrates the despair that results from rejecting God's guidance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">1 Samuel 29:6</div>
+::: {.key-verse}
+**1 Samuel 29:6 (KJV)**
+:::
 
-<div class="identifier">As the LORD liveth, thou hast been upright</div>
+::: {.scripture-text}
+> ¶ Then Achish called David, and said unto him, Surely, \[as\] the LORD liveth, thou hast been upright, and thy going out and thy coming in with me in the host \[is\] good in my sight: for I have not found evil in thee since the day of thy coming unto me unto this day: nevertheless the lords favour thee not.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 29:5</strong> — [Is] not this David, of whom they sang one to another in dances, saying, Saul slew his thousands, and David his ten thousands?</p>
+<p><strong>1 Samuel 29:7</strong> — Wherefore now return, and go in peace, that thou displease not the lords of the Philistines.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 29:6 (WEB)</strong> — Then Achish called David and said to him, “As Yahweh lives, you have been upright, and your going out and your coming in with me in the army is good in my sight; for I have not found evil in you since the day of your coming to me to this day. Nevertheless, the lords don’t favor you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 29:5</strong> — Isn’t this David, of whom people sang to one another in dances, saying, ‘Saul has slain his thousands, and David his ten thousands’?”</p>
+<p><strong>1 Samuel 29:7</strong> — Therefore now return, and go in peace, that you not displease the lords of the Philistines.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* As the LORD liveth, thou hast been upright
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Philistine assessment of David
 ### Chapter Insight
 
 This chapter records David's dismissal from the Philistine army. The key verse reveals God's providential protection from compromise.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">1 Samuel 30:6</div>
+::: {.key-verse}
+**1 Samuel 30:6 (KJV)**
+:::
 
-<div class="identifier">David encouraged himself in the LORD</div>
+::: {.scripture-text}
+> And David was greatly distressed; for the people spake of stoning him, because the soul of all the people was grieved, every man for his sons and for his daughters: but David encouraged himself in the LORD his God.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 30:5</strong> — And David’s two wives were taken captives, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.</p>
+<p><strong>1 Samuel 30:7</strong> — And David said to Abiathar the priest, Ahimelech’s son, I pray thee, bring me hither the ephod. And Abiathar brought thither the ephod to David.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 30:6 (WEB)</strong> — David was greatly distressed, for the people spoke of stoning him, because the souls of all the people were grieved, every man for his sons and for his daughters; but David strengthened himself in Yahweh his God.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 30:5</strong> — David’s two wives were taken captive, Ahinoam the Jezreelitess, and Abigail the wife of Nabal the Carmelite.</p>
+<p><strong>1 Samuel 30:7</strong> — David said to Abiathar the priest, the son of Ahimelech, “Please bring the ephod here to me.” Abiathar brought the ephod to David.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* David encouraged himself in the LORD
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Widely quoted encouragement verse
 ### Chapter Insight
 
 This chapter describes David's victory after the attack on Ziklag. The key verse emphasizes finding strength in the Lord during crisis.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">1 Samuel 31:4</div>
+::: {.key-verse}
+**1 Samuel 31:4 (KJV)**
+:::
 
-<div class="identifier">Saul fell upon his sword</div>
+::: {.scripture-text}
+> Then said Saul unto his armourbearer, Draw thy sword, and thrust me through therewith; lest these uncircumcised come and thrust me through, and abuse me. But his armourbearer would not; for he was sore afraid. Therefore Saul took a sword, and fell upon it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>1 Samuel 31:3</strong> — And the battle went sore against Saul, and the archers hit him; and he was sore wounded of the archers.</p>
+<p><strong>1 Samuel 31:5</strong> — And when his armourbearer saw that Saul was dead, he fell likewise upon his sword, and died with him.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>1 Samuel 31:4 (WEB)</strong> — Then Saul said to his armor bearer, “Draw your sword, and thrust me through with it, lest these uncircumcised come and thrust me through and abuse me!” But his armor bearer would not, for he was terrified. Therefore Saul took his sword and fell on it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>1 Samuel 31:3</strong> — The battle went hard against Saul, and the archers overtook him; and he was greatly distressed by reason of the archers.</p>
+<p><strong>1 Samuel 31:5</strong> — When his armor bearer saw that Saul was dead, he likewise fell on his sword, and died with him.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Saul fell upon his sword
 
 ### Why This Verse
 
@@ -504,5 +1341,5 @@ Death of Saul
 ### Chapter Insight
 
 This chapter records Saul's death. The key verse marks the tragic conclusion of a king who repeatedly rejected God's authority.
-:::
+::::
 

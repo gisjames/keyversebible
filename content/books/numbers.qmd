@@ -10,12 +10,39 @@ title: "Numbers"
 Numbers chronicles Israel's journey from Sinai to the edge of the Promised Land, highlighting both God's faithfulness and Israel's repeated struggles with unbelief. The central lesson is that God's promises are sure, but entering into them requires trust and obedience.
 :::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 1
 
-<div class="key-verse">Numbers 1:3</div>
+::: {.key-verse}
+**Numbers 1:3 (KJV)**
+:::
 
-<div class="identifier">Twenty years old and upward</div>
+::: {.scripture-text}
+> From twenty years old and upward, all that are able to go forth to war in Israel: thou and Aaron shall number them by their armies.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 1:2</strong> — Take ye the sum of all the congregation of the children of Israel, after their families, by the house of their fathers, with the number of [their] names, every male by their polls;</p>
+<p><strong>Numbers 1:4</strong> — And with you there shall be a man of every tribe; every one head of the house of his fathers.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 1:3 (WEB)</strong> — from twenty years old and upward, all who are able to go out to war in Israel. You and Aaron shall count them by their divisions.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 1:2</strong> — “Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one,</p>
+<p><strong>Numbers 1:4</strong> — With you there shall be a man of every tribe, each one head of his fathers’ house.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Twenty years old and upward
 
 ### Why This Verse
 
@@ -24,14 +51,41 @@ Defines the census purpose
 ### Chapter Insight
 
 This chapter records the census of Israel's fighting men. The key verse emphasizes God's organization of His people for service and responsibility.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 2
 
-<div class="key-verse">Numbers 2:2</div>
+::: {.key-verse}
+**Numbers 2:2 (KJV)**
+:::
 
-<div class="identifier">Every man by his own standard</div>
+::: {.scripture-text}
+> Every man of the children of Israel shall pitch by his own standard, with the ensign of their father’s house: far off about the tabernacle of the congregation shall they pitch.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 2:1</strong> — And the LORD spake unto Moses and unto Aaron, saying,</p>
+<p><strong>Numbers 2:3</strong> — And on the east side toward the rising of the sun shall they of the standard of the camp of Judah pitch throughout their armies: and Nahshon the son of Amminadab [shall be] captain of the children of Judah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 2:2 (WEB)</strong> — “The children of Israel shall encamp every man by his own standard, with the banners of their fathers’ houses. They shall encamp around the Tent of Meeting at a distance from it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 2:1</strong> — Yahweh spoke to Moses and to Aaron, saying,</p>
+<p><strong>Numbers 2:3</strong> — “Those who encamp on the east side toward the sunrise shall be of the standard of the camp of Judah, according to their divisions. The prince of the children of Judah shall be Nahshon the son of Amminadab.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Every man by his own standard
 
 ### Why This Verse
 
@@ -40,14 +94,41 @@ Organization of Israel's camp
 ### Chapter Insight
 
 This chapter arranges the tribes around the Tabernacle. The key verse highlights God's order and central presence among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 3
 
-<div class="key-verse">Numbers 3:12</div>
+::: {.key-verse}
+**Numbers 3:12 (KJV)**
+:::
 
-<div class="identifier">I have taken the Levites</div>
+::: {.scripture-text}
+> And I, behold, I have taken the Levites from among the children of Israel instead of all the firstborn that openeth the matrix among the children of Israel: therefore the Levites shall be mine;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 3:11</strong> — And the LORD spake unto Moses, saying,</p>
+<p><strong>Numbers 3:13</strong> — Because all the firstborn [are] mine; [for] on the day that I smote all the firstborn in the land of Egypt I hallowed unto me all the firstborn in Israel, both man and beast: mine shall they be: I [am] the LORD.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 3:12 (WEB)</strong> — “Behold, I have taken the Levites from among the children of Israel instead of all the firstborn who open the womb among the children of Israel; and the Levites shall be mine,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 3:11</strong> — Yahweh spoke to Moses, saying,</p>
+<p><strong>Numbers 3:13</strong> — for all the firstborn are mine. On the day that I struck down all the firstborn in the land of Egypt I made holy to me all the firstborn in Israel, both man and animal. They shall be mine. I am Yahweh.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I have taken the Levites
 
 ### Why This Verse
 
@@ -56,14 +137,41 @@ Establishes Levitical service
 ### Chapter Insight
 
 This chapter establishes the Levites' role in serving the Tabernacle. The key verse emphasizes substitution and dedication to God's service.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 4
 
-<div class="key-verse">Numbers 4:15</div>
+::: {.key-verse}
+**Numbers 4:15 (KJV)**
+:::
 
-<div class="identifier">They shall not touch any holy thing</div>
+::: {.scripture-text}
+> And when Aaron and his sons have made an end of covering the sanctuary, and all the vessels of the sanctuary, as the camp is to set forward; after that, the sons of Kohath shall come to bear \[it:\] but they shall not touch \[any\] holy thing, lest they die. These \[things are\] the burden of the sons of Kohath in the tabernacle of the congregation.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 4:14</strong> — And they shall put upon it all the vessels thereof, wherewith they minister about it, [even] the censers, the fleshhooks, and the shovels, and the basons, all the vessels of the altar; and they shall spread upon it a covering of badgers’ skins, and put to the staves of it.</p>
+<p><strong>Numbers 4:16</strong> — ¶ And to the office of Eleazar the son of Aaron the priest [pertaineth] the oil for the light, and the sweet incense, and the daily meat offering, and the anointing oil, [and] the oversight of all the tabernacle, and of all that therein [is], in the sanctuary, and in the vessels thereof.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 4:15 (WEB)</strong> — “When Aaron and his sons have finished covering the sanctuary and all the furniture of the sanctuary, as the camp moves forward; after that, the sons of Kohath shall come to carry it; but they shall not touch the sanctuary, lest they die. The sons of Kohath shall carry these things belonging to the Tent of Meeting.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 4:14</strong> — They shall put on it all its vessels with which they minister about it, the fire pans, the meat hooks, the shovels, and the basins—all the vessels of the altar; and they shall spread on it a covering of sealskin, and put in its poles.</p>
+<p><strong>Numbers 4:16</strong> — “The duty of Eleazar the son of Aaron the priest shall be the oil for the light, the sweet incense, the continual meal offering, and the anointing oil, the requirements of all the tabernacle, and of all that is in it, the sanctuary, and its furnishings.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* They shall not touch any holy thing
 
 ### Why This Verse
 
@@ -72,14 +180,41 @@ Reverence for holy objects
 ### Chapter Insight
 
 This chapter assigns specific duties to the Levitical families. The key verse demonstrates that every servant has a God-appointed responsibility.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 5
 
-<div class="key-verse">Numbers 5:6</div>
+::: {.key-verse}
+**Numbers 5:6 (KJV)**
+:::
 
-<div class="identifier">When a man or woman commits a sin</div>
+::: {.scripture-text}
+> Speak unto the children of Israel, When a man or woman shall commit any sin that men commit, to do a trespass against the LORD, and that person be guilty;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 5:5</strong> — ¶ And the LORD spake unto Moses, saying,</p>
+<p><strong>Numbers 5:7</strong> — Then they shall confess their sin which they have done: and he shall recompense his trespass with the principal thereof, and add unto it the fifth [part] thereof, and give [it] unto [him] against whom he hath trespassed.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 5:6 (WEB)</strong> — “Speak to the children of Israel: ‘When a man or woman commits any sin that men commit, so as to trespass against Yahweh, and that soul is guilty,</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 5:5</strong> — Yahweh spoke to Moses, saying,</p>
+<p><strong>Numbers 5:7</strong> — then he shall confess his sin which he has done; and he shall make restitution for his guilt in full, add to it the fifth part of it, and give it to him in respect of whom he has been guilty.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* When a man or woman commits a sin
 
 ### Why This Verse
 
@@ -88,14 +223,41 @@ Confession and restitution principle
 ### Chapter Insight
 
 This chapter addresses purity, restitution, and faithfulness within the camp. The key verse reflects God's concern for holiness among His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 6
 
-<div class="key-verse">Numbers 6:24</div>
+::: {.key-verse}
+**Numbers 6:24 (KJV)**
+:::
 
-<div class="identifier">The LORD bless thee and keep thee</div>
+::: {.scripture-text}
+> The LORD bless thee, and keep thee:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 6:23</strong> — Speak unto Aaron and unto his sons, saying, On this wise ye shall bless the children of Israel, saying unto them,</p>
+<p><strong>Numbers 6:25</strong> — The LORD make his face shine upon thee, and be gracious unto thee:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 6:24 (WEB)</strong> — ‘Yahweh bless you, and keep you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 6:23</strong> — “Speak to Aaron and to his sons, saying, ‘This is how you shall bless the children of Israel.’ You shall tell them,</p>
+<p><strong>Numbers 6:25</strong> — Yahweh make his face to shine on you, and be gracious to you.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD bless thee and keep thee
 
 ### Why This Verse
 
@@ -104,14 +266,41 @@ Beginning of the Aaronic blessing
 ### Chapter Insight
 
 This chapter introduces the Nazirite vow and priestly blessing. The key verse expresses God's desire to bless and keep His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 7
 
-<div class="key-verse">Numbers 7:89</div>
+::: {.key-verse}
+**Numbers 7:89 (KJV)**
+:::
 
-<div class="identifier">He heard the voice speaking unto him</div>
+::: {.scripture-text}
+> And when Moses was gone into the tabernacle of the congregation to speak with him, then he heard the voice of one speaking unto him from off the mercy seat that \[was\] upon the ark of testimony, from between the two cherubims: and he spake unto him.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 7:88</strong> — And all the oxen for the sacrifice of the peace offerings [were] twenty and four bullocks, the rams sixty, the he goats sixty, the lambs of the first year sixty. This [was] the dedication of the altar, after that it was anointed.</p>
+<p><strong>Numbers 8:1</strong> — And the LORD spake unto Moses, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 7:89 (WEB)</strong> — When Moses went into the Tent of Meeting to speak with Yahweh, he heard his voice speaking to him from above the mercy seat that was on the ark of the Testimony, from between the two cherubim; and he spoke to him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 7:88</strong> — and all the cattle for the sacrifice of peace offerings: twenty-four bulls, sixty rams, sixty male goats, and sixty male lambs a year old. This was the dedication offering of the altar, after it was anointed.</p>
+<p><strong>Numbers 8:1</strong> — Yahweh spoke to Moses, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He heard the voice speaking unto him
 
 ### Why This Verse
 
@@ -120,14 +309,41 @@ God's presence with Moses
 ### Chapter Insight
 
 This chapter records the offerings of the tribal leaders. The key verse highlights worship through generous and unified giving.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 8
 
-<div class="key-verse">Numbers 8:17</div>
+::: {.key-verse}
+**Numbers 8:17 (KJV)**
+:::
 
-<div class="identifier">All the firstborn are Mine</div>
+::: {.scripture-text}
+> For all the firstborn of the children of Israel \[are\] mine, \[both\] man and beast: on the day that I smote every firstborn in the land of Egypt I sanctified them for myself.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 8:16</strong> — For they [are] wholly given unto me from among the children of Israel; instead of such as open every womb, [even instead of] the firstborn of all the children of Israel, have I taken them unto me.</p>
+<p><strong>Numbers 8:18</strong> — And I have taken the Levites for all the firstborn of the children of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 8:17 (WEB)</strong> — For all the firstborn among the children of Israel are mine, both man and animal. On the day that I struck all the firstborn in the land of Egypt, I sanctified them for myself.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 8:16</strong> — For they are wholly given to me from among the children of Israel; instead of all who open the womb, even the firstborn of all the children of Israel, I have taken them to me.</p>
+<p><strong>Numbers 8:18</strong> — I have taken the Levites instead of all the firstborn among the children of Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* All the firstborn are Mine
 
 ### Why This Verse
 
@@ -136,14 +352,41 @@ Reason for Levite substitution
 ### Chapter Insight
 
 This chapter consecrates the Levites for service. The key verse emphasizes purification and dedication for ministry.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 9
 
-<div class="key-verse">Numbers 9:23</div>
+::: {.key-verse}
+**Numbers 9:23 (KJV)**
+:::
 
-<div class="identifier">At the commandment of the LORD</div>
+::: {.scripture-text}
+> At the commandment of the LORD they rested in the tents, and at the commandment of the LORD they journeyed: they kept the charge of the LORD, at the commandment of the LORD by the hand of Moses.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 9:22</strong> — Or [whether it were] two days, or a month, or a year, that the cloud tarried upon the tabernacle, remaining thereon, the children of Israel abode in their tents, and journeyed not: but when it was taken up, they journeyed.</p>
+<p><strong>Numbers 10:1</strong> — And the LORD spake unto Moses, saying,</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 9:23 (WEB)</strong> — At the commandment of Yahweh they encamped, and at the commandment of Yahweh they traveled. They kept Yahweh’s command, at the commandment of Yahweh by Moses.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 9:22</strong> — Whether it was two days, or a month, or a year that the cloud stayed on the tabernacle, remaining on it, the children of Israel remained encamped, and didn’t travel; but when it was taken up, they traveled.</p>
+<p><strong>Numbers 10:1</strong> — Yahweh spoke to Moses, saying,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* At the commandment of the LORD
 
 ### Why This Verse
 
@@ -152,14 +395,41 @@ Guidance by divine command
 ### Chapter Insight
 
 This chapter observes the Passover and God's guidance by the cloud. The key verse underscores following God's direction in every circumstance.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 10
 
-<div class="key-verse">Numbers 10:35</div>
+::: {.key-verse}
+**Numbers 10:35 (KJV)**
+:::
 
-<div class="identifier">Rise up, LORD, and let thine enemies be scattered</div>
+::: {.scripture-text}
+> And it came to pass, when the ark set forward, that Moses said, Rise up, LORD, and let thine enemies be scattered; and let them that hate thee flee before thee.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 10:34</strong> — And the cloud of the LORD [was] upon them by day, when they went out of the camp.</p>
+<p><strong>Numbers 10:36</strong> — And when it rested, he said, Return, O LORD, unto the many thousands of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 10:35 (WEB)</strong> — When the ark went forward, Moses said, “Rise up, Yahweh, and let your enemies be scattered! Let those who hate you flee before you!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 10:34</strong> — The cloud of Yahweh was over them by day, when they set forward from the camp.</p>
+<p><strong>Numbers 10:36</strong> — When it rested, he said, “Return, Yahweh, to the ten thousands of the thousands of Israel.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Rise up, LORD, and let thine enemies be scattered
 
 ### Why This Verse
 
@@ -168,14 +438,41 @@ Famous wilderness prayer
 ### Chapter Insight
 
 This chapter records Israel's departure from Sinai. The key verse expresses dependence on God's presence in every journey.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 11
 
-<div class="key-verse">Numbers 11:29</div>
+::: {.key-verse}
+**Numbers 11:29 (KJV)**
+:::
 
-<div class="identifier">Would God that all the LORD's people were prophets</div>
+::: {.scripture-text}
+> And Moses said unto him, Enviest thou for my sake? would God that all the LORD’s people were prophets, \[and\] that the LORD would put his spirit upon them!
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 11:28</strong> — And Joshua the son of Nun, the servant of Moses, [one] of his young men, answered and said, My lord Moses, forbid them.</p>
+<p><strong>Numbers 11:30</strong> — And Moses gat him into the camp, he and the elders of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 11:29 (WEB)</strong> — Moses said to him, “Are you jealous for my sake? I wish that all Yahweh’s people were prophets, that Yahweh would put his Spirit on them!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 11:28</strong> — Joshua the son of Nun, the servant of Moses, one of his chosen men, answered, “My lord Moses, forbid them!”</p>
+<p><strong>Numbers 11:30</strong> — Moses went into the camp, he and the elders of Israel.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Would God that all the LORD's people were prophets
 
 ### Why This Verse
 
@@ -184,14 +481,41 @@ Frequently cited prophetic ideal
 ### Chapter Insight
 
 This chapter describes Israel's complaints and God's provision of quail. The key verse reveals the danger of discontentment despite God's blessings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 12
 
-<div class="key-verse">Numbers 12:3</div>
+::: {.key-verse}
+**Numbers 12:3 (KJV)**
+:::
 
-<div class="identifier">Moses was very meek</div>
+::: {.scripture-text}
+> (Now the man Moses \[was\] very meek, above all the men which \[were\] upon the face of the earth.)
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 12:2</strong> — And they said, Hath the LORD indeed spoken only by Moses? hath he not spoken also by us? And the LORD heard [it].</p>
+<p><strong>Numbers 12:4</strong> — And the LORD spake suddenly unto Moses, and unto Aaron, and unto Miriam, Come out ye three unto the tabernacle of the congregation. And they three came out.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 12:3 (WEB)</strong> — Now the man Moses was very humble, more than all the men who were on the surface of the earth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 12:2</strong> — They said, “Has Yahweh indeed spoken only with Moses? Hasn’t he spoken also with us?” And Yahweh heard it.</p>
+<p><strong>Numbers 12:4</strong> — Yahweh spoke suddenly to Moses, to Aaron, and to Miriam, “You three come out to the Tent of Meeting!” The three of them came out.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Moses was very meek
 
 ### Why This Verse
 
@@ -200,14 +524,41 @@ Classic description of Moses
 ### Chapter Insight
 
 This chapter records Miriam and Aaron's opposition to Moses. The key verse highlights Moses' humility and God's defense of His servant.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 13
 
-<div class="key-verse">Numbers 13:30</div>
+::: {.key-verse}
+**Numbers 13:30 (KJV)**
+:::
 
-<div class="identifier">Let us go up at once and possess it</div>
+::: {.scripture-text}
+> And Caleb stilled the people before Moses, and said, Let us go up at once, and possess it; for we are well able to overcome it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 13:29</strong> — The Amalekites dwell in the land of the south: and the Hittites, and the Jebusites, and the Amorites, dwell in the mountains: and the Canaanites dwell by the sea, and by the coast of Jordan.</p>
+<p><strong>Numbers 13:31</strong> — But the men that went up with him said, We be not able to go up against the people; for they [are] stronger than we.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 13:30 (WEB)</strong> — Caleb stilled the people before Moses, and said, “Let’s go up at once, and possess it; for we are well able to overcome it!”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 13:29</strong> — Amalek dwells in the land of the South. The Hittite, the Jebusite, and the Amorite dwell in the hill country. The Canaanite dwells by the sea, and along the side of the Jordan.”</p>
+<p><strong>Numbers 13:31</strong> — But the men who went up with him said, “We aren’t able to go up against the people; for they are stronger than we.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let us go up at once and possess it
 
 ### Why This Verse
 
@@ -216,14 +567,41 @@ Caleb's statement of faith
 ### Chapter Insight
 
 This chapter recounts the spies' exploration of Canaan. The key verse contrasts faith in God's promise with fear of circumstances.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 14
 
-<div class="key-verse">Numbers 14:18</div>
+::: {.key-verse}
+**Numbers 14:18 (KJV)**
+:::
 
-<div class="identifier">The LORD is longsuffering and of great mercy</div>
+::: {.scripture-text}
+> The LORD \[is\] longsuffering, and of great mercy, forgiving iniquity and transgression, and by no means clearing \[the guilty\], visiting the iniquity of the fathers upon the children unto the third and fourth \[generation\].
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 14:17</strong> — And now, I beseech thee, let the power of my Lord be great, according as thou hast spoken, saying,</p>
+<p><strong>Numbers 14:19</strong> — Pardon, I beseech thee, the iniquity of this people according unto the greatness of thy mercy, and as thou hast forgiven this people, from Egypt even until now.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 14:18 (WEB)</strong> — ‘Yahweh is slow to anger, and abundant in loving kindness, forgiving iniquity and disobedience; and he will by no means clear the guilty, visiting the iniquity of the fathers on the children, on the third and on the fourth generation.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 14:17</strong> — Now please let the power of the Lord be great, according as you have spoken, saying,</p>
+<p><strong>Numbers 14:19</strong> — Please pardon the iniquity of this people according to the greatness of your loving kindness, and just as you have forgiven this people, from Egypt even until now.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD is longsuffering and of great mercy
 
 ### Why This Verse
 
@@ -232,14 +610,41 @@ Foundational description of God
 ### Chapter Insight
 
 This chapter records Israel's rebellion after the spies' report. The key verse demonstrates Caleb's wholehearted trust in God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 15
 
-<div class="key-verse">Numbers 15:39</div>
+::: {.key-verse}
+**Numbers 15:39 (KJV)**
+:::
 
-<div class="identifier">Remember all the commandments</div>
+::: {.scripture-text}
+> And it shall be unto you for a fringe, that ye may look upon it, and remember all the commandments of the LORD, and do them; and that ye seek not after your own heart and your own eyes, after which ye use to go a whoring:
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 15:38</strong> — Speak unto the children of Israel, and bid them that they make them fringes in the borders of their garments throughout their generations, and that they put upon the fringe of the borders a ribband of blue:</p>
+<p><strong>Numbers 15:40</strong> — That ye may remember, and do all my commandments, and be holy unto your God.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 15:39 (WEB)</strong> — It shall be to you for a fringe, that you may see it, and remember all Yahweh’s commandments, and do them; and that you don’t follow your own heart and your own eyes, after which you used to play the prostitute;</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 15:38</strong> — “Speak to the children of Israel, and tell them that they should make themselves fringes on the borders of their garments throughout their generations, and that they put on the fringe of each border a cord of blue.</p>
+<p><strong>Numbers 15:40</strong> — so that you may remember and do all my commandments, and be holy to your God.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Remember all the commandments
 
 ### Why This Verse
 
@@ -248,14 +653,41 @@ Purpose of the tassels
 ### Chapter Insight
 
 This chapter provides laws reminding Israel of covenant faithfulness. The key verse explains the purpose of the tassels as reminders to obey God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 16
 
-<div class="key-verse">Numbers 16:48</div>
+::: {.key-verse}
+**Numbers 16:48 (KJV)**
+:::
 
-<div class="identifier">He stood between the dead and the living</div>
+::: {.scripture-text}
+> And he stood between the dead and the living; and the plague was stayed.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 16:47</strong> — And Aaron took as Moses commanded, and ran into the midst of the congregation; and, behold, the plague was begun among the people: and he put on incense, and made an atonement for the people.</p>
+<p><strong>Numbers 16:49</strong> — Now they that died in the plague were fourteen thousand and seven hundred, beside them that died about the matter of Korah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 16:48 (WEB)</strong> — He stood between the dead and the living; and the plague was stayed.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 16:47</strong> — Aaron did as Moses said, and ran into the middle of the assembly. The plague had already begun among the people. He put on the incense, and made atonement for the people.</p>
+<p><strong>Numbers 16:49</strong> — Now those who died by the plague were fourteen thousand seven hundred, in addition to those who died about the matter of Korah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He stood between the dead and the living
 
 ### Why This Verse
 
@@ -264,14 +696,41 @@ Powerful intercession image
 ### Chapter Insight
 
 This chapter records Korah's rebellion against God's appointed leadership. The key verse demonstrates God's vindication of His chosen servants.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 17
 
-<div class="key-verse">Numbers 17:8</div>
+::: {.key-verse}
+**Numbers 17:8 (KJV)**
+:::
 
-<div class="identifier">Aaron's rod budded</div>
+::: {.scripture-text}
+> And it came to pass, that on the morrow Moses went into the tabernacle of witness; and, behold, the rod of Aaron for the house of Levi was budded, and brought forth buds, and bloomed blossoms, and yielded almonds.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 17:7</strong> — And Moses laid up the rods before the LORD in the tabernacle of witness.</p>
+<p><strong>Numbers 17:9</strong> — And Moses brought out all the rods from before the LORD unto all the children of Israel: and they looked, and took every man his rod.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 17:8 (WEB)</strong> — On the next day, Moses went into the Tent of the Testimony; and behold, Aaron’s rod for the house of Levi had sprouted, budded, produced blossoms, and bore ripe almonds.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 17:7</strong> — Moses laid up the rods before Yahweh in the Tent of the Testimony.</p>
+<p><strong>Numbers 17:9</strong> — Moses brought out all the rods from before Yahweh to all the children of Israel. They looked, and each man took his rod.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Aaron's rod budded
 
 ### Why This Verse
 
@@ -280,14 +739,41 @@ Divine confirmation of priesthood
 ### Chapter Insight
 
 This chapter confirms Aaron's priesthood through the budding rod. The key verse serves as a sign of God's chosen authority.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 18
 
-<div class="key-verse">Numbers 18:20</div>
+::: {.key-verse}
+**Numbers 18:20 (KJV)**
+:::
 
-<div class="identifier">I am thy part and thine inheritance</div>
+::: {.scripture-text}
+> ¶ And the LORD spake unto Aaron, Thou shalt have no inheritance in their land, neither shalt thou have any part among them: I \[am\] thy part and thine inheritance among the children of Israel.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 18:19</strong> — All the heave offerings of the holy things, which the children of Israel offer unto the LORD, have I given thee, and thy sons and thy daughters with thee, by a statute for ever: it [is] a covenant of salt for ever before the LORD unto thee and to thy seed with thee.</p>
+<p><strong>Numbers 18:21</strong> — And, behold, I have given the children of Levi all the tenth in Israel for an inheritance, for their service which they serve, [even] the service of the tabernacle of the congregation.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 18:20 (WEB)</strong> — Yahweh said to Aaron, “You shall have no inheritance in their land, neither shall you have any portion among them. I am your portion and your inheritance among the children of Israel.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 18:19</strong> — All the wave offerings of the holy things which the children of Israel offer to Yahweh, I have given you and your sons and your daughters with you, as a portion forever. It is a covenant of salt forever before Yahweh to you and to your offspring with you.”</p>
+<p><strong>Numbers 18:21</strong> — “To the children of Levi, behold, I have given all the tithe in Israel for an inheritance, in return for their service which they serve, even the service of the Tent of Meeting.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* I am thy part and thine inheritance
 
 ### Why This Verse
 
@@ -296,14 +782,41 @@ Priestly inheritance theme
 ### Chapter Insight
 
 This chapter outlines priestly and Levitical responsibilities. The key verse emphasizes God's provision for those serving Him.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 19
 
-<div class="key-verse">Numbers 19:9</div>
+::: {.key-verse}
+**Numbers 19:9 (KJV)**
+:::
 
-<div class="identifier">Water of separation</div>
+::: {.scripture-text}
+> And a man \[that is\] clean shall gather up the ashes of the heifer, and lay \[them\] up without the camp in a clean place, and it shall be kept for the congregation of the children of Israel for a water of separation: it \[is\] a purification for sin.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 19:8</strong> — And he that burneth her shall wash his clothes in water, and bathe his flesh in water, and shall be unclean until the even.</p>
+<p><strong>Numbers 19:10</strong> — And he that gathereth the ashes of the heifer shall wash his clothes, and be unclean until the even: and it shall be unto the children of Israel, and unto the stranger that sojourneth among them, for a statute for ever.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 19:9 (WEB)</strong> — “A man who is clean shall gather up the ashes of the heifer, and lay them up outside of the camp in a clean place; and it shall be kept for the congregation of the children of Israel for use in water for cleansing impurity. It is a sin offering.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 19:8</strong> — He who burns her shall wash his clothes in water, and bathe his flesh in water, and shall be unclean until the evening.</p>
+<p><strong>Numbers 19:10</strong> — He who gathers the ashes of the heifer shall wash his clothes, and be unclean until the evening. It shall be to the children of Israel, and to the stranger who lives as a foreigner among them, for a statute forever.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Water of separation
 
 ### Why This Verse
 
@@ -312,14 +825,41 @@ Key red-heifer ordinance
 ### Chapter Insight
 
 This chapter establishes the ordinance of the red heifer. The key verse highlights God's provision for purification from defilement.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 20
 
-<div class="key-verse">Numbers 20:12</div>
+::: {.key-verse}
+**Numbers 20:12 (KJV)**
+:::
 
-<div class="identifier">Because ye believed Me not</div>
+::: {.scripture-text}
+> ¶ And the LORD spake unto Moses and Aaron, Because ye believed me not, to sanctify me in the eyes of the children of Israel, therefore ye shall not bring this congregation into the land which I have given them.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 20:11</strong> — And Moses lifted up his hand, and with his rod he smote the rock twice: and the water came out abundantly, and the congregation drank, and their beasts [also].</p>
+<p><strong>Numbers 20:13</strong> — This [ is] the water of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 20:12 (WEB)</strong> — Yahweh said to Moses and Aaron, “Because you didn’t believe in me, to sanctify me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them.”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 20:11</strong> — Moses lifted up his hand, and struck the rock with his rod twice, and water came out abundantly. The congregation and their livestock drank.</p>
+<p><strong>Numbers 20:13</strong> — These are the waters of Meribah; because the children of Israel strove with Yahweh, and he was sanctified in them.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Because ye believed Me not
 
 ### Why This Verse
 
@@ -328,14 +868,41 @@ Moses barred from entering Canaan
 ### Chapter Insight
 
 This chapter records Moses striking the rock and being disciplined. The key verse demonstrates the importance of honoring God through obedience.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 21
 
-<div class="key-verse">Numbers 21:9</div>
+::: {.key-verse}
+**Numbers 21:9 (KJV)**
+:::
 
-<div class="identifier">The bronze serpent</div>
+::: {.scripture-text}
+> And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 21:8</strong> — And the LORD said unto Moses, Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live.</p>
+<p><strong>Numbers 21:10</strong> — ¶ And the children of Israel set forward, and pitched in Oboth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 21:9 (WEB)</strong> — Moses made a serpent of bronze, and set it on the pole. If a serpent had bitten any man, when he looked at the serpent of bronze, he lived.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 21:8</strong> — Yahweh said to Moses, “Make a venomous snake, and set it on a pole. It shall happen that everyone who is bitten, when he sees it, shall live.”</p>
+<p><strong>Numbers 21:10</strong> — The children of Israel traveled, and encamped in Oboth.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The bronze serpent
 
 ### Why This Verse
 
@@ -344,14 +911,41 @@ Explicitly referenced by Jesus (John 3)
 ### Chapter Insight
 
 This chapter recounts victories, judgments, and the bronze serpent. The key verse reveals God's provision of healing through faith.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 22
 
-<div class="key-verse">Numbers 22:28</div>
+::: {.key-verse}
+**Numbers 22:28 (KJV)**
+:::
 
-<div class="identifier">The LORD opened the mouth of the donkey</div>
+::: {.scripture-text}
+> And the LORD opened the mouth of the ass, and she said unto Balaam, What have I done unto thee, that thou hast smitten me these three times?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 22:27</strong> — And when the ass saw the angel of the LORD, she fell down under Balaam: and Balaam’s anger was kindled, and he smote the ass with a staff.</p>
+<p><strong>Numbers 22:29</strong> — And Balaam said unto the ass, Because thou hast mocked me: I would there were a sword in mine hand, for now would I kill thee.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 22:28 (WEB)</strong> — Yahweh opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?”</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 22:27</strong> — The donkey saw Yahweh’s angel, and she lay down under Balaam. Balaam’s anger burned, and he struck the donkey with his staff.</p>
+<p><strong>Numbers 22:29</strong> — Balaam said to the donkey, “Because you have mocked me, I wish there were a sword in my hand, for now I would have killed you.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* The LORD opened the mouth of the donkey
 
 ### Why This Verse
 
@@ -360,14 +954,41 @@ Most memorable verse of chapter
 ### Chapter Insight
 
 This chapter introduces Balaam and Balak. The key verse shows God's sovereignty over human intentions.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 23
 
-<div class="key-verse">Numbers 23:19</div>
+::: {.key-verse}
+**Numbers 23:19 (KJV)**
+:::
 
-<div class="identifier">God is not a man that He should lie</div>
+::: {.scripture-text}
+> God \[is\] not a man, that he should lie; neither the son of man, that he should repent: hath he said, and shall he not do \[it\]? or hath he spoken, and shall he not make it good?
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 23:18</strong> — And he took up his parable, and said, Rise up, Balak, and hear; hearken unto me, thou son of Zippor:</p>
+<p><strong>Numbers 23:20</strong> — Behold, I have received [commandment] to bless: and he hath blessed; and I cannot reverse it.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 23:19 (WEB)</strong> — God is not a man, that he should lie, nor a son of man, that he should repent. Has he said, and he won’t do it? Or has he spoken, and he won’t make it good?</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 23:18</strong> — He took up his parable, and said, “Rise up, Balak, and hear! Listen to me, you son of Zippor.</p>
+<p><strong>Numbers 23:20</strong> — Behold, I have received a command to bless. He has blessed, and I can’t reverse it.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* God is not a man that He should lie
 
 ### Why This Verse
 
@@ -376,14 +997,41 @@ Widely quoted theological statement
 ### Chapter Insight
 
 This chapter records Balaam's first prophecies concerning Israel. The key verse affirms that God's blessing cannot be reversed by man.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 24
 
-<div class="key-verse">Numbers 24:17</div>
+::: {.key-verse}
+**Numbers 24:17 (KJV)**
+:::
 
-<div class="identifier">A star shall come out of Jacob</div>
+::: {.scripture-text}
+> I shall see him, but not now: I shall behold him, but not nigh: there shall come a Star out of Jacob, and a Sceptre shall rise out of Israel, and shall smite the corners of Moab, and destroy all the children of Sheth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 24:16</strong> — He hath said, which heard the words of God, and knew the knowledge of the most High, [which] saw the vision of the Almighty, falling [into a trance], but having his eyes open:</p>
+<p><strong>Numbers 24:18</strong> — And Edom shall be a possession, Seir also shall be a possession for his enemies; and Israel shall do valiantly.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 24:17 (WEB)</strong> — I see him, but not now. I see him, but not near. A star will come out of Jacob. A scepter will rise out of Israel, and shall strike through the corners of Moab, and crush all the sons of Sheth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 24:16</strong> — he says, who hears the words of God, knows the knowledge of the Most High, and who sees the vision of the Almighty, falling down, and having his eyes open:</p>
+<p><strong>Numbers 24:18</strong> — Edom shall be a possession. Seir, his enemy, also shall be a possession, while Israel does valiantly.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* A star shall come out of Jacob
 
 ### Why This Verse
 
@@ -392,14 +1040,41 @@ Major messianic prophecy
 ### Chapter Insight
 
 This chapter contains Balaam's final prophecies. The key verse points to a future ruler arising from Israel.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 25
 
-<div class="key-verse">Numbers 25:11</div>
+::: {.key-verse}
+**Numbers 25:11 (KJV)**
+:::
 
-<div class="identifier">Phinehas turned away My wrath</div>
+::: {.scripture-text}
+> Phinehas, the son of Eleazar, the son of Aaron the priest, hath turned my wrath away from the children of Israel, while he was zealous for my sake among them, that I consumed not the children of Israel in my jealousy.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 25:10</strong> — ¶ And the LORD spake unto Moses, saying,</p>
+<p><strong>Numbers 25:12</strong> — Wherefore say, Behold, I give unto him my covenant of peace:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 25:11 (WEB)</strong> — “Phinehas, the son of Eleazar, the son of Aaron the priest, has turned my wrath away from the children of Israel, in that he was jealous with my jealousy among them, so that I didn’t consume the children of Israel in my jealousy.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 25:10</strong> — Yahweh spoke to Moses, saying,</p>
+<p><strong>Numbers 25:12</strong> — Therefore say, ‘Behold, I give to him my covenant of peace.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Phinehas turned away My wrath
 
 ### Why This Verse
 
@@ -408,14 +1083,41 @@ Central covenant-zeal passage
 ### Chapter Insight
 
 This chapter records Israel's sin with Moab and Midian. The key verse highlights zeal for God's holiness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 26
 
-<div class="key-verse">Numbers 26:65</div>
+::: {.key-verse}
+**Numbers 26:65 (KJV)**
+:::
 
-<div class="identifier">Not a man remained</div>
+::: {.scripture-text}
+> For the LORD had said of them, They shall surely die in the wilderness. And there was not left a man of them, save Caleb the son of Jephunneh, and Joshua the son of Nun.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 26:64</strong> — But among these there was not a man of them whom Moses and Aaron the priest numbered, when they numbered the children of Israel in the wilderness of Sinai.</p>
+<p><strong>Numbers 27:1</strong> — Then came the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph: and these [are] the names of his daughters; Mahlah, Noah, and Hoglah, and Milcah, and Tirzah.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 26:65 (WEB)</strong> — For Yahweh had said of them, “They shall surely die in the wilderness.” There was not a man left of them, except Caleb the son of Jephunneh, and Joshua the son of Nun.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 26:64</strong> — But among these there was not a man of them who were counted by Moses and Aaron the priest, who counted the children of Israel in the wilderness of Sinai.</p>
+<p><strong>Numbers 27:1</strong> — Then the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph came near. These are the names of his daughters: Mahlah, Noah, Hoglah, Milcah, and Tirzah.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Not a man remained
 
 ### Why This Verse
 
@@ -424,14 +1126,41 @@ Fulfillment of wilderness judgment
 ### Chapter Insight
 
 This chapter records a second census before entering Canaan. The key verse demonstrates God's faithfulness across generations.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 27
 
-<div class="key-verse">Numbers 27:18</div>
+::: {.key-verse}
+**Numbers 27:18 (KJV)**
+:::
 
-<div class="identifier">Take Joshua, a man in whom is the spirit</div>
+::: {.scripture-text}
+> ¶ And the LORD said unto Moses, Take thee Joshua the son of Nun, a man in whom \[is\] the spirit, and lay thine hand upon him;
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 27:17</strong> — Which may go out before them, and which may go in before them, and which may lead them out, and which may bring them in; that the congregation of the LORD be not as sheep which have no shepherd.</p>
+<p><strong>Numbers 27:19</strong> — And set him before Eleazar the priest, and before all the congregation; and give him a charge in their sight.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 27:18 (WEB)</strong> — Yahweh said to Moses, “Take Joshua the son of Nun, a man in whom is the Spirit, and lay your hand on him.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 27:17</strong> — who may go out before them, and who may come in before them, and who may lead them out, and who may bring them in, that the congregation of Yahweh may not be as sheep which have no shepherd.”</p>
+<p><strong>Numbers 27:19</strong> — Set him before Eleazar the priest, and before all the congregation; and commission him in their sight.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Take Joshua, a man in whom is the spirit
 
 ### Why This Verse
 
@@ -440,14 +1169,41 @@ Joshua's commissioning
 ### Chapter Insight
 
 This chapter addresses inheritance and Joshua's appointment. The key verse shows God's provision for future leadership.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 28
 
-<div class="key-verse">Numbers 28:2</div>
+::: {.key-verse}
+**Numbers 28:2 (KJV)**
+:::
 
-<div class="identifier">My offering, My bread</div>
+::: {.scripture-text}
+> Command the children of Israel, and say unto them, My offering, \[and\] my bread for my sacrifices made by fire, \[for\] a sweet savour unto me, shall ye observe to offer unto me in their due season.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 28:1</strong> — And the LORD spake unto Moses, saying,</p>
+<p><strong>Numbers 28:3</strong> — And thou shalt say unto them, This [is] the offering made by fire which ye shall offer unto the LORD; two lambs of the first year without spot day by day, [for] a continual burnt offering.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 28:2 (WEB)</strong> — “Command the children of Israel, and tell them, ‘See that you present my offering, my food for my offerings made by fire, as a pleasant aroma to me, in their due season.’</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 28:1</strong> — Yahweh spoke to Moses, saying,</p>
+<p><strong>Numbers 28:3</strong> — You shall tell them, ‘This is the offering made by fire which you shall offer to Yahweh: male lambs a year old without defect, two day by day, for a continual burnt offering.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* My offering, My bread
 
 ### Why This Verse
 
@@ -456,14 +1212,41 @@ Daily sacrifice emphasis
 ### Chapter Insight
 
 This chapter reviews daily and seasonal offerings. The key verse emphasizes continual worship before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 29
 
-<div class="key-verse">Numbers 29:1</div>
+::: {.key-verse}
+**Numbers 29:1 (KJV)**
+:::
 
-<div class="identifier">Feast of Trumpets</div>
+::: {.scripture-text}
+> And in the seventh month, on the first \[day\] of the month, ye shall have an holy convocation; ye shall do no servile work: it is a day of blowing the trumpets unto you.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 28:31</strong> — Ye shall offer [them] beside the continual burnt offering, and his meat offering, (they shall be unto you without blemish) and their drink offerings.</p>
+<p><strong>Numbers 29:2</strong> — And ye shall offer a burnt offering for a sweet savour unto the LORD; one young bullock, one ram, [and] seven lambs of the first year without blemish:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 29:1 (WEB)</strong> — “‘In the seventh month, on the first day of the month, you shall have a holy convocation; you shall do no regular work. It is a day of blowing of trumpets to you.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 28:31</strong> — Besides the continual burnt offering and its meal offering, you shall offer them and their drink offerings. See that they are without defect.</p>
+<p><strong>Numbers 29:2</strong> — You shall offer a burnt offering for a pleasant aroma to Yahweh: one young bull, one ram, seven male lambs a year old without defect;</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Feast of Trumpets
 
 ### Why This Verse
 
@@ -472,14 +1255,41 @@ Key festival reference
 ### Chapter Insight
 
 This chapter continues instructions for Israel's annual feasts. The key verse highlights the importance of sacred worship rhythms.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 30
 
-<div class="key-verse">Numbers 30:2</div>
+::: {.key-verse}
+**Numbers 30:2 (KJV)**
+:::
 
-<div class="identifier">He shall not break his word</div>
+::: {.scripture-text}
+> If a man vow a vow unto the LORD, or swear an oath to bind his soul with a bond; he shall not break his word, he shall do according to all that proceedeth out of his mouth.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 30:1</strong> — And Moses spake unto the heads of the tribes concerning the children of Israel, saying, This [is] the thing which the LORD hath commanded.</p>
+<p><strong>Numbers 30:3</strong> — If a woman also vow a vow unto the LORD, and bind herself by a bond, [being] in her father’s house in her youth;</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 30:2 (WEB)</strong> — When a man vows a vow to Yahweh, or swears an oath to bind his soul with a bond, he shall not break his word. He shall do according to all that proceeds out of his mouth.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 30:1</strong> — Moses spoke to the heads of the tribes of the children of Israel, saying, “This is the thing which Yahweh has commanded.</p>
+<p><strong>Numbers 30:3</strong> — “Also, when a woman vows a vow to Yahweh and binds herself by a pledge, being in her father’s house, in her youth,</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* He shall not break his word
 
 ### Why This Verse
 
@@ -488,14 +1298,41 @@ Frequently cited vow principle
 ### Chapter Insight
 
 This chapter regulates vows and commitments. The key verse stresses personal accountability before God.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 31
 
-<div class="key-verse">Numbers 31:23</div>
+::: {.key-verse}
+**Numbers 31:23 (KJV)**
+:::
 
-<div class="identifier">Purified with fire and water</div>
+::: {.scripture-text}
+> Every thing that may abide the fire, ye shall make \[it\] go through the fire, and it shall be clean: nevertheless it shall be purified with the water of separation: and all that abideth not the fire ye shall make go through the water.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 31:22</strong> — Only the gold, and the silver, the brass, the iron, the tin, and the lead,</p>
+<p><strong>Numbers 31:24</strong> — And ye shall wash your clothes on the seventh day, and ye shall be clean, and afterward ye shall come into the camp.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 31:23 (WEB)</strong> — everything that may withstand the fire, you shall make to go through the fire, and it shall be clean; nevertheless it shall be purified with the water for impurity. All that doesn’t withstand the fire you shall make to go through the water.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 31:22</strong> — However the gold, and the silver, the bronze, the iron, the tin, and the lead,</p>
+<p><strong>Numbers 31:24</strong> — You shall wash your clothes on the seventh day, and you shall be clean. Afterward you shall come into the camp.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Purified with fire and water
 
 ### Why This Verse
 
@@ -504,14 +1341,41 @@ Purification instruction
 ### Chapter Insight
 
 This chapter records Israel's victory over Midian. The key verse demonstrates God's justice and faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 32
 
-<div class="key-verse">Numbers 32:23</div>
+::: {.key-verse}
+**Numbers 32:23 (KJV)**
+:::
 
-<div class="identifier">Be sure your sin will find you out</div>
+::: {.scripture-text}
+> But if ye will not do so, behold, ye have sinned against the LORD: and be sure your sin will find you out.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 32:22</strong> — And the land be subdued before the LORD: then afterward ye shall return, and be guiltless before the LORD, and before Israel; and this land shall be your possession before the LORD.</p>
+<p><strong>Numbers 32:24</strong> — Build you cities for your little ones, and folds for your sheep; and do that which hath proceeded out of your mouth.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 32:23 (WEB)</strong> — “But if you will not do so, behold, you have sinned against Yahweh; and be sure your sin will find you out.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 32:22</strong> — and the land is subdued before Yahweh; then afterward you shall return, and be clear of obligation to Yahweh and to Israel. Then this land shall be your possession before Yahweh.</p>
+<p><strong>Numbers 32:24</strong> — Build cities for your little ones, and folds for your sheep; and do that which has proceeded out of your mouth.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Be sure your sin will find you out
 
 ### Why This Verse
 
@@ -520,14 +1384,41 @@ One of the best-known verses in Numbers
 ### Chapter Insight
 
 This chapter addresses the settlement of Reuben, Gad, and half-Manasseh. The key verse emphasizes fulfilling responsibilities before enjoying blessings.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 33
 
-<div class="key-verse">Numbers 33:55</div>
+::: {.key-verse}
+**Numbers 33:55 (KJV)**
+:::
 
-<div class="identifier">Thorns in your sides</div>
+::: {.scripture-text}
+> But if ye will not drive out the inhabitants of the land from before you; then it shall come to pass, that those which ye let remain of them \[shall be\] pricks in your eyes, and thorns in your sides, and shall vex you in the land wherein ye dwell.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 33:54</strong> — And ye shall divide the land by lot for an inheritance among your families: [and] to the more ye shall give the more inheritance, and to the fewer ye shall give the less inheritance: every man’s [inheritance] shall be in the place where his lot falleth; according to the tribes of your fathers ye shall inherit.</p>
+<p><strong>Numbers 33:56</strong> — Moreover it shall come to pass, [that] I shall do unto you, as I thought to do unto them.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 33:55 (WEB)</strong> — “But if you do not drive out the inhabitants of the land from before you, then those you let remain of them will be like pricks in your eyes and thorns in your sides. They will harass you in the land in which you dwell.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 33:54</strong> — You shall inherit the land by lot according to your families; to the larger groups you shall give a larger inheritance, and to the smaller you shall give a smaller inheritance. Wherever the lot falls to any man, that shall be his. You shall inherit according to the tribes of your fathers.</p>
+<p><strong>Numbers 33:56</strong> — It shall happen that as I thought to do to them, so I will do to you.”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Thorns in your sides
 
 ### Why This Verse
 
@@ -536,14 +1427,41 @@ Warning against compromise
 ### Chapter Insight
 
 This chapter reviews Israel's wilderness journey. The key verse encourages remembrance of God's guidance and faithfulness.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 34
 
-<div class="key-verse">Numbers 34:2</div>
+::: {.key-verse}
+**Numbers 34:2 (KJV)**
+:::
 
-<div class="identifier">Let us fall now into the hand of the LORD...</div>
+::: {.scripture-text}
+> Command the children of Israel, and say unto them, When ye come into the land of Canaan; (this \[is\] the land that shall fall unto you for an inheritance, \[even\] the land of Canaan with the coasts thereof:)
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 34:1</strong> — And the LORD spake unto Moses, saying,</p>
+<p><strong>Numbers 34:3</strong> — Then your south quarter shall be from the wilderness of Zin along by the coast of Edom, and your south border shall be the outmost coast of the salt sea eastward:</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 34:2 (WEB)</strong> — “Command the children of Israel, and tell them, ‘When you come into the land of Canaan (this is the land that shall fall to you for an inheritance, even the land of Canaan according to its borders),</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 34:1</strong> — Yahweh spoke to Moses, saying,</p>
+<p><strong>Numbers 34:3</strong> — then your south quarter shall be from the wilderness of Zin along by the side of Edom, and your south border shall be from the end of the Salt Sea eastward.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Let us fall now into the hand of the LORD...
 
 ### Why This Verse
 
@@ -552,14 +1470,41 @@ Defines the boundaries of the Promised Land
 ### Chapter Insight
 
 This chapter defines the boundaries of the Promised Land. The key verse establishes God's specific inheritance for His people.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 35
 
-<div class="key-verse">Numbers 35:33</div>
+::: {.key-verse}
+**Numbers 35:33 (KJV)**
+:::
 
-<div class="identifier">Blood defileth the land</div>
+::: {.scripture-text}
+> So ye shall not pollute the land wherein ye \[are:\] for blood it defileth the land: and the land cannot be cleansed of the blood that is shed therein, but by the blood of him that shed it.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 35:32</strong> — And ye shall take no satisfaction for him that is fled to the city of his refuge, that he should come again to dwell in the land, until the death of the priest.</p>
+<p><strong>Numbers 35:34</strong> — Defile not therefore the land which ye shall inhabit, wherein I dwell: for I the LORD dwell among the children of Israel.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 35:33 (WEB)</strong> — “‘So you shall not pollute the land where you live; for blood pollutes the land. No atonement can be made for the land for the blood that is shed in it, but by the blood of him who shed it.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 35:32</strong> — “‘You shall take no ransom for him who has fled to his city of refuge, that he may come again to dwell in the land before the death of the priest.</p>
+<p><strong>Numbers 35:34</strong> — You shall not defile the land which you inhabit, where I dwell; for I, Yahweh, dwell among the children of Israel.’”</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Blood defileth the land
 
 ### Why This Verse
 
@@ -568,14 +1513,41 @@ Foundational principle of justice and atonement
 ### Chapter Insight
 
 This chapter establishes cities of refuge and principles of justice. The key verse underscores the seriousness of bloodshed and the need for atonement.
-:::
+::::
 
-::: {.chapter-entry}
+:::: {.chapter-entry}
 ## Chapter 36
 
-<div class="key-verse">Numbers 36:7</div>
+::: {.key-verse}
+**Numbers 36:7 (KJV)**
+:::
 
-<div class="identifier">Preservation of tribal inheritance</div>
+::: {.scripture-text}
+> So shall not the inheritance of the children of Israel remove from tribe to tribe: for every one of the children of Israel shall keep himself to the inheritance of the tribe of his fathers.
+:::
+
+::: {.content-visible when-format="html:js"}
+```{=html}
+<details class="verse-context">
+<summary>KJV — surrounding verses</summary>
+<p><strong>Numbers 36:6</strong> — This [is] the thing which the LORD doth command concerning the daughters of Zelophehad, saying, Let them marry to whom they think best; only to the family of the tribe of their father shall they marry.</p>
+<p><strong>Numbers 36:8</strong> — And every daughter, that possesseth an inheritance in any tribe of the children of Israel, shall be wife unto one of the family of the tribe of her father, that the children of Israel may enjoy every man the inheritance of his fathers.</p>
+</details>
+
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+<p class="web-key"><strong>Numbers 36:7 (WEB)</strong> — So shall no inheritance of the children of Israel move from tribe to tribe; for the children of Israel shall all keep the inheritance of the tribe of his fathers.</p>
+<details class="verse-context">
+<summary>WEB — surrounding verses</summary>
+<p><strong>Numbers 36:6</strong> — This is the thing which Yahweh commands concerning the daughters of Zelophehad, saying, ‘Let them be married to whom they think best, only they shall marry into the family of the tribe of their father.</p>
+<p><strong>Numbers 36:8</strong> — Every daughter who possesses an inheritance in any tribe of the children of Israel shall be wife to one of the family of the tribe of her father, that the children of Israel may each possess the inheritance of his fathers.</p>
+</details>
+
+</details>
+```
+:::
+
+*Short identifier:* Preservation of tribal inheritance
 
 ### Why This Verse
 
@@ -584,5 +1556,5 @@ Preservation of tribal inheritance
 ### Chapter Insight
 
 This chapter preserves tribal inheritance through marriage regulations. The key verse protects God's allotment of land among the tribes of Israel.
-:::
+::::
 
