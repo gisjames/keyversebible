@@ -17,11 +17,7 @@ def generate():
         for c in sorted(
             grouped[book], key=lambda x: x["chapter"]
         ):
-            link = (
-                f"../books/{slug(book)}.qmd"
-                f"#chapter-{c['chapter']}"
-            )
-
+            link = f"../../{slug(book)}/{c['chapter']}/index.html"
             lines.append(
                 f"- **[{c['verse']}]({link})**"
                 f" — {c['identifier']}"
