@@ -3,6 +3,7 @@ import json
 from jinja2 import Environment, FileSystemLoader
 
 from common import load_data, ROOT, slug
+from scripture import passage
 from urllib.parse import urlencode
 
 
@@ -197,6 +198,8 @@ def generate():
 
             text = template.render(
                 **chapter,
+                kjv=passage(chapter, "KJV"),
+                web=passage(chapter, "WEB"),
                 previous_chapter=previous_chapter,
                 next_chapter=next_chapter,
                 schema_json=schema_json,

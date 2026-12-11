@@ -13,9 +13,35 @@ lang: en
 
 ## Key Verse for {{ book }} {{ chapter }}
 
-### {{ verse }}
+### {{ verse }} (KJV)
 
-**{{ identifier }}**
+```{=html}
+{% for v in kjv.key %}
+<blockquote class="scripture-text">{{ v.text | e }}</blockquote>
+{% endfor %}
+{% macro context(p, translation) %}
+<details class="verse-context">
+<summary>{{ translation }} — surrounding verses</summary>
+{% for neighbor in [p.before, p.after] %}
+{% if neighbor %}
+<p><strong>{{ neighbor.reference | e }}</strong> — {{ (neighbor.text or 'No verse text in this edition.') | e }}</p>
+{% else %}
+<p>No {{ 'preceding' if loop.first else 'following' }} verse in this book.</p>
+{% endif %}
+{% endfor %}
+</details>
+{% endmacro %}
+{{ context(kjv, 'KJV') }}
+<details class="verse-context web-alternative">
+<summary>Read in World English Bible (WEB)</summary>
+{% for v in web.key %}
+<p><strong>{{ v.reference | e }} (WEB)</strong> — {{ (v.text or 'No verse text in this edition; see KJV above.') | e }}</p>
+{% endfor %}
+{{ context(web, 'WEB') }}
+</details>
+```
+
+*Short identifier:* {{ identifier }}
 
 [Read {{ book }} {{ chapter }} in full on Bible Gateway →]({{ full_chapter_url }})
 
