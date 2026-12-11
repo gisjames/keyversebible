@@ -1,0 +1,19 @@
+:root { --bible-accent: #5f4938; --bible-rule: #d8cec4; }
+body { line-height: 1.65; }
+h1 { letter-spacing: .02em; }
+h2 { margin-top: 2.5rem; padding-top: .8rem; border-top: 1px solid var(--bible-rule); }
+.book-summary { padding: 1rem 1.2rem; border-left: 4px solid var(--bible-accent); background: rgba(95,73,56,.06); margin: 1rem 0 2rem; }
+.key-verse { font-size: 1.12rem; font-weight: 700; color: var(--bible-accent); }
+.identifier { font-style: italic; }
+.chapter-entry { margin-bottom: 2.75rem; }
+.title-page { text-align: center; padding-top: 12vh; }
+.title-page h1 { font-size: 2.5rem; }
+
+.scripture-text { font-size: 1.08rem; margin: .5rem 0 1rem; }
+.scripture-text blockquote { color: inherit; border-left: 4px solid var(--bible-accent); padding-left: 1rem; }
+.verse-context { border: 1px solid var(--bs-border-color, #b8aca0); border-radius: .5rem; margin: .55rem 0; padding: .65rem .8rem; }
+.verse-context summary { cursor: pointer; font-weight: 600; min-height: 2rem; }
+.verse-context p { margin: .65rem 0; }
+.web-key { font-size: 1.05rem; }
+.context-boundary { font-style: italic; }
+[data-bs-theme="dark"] { --bible-accent: #e2c3a5; --bible-rule: #71675e; }
