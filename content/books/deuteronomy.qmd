@@ -11,7 +11,7 @@ Deuteronomy records Moses' final speeches, urging Israel to remember God's faith
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Deuteronomy 1:31 (KJV)**
@@ -54,7 +54,7 @@ This chapter reviews Israel's journey from Horeb and their failure at Kadesh-bar
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Deuteronomy 2:7 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Israel's wilderness travels and victories east of the Jord
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Deuteronomy 3:22 (KJV)**
@@ -140,7 +140,7 @@ This chapter records victories over Og and preparations to enter Canaan. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Deuteronomy 4:29 (KJV)**
@@ -183,7 +183,7 @@ This chapter calls Israel to remember and obey God's laws. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Deuteronomy 5:7 (KJV)**
@@ -226,7 +226,7 @@ This chapter restates the Ten Commandments for the new generation. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Deuteronomy 6:4 (KJV)**
@@ -269,7 +269,7 @@ This chapter teaches wholehearted devotion to God. The key verse presents the Gr
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Deuteronomy 7:9 (KJV)**
@@ -312,7 +312,7 @@ This chapter explains Israel's calling as God's chosen people. The key verse hig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Deuteronomy 8:3 (KJV)**
@@ -355,7 +355,7 @@ This chapter warns against forgetting God in times of prosperity. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Deuteronomy 9:5 (KJV)**
@@ -398,7 +398,7 @@ This chapter reminds Israel that victory comes from God's grace, not their right
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Deuteronomy 10:12 (KJV)**
@@ -441,7 +441,7 @@ This chapter emphasizes God's mercy and His desire for heartfelt obedience. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Deuteronomy 11:26 (KJV)**
@@ -484,7 +484,7 @@ This chapter contrasts the blessings of obedience with the consequences of disob
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Deuteronomy 12:5 (KJV)**
@@ -527,7 +527,7 @@ This chapter centralizes worship in the place God chooses. The key verse stresse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Deuteronomy 13:4 (KJV)**
@@ -570,7 +570,7 @@ This chapter warns against false prophets and idolatry. The key verse teaches lo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Deuteronomy 14:2 (KJV)**
@@ -613,7 +613,7 @@ This chapter distinguishes Israel as a holy people. The key verse connects every
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Deuteronomy 15:11 (KJV)**
@@ -656,7 +656,7 @@ This chapter outlines laws regarding debt release and generosity. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Deuteronomy 16:20 (KJV)**
@@ -699,7 +699,7 @@ This chapter reviews Israel's major feasts and principles of justice. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Deuteronomy 17:20 (KJV)**
@@ -742,7 +742,7 @@ This chapter establishes guidelines for judges, priests, and kings. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Deuteronomy 18:15 (KJV)**
@@ -785,7 +785,7 @@ This chapter describes God's provision of prophets and warns against pagan pract
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Deuteronomy 19:15 (KJV)**
@@ -828,7 +828,7 @@ This chapter establishes cities of refuge and principles of justice. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Deuteronomy 20:4 (KJV)**
@@ -871,7 +871,7 @@ This chapter provides laws for warfare. The key verse reminds Israel that victor
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Deuteronomy 21:23 (KJV)**
@@ -914,7 +914,7 @@ This chapter addresses various social and legal responsibilities. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Deuteronomy 22:4 (KJV)**
@@ -957,7 +957,7 @@ This chapter applies covenant principles to everyday life. The key verse illustr
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Deuteronomy 23:14 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter regulates holiness within the camp and community. The key verse emp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Deuteronomy 24:19 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter contains laws protecting marriage, workers, and the vulnerable. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Deuteronomy 25:4 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter continues laws regarding justice and community life. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Deuteronomy 26:18 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter prescribes offerings of firstfruits and tithes. The key verse encou
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Deuteronomy 27:26 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter instructs Israel to renew the covenant upon entering Canaan. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Deuteronomy 28:1 (KJV)**
@@ -1215,7 +1215,7 @@ This chapter presents blessings for obedience and curses for disobedience. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **Deuteronomy 29:29 (KJV)**
@@ -1258,7 +1258,7 @@ This chapter renews the covenant with a new generation. The key verse stresses p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 30
+## Chapter 30 {#chapter-30}
 
 ::: {.key-verse}
 **Deuteronomy 30:19 (KJV)**
@@ -1301,7 +1301,7 @@ This chapter calls Israel to choose life through obedience and faith. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 31
+## Chapter 31 {#chapter-31}
 
 ::: {.key-verse}
 **Deuteronomy 31:6 (KJV)**
@@ -1344,7 +1344,7 @@ This chapter records Moses' final instructions and Joshua's commissioning. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 32
+## Chapter 32 {#chapter-32}
 
 ::: {.key-verse}
 **Deuteronomy 32:4 (KJV)**
@@ -1387,7 +1387,7 @@ This chapter contains the Song of Moses. The key verse declares God's perfect fa
 ::::
 
 :::: {.chapter-entry}
-## Chapter 33
+## Chapter 33 {#chapter-33}
 
 ::: {.key-verse}
 **Deuteronomy 33:27 (KJV)**
@@ -1430,7 +1430,7 @@ This chapter records Moses' blessings upon the tribes. The key verse celebrates 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 34
+## Chapter 34 {#chapter-34}
 
 ::: {.key-verse}
 **Deuteronomy 34:10 (KJV)**

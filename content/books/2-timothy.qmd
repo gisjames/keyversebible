@@ -11,7 +11,7 @@ title: "2 Timothy"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 Timothy 1:7 (KJV)**
@@ -54,7 +54,7 @@ This chapter encourages Timothy to remain faithful and courageous in ministry. T
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **2 Timothy 2:15 (KJV)**
@@ -97,7 +97,7 @@ This chapter calls for endurance, diligence, and faithful teaching. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **2 Timothy 3:16 (KJV)**
@@ -140,7 +140,7 @@ This chapter warns of difficult times and emphasizes the authority of Scripture.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **2 Timothy 4:7 (KJV)**

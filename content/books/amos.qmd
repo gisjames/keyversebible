@@ -11,7 +11,7 @@ Amos proclaims God's demand for justice, righteousness, and sincere worship. The
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Amos 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter begins with judgments against Israel's surrounding nations. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Amos 2:7 (KJV)**
@@ -97,7 +97,7 @@ This chapter continues judgments against the nations and turns specifically to J
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Amos 3:3 (KJV)**
@@ -140,7 +140,7 @@ This chapter explains why God is judging Israel. The key verse emphasizes that p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Amos 4:12 (KJV)**
@@ -183,7 +183,7 @@ This chapter recounts God's repeated attempts to bring Israel to repentance. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Amos 5:24 (KJV)**
@@ -226,7 +226,7 @@ This chapter calls Israel to seek the Lord and live. The key verse emphasizes ge
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Amos 6:1 (KJV)**
@@ -269,7 +269,7 @@ This chapter condemns complacency and self-indulgence. The key verse warns again
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Amos 7:8 (KJV)**
@@ -312,7 +312,7 @@ This chapter records visions of coming judgment and Amos's confrontation with Am
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Amos 8:11 (KJV)**
@@ -355,7 +355,7 @@ This chapter contains the vision of the basket of summer fruit. The key verse wa
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Amos 9:11 (KJV)**

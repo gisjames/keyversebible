@@ -11,7 +11,7 @@ Habakkuk wrestles with God's justice and learns to trust His sovereign purposes.
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Habakkuk 1:5 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Habakkuk's questions about injustice and God's surprising a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Habakkuk 2:4 (KJV)**
@@ -97,7 +97,7 @@ This chapter contains God's response concerning judgment and faith. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Habakkuk 3:17 (KJV)**

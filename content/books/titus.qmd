@@ -11,7 +11,7 @@ Titus focuses on healthy churches through sound doctrine, godly leadership, and 
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Titus 1:15 (KJV)**
@@ -54,7 +54,7 @@ This chapter outlines qualifications for elders and warns against false teachers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Titus 2:11 (KJV)**
@@ -97,7 +97,7 @@ This chapter teaches practical Christian living for various groups within the ch
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Titus 3:5 (KJV)**

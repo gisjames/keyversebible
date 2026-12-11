@@ -11,7 +11,7 @@ Ezekiel proclaims God's holiness, judgment, and future restoration through vivid
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Ezekiel 1:28 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Ezekiel's vision of God's glory. The key verse reveals God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Ezekiel 2:6 (KJV)**
@@ -97,7 +97,7 @@ This chapter contains Ezekiel's commission as a prophet. The key verse emphasize
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Ezekiel 3:17 (KJV)**
@@ -140,7 +140,7 @@ This chapter establishes Ezekiel as a watchman for Israel. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Ezekiel 4:6 (KJV)**
@@ -183,7 +183,7 @@ This chapter uses symbolic acts to portray Jerusalem's coming siege. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Ezekiel 5:8 (KJV)**
@@ -226,7 +226,7 @@ This chapter symbolizes the scattering of Jerusalem's inhabitants. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Ezekiel 6:10 (KJV)**
@@ -269,7 +269,7 @@ This chapter prophesies against Israel's idolatrous high places. The key verse r
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Ezekiel 7:19 (KJV)**
@@ -312,7 +312,7 @@ This chapter announces the approaching end of judgment. The key verse emphasizes
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Ezekiel 8:6 (KJV)**
@@ -355,7 +355,7 @@ This chapter reveals the hidden idolatry within the Temple. The key verse expose
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Ezekiel 9:4 (KJV)**
@@ -398,7 +398,7 @@ This chapter depicts judgment upon Jerusalem with protection for the faithful re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Ezekiel 10:18 (KJV)**
@@ -441,7 +441,7 @@ This chapter records the departure of God's glory from the Temple. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Ezekiel 11:19 (KJV)**
@@ -484,7 +484,7 @@ This chapter promises future restoration despite present judgment. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Ezekiel 12:25 (KJV)**
@@ -527,7 +527,7 @@ This chapter portrays exile through symbolic actions. The key verse demonstrates
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Ezekiel 13:10 (KJV)**
@@ -570,7 +570,7 @@ This chapter condemns false prophets and false assurances. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Ezekiel 14:14 (KJV)**
@@ -613,7 +613,7 @@ This chapter addresses idolatry within the heart. The key verse teaches that tru
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Ezekiel 15:6 (KJV)**
@@ -656,7 +656,7 @@ This chapter compares Jerusalem to a useless vine. The key verse illustrates the
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Ezekiel 16:60 (KJV)**
@@ -699,7 +699,7 @@ This chapter portrays Jerusalem as an unfaithful spouse. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Ezekiel 17:24 (KJV)**
@@ -742,7 +742,7 @@ This chapter uses a parable of eagles and a vine. The key verse points to God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Ezekiel 18:20 (KJV)**
@@ -785,7 +785,7 @@ This chapter emphasizes individual responsibility before God. The key verse teac
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Ezekiel 19:10 (KJV)**
@@ -828,7 +828,7 @@ This chapter laments the downfall of Judah's leaders. The key verse reflects the
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Ezekiel 20:12 (KJV)**
@@ -871,7 +871,7 @@ This chapter reviews Israel's history of rebellion. The key verse highlights God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Ezekiel 21:27 (KJV)**
@@ -914,7 +914,7 @@ This chapter announces the sword of God's judgment. The key verse emphasizes the
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Ezekiel 22:30 (KJV)**
@@ -957,7 +957,7 @@ This chapter catalogs Jerusalem's sins. The key verse reveals God's search for s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Ezekiel 23:49 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter uses two sisters to depict Israel's and Judah's unfaithfulness. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Ezekiel 24:16 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter marks the beginning of Jerusalem's final siege. The key verse symbo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Ezekiel 25:17 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter pronounces judgment on Israel's neighboring nations. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Ezekiel 26:14 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter prophesies the fall of Tyre. The key verse reveals God's sovereignt
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Ezekiel 27:3 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter laments the downfall of Tyre's commercial greatness. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Ezekiel 28:17 (KJV)**
@@ -1215,7 +1215,7 @@ This chapter condemns the pride of Tyre's ruler. The key verse warns that self-e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **Ezekiel 29:3 (KJV)**
@@ -1258,7 +1258,7 @@ This chapter announces judgment against Egypt. The key verse demonstrates the fu
 ::::
 
 :::: {.chapter-entry}
-## Chapter 30
+## Chapter 30 {#chapter-30}
 
 ::: {.key-verse}
 **Ezekiel 30:3 (KJV)**
@@ -1301,7 +1301,7 @@ This chapter continues the prophecy against Egypt. The key verse emphasizes God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 31
+## Chapter 31 {#chapter-31}
 
 ::: {.key-verse}
 **Ezekiel 31:10 (KJV)**
@@ -1344,7 +1344,7 @@ This chapter compares Egypt to a great tree brought low. The key verse illustrat
 ::::
 
 :::: {.chapter-entry}
-## Chapter 32
+## Chapter 32 {#chapter-32}
 
 ::: {.key-verse}
 **Ezekiel 32:7 (KJV)**
@@ -1387,7 +1387,7 @@ This chapter laments Pharaoh and Egypt's coming judgment. The key verse reminds 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 33
+## Chapter 33 {#chapter-33}
 
 ::: {.key-verse}
 **Ezekiel 33:11 (KJV)**
@@ -1430,7 +1430,7 @@ This chapter renews Ezekiel's commission as a watchman. The key verse emphasizes
 ::::
 
 :::: {.chapter-entry}
-## Chapter 34
+## Chapter 34 {#chapter-34}
 
 ::: {.key-verse}
 **Ezekiel 34:16 (KJV)**
@@ -1473,7 +1473,7 @@ This chapter condemns Israel's false shepherds and promises God's care. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 35
+## Chapter 35 {#chapter-35}
 
 ::: {.key-verse}
 **Ezekiel 35:15 (KJV)**
@@ -1516,7 +1516,7 @@ This chapter prophesies judgment against Edom. The key verse highlights God's ju
 ::::
 
 :::: {.chapter-entry}
-## Chapter 36
+## Chapter 36 {#chapter-36}
 
 ::: {.key-verse}
 **Ezekiel 36:26 (KJV)**
@@ -1559,7 +1559,7 @@ This chapter promises Israel's restoration and spiritual renewal. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 37
+## Chapter 37 {#chapter-37}
 
 ::: {.key-verse}
 **Ezekiel 37:5 (KJV)**
@@ -1602,7 +1602,7 @@ This chapter contains the vision of the Valley of Dry Bones. The key verse demon
 ::::
 
 :::: {.chapter-entry}
-## Chapter 38
+## Chapter 38 {#chapter-38}
 
 ::: {.key-verse}
 **Ezekiel 38:23 (KJV)**
@@ -1645,7 +1645,7 @@ This chapter introduces the prophecy concerning Gog. The key verse emphasizes Go
 ::::
 
 :::: {.chapter-entry}
-## Chapter 39
+## Chapter 39 {#chapter-39}
 
 ::: {.key-verse}
 **Ezekiel 39:29 (KJV)**
@@ -1688,7 +1688,7 @@ This chapter continues God's judgment against Gog. The key verse reveals God's p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 40
+## Chapter 40 {#chapter-40}
 
 ::: {.key-verse}
 **Ezekiel 40:4 (KJV)**
@@ -1731,7 +1731,7 @@ This chapter begins the vision of the future Temple. The key verse emphasizes Go
 ::::
 
 :::: {.chapter-entry}
-## Chapter 41
+## Chapter 41 {#chapter-41}
 
 ::: {.key-verse}
 **Ezekiel 41:4 (KJV)**
@@ -1774,7 +1774,7 @@ This chapter details the structure of the Temple. The key verse highlights the c
 ::::
 
 :::: {.chapter-entry}
-## Chapter 42
+## Chapter 42 {#chapter-42}
 
 ::: {.key-verse}
 **Ezekiel 42:20 (KJV)**
@@ -1817,7 +1817,7 @@ This chapter describes the Temple chambers and sacred spaces. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 43
+## Chapter 43 {#chapter-43}
 
 ::: {.key-verse}
 **Ezekiel 43:2 (KJV)**
@@ -1860,7 +1860,7 @@ This chapter records the return of God's glory to the Temple. The key verse mark
 ::::
 
 :::: {.chapter-entry}
-## Chapter 44
+## Chapter 44 {#chapter-44}
 
 ::: {.key-verse}
 **Ezekiel 44:23 (KJV)**
@@ -1903,7 +1903,7 @@ This chapter establishes regulations for worship and priestly service. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 45
+## Chapter 45 {#chapter-45}
 
 ::: {.key-verse}
 **Ezekiel 45:9 (KJV)**
@@ -1946,7 +1946,7 @@ This chapter outlines sacred portions of land and worship practices. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 46
+## Chapter 46 {#chapter-46}
 
 ::: {.key-verse}
 **Ezekiel 46:9 (KJV)**
@@ -1989,7 +1989,7 @@ This chapter describes offerings and worship observances. The key verse emphasiz
 ::::
 
 :::: {.chapter-entry}
-## Chapter 47
+## Chapter 47 {#chapter-47}
 
 ::: {.key-verse}
 **Ezekiel 47:9 (KJV)**
@@ -2032,7 +2032,7 @@ This chapter contains the vision of the river flowing from the Temple. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 48
+## Chapter 48 {#chapter-48}
 
 ::: {.key-verse}
 **Ezekiel 48:35 (KJV)**

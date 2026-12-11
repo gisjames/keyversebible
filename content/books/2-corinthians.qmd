@@ -11,7 +11,7 @@ title: "2 Corinthians"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 Corinthians 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter emphasizes God's comfort in suffering and Paul's integrity in minis
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **2 Corinthians 2:14 (KJV)**
@@ -97,7 +97,7 @@ This chapter encourages forgiveness and restoration within the church. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **2 Corinthians 3:17 (KJV)**
@@ -140,7 +140,7 @@ This chapter contrasts the Old Covenant and the New Covenant. The key verse teac
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **2 Corinthians 4:18 (KJV)**
@@ -183,7 +183,7 @@ This chapter focuses on perseverance in ministry despite hardship. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **2 Corinthians 5:17 (KJV)**
@@ -226,7 +226,7 @@ This chapter discusses eternal hope and the ministry of reconciliation. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **2 Corinthians 6:2 (KJV)**
@@ -269,7 +269,7 @@ This chapter calls believers to wholehearted devotion and separation from sinful
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **2 Corinthians 7:10 (KJV)**
@@ -312,7 +312,7 @@ This chapter highlights godly sorrow that leads to repentance. The key verse con
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **2 Corinthians 8:9 (KJV)**
@@ -355,7 +355,7 @@ This chapter encourages generous giving through the example of Christ and the Ma
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **2 Corinthians 9:7 (KJV)**
@@ -398,7 +398,7 @@ This chapter continues the teaching on giving. The key verse teaches that God lo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **2 Corinthians 10:5 (KJV)**
@@ -441,7 +441,7 @@ This chapter defends Paul's apostolic authority. The key verse reminds believers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **2 Corinthians 11:14 (KJV)**
@@ -484,7 +484,7 @@ This chapter warns against false apostles and recounts Paul's sufferings. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **2 Corinthians 12:9 (KJV)**
@@ -527,7 +527,7 @@ This chapter records Paul's vision and the thorn in the flesh. The key verse tea
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **2 Corinthians 13:14 (KJV)**

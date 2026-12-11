@@ -11,7 +11,7 @@ title: "2 John"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 John 1:6 (KJV)**

@@ -11,7 +11,7 @@ Genesis records the beginnings of creation, humanity, sin, nations, and God's co
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Genesis 1:1 (KJV)**
@@ -54,7 +54,7 @@ This chapter records God's creation of the heavens, the earth, and all living th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Genesis 2:24 (KJV)**
@@ -97,7 +97,7 @@ This chapter focuses on the creation of humanity and God's design for marriage. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Genesis 3:15 (KJV)**
@@ -140,7 +140,7 @@ This chapter describes humanity's fall into sin and its consequences. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Genesis 4:7 (KJV)**
@@ -183,7 +183,7 @@ This chapter contrasts acceptable and unacceptable worship through Cain and Abel
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Genesis 5:24 (KJV)**
@@ -226,7 +226,7 @@ This chapter traces the godly line from Adam to Noah. The key verse highlights E
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Genesis 6:8 (KJV)**
@@ -269,7 +269,7 @@ This chapter explains the corruption of humanity before the Flood. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Genesis 7:23 (KJV)**
@@ -312,7 +312,7 @@ This chapter records God's judgment through the Flood and Noah's obedience. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Genesis 8:22 (KJV)**
@@ -355,7 +355,7 @@ This chapter recounts the recession of the Flood waters and God's preservation o
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Genesis 9:13 (KJV)**
@@ -398,7 +398,7 @@ This chapter establishes God's covenant with Noah after the Flood. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Genesis 10:32 (KJV)**
@@ -441,7 +441,7 @@ This chapter traces the nations descended from Noah's sons. The key verse summar
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Genesis 11:9 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the Tower of Babel and the confusion of languages. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Genesis 12:3 (KJV)**
@@ -527,7 +527,7 @@ This chapter begins the story of Abraham and God's covenant promises. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Genesis 13:15 (KJV)**
@@ -570,7 +570,7 @@ This chapter contrasts the choices of Abram and Lot. The key verse reaffirms God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Genesis 14:19 (KJV)**
@@ -613,7 +613,7 @@ This chapter records Abram's rescue of Lot and encounter with Melchizedek. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Genesis 15:6 (KJV)**
@@ -656,7 +656,7 @@ This chapter formally establishes God's covenant with Abram. The key verse empha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Genesis 16:13 (KJV)**
@@ -699,7 +699,7 @@ This chapter records Abram and Sarai's attempt to fulfill God's promise through 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Genesis 17:7 (KJV)**
@@ -742,7 +742,7 @@ This chapter expands God's covenant and introduces circumcision as its sign. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Genesis 18:14 (KJV)**
@@ -785,7 +785,7 @@ This chapter contains God's promise of Isaac and Abraham's intercession for Sodo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Genesis 19:26 (KJV)**
@@ -828,7 +828,7 @@ This chapter records the destruction of Sodom and Gomorrah. The key verse highli
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Genesis 20:7 (KJV)**
@@ -871,7 +871,7 @@ This chapter shows God's protection of Sarah despite Abraham's failure. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Genesis 21:12 (KJV)**
@@ -914,7 +914,7 @@ This chapter celebrates Isaac's birth and God's fulfillment of His promise. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Genesis 22:18 (KJV)**
@@ -957,7 +957,7 @@ This chapter recounts Abraham's willingness to sacrifice Isaac. The key verse re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Genesis 23:19 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter records Sarah's death and Abraham's purchase of a burial place. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Genesis 24:27 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter describes the search for a wife for Isaac. The key verse emphasizes
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Genesis 25:23 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter transitions from Abraham to Isaac and records the birth of Jacob an
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Genesis 26:4 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter highlights God's continued covenant blessings upon Isaac. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Genesis 27:29 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter records Jacob's deception to obtain the blessing. The key verse cap
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Genesis 28:15 (KJV)**
@@ -1215,7 +1215,7 @@ This chapter contains Jacob's dream at Bethel. The key verse reassures Jacob of 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **Genesis 29:35 (KJV)**
@@ -1258,7 +1258,7 @@ This chapter records Jacob's arrival in Haran and marriages to Leah and Rachel. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 30
+## Chapter 30 {#chapter-30}
 
 ::: {.key-verse}
 **Genesis 30:22 (KJV)**
@@ -1301,7 +1301,7 @@ This chapter describes the growth of Jacob's family and prosperity. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 31
+## Chapter 31 {#chapter-31}
 
 ::: {.key-verse}
 **Genesis 31:49 (KJV)**
@@ -1344,7 +1344,7 @@ This chapter records Jacob's departure from Laban. The key verse emphasizes God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 32
+## Chapter 32 {#chapter-32}
 
 ::: {.key-verse}
 **Genesis 32:28 (KJV)**
@@ -1387,7 +1387,7 @@ This chapter centers on Jacob's wrestling with God. The key verse marks Jacob's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 33
+## Chapter 33 {#chapter-33}
 
 ::: {.key-verse}
 **Genesis 33:4 (KJV)**
@@ -1430,7 +1430,7 @@ This chapter recounts Jacob's reconciliation with Esau. The key verse reflects t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 34
+## Chapter 34 {#chapter-34}
 
 ::: {.key-verse}
 **Genesis 34:31 (KJV)**
@@ -1473,7 +1473,7 @@ This chapter records the tragedy involving Dinah and the revenge of her brothers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 35
+## Chapter 35 {#chapter-35}
 
 ::: {.key-verse}
 **Genesis 35:11 (KJV)**
@@ -1516,7 +1516,7 @@ This chapter describes Jacob's return to Bethel and covenant renewal. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 36
+## Chapter 36 {#chapter-36}
 
 ::: {.key-verse}
 **Genesis 36:43 (KJV)**
@@ -1559,7 +1559,7 @@ This chapter traces the descendants of Esau. The key verse summarizes the origin
 ::::
 
 :::: {.chapter-entry}
-## Chapter 37
+## Chapter 37 {#chapter-37}
 
 ::: {.key-verse}
 **Genesis 37:3 (KJV)**
@@ -1602,7 +1602,7 @@ This chapter begins Joseph's story through betrayal and suffering. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 38
+## Chapter 38 {#chapter-38}
 
 ::: {.key-verse}
 **Genesis 38:26 (KJV)**
@@ -1645,7 +1645,7 @@ This chapter records Judah and Tamar's unusual story. The key verse highlights G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 39
+## Chapter 39 {#chapter-39}
 
 ::: {.key-verse}
 **Genesis 39:9 (KJV)**
@@ -1688,7 +1688,7 @@ This chapter demonstrates Joseph's faithfulness in Egypt. The key verse explains
 ::::
 
 :::: {.chapter-entry}
-## Chapter 40
+## Chapter 40 {#chapter-40}
 
 ::: {.key-verse}
 **Genesis 40:8 (KJV)**
@@ -1731,7 +1731,7 @@ This chapter records Joseph's interpretation of dreams in prison. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 41
+## Chapter 41 {#chapter-41}
 
 ::: {.key-verse}
 **Genesis 41:38 (KJV)**
@@ -1774,7 +1774,7 @@ This chapter recounts Joseph's rise to power in Egypt. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 42
+## Chapter 42 {#chapter-42}
 
 ::: {.key-verse}
 **Genesis 42:21 (KJV)**
@@ -1817,7 +1817,7 @@ This chapter begins the reunion between Joseph and his brothers. The key verse r
 ::::
 
 :::: {.chapter-entry}
-## Chapter 43
+## Chapter 43 {#chapter-43}
 
 ::: {.key-verse}
 **Genesis 43:14 (KJV)**
@@ -1860,7 +1860,7 @@ This chapter records the brothers' return to Egypt with Benjamin. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 44
+## Chapter 44 {#chapter-44}
 
 ::: {.key-verse}
 **Genesis 44:33 (KJV)**
@@ -1903,7 +1903,7 @@ This chapter reaches a turning point through Judah's self-sacrifice. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 45
+## Chapter 45 {#chapter-45}
 
 ::: {.key-verse}
 **Genesis 45:5 (KJV)**
@@ -1946,7 +1946,7 @@ This chapter reveals Joseph's identity to his brothers. The key verse interprets
 ::::
 
 :::: {.chapter-entry}
-## Chapter 46
+## Chapter 46 {#chapter-46}
 
 ::: {.key-verse}
 **Genesis 46:3 (KJV)**
@@ -1989,7 +1989,7 @@ This chapter records Jacob's move to Egypt. The key verse reassures Jacob that G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 47
+## Chapter 47 {#chapter-47}
 
 ::: {.key-verse}
 **Genesis 47:9 (KJV)**
@@ -2032,7 +2032,7 @@ This chapter describes Israel's settlement in Egypt during the famine. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 48
+## Chapter 48 {#chapter-48}
 
 ::: {.key-verse}
 **Genesis 48:15 (KJV)**
@@ -2075,7 +2075,7 @@ This chapter records Jacob's blessing of Ephraim and Manasseh. The key verse dem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 49
+## Chapter 49 {#chapter-49}
 
 ::: {.key-verse}
 **Genesis 49:10 (KJV)**
@@ -2118,7 +2118,7 @@ This chapter contains Jacob's prophetic blessings over his sons. The key verse p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 50
+## Chapter 50 {#chapter-50}
 
 ::: {.key-verse}
 **Genesis 50:20 (KJV)**

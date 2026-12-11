@@ -11,7 +11,7 @@ Lamentations mourns the destruction of Jerusalem while affirming God's compassio
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Lamentations 1:12 (KJV)**
@@ -54,7 +54,7 @@ This chapter mourns the destruction and desolation of Jerusalem. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Lamentations 2:19 (KJV)**
@@ -97,7 +97,7 @@ This chapter focuses on God's judgment against Jerusalem. The key verse acknowle
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Lamentations 3:22 (KJV)**
@@ -140,7 +140,7 @@ This chapter moves from despair to hope in the midst of suffering. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Lamentations 4:8 (KJV)**
@@ -183,7 +183,7 @@ This chapter contrasts Jerusalem's former glory with its present ruin. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Lamentations 5:21 (KJV)**

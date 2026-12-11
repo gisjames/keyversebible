@@ -11,7 +11,7 @@ Micah alternates between judgment and hope while announcing the coming Messiah f
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Micah 1:2 (KJV)**
@@ -54,7 +54,7 @@ This chapter announces God's judgment against Samaria and Jerusalem. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Micah 2:13 (KJV)**
@@ -97,7 +97,7 @@ This chapter condemns oppression, greed, and exploitation. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Micah 3:8 (KJV)**
@@ -140,7 +140,7 @@ This chapter rebukes corrupt leaders, priests, and prophets. The key verse demon
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Micah 4:3 (KJV)**
@@ -183,7 +183,7 @@ This chapter promises future peace and restoration under God's reign. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Micah 5:2 (KJV)**
@@ -226,7 +226,7 @@ This chapter foretells the coming ruler from Bethlehem. The key verse points to 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Micah 6:8 (KJV)**
@@ -269,7 +269,7 @@ This chapter presents God's case against His people and calls for genuine obedie
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Micah 7:8 (KJV)**

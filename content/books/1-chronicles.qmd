@@ -11,7 +11,7 @@ title: "1 Chronicles"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **1 Chronicles 1:1 (KJV)**
@@ -54,7 +54,7 @@ This chapter traces humanity's genealogy from Adam to the nations. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **1 Chronicles 2:55 (KJV)**
@@ -97,7 +97,7 @@ This chapter records the genealogy of Judah. The key verse highlights the tribe 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **1 Chronicles 3:17 (KJV)**
@@ -140,7 +140,7 @@ This chapter traces the royal line of David. The key verse emphasizes God's pres
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **1 Chronicles 4:10 (KJV)**
@@ -183,7 +183,7 @@ This chapter continues genealogies and includes the prayer of Jabez. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **1 Chronicles 5:20 (KJV)**
@@ -226,7 +226,7 @@ This chapter records the genealogies of the eastern tribes. The key verse emphas
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **1 Chronicles 6:31 (KJV)**
@@ -269,7 +269,7 @@ This chapter traces the lineage and duties of the Levites. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **1 Chronicles 7:23 (KJV)**
@@ -312,7 +312,7 @@ This chapter records genealogies of several northern tribes. The key verse demon
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **1 Chronicles 8:33 (KJV)**
@@ -355,7 +355,7 @@ This chapter focuses on the tribe of Benjamin. The key verse prepares for the in
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **1 Chronicles 9:22 (KJV)**
@@ -398,7 +398,7 @@ This chapter records those who returned from exile and served in Jerusalem. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **1 Chronicles 10:13 (KJV)**
@@ -441,7 +441,7 @@ This chapter recounts Saul's death. The key verse explains that Saul's downfall 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **1 Chronicles 11:9 (KJV)**
@@ -484,7 +484,7 @@ This chapter records David's rise as king over all Israel. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **1 Chronicles 12:32 (KJV)**
@@ -527,7 +527,7 @@ This chapter lists those who supported David. The key verse emphasizes unity in 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **1 Chronicles 13:10 (KJV)**
@@ -570,7 +570,7 @@ This chapter records the unsuccessful attempt to move the ark. The key verse hig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **1 Chronicles 14:11 (KJV)**
@@ -613,7 +613,7 @@ This chapter describes David's victories and growing kingdom. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **1 Chronicles 15:13 (KJV)**
@@ -656,7 +656,7 @@ This chapter records the proper transport of the ark. The key verse demonstrates
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **1 Chronicles 16:11 (KJV)**
@@ -699,7 +699,7 @@ This chapter celebrates the ark's arrival in Jerusalem. The key verse calls God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **1 Chronicles 17:14 (KJV)**
@@ -742,7 +742,7 @@ This chapter records God's covenant with David. The key verse promises an enduri
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **1 Chronicles 18:14 (KJV)**
@@ -785,7 +785,7 @@ This chapter summarizes David's military victories. The key verse emphasizes tha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **1 Chronicles 19:13 (KJV)**
@@ -828,7 +828,7 @@ This chapter records conflict with Ammon and Syria. The key verse highlights cou
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **1 Chronicles 20:8 (KJV)**
@@ -871,7 +871,7 @@ This chapter continues David's military successes. The key verse demonstrates Go
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **1 Chronicles 21:13 (KJV)**
@@ -914,7 +914,7 @@ This chapter recounts David's census and repentance. The key verse emphasizes re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **1 Chronicles 22:13 (KJV)**
@@ -957,7 +957,7 @@ This chapter records David's preparations for the Temple. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **1 Chronicles 23:30 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter organizes the Levites for Temple service. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **1 Chronicles 24:19 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter arranges the priestly divisions. The key verse demonstrates God's o
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **1 Chronicles 25:7 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter organizes musicians for Temple worship. The key verse highlights th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **1 Chronicles 26:20 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter appoints gatekeepers and treasurers. The key verse emphasizes faith
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **1 Chronicles 27:1 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter records military and governmental organization. The key verse demon
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **1 Chronicles 28:9 (KJV)**
@@ -1215,7 +1215,7 @@ This chapter contains David's charge to Solomon. The key verse urges wholehearte
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **1 Chronicles 29:11 (KJV)**

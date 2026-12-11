@@ -11,7 +11,7 @@ Job explores the mystery of suffering, the sovereignty of God, and the limits of
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Job 1:21 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces Job's righteousness and his sudden suffering. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Job 2:10 (KJV)**
@@ -97,7 +97,7 @@ This chapter records Job's physical affliction and continued faithfulness. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Job 3:3 (KJV)**
@@ -140,7 +140,7 @@ This chapter contains Job's lament over his suffering. The key verse expresses t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Job 4:8 (KJV)**
@@ -183,7 +183,7 @@ This chapter begins Eliphaz's first speech. The key verse reflects the mistaken 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Job 5:17 (KJV)**
@@ -226,7 +226,7 @@ This chapter continues Eliphaz's counsel. The key verse emphasizes God's discipl
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Job 6:24 (KJV)**
@@ -269,7 +269,7 @@ This chapter records Job's response to Eliphaz. The key verse reveals Job's desi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Job 7:17 (KJV)**
@@ -312,7 +312,7 @@ This chapter expresses Job's weariness and questions. The key verse highlights t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Job 8:7 (KJV)**
@@ -355,7 +355,7 @@ This chapter contains Bildad's first speech. The key verse reflects confidence i
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Job 9:2 (KJV)**
@@ -398,7 +398,7 @@ This chapter records Job's recognition of God's greatness. The key verse express
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Job 10:12 (KJV)**
@@ -441,7 +441,7 @@ This chapter continues Job's plea for understanding. The key verse reveals his s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Job 11:7 (KJV)**
@@ -484,7 +484,7 @@ This chapter contains Zophar's first speech. The key verse demonstrates the limi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Job 12:13 (KJV)**
@@ -527,7 +527,7 @@ This chapter begins Job's response to his friends. The key verse affirms God's s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Job 13:15 (KJV)**
@@ -570,7 +570,7 @@ This chapter records Job's determination to trust God. The key verse expresses r
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Job 14:14 (KJV)**
@@ -613,7 +613,7 @@ This chapter reflects on the frailty of human life. The key verse expresses hope
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Job 15:35 (KJV)**
@@ -656,7 +656,7 @@ This chapter contains Eliphaz's second speech. The key verse continues the argum
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Job 16:19 (KJV)**
@@ -699,7 +699,7 @@ This chapter records Job's complaint against his friends. The key verse reveals 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Job 17:9 (KJV)**
@@ -742,7 +742,7 @@ This chapter expresses Job's discouragement. The key verse highlights the strugg
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Job 18:21 (KJV)**
@@ -785,7 +785,7 @@ This chapter contains Bildad's second speech. The key verse reflects his convict
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Job 19:25 (KJV)**
@@ -828,7 +828,7 @@ This chapter records Job's declaration of faith. The key verse expresses hope in
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Job 20:5 (KJV)**
@@ -871,7 +871,7 @@ This chapter contains Zophar's second speech. The key verse emphasizes the tempo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Job 21:7 (KJV)**
@@ -914,7 +914,7 @@ This chapter challenges simplistic views of suffering. The key verse observes th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Job 22:21 (KJV)**
@@ -957,7 +957,7 @@ This chapter contains Eliphaz's final speech. The key verse urges repentance, th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Job 23:10 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter records Job's longing to present his case before God. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Job 24:1 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter wrestles with apparent injustice in the world. The key verse questi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Job 25:6 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter contains Bildad's final remarks. The key verse emphasizes God's hol
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Job 26:7 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter celebrates God's majesty in creation. The key verse highlights the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Job 27:5 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter records Job's continued defense of his integrity. The key verse dem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Job 28:28 (KJV)**
@@ -1215,7 +1215,7 @@ This chapter reflects on the nature of true wisdom. The key verse identifies rev
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **Job 29:14 (KJV)**
@@ -1258,7 +1258,7 @@ This chapter recalls Job's former blessings and influence. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 30
+## Chapter 30 {#chapter-30}
 
 ::: {.key-verse}
 **Job 30:20 (KJV)**
@@ -1301,7 +1301,7 @@ This chapter contrasts Job's past honor with present suffering. The key verse ex
 ::::
 
 :::: {.chapter-entry}
-## Chapter 31
+## Chapter 31 {#chapter-31}
 
 ::: {.key-verse}
 **Job 31:1 (KJV)**
@@ -1344,7 +1344,7 @@ This chapter presents Job's final defense. The key verse demonstrates his commit
 ::::
 
 :::: {.chapter-entry}
-## Chapter 32
+## Chapter 32 {#chapter-32}
 
 ::: {.key-verse}
 **Job 32:8 (KJV)**
@@ -1387,7 +1387,7 @@ This chapter introduces Elihu. The key verse highlights the importance of speaki
 ::::
 
 :::: {.chapter-entry}
-## Chapter 33
+## Chapter 33 {#chapter-33}
 
 ::: {.key-verse}
 **Job 33:4 (KJV)**
@@ -1430,7 +1430,7 @@ This chapter contains Elihu's appeal to Job. The key verse emphasizes God's desi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 34
+## Chapter 34 {#chapter-34}
 
 ::: {.key-verse}
 **Job 34:10 (KJV)**
@@ -1473,7 +1473,7 @@ This chapter defends God's justice. The key verse affirms that God always acts r
 ::::
 
 :::: {.chapter-entry}
-## Chapter 35
+## Chapter 35 {#chapter-35}
 
 ::: {.key-verse}
 **Job 35:10 (KJV)**
@@ -1516,7 +1516,7 @@ This chapter discusses human righteousness and God's transcendence. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 36
+## Chapter 36 {#chapter-36}
 
 ::: {.key-verse}
 **Job 36:26 (KJV)**
@@ -1559,7 +1559,7 @@ This chapter continues Elihu's defense of God's ways. The key verse emphasizes G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 37
+## Chapter 37 {#chapter-37}
 
 ::: {.key-verse}
 **Job 37:14 (KJV)**
@@ -1602,7 +1602,7 @@ This chapter points to God's majesty in nature. The key verse prepares the reade
 ::::
 
 :::: {.chapter-entry}
-## Chapter 38
+## Chapter 38 {#chapter-38}
 
 ::: {.key-verse}
 **Job 38:4 (KJV)**
@@ -1645,7 +1645,7 @@ This chapter begins God's answer from the whirlwind. The key verse demonstrates 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 39
+## Chapter 39 {#chapter-39}
 
 ::: {.key-verse}
 **Job 39:19 (KJV)**
@@ -1688,7 +1688,7 @@ This chapter continues God's questions concerning creation. The key verse emphas
 ::::
 
 :::: {.chapter-entry}
-## Chapter 40
+## Chapter 40 {#chapter-40}
 
 ::: {.key-verse}
 **Job 40:4 (KJV)**
@@ -1731,7 +1731,7 @@ This chapter calls Job to humility before God. The key verse highlights the inad
 ::::
 
 :::: {.chapter-entry}
-## Chapter 41
+## Chapter 41 {#chapter-41}
 
 ::: {.key-verse}
 **Job 41:1 (KJV)**
@@ -1774,7 +1774,7 @@ This chapter describes Leviathan. The key verse demonstrates God's unmatched pow
 ::::
 
 :::: {.chapter-entry}
-## Chapter 42
+## Chapter 42 {#chapter-42}
 
 ::: {.key-verse}
 **Job 42:5 (KJV)**

@@ -11,7 +11,7 @@ title: "2 Kings"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 Kings 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Ahaziah's inquiry of Baal-zebub and Elijah's response. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **2 Kings 2:11 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Elijah's departure and Elisha's succession. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **2 Kings 3:17 (KJV)**
@@ -140,7 +140,7 @@ This chapter records God's deliverance of Israel through Elisha's prophecy. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **2 Kings 4:43 (KJV)**
@@ -183,7 +183,7 @@ This chapter contains several miracles through Elisha. The key verse demonstrate
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **2 Kings 5:14 (KJV)**
@@ -226,7 +226,7 @@ This chapter recounts Naaman's healing from leprosy. The key verse emphasizes hu
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **2 Kings 6:16 (KJV)**
@@ -269,7 +269,7 @@ This chapter records miraculous deliverances and divine protection. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **2 Kings 7:9 (KJV)**
@@ -312,7 +312,7 @@ This chapter describes God's miraculous provision during a famine. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **2 Kings 8:13 (KJV)**
@@ -355,7 +355,7 @@ This chapter records prophecies concerning future kings and nations. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **2 Kings 9:22 (KJV)**
@@ -398,7 +398,7 @@ This chapter recounts Jehu's anointing and judgment upon Ahab's house. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **2 Kings 10:30 (KJV)**
@@ -441,7 +441,7 @@ This chapter describes Jehu's destruction of Baal worship. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **2 Kings 11:17 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the preservation and coronation of Joash. The key verse dem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **2 Kings 12:15 (KJV)**
@@ -527,7 +527,7 @@ This chapter recounts the repair of the Temple under Joash. The key verse emphas
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **2 Kings 13:21 (KJV)**
@@ -570,7 +570,7 @@ This chapter describes Israel's decline yet continued mercy from God. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **2 Kings 14:6 (KJV)**
@@ -613,7 +613,7 @@ This chapter records the reigns of Amaziah and Jeroboam II. The key verse demons
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **2 Kings 15:35 (KJV)**
@@ -656,7 +656,7 @@ This chapter summarizes several kings and increasing instability. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **2 Kings 16:3 (KJV)**
@@ -699,7 +699,7 @@ This chapter records Ahaz's idolatry and alliance with Assyria. The key verse hi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **2 Kings 17:13 (KJV)**
@@ -742,7 +742,7 @@ This chapter recounts the fall of the Northern Kingdom of Israel. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **2 Kings 18:5 (KJV)**
@@ -785,7 +785,7 @@ This chapter introduces Hezekiah's reforms and faithfulness. The key verse empha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **2 Kings 19:19 (KJV)**
@@ -828,7 +828,7 @@ This chapter records God's deliverance of Jerusalem from Assyria. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **2 Kings 20:5 (KJV)**
@@ -871,7 +871,7 @@ This chapter recounts Hezekiah's illness, healing, and failure. The key verse hi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **2 Kings 21:16 (KJV)**
@@ -914,7 +914,7 @@ This chapter describes the wicked reign of Manasseh. The key verse reveals the d
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **2 Kings 22:13 (KJV)**
@@ -957,7 +957,7 @@ This chapter records the discovery of the Book of the Law under Josiah. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **2 Kings 23:25 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter recounts Josiah's reforms and covenant renewal. The key verse highl
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **2 Kings 24:3 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter records Judah's decline under Babylonian pressure. The key verse de
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **2 Kings 25:27 (KJV)**

@@ -11,7 +11,7 @@ Colossians emphasizes the absolute supremacy and sufficiency of Jesus Christ. Be
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Colossians 1:16 (KJV)**
@@ -54,7 +54,7 @@ This chapter exalts the supremacy of Christ in creation and redemption. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Colossians 2:8 (KJV)**
@@ -97,7 +97,7 @@ This chapter warns against false teachings and spiritual deception. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Colossians 3:23 (KJV)**
@@ -140,7 +140,7 @@ This chapter calls believers to live according to their new identity in Christ. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Colossians 4:6 (KJV)**

@@ -11,7 +11,7 @@ Psalms is the Bible's hymnbook, expressing worship, lament, thanksgiving, repent
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Psalm 1:1 (KJV)**
@@ -54,7 +54,7 @@ This psalm contrasts the way of the righteous and the wicked. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Psalm 2:7 (KJV)**
@@ -97,7 +97,7 @@ This psalm proclaims God's sovereignty over earthly rulers. The key verse points
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Psalm 3:3 (KJV)**
@@ -140,7 +140,7 @@ This psalm expresses David's trust in God during adversity. The key verse emphas
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Psalm 4:8 (KJV)**
@@ -183,7 +183,7 @@ This psalm contrasts peace from God with worldly anxiety. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Psalm 5:3 (KJV)**
@@ -226,7 +226,7 @@ This psalm is a prayer for guidance and protection. The key verse emphasizes God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Psalm 6:2 (KJV)**
@@ -269,7 +269,7 @@ This psalm is a cry for mercy during suffering. The key verse expresses dependen
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Psalm 7:11 (KJV)**
@@ -312,7 +312,7 @@ This psalm appeals to God as righteous Judge. The key verse highlights God's jus
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Psalm 8:4 (KJV)**
@@ -355,7 +355,7 @@ This psalm celebrates God's majesty revealed in creation. The key verse marvels 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Psalm 9:10 (KJV)**
@@ -398,7 +398,7 @@ This psalm praises God for justice and deliverance. The key verse emphasizes God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Psalm 10:17 (KJV)**
@@ -441,7 +441,7 @@ This psalm wrestles with the apparent success of the wicked. The key verse affir
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Psalm 11:3 (KJV)**
@@ -484,7 +484,7 @@ This psalm encourages trust in God's righteous rule. The key verse reminds belie
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Psalm 12:6 (KJV)**
@@ -527,7 +527,7 @@ This psalm laments widespread dishonesty. The key verse celebrates the purity an
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Psalm 13:5 (KJV)**
@@ -570,7 +570,7 @@ This psalm moves from despair to trust. The key verse reflects confidence in God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Psalm 14:1 (KJV)**
@@ -613,7 +613,7 @@ This psalm describes humanity's moral corruption. The key verse identifies rejec
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Psalm 15:1 (KJV)**
@@ -656,7 +656,7 @@ This psalm describes the character of those who dwell with God. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Psalm 16:11 (KJV)**
@@ -699,7 +699,7 @@ This psalm expresses confidence in God's protection and eternal hope. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Psalm 17:8 (KJV)**
@@ -742,7 +742,7 @@ This psalm is a prayer for vindication and protection. The key verse expresses s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Psalm 18:2 (KJV)**
@@ -785,7 +785,7 @@ This psalm celebrates God's deliverance of David. The key verse identifies God a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Psalm 19:14 (KJV)**
@@ -828,7 +828,7 @@ This psalm reveals God through creation and Scripture. The key verse highlights 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Psalm 20:7 (KJV)**
@@ -871,7 +871,7 @@ This psalm is a prayer for victory and divine help. The key verse contrasts trus
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Psalm 21:1 (KJV)**
@@ -914,7 +914,7 @@ This psalm celebrates God's blessing upon the king. The key verse highlights joy
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Psalm 22:1 (KJV)**
@@ -957,7 +957,7 @@ This psalm moves from suffering to triumph. The key verse prophetically points t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Psalm 23:1 (KJV)**
@@ -1000,7 +1000,7 @@ This psalm portrays God as the Good Shepherd. The key verse introduces the chapt
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Psalm 24:1 (KJV)**
@@ -1043,7 +1043,7 @@ This psalm celebrates God's kingship and holiness. The key verse declares God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Psalm 25:4 (KJV)**
@@ -1086,7 +1086,7 @@ This psalm is a prayer for guidance, forgiveness, and protection. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Psalm 26:2 (KJV)**
@@ -1129,7 +1129,7 @@ This psalm appeals for vindication based on integrity. The key verse expresses c
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Psalm 27:1 (KJV)**
@@ -1172,7 +1172,7 @@ This psalm combines confidence and petition. The key verse declares God as the b
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Psalm 28:7 (KJV)**
@@ -1215,7 +1215,7 @@ This psalm moves from prayer to praise. The key verse celebrates God as strength
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **Psalm 29:2 (KJV)**
@@ -1258,7 +1258,7 @@ This psalm exalts God's power displayed in creation. The key verse emphasizes Go
 ::::
 
 :::: {.chapter-entry}
-## Chapter 30
+## Chapter 30 {#chapter-30}
 
 ::: {.key-verse}
 **Psalm 30:5 (KJV)**
@@ -1301,7 +1301,7 @@ This psalm celebrates God's deliverance and restoration. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 31
+## Chapter 31 {#chapter-31}
 
 ::: {.key-verse}
 **Psalm 31:24 (KJV)**
@@ -1344,7 +1344,7 @@ This psalm expresses trust in God amid distress and persecution. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 32
+## Chapter 32 {#chapter-32}
 
 ::: {.key-verse}
 **Psalm 32:1 (KJV)**
@@ -1387,7 +1387,7 @@ This psalm celebrates the blessing of forgiveness. The key verse highlights the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 33
+## Chapter 33 {#chapter-33}
 
 ::: {.key-verse}
 **Psalm 33:12 (KJV)**
@@ -1430,7 +1430,7 @@ This psalm calls God's people to praise His power and faithfulness. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 34
+## Chapter 34 {#chapter-34}
 
 ::: {.key-verse}
 **Psalm 34:8 (KJV)**
@@ -1473,7 +1473,7 @@ This psalm celebrates God's deliverance and goodness. The key verse invites beli
 ::::
 
 :::: {.chapter-entry}
-## Chapter 35
+## Chapter 35 {#chapter-35}
 
 ::: {.key-verse}
 **Psalm 35:27 (KJV)**
@@ -1516,7 +1516,7 @@ This psalm appeals to God for justice against enemies. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 36
+## Chapter 36 {#chapter-36}
 
 ::: {.key-verse}
 **Psalm 36:9 (KJV)**
@@ -1559,7 +1559,7 @@ This psalm contrasts human wickedness with God's steadfast love. The key verse c
 ::::
 
 :::: {.chapter-entry}
-## Chapter 37
+## Chapter 37 {#chapter-37}
 
 ::: {.key-verse}
 **Psalm 37:4 (KJV)**
@@ -1602,7 +1602,7 @@ This psalm encourages patience when the wicked prosper. The key verse calls beli
 ::::
 
 :::: {.chapter-entry}
-## Chapter 38
+## Chapter 38 {#chapter-38}
 
 ::: {.key-verse}
 **Psalm 38:18 (KJV)**
@@ -1645,7 +1645,7 @@ This psalm is a prayer of repentance and suffering. The key verse expresses depe
 ::::
 
 :::: {.chapter-entry}
-## Chapter 39
+## Chapter 39 {#chapter-39}
 
 ::: {.key-verse}
 **Psalm 39:4 (KJV)**
@@ -1688,7 +1688,7 @@ This psalm reflects on the brevity of life. The key verse emphasizes the tempora
 ::::
 
 :::: {.chapter-entry}
-## Chapter 40
+## Chapter 40 {#chapter-40}
 
 ::: {.key-verse}
 **Psalm 40:1 (KJV)**
@@ -1731,7 +1731,7 @@ This psalm celebrates God's deliverance and faithful help. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 41
+## Chapter 41 {#chapter-41}
 
 ::: {.key-verse}
 **Psalm 41:1 (KJV)**
@@ -1774,7 +1774,7 @@ This psalm praises God for caring for the weak and afflicted. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 42
+## Chapter 42 {#chapter-42}
 
 ::: {.key-verse}
 **Psalm 42:1 (KJV)**
@@ -1817,7 +1817,7 @@ This psalm expresses deep longing for God during spiritual dryness. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 43
+## Chapter 43 {#chapter-43}
 
 ::: {.key-verse}
 **Psalm 43:3 (KJV)**
@@ -1860,7 +1860,7 @@ This psalm continues the longing for restoration and fellowship with God. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 44
+## Chapter 44 {#chapter-44}
 
 ::: {.key-verse}
 **Psalm 44:22 (KJV)**
@@ -1903,7 +1903,7 @@ This psalm laments suffering despite covenant faithfulness. The key verse appeal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 45
+## Chapter 45 {#chapter-45}
 
 ::: {.key-verse}
 **Psalm 45:6 (KJV)**
@@ -1946,7 +1946,7 @@ This royal psalm celebrates the king and foreshadows the Messiah. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 46
+## Chapter 46 {#chapter-46}
 
 ::: {.key-verse}
 **Psalm 46:10 (KJV)**
@@ -1989,7 +1989,7 @@ This psalm proclaims God as refuge amid turmoil. The key verse calls believers t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 47
+## Chapter 47 {#chapter-47}
 
 ::: {.key-verse}
 **Psalm 47:1 (KJV)**
@@ -2032,7 +2032,7 @@ This psalm celebrates God's kingship over all nations. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 48
+## Chapter 48 {#chapter-48}
 
 ::: {.key-verse}
 **Psalm 48:1 (KJV)**
@@ -2075,7 +2075,7 @@ This psalm praises God's protection of Zion. The key verse highlights God's endu
 ::::
 
 :::: {.chapter-entry}
-## Chapter 49
+## Chapter 49 {#chapter-49}
 
 ::: {.key-verse}
 **Psalm 49:15 (KJV)**
@@ -2118,7 +2118,7 @@ This psalm warns against trusting in wealth. The key verse teaches that riches c
 ::::
 
 :::: {.chapter-entry}
-## Chapter 50
+## Chapter 50 {#chapter-50}
 
 ::: {.key-verse}
 **Psalm 50:15 (KJV)**
@@ -2161,7 +2161,7 @@ This psalm calls for genuine worship and obedience. The key verse emphasizes tha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 51
+## Chapter 51 {#chapter-51}
 
 ::: {.key-verse}
 **Psalm 51:10 (KJV)**
@@ -2204,7 +2204,7 @@ This psalm records David's repentance after his sin with Bathsheba. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 52
+## Chapter 52 {#chapter-52}
 
 ::: {.key-verse}
 **Psalm 52:8 (KJV)**
@@ -2247,7 +2247,7 @@ This psalm contrasts evil boasting with trust in God's love. The key verse empha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 53
+## Chapter 53 {#chapter-53}
 
 ::: {.key-verse}
 **Psalm 53:1 (KJV)**
@@ -2290,7 +2290,7 @@ This psalm describes humanity's corruption apart from God. The key verse identif
 ::::
 
 :::: {.chapter-entry}
-## Chapter 54
+## Chapter 54 {#chapter-54}
 
 ::: {.key-verse}
 **Psalm 54:4 (KJV)**
@@ -2333,7 +2333,7 @@ This psalm is a prayer for deliverance from enemies. The key verse highlights Go
 ::::
 
 :::: {.chapter-entry}
-## Chapter 55
+## Chapter 55 {#chapter-55}
 
 ::: {.key-verse}
 **Psalm 55:22 (KJV)**
@@ -2376,7 +2376,7 @@ This psalm expresses betrayal and sorrow. The key verse encourages casting every
 ::::
 
 :::: {.chapter-entry}
-## Chapter 56
+## Chapter 56 {#chapter-56}
 
 ::: {.key-verse}
 **Psalm 56:3 (KJV)**
@@ -2419,7 +2419,7 @@ This psalm demonstrates trust amid fear and opposition. The key verse teaches re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 57
+## Chapter 57 {#chapter-57}
 
 ::: {.key-verse}
 **Psalm 57:1 (KJV)**
@@ -2462,7 +2462,7 @@ This psalm praises God while seeking refuge during danger. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 58
+## Chapter 58 {#chapter-58}
 
 ::: {.key-verse}
 **Psalm 58:3 (KJV)**
@@ -2505,7 +2505,7 @@ This psalm calls for divine justice against wicked rulers. The key verse affirms
 ::::
 
 :::: {.chapter-entry}
-## Chapter 59
+## Chapter 59 {#chapter-59}
 
 ::: {.key-verse}
 **Psalm 59:16 (KJV)**
@@ -2548,7 +2548,7 @@ This psalm seeks God's protection from violent enemies. The key verse highlights
 ::::
 
 :::: {.chapter-entry}
-## Chapter 60
+## Chapter 60 {#chapter-60}
 
 ::: {.key-verse}
 **Psalm 60:12 (KJV)**
@@ -2591,7 +2591,7 @@ This psalm prays for restoration after national defeat. The key verse expresses 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 61
+## Chapter 61 {#chapter-61}
 
 ::: {.key-verse}
 **Psalm 61:2 (KJV)**
@@ -2634,7 +2634,7 @@ This psalm is a prayer for refuge and security. The key verse expresses confiden
 ::::
 
 :::: {.chapter-entry}
-## Chapter 62
+## Chapter 62 {#chapter-62}
 
 ::: {.key-verse}
 **Psalm 62:1 (KJV)**
@@ -2677,7 +2677,7 @@ This psalm emphasizes waiting quietly upon God. The key verse teaches that true 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 63
+## Chapter 63 {#chapter-63}
 
 ::: {.key-verse}
 **Psalm 63:1 (KJV)**
@@ -2720,7 +2720,7 @@ This psalm expresses deep longing for God. The key verse portrays wholehearted p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 64
+## Chapter 64 {#chapter-64}
 
 ::: {.key-verse}
 **Psalm 64:10 (KJV)**
@@ -2763,7 +2763,7 @@ This psalm seeks protection from hidden enemies. The key verse highlights God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 65
+## Chapter 65 {#chapter-65}
 
 ::: {.key-verse}
 **Psalm 65:2 (KJV)**
@@ -2806,7 +2806,7 @@ This psalm celebrates God's provision in creation and grace. The key verse empha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 66
+## Chapter 66 {#chapter-66}
 
 ::: {.key-verse}
 **Psalm 66:18 (KJV)**
@@ -2849,7 +2849,7 @@ This psalm calls all nations to praise God. The key verse highlights God's faith
 ::::
 
 :::: {.chapter-entry}
-## Chapter 67
+## Chapter 67 {#chapter-67}
 
 ::: {.key-verse}
 **Psalm 67:1 (KJV)**
@@ -2892,7 +2892,7 @@ This psalm prays for God's blessing to reach all peoples. The key verse connects
 ::::
 
 :::: {.chapter-entry}
-## Chapter 68
+## Chapter 68 {#chapter-68}
 
 ::: {.key-verse}
 **Psalm 68:19 (KJV)**
@@ -2935,7 +2935,7 @@ This psalm celebrates God's victorious reign. The key verse emphasizes God's car
 ::::
 
 :::: {.chapter-entry}
-## Chapter 69
+## Chapter 69 {#chapter-69}
 
 ::: {.key-verse}
 **Psalm 69:9 (KJV)**
@@ -2978,7 +2978,7 @@ This psalm is a lament that contains significant messianic themes. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 70
+## Chapter 70 {#chapter-70}
 
 ::: {.key-verse}
 **Psalm 70:4 (KJV)**
@@ -3021,7 +3021,7 @@ This psalm is a brief cry for urgent help. The key verse expresses dependence up
 ::::
 
 :::: {.chapter-entry}
-## Chapter 71
+## Chapter 71 {#chapter-71}
 
 ::: {.key-verse}
 **Psalm 71:18 (KJV)**
@@ -3064,7 +3064,7 @@ This psalm reflects lifelong trust in God. The key verse emphasizes God's faithf
 ::::
 
 :::: {.chapter-entry}
-## Chapter 72
+## Chapter 72 {#chapter-72}
 
 ::: {.key-verse}
 **Psalm 72:18 (KJV)**
@@ -3107,7 +3107,7 @@ This royal psalm prays for a righteous king. The key verse points beyond Solomon
 ::::
 
 :::: {.chapter-entry}
-## Chapter 73
+## Chapter 73 {#chapter-73}
 
 ::: {.key-verse}
 **Psalm 73:26 (KJV)**
@@ -3150,7 +3150,7 @@ This psalm wrestles with the prosperity of the wicked. The key verse reveals tha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 74
+## Chapter 74 {#chapter-74}
 
 ::: {.key-verse}
 **Psalm 74:12 (KJV)**
@@ -3193,7 +3193,7 @@ This psalm laments national devastation. The key verse appeals to God to remembe
 ::::
 
 :::: {.chapter-entry}
-## Chapter 75
+## Chapter 75 {#chapter-75}
 
 ::: {.key-verse}
 **Psalm 75:7 (KJV)**
@@ -3236,7 +3236,7 @@ This psalm celebrates God's righteous judgment. The key verse affirms that God a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 76
+## Chapter 76 {#chapter-76}
 
 ::: {.key-verse}
 **Psalm 76:10 (KJV)**
@@ -3279,7 +3279,7 @@ This psalm praises God's power over nations and armies. The key verse highlights
 ::::
 
 :::: {.chapter-entry}
-## Chapter 77
+## Chapter 77 {#chapter-77}
 
 ::: {.key-verse}
 **Psalm 77:11 (KJV)**
@@ -3322,7 +3322,7 @@ This psalm moves from despair to remembrance. The key verse finds hope by recall
 ::::
 
 :::: {.chapter-entry}
-## Chapter 78
+## Chapter 78 {#chapter-78}
 
 ::: {.key-verse}
 **Psalm 78:4 (KJV)**
@@ -3365,7 +3365,7 @@ This psalm reviews Israel's history as a lesson for future generations. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 79
+## Chapter 79 {#chapter-79}
 
 ::: {.key-verse}
 **Psalm 79:9 (KJV)**
@@ -3408,7 +3408,7 @@ This psalm laments Jerusalem's destruction. The key verse appeals to God's mercy
 ::::
 
 :::: {.chapter-entry}
-## Chapter 80
+## Chapter 80 {#chapter-80}
 
 ::: {.key-verse}
 **Psalm 80:3 (KJV)**
@@ -3451,7 +3451,7 @@ This psalm is a prayer for restoration. The key verse repeatedly asks God to res
 ::::
 
 :::: {.chapter-entry}
-## Chapter 81
+## Chapter 81 {#chapter-81}
 
 ::: {.key-verse}
 **Psalm 81:10 (KJV)**
@@ -3494,7 +3494,7 @@ This psalm calls Israel to worship and obedience. The key verse highlights God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 82
+## Chapter 82 {#chapter-82}
 
 ::: {.key-verse}
 **Psalm 82:6 (KJV)**
@@ -3537,7 +3537,7 @@ This psalm rebukes unjust rulers. The key verse emphasizes God's concern for jus
 ::::
 
 :::: {.chapter-entry}
-## Chapter 83
+## Chapter 83 {#chapter-83}
 
 ::: {.key-verse}
 **Psalm 83:18 (KJV)**
@@ -3580,7 +3580,7 @@ This psalm seeks deliverance from hostile nations. The key verse desires that al
 ::::
 
 :::: {.chapter-entry}
-## Chapter 84
+## Chapter 84 {#chapter-84}
 
 ::: {.key-verse}
 **Psalm 84:11 (KJV)**
@@ -3623,7 +3623,7 @@ This psalm celebrates the joy of dwelling in God's presence. The key verse expre
 ::::
 
 :::: {.chapter-entry}
-## Chapter 85
+## Chapter 85 {#chapter-85}
 
 ::: {.key-verse}
 **Psalm 85:10 (KJV)**
@@ -3666,7 +3666,7 @@ This psalm prays for revival and restoration. The key verse celebrates the meeti
 ::::
 
 :::: {.chapter-entry}
-## Chapter 86
+## Chapter 86 {#chapter-86}
 
 ::: {.key-verse}
 **Psalm 86:15 (KJV)**
@@ -3709,7 +3709,7 @@ This psalm is a personal prayer for mercy and guidance. The key verse highlights
 ::::
 
 :::: {.chapter-entry}
-## Chapter 87
+## Chapter 87 {#chapter-87}
 
 ::: {.key-verse}
 **Psalm 87:3 (KJV)**
@@ -3752,7 +3752,7 @@ This psalm celebrates Zion's special place in God's purposes. The key verse anti
 ::::
 
 :::: {.chapter-entry}
-## Chapter 88
+## Chapter 88 {#chapter-88}
 
 ::: {.key-verse}
 **Psalm 88:18 (KJV)**
@@ -3795,7 +3795,7 @@ This psalm is a lament from the depths of suffering. The key verse demonstrates 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 89
+## Chapter 89 {#chapter-89}
 
 ::: {.key-verse}
 **Psalm 89:34 (KJV)**
@@ -3838,7 +3838,7 @@ This psalm reflects on God's covenant with David. The key verse emphasizes God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 90
+## Chapter 90 {#chapter-90}
 
 ::: {.key-verse}
 **Psalm 90:12 (KJV)**
@@ -3881,7 +3881,7 @@ This psalm, written by Moses, reflects on God's eternity and human frailty. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 91
+## Chapter 91 {#chapter-91}
 
 ::: {.key-verse}
 **Psalm 91:1 (KJV)**
@@ -3924,7 +3924,7 @@ This psalm celebrates God's protection for those who trust Him. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 92
+## Chapter 92 {#chapter-92}
 
 ::: {.key-verse}
 **Psalm 92:12 (KJV)**
@@ -3967,7 +3967,7 @@ This psalm praises God for His faithfulness and righteous rule. The key verse hi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 93
+## Chapter 93 {#chapter-93}
 
 ::: {.key-verse}
 **Psalm 93:1 (KJV)**
@@ -4010,7 +4010,7 @@ This psalm proclaims the Lord's sovereign reign. The key verse emphasizes God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 94
+## Chapter 94 {#chapter-94}
 
 ::: {.key-verse}
 **Psalm 94:19 (KJV)**
@@ -4053,7 +4053,7 @@ This psalm appeals to God for justice against the wicked. The key verse affirms 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 95
+## Chapter 95 {#chapter-95}
 
 ::: {.key-verse}
 **Psalm 95:6 (KJV)**
@@ -4096,7 +4096,7 @@ This psalm calls God's people to worship and obedience. The key verse warns agai
 ::::
 
 :::: {.chapter-entry}
-## Chapter 96
+## Chapter 96 {#chapter-96}
 
 ::: {.key-verse}
 **Psalm 96:3 (KJV)**
@@ -4139,7 +4139,7 @@ This psalm invites all nations to worship the Lord. The key verse proclaims God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 97
+## Chapter 97 {#chapter-97}
 
 ::: {.key-verse}
 **Psalm 97:10 (KJV)**
@@ -4182,7 +4182,7 @@ This psalm celebrates God's universal kingship. The key verse emphasizes joy for
 ::::
 
 :::: {.chapter-entry}
-## Chapter 98
+## Chapter 98 {#chapter-98}
 
 ::: {.key-verse}
 **Psalm 98:4 (KJV)**
@@ -4225,7 +4225,7 @@ This psalm praises God for His salvation and righteous judgment. The key verse c
 ::::
 
 :::: {.chapter-entry}
-## Chapter 99
+## Chapter 99 {#chapter-99}
 
 ::: {.key-verse}
 **Psalm 99:5 (KJV)**
@@ -4268,7 +4268,7 @@ This psalm exalts God's holiness and justice. The key verse emphasizes worship b
 ::::
 
 :::: {.chapter-entry}
-## Chapter 100
+## Chapter 100 {#chapter-100}
 
 ::: {.key-verse}
 **Psalm 100:4 (KJV)**
@@ -4311,7 +4311,7 @@ This psalm is a joyful call to worship. The key verse celebrates God's goodness,
 ::::
 
 :::: {.chapter-entry}
-## Chapter 101
+## Chapter 101 {#chapter-101}
 
 ::: {.key-verse}
 **Psalm 101:3 (KJV)**
@@ -4354,7 +4354,7 @@ This psalm expresses commitment to righteous leadership. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 102
+## Chapter 102 {#chapter-102}
 
 ::: {.key-verse}
 **Psalm 102:25 (KJV)**
@@ -4397,7 +4397,7 @@ This psalm contrasts human frailty with God's permanence. The key verse emphasiz
 ::::
 
 :::: {.chapter-entry}
-## Chapter 103
+## Chapter 103 {#chapter-103}
 
 ::: {.key-verse}
 **Psalm 103:12 (KJV)**
@@ -4440,7 +4440,7 @@ This psalm celebrates God's mercy and compassion. The key verse calls believers 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 104
+## Chapter 104 {#chapter-104}
 
 ::: {.key-verse}
 **Psalm 104:24 (KJV)**
@@ -4483,7 +4483,7 @@ This psalm praises God as Creator and Sustainer. The key verse highlights God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 105
+## Chapter 105 {#chapter-105}
 
 ::: {.key-verse}
 **Psalm 105:4 (KJV)**
@@ -4526,7 +4526,7 @@ This psalm recounts God's faithfulness throughout Israel's history. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 106
+## Chapter 106 {#chapter-106}
 
 ::: {.key-verse}
 **Psalm 106:1 (KJV)**
@@ -4569,7 +4569,7 @@ This psalm confesses Israel's repeated failures. The key verse highlights God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 107
+## Chapter 107 {#chapter-107}
 
 ::: {.key-verse}
 **Psalm 107:1 (KJV)**
@@ -4612,7 +4612,7 @@ This psalm celebrates God's deliverance in many circumstances. The key verse cal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 108
+## Chapter 108 {#chapter-108}
 
 ::: {.key-verse}
 **Psalm 108:13 (KJV)**
@@ -4655,7 +4655,7 @@ This psalm combines praise and confidence in God's help. The key verse expresses
 ::::
 
 :::: {.chapter-entry}
-## Chapter 109
+## Chapter 109 {#chapter-109}
 
 ::: {.key-verse}
 **Psalm 109:4 (KJV)**
@@ -4698,7 +4698,7 @@ This psalm appeals for justice amid severe opposition. The key verse demonstrate
 ::::
 
 :::: {.chapter-entry}
-## Chapter 110
+## Chapter 110 {#chapter-110}
 
 ::: {.key-verse}
 **Psalm 110:1 (KJV)**
@@ -4741,7 +4741,7 @@ This psalm presents the Messiah as King and Priest. The key verse is one of the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 111
+## Chapter 111 {#chapter-111}
 
 ::: {.key-verse}
 **Psalm 111:10 (KJV)**
@@ -4784,7 +4784,7 @@ This psalm praises God's works and character. The key verse identifies reverence
 ::::
 
 :::: {.chapter-entry}
-## Chapter 112
+## Chapter 112 {#chapter-112}
 
 ::: {.key-verse}
 **Psalm 112:7 (KJV)**
@@ -4827,7 +4827,7 @@ This psalm describes the blessings of the righteous. The key verse emphasizes st
 ::::
 
 :::: {.chapter-entry}
-## Chapter 113
+## Chapter 113 {#chapter-113}
 
 ::: {.key-verse}
 **Psalm 113:3 (KJV)**
@@ -4870,7 +4870,7 @@ This psalm exalts God for His greatness and compassion. The key verse highlights
 ::::
 
 :::: {.chapter-entry}
-## Chapter 114
+## Chapter 114 {#chapter-114}
 
 ::: {.key-verse}
 **Psalm 114:7 (KJV)**
@@ -4913,7 +4913,7 @@ This psalm recalls God's power during the Exodus. The key verse celebrates God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 115
+## Chapter 115 {#chapter-115}
 
 ::: {.key-verse}
 **Psalm 115:1 (KJV)**
@@ -4956,7 +4956,7 @@ This psalm contrasts the living God with idols. The key verse emphasizes trustin
 ::::
 
 :::: {.chapter-entry}
-## Chapter 116
+## Chapter 116 {#chapter-116}
 
 ::: {.key-verse}
 **Psalm 116:15 (KJV)**
@@ -4999,7 +4999,7 @@ This psalm expresses gratitude for God's deliverance. The key verse reflects lov
 ::::
 
 :::: {.chapter-entry}
-## Chapter 117
+## Chapter 117 {#chapter-117}
 
 ::: {.key-verse}
 **Psalm 117:2 (KJV)**
@@ -5042,7 +5042,7 @@ This psalm calls all nations to praise the Lord. The key verse highlights God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 118
+## Chapter 118 {#chapter-118}
 
 ::: {.key-verse}
 **Psalm 118:24 (KJV)**
@@ -5085,7 +5085,7 @@ This psalm celebrates God's steadfast love and salvation. The key verse points p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 119
+## Chapter 119 {#chapter-119}
 
 ::: {.key-verse}
 **Psalm 119:105 (KJV)**
@@ -5128,7 +5128,7 @@ This psalm exalts God's Word in every aspect of life. The key verse emphasizes s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 120
+## Chapter 120 {#chapter-120}
 
 ::: {.key-verse}
 **Psalm 120:1 (KJV)**
@@ -5171,7 +5171,7 @@ This psalm begins the Songs of Ascents with a cry for deliverance. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 121
+## Chapter 121 {#chapter-121}
 
 ::: {.key-verse}
 **Psalm 121:1 (KJV)**
@@ -5214,7 +5214,7 @@ This psalm expresses confidence in God's continual protection. The key verse emp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 122
+## Chapter 122 {#chapter-122}
 
 ::: {.key-verse}
 **Psalm 122:6 (KJV)**
@@ -5257,7 +5257,7 @@ This psalm celebrates worship in Jerusalem. The key verse highlights the joy of 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 123
+## Chapter 123 {#chapter-123}
 
 ::: {.key-verse}
 **Psalm 123:2 (KJV)**
@@ -5300,7 +5300,7 @@ This psalm looks to God for mercy amid contempt and opposition. The key verse il
 ::::
 
 :::: {.chapter-entry}
-## Chapter 124
+## Chapter 124 {#chapter-124}
 
 ::: {.key-verse}
 **Psalm 124:8 (KJV)**
@@ -5343,7 +5343,7 @@ This psalm praises God for deliverance from overwhelming danger. The key verse d
 ::::
 
 :::: {.chapter-entry}
-## Chapter 125
+## Chapter 125 {#chapter-125}
 
 ::: {.key-verse}
 **Psalm 125:1 (KJV)**
@@ -5386,7 +5386,7 @@ This psalm celebrates the security of those who trust in God. The key verse comp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 126
+## Chapter 126 {#chapter-126}
 
 ::: {.key-verse}
 **Psalm 126:5 (KJV)**
@@ -5429,7 +5429,7 @@ This psalm rejoices in God's restoration of His people. The key verse reflects j
 ::::
 
 :::: {.chapter-entry}
-## Chapter 127
+## Chapter 127 {#chapter-127}
 
 ::: {.key-verse}
 **Psalm 127:1 (KJV)**
@@ -5472,7 +5472,7 @@ This psalm teaches dependence upon God's blessing. The key verse reminds believe
 ::::
 
 :::: {.chapter-entry}
-## Chapter 128
+## Chapter 128 {#chapter-128}
 
 ::: {.key-verse}
 **Psalm 128:1 (KJV)**
@@ -5515,7 +5515,7 @@ This psalm describes the blessings of fearing the Lord. The key verse emphasizes
 ::::
 
 :::: {.chapter-entry}
-## Chapter 129
+## Chapter 129 {#chapter-129}
 
 ::: {.key-verse}
 **Psalm 129:2 (KJV)**
@@ -5558,7 +5558,7 @@ This psalm recounts God's faithfulness through repeated affliction. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 130
+## Chapter 130 {#chapter-130}
 
 ::: {.key-verse}
 **Psalm 130:4 (KJV)**
@@ -5601,7 +5601,7 @@ This psalm is a prayer of repentance and hope. The key verse highlights forgiven
 ::::
 
 :::: {.chapter-entry}
-## Chapter 131
+## Chapter 131 {#chapter-131}
 
 ::: {.key-verse}
 **Psalm 131:2 (KJV)**
@@ -5644,7 +5644,7 @@ This psalm models humility and contentment. The key verse illustrates peaceful t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 132
+## Chapter 132 {#chapter-132}
 
 ::: {.key-verse}
 **Psalm 132:8 (KJV)**
@@ -5687,7 +5687,7 @@ This psalm recalls God's covenant with David. The key verse emphasizes God's com
 ::::
 
 :::: {.chapter-entry}
-## Chapter 133
+## Chapter 133 {#chapter-133}
 
 ::: {.key-verse}
 **Psalm 133:1 (KJV)**
@@ -5730,7 +5730,7 @@ This psalm celebrates unity among God's people. The key verse highlights the bea
 ::::
 
 :::: {.chapter-entry}
-## Chapter 134
+## Chapter 134 {#chapter-134}
 
 ::: {.key-verse}
 **Psalm 134:2 (KJV)**
@@ -5773,7 +5773,7 @@ This psalm calls God's servants to continual worship. The key verse encourages p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 135
+## Chapter 135 {#chapter-135}
 
 ::: {.key-verse}
 **Psalm 135:6 (KJV)**
@@ -5816,7 +5816,7 @@ This psalm exalts God's greatness over all idols. The key verse celebrates God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 136
+## Chapter 136 {#chapter-136}
 
 ::: {.key-verse}
 **Psalm 136:1 (KJV)**
@@ -5859,7 +5859,7 @@ This psalm repeatedly affirms God's enduring mercy. The key verse highlights God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 137
+## Chapter 137 {#chapter-137}
 
 ::: {.key-verse}
 **Psalm 137:1 (KJV)**
@@ -5902,7 +5902,7 @@ This psalm laments exile in Babylon. The key verse expresses longing for Jerusal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 138
+## Chapter 138 {#chapter-138}
 
 ::: {.key-verse}
 **Psalm 138:8 (KJV)**
@@ -5945,7 +5945,7 @@ This psalm gives thanks for God's faithfulness. The key verse celebrates God's e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 139
+## Chapter 139 {#chapter-139}
 
 ::: {.key-verse}
 **Psalm 139:14 (KJV)**
@@ -5988,7 +5988,7 @@ This psalm reflects on God's complete knowledge and presence. The key verse marv
 ::::
 
 :::: {.chapter-entry}
-## Chapter 140
+## Chapter 140 {#chapter-140}
 
 ::: {.key-verse}
 **Psalm 140:13 (KJV)**
@@ -6031,7 +6031,7 @@ This psalm seeks protection from evil people. The key verse emphasizes God's def
 ::::
 
 :::: {.chapter-entry}
-## Chapter 141
+## Chapter 141 {#chapter-141}
 
 ::: {.key-verse}
 **Psalm 141:3 (KJV)**
@@ -6074,7 +6074,7 @@ This psalm is a prayer for holiness and protection. The key verse expresses the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 142
+## Chapter 142 {#chapter-142}
 
 ::: {.key-verse}
 **Psalm 142:3 (KJV)**
@@ -6117,7 +6117,7 @@ This psalm is a cry for help during isolation and distress. The key verse identi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 143
+## Chapter 143 {#chapter-143}
 
 ::: {.key-verse}
 **Psalm 143:10 (KJV)**
@@ -6160,7 +6160,7 @@ This psalm seeks guidance and deliverance. The key verse emphasizes dependence u
 ::::
 
 :::: {.chapter-entry}
-## Chapter 144
+## Chapter 144 {#chapter-144}
 
 ::: {.key-verse}
 **Psalm 144:1 (KJV)**
@@ -6203,7 +6203,7 @@ This psalm praises God as protector and provider. The key verse acknowledges God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 145
+## Chapter 145 {#chapter-145}
 
 ::: {.key-verse}
 **Psalm 145:9 (KJV)**
@@ -6246,7 +6246,7 @@ This psalm celebrates God's greatness and kingdom. The key verse highlights God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 146
+## Chapter 146 {#chapter-146}
 
 ::: {.key-verse}
 **Psalm 146:5 (KJV)**
@@ -6289,7 +6289,7 @@ This psalm calls believers to place their trust in God rather than human leaders
 ::::
 
 :::: {.chapter-entry}
-## Chapter 147
+## Chapter 147 {#chapter-147}
 
 ::: {.key-verse}
 **Psalm 147:3 (KJV)**
@@ -6332,7 +6332,7 @@ This psalm praises God's care for creation and His people. The key verse highlig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 148
+## Chapter 148 {#chapter-148}
 
 ::: {.key-verse}
 **Psalm 148:13 (KJV)**
@@ -6375,7 +6375,7 @@ This psalm calls all creation to praise the Lord. The key verse emphasizes unive
 ::::
 
 :::: {.chapter-entry}
-## Chapter 149
+## Chapter 149 {#chapter-149}
 
 ::: {.key-verse}
 **Psalm 149:4 (KJV)**
@@ -6418,7 +6418,7 @@ This psalm celebrates God's victory and the praise of His people. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 150
+## Chapter 150 {#chapter-150}
 
 ::: {.key-verse}
 **Psalm 150:6 (KJV)**

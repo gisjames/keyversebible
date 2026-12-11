@@ -11,7 +11,7 @@ Acts records the birth and expansion of the early church through the power of th
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Acts 1:8 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Jesus' ascension and the disciples' preparation for ministr
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Acts 2:38 (KJV)**
@@ -97,7 +97,7 @@ This chapter records the coming of the Holy Spirit at Pentecost. The key verse h
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Acts 3:19 (KJV)**
@@ -140,7 +140,7 @@ This chapter recounts the healing of a lame man and Peter's sermon. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Acts 4:12 (KJV)**
@@ -183,7 +183,7 @@ This chapter records the apostles' boldness despite opposition. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Acts 5:29 (KJV)**
@@ -226,7 +226,7 @@ This chapter recounts Ananias and Sapphira and the growth of the church. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Acts 6:3 (KJV)**
@@ -269,7 +269,7 @@ This chapter introduces the first deacons and addresses practical ministry needs
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Acts 7:56 (KJV)**
@@ -312,7 +312,7 @@ This chapter contains Stephen's defense and martyrdom. The key verse reveals Ste
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Acts 8:37 (KJV)**
@@ -355,7 +355,7 @@ This chapter records persecution, Philip's ministry, and the Ethiopian official'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Acts 9:15 (KJV)**
@@ -398,7 +398,7 @@ This chapter recounts Saul's dramatic conversion. The key verse highlights God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Acts 10:34 (KJV)**
@@ -441,7 +441,7 @@ This chapter records Peter's vision and Cornelius' conversion. The key verse rev
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Acts 11:26 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the church's acceptance of Gentile believers and the foundi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Acts 12:5 (KJV)**
@@ -527,7 +527,7 @@ This chapter recounts Peter's imprisonment and miraculous deliverance. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Acts 13:38 (KJV)**
@@ -570,7 +570,7 @@ This chapter begins Paul's first missionary journey. The key verse emphasizes th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Acts 14:22 (KJV)**
@@ -613,7 +613,7 @@ This chapter continues Paul's missionary ministry and church planting. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Acts 15:11 (KJV)**
@@ -656,7 +656,7 @@ This chapter records the Jerusalem Council. The key verse affirms that salvation
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Acts 16:31 (KJV)**
@@ -699,7 +699,7 @@ This chapter begins Paul's second missionary journey and records the conversion 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Acts 17:11 (KJV)**
@@ -742,7 +742,7 @@ This chapter recounts ministry in Thessalonica, Berea, and Athens. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Acts 18:10 (KJV)**
@@ -785,7 +785,7 @@ This chapter records Paul's ministry in Corinth. The key verse demonstrates God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Acts 19:20 (KJV)**
@@ -828,7 +828,7 @@ This chapter describes Paul's ministry in Ephesus. The key verse highlights the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Acts 20:35 (KJV)**
@@ -871,7 +871,7 @@ This chapter contains Paul's farewell to the Ephesian elders. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Acts 21:13 (KJV)**
@@ -914,7 +914,7 @@ This chapter records Paul's journey to Jerusalem and his arrest. The key verse d
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Acts 22:16 (KJV)**
@@ -957,7 +957,7 @@ This chapter contains Paul's testimony before the crowd. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Acts 23:11 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter records Paul's appearance before the Sanhedrin and God's encouragem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Acts 24:16 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter recounts Paul's trial before Governor Felix. The key verse emphasiz
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Acts 25:11 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter records Paul's appeal to Caesar before Festus. The key verse demons
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Acts 26:28 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter contains Paul's defense before King Agrippa. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Acts 27:25 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter recounts Paul's voyage and shipwreck. The key verse demonstrates co
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Acts 28:31 (KJV)**

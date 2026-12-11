@@ -11,7 +11,7 @@ Hebrews presents Jesus Christ as superior to every aspect of the Old Covenant an
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Hebrews 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter presents the supremacy of Christ over the angels. The key verse emp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Hebrews 2:18 (KJV)**
@@ -97,7 +97,7 @@ This chapter explains Christ's humanity and His role as Savior. The key verse hi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Hebrews 3:15 (KJV)**
@@ -140,7 +140,7 @@ This chapter compares Jesus to Moses and warns against unbelief. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Hebrews 4:12 (KJV)**
@@ -183,7 +183,7 @@ This chapter describes God's promised rest and the power of His Word. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Hebrews 5:8 (KJV)**
@@ -226,7 +226,7 @@ This chapter introduces Christ as the Great High Priest. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Hebrews 6:19 (KJV)**
@@ -269,7 +269,7 @@ This chapter urges spiritual maturity and perseverance. The key verse encourages
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Hebrews 7:25 (KJV)**
@@ -312,7 +312,7 @@ This chapter explains Christ's priesthood through the example of Melchizedek. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Hebrews 8:12 (KJV)**
@@ -355,7 +355,7 @@ This chapter introduces the New Covenant established through Christ. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Hebrews 9:27 (KJV)**
@@ -398,7 +398,7 @@ This chapter explains Christ's superior sacrifice and heavenly ministry. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Hebrews 10:25 (KJV)**
@@ -441,7 +441,7 @@ This chapter emphasizes the sufficiency of Christ's sacrifice. The key verse hig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Hebrews 11:1 (KJV)**
@@ -484,7 +484,7 @@ This chapter presents examples of faith from Israel's history. The key verse def
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Hebrews 12:2 (KJV)**
@@ -527,7 +527,7 @@ This chapter encourages perseverance, discipline, and holiness. The key verse ca
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Hebrews 13:8 (KJV)**

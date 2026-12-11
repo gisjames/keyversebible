@@ -11,7 +11,7 @@ Haggai encourages the returned exiles to rebuild the Temple and prioritize God's
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Haggai 1:5 (KJV)**
@@ -54,7 +54,7 @@ This chapter calls the returned exiles to prioritize rebuilding God's Temple. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Haggai 2:9 (KJV)**

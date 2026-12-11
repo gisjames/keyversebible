@@ -24,7 +24,7 @@ title: "{{ book }}"
 {% endmacro %}
 {% for c in chapters %}
 :::: {.chapter-entry}
-## Chapter {{ c.chapter }}
+## Chapter {{ c.chapter }} {{ '{#chapter-' }}{{ c.chapter }}{{ '}' }}
 
 ::: {.key-verse}
 **{{ c.verse }} (KJV)**

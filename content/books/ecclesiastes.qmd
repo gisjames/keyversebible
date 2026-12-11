@@ -11,7 +11,7 @@ Ecclesiastes examines the meaning of life apart from God and concludes that last
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Ecclesiastes 1:2 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces the theme of life's futility apart from God. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Ecclesiastes 2:11 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Solomon's pursuit of pleasure, achievement, and wealth. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Ecclesiastes 3:1 (KJV)**
@@ -140,7 +140,7 @@ This chapter reflects on God's ordering of life's seasons. The key verse establi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Ecclesiastes 4:9 (KJV)**
@@ -183,7 +183,7 @@ This chapter examines oppression, loneliness, and the value of companionship. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Ecclesiastes 5:10 (KJV)**
@@ -226,7 +226,7 @@ This chapter warns against careless worship and misplaced trust in wealth. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Ecclesiastes 6:9 (KJV)**
@@ -269,7 +269,7 @@ This chapter reflects on the limitations of wealth and human striving. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Ecclesiastes 7:14 (KJV)**
@@ -312,7 +312,7 @@ This chapter contrasts wisdom and folly through practical observations. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Ecclesiastes 8:12 (KJV)**
@@ -355,7 +355,7 @@ This chapter considers wisdom, authority, and the mysteries of God's providence.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Ecclesiastes 9:10 (KJV)**
@@ -398,7 +398,7 @@ This chapter reflects on mortality and the uncertainties of life. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Ecclesiastes 10:10 (KJV)**
@@ -441,7 +441,7 @@ This chapter presents practical contrasts between wisdom and foolishness. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Ecclesiastes 11:1 (KJV)**
@@ -484,7 +484,7 @@ This chapter encourages generosity, diligence, and faith despite uncertainty. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Ecclesiastes 12:13 (KJV)**

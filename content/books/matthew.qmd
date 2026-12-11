@@ -11,7 +11,7 @@ Matthew presents Jesus as the promised Messiah and King who fulfills the Old Tes
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Matthew 1:23 (KJV)**
@@ -54,7 +54,7 @@ This chapter establishes Jesus' genealogy and miraculous birth. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Matthew 2:11 (KJV)**
@@ -97,7 +97,7 @@ This chapter records the visit of the wise men and God's protection of the child
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Matthew 3:2 (KJV)**
@@ -140,7 +140,7 @@ This chapter introduces John the Baptist and Jesus' baptism. The key verse calls
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Matthew 4:4 (KJV)**
@@ -183,7 +183,7 @@ This chapter records Jesus' temptation and the beginning of His ministry. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Matthew 5:16 (KJV)**
@@ -226,7 +226,7 @@ This chapter begins the Sermon on the Mount. The key verse describes the charact
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Matthew 6:33 (KJV)**
@@ -269,7 +269,7 @@ This chapter teaches about prayer, giving, fasting, and trust. The key verse cal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Matthew 7:1 (KJV)**
@@ -312,7 +312,7 @@ This chapter concludes the Sermon on the Mount. The key verse emphasizes putting
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Matthew 8:8 (KJV)**
@@ -355,7 +355,7 @@ This chapter demonstrates Jesus' authority through miracles. The key verse highl
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Matthew 9:37 (KJV)**
@@ -398,7 +398,7 @@ This chapter records additional miracles and Jesus' call to discipleship. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Matthew 10:16 (KJV)**
@@ -441,7 +441,7 @@ This chapter commissions the twelve apostles for ministry. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Matthew 11:28 (KJV)**
@@ -484,7 +484,7 @@ This chapter records Jesus' response to John the Baptist and His invitation to f
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Matthew 12:34 (KJV)**
@@ -527,7 +527,7 @@ This chapter highlights growing opposition to Jesus and His authority over the S
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Matthew 13:44 (KJV)**
@@ -570,7 +570,7 @@ This chapter contains the Parables of the Kingdom. The key verse explains that G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Matthew 14:29 (KJV)**
@@ -613,7 +613,7 @@ This chapter records John the Baptist's death, the feeding of the five thousand,
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Matthew 15:8 (KJV)**
@@ -656,7 +656,7 @@ This chapter contrasts human traditions with true obedience. The key verse teach
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Matthew 16:18 (KJV)**
@@ -699,7 +699,7 @@ This chapter records Peter's confession and Jesus' first prediction of His death
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Matthew 17:20 (KJV)**
@@ -742,7 +742,7 @@ This chapter recounts the Transfiguration. The key verse reveals Jesus' divine g
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Matthew 18:20 (KJV)**
@@ -785,7 +785,7 @@ This chapter teaches humility, forgiveness, and relationships within God's kingd
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Matthew 19:26 (KJV)**
@@ -828,7 +828,7 @@ This chapter addresses marriage, wealth, and commitment to Christ. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Matthew 20:28 (KJV)**
@@ -871,7 +871,7 @@ This chapter teaches about grace, servanthood, and Jesus' sacrificial mission. T
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Matthew 21:13 (KJV)**
@@ -914,7 +914,7 @@ This chapter records Jesus' triumphal entry into Jerusalem and cleansing of the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Matthew 22:37 (KJV)**
@@ -957,7 +957,7 @@ This chapter contains parables and confrontations with religious leaders. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Matthew 23:12 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter pronounces woes upon the scribes and Pharisees. The key verse conde
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Matthew 24:35 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter contains the Olivet Discourse concerning future events. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Matthew 25:40 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter presents parables of preparedness, stewardship, and final judgment.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Matthew 26:41 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter records the Last Supper, Gethsemane, and Jesus' arrest. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Matthew 27:46 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter recounts Jesus' trial, crucifixion, death, and burial. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Matthew 28:19 (KJV)**

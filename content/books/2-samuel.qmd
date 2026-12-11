@@ -11,7 +11,7 @@ title: "2 Samuel"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 Samuel 1:26 (KJV)**
@@ -54,7 +54,7 @@ This chapter records David's response to the deaths of Saul and Jonathan. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **2 Samuel 2:1 (KJV)**
@@ -97,7 +97,7 @@ This chapter describes David's rise as king of Judah. The key verse emphasizes s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **2 Samuel 3:39 (KJV)**
@@ -140,7 +140,7 @@ This chapter recounts the struggle between the houses of Saul and David. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **2 Samuel 4:4 (KJV)**
@@ -183,7 +183,7 @@ This chapter records the murder of Ish-bosheth. The key verse demonstrates David
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **2 Samuel 5:10 (KJV)**
@@ -226,7 +226,7 @@ This chapter marks David's coronation over all Israel and the capture of Jerusal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **2 Samuel 6:14 (KJV)**
@@ -269,7 +269,7 @@ This chapter recounts the return of the ark to Jerusalem. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **2 Samuel 7:16 (KJV)**
@@ -312,7 +312,7 @@ This chapter records God's covenant with David. The key verse promises an enduri
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **2 Samuel 8:15 (KJV)**
@@ -355,7 +355,7 @@ This chapter summarizes David's military victories and administration. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **2 Samuel 9:7 (KJV)**
@@ -398,7 +398,7 @@ This chapter records David's kindness to Mephibosheth. The key verse illustrates
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **2 Samuel 10:12 (KJV)**
@@ -441,7 +441,7 @@ This chapter describes David's war with Ammon and Syria. The key verse calls God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **2 Samuel 11:27 (KJV)**
@@ -484,7 +484,7 @@ This chapter recounts David's sin with Bathsheba. The key verse marks the beginn
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **2 Samuel 12:7 (KJV)**
@@ -527,7 +527,7 @@ This chapter records Nathan's confrontation and David's repentance. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **2 Samuel 13:22 (KJV)**
@@ -570,7 +570,7 @@ This chapter describes Amnon's sin against Tamar and Absalom's revenge. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **2 Samuel 14:14 (KJV)**
@@ -613,7 +613,7 @@ This chapter recounts Absalom's return to Jerusalem. The key verse highlights th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **2 Samuel 15:26 (KJV)**
@@ -656,7 +656,7 @@ This chapter records Absalom's rebellion against David. The key verse reveals Da
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **2 Samuel 16:12 (KJV)**
@@ -699,7 +699,7 @@ This chapter describes David's flight and the responses of various individuals. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **2 Samuel 17:14 (KJV)**
@@ -742,7 +742,7 @@ This chapter records the competing counsel given to Absalom. The key verse empha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **2 Samuel 18:33 (KJV)**
@@ -785,7 +785,7 @@ This chapter recounts Absalom's death and David's grief. The key verse reveals t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **2 Samuel 19:14 (KJV)**
@@ -828,7 +828,7 @@ This chapter records David's restoration to the throne. The key verse highlights
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **2 Samuel 20:22 (KJV)**
@@ -871,7 +871,7 @@ This chapter describes Sheba's rebellion. The key verse emphasizes the ongoing n
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **2 Samuel 21:1 (KJV)**
@@ -914,7 +914,7 @@ This chapter records acts of justice and victories over Israel's enemies. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **2 Samuel 22:31 (KJV)**
@@ -957,7 +957,7 @@ This chapter contains David's song of deliverance. The key verse celebrates God 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **2 Samuel 23:3 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter records David's final words and honors his mighty men. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **2 Samuel 24:2 (KJV)**

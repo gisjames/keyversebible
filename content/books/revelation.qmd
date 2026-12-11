@@ -11,7 +11,7 @@ Revelation unveils the ultimate triumph of God, the victory of Jesus Christ, the
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Revelation 1:8 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces the revelation given to John and presents the glorified 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Revelation 2:10 (KJV)**
@@ -97,7 +97,7 @@ This chapter contains messages to the churches of Ephesus, Smyrna, Pergamum, and
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Revelation 3:20 (KJV)**
@@ -140,7 +140,7 @@ This chapter contains messages to Sardis, Philadelphia, and Laodicea. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Revelation 4:11 (KJV)**
@@ -183,7 +183,7 @@ This chapter transports John to heaven's throne room. The key verse reveals God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Revelation 5:5 (KJV)**
@@ -226,7 +226,7 @@ This chapter presents the Lamb who alone is worthy to open the scroll. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Revelation 6:10 (KJV)**
@@ -269,7 +269,7 @@ This chapter records the opening of the first six seals. The key verse demonstra
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Revelation 7:17 (KJV)**
@@ -312,7 +312,7 @@ This chapter reveals God's protection of His people and a vast multitude worship
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Revelation 8:1 (KJV)**
@@ -355,7 +355,7 @@ This chapter opens the seventh seal and introduces the first four trumpet judgme
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Revelation 9:6 (KJV)**
@@ -398,7 +398,7 @@ This chapter records the fifth and sixth trumpet judgments. The key verse highli
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Revelation 10:11 (KJV)**
@@ -441,7 +441,7 @@ This chapter presents the mighty angel and the little scroll. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Revelation 11:15 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the ministry of the two witnesses and the sounding of the s
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Revelation 12:11 (KJV)**
@@ -527,7 +527,7 @@ This chapter portrays the woman, the child, and the dragon. The key verse reveal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Revelation 13:18 (KJV)**
@@ -570,7 +570,7 @@ This chapter introduces the beast from the sea and the beast from the earth. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Revelation 14:13 (KJV)**
@@ -613,7 +613,7 @@ This chapter presents the victorious Lamb, the faithful redeemed, and announceme
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Revelation 15:3 (KJV)**
@@ -656,7 +656,7 @@ This chapter introduces the final bowl judgments and celebrates God's holiness a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Revelation 16:15 (KJV)**
@@ -699,7 +699,7 @@ This chapter records the pouring out of the seven bowl judgments. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Revelation 17:14 (KJV)**
@@ -742,7 +742,7 @@ This chapter describes the judgment of Babylon the Great. The key verse reveals 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Revelation 18:4 (KJV)**
@@ -785,7 +785,7 @@ This chapter continues Babylon's fall and calls God's people to separate from he
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Revelation 19:16 (KJV)**
@@ -828,7 +828,7 @@ This chapter celebrates heaven's praise, the marriage supper of the Lamb, and Ch
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Revelation 20:12 (KJV)**
@@ -871,7 +871,7 @@ This chapter records Satan's final defeat, the Millennium, and the Great White T
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Revelation 21:4 (KJV)**
@@ -914,7 +914,7 @@ This chapter reveals the New Heaven, New Earth, and New Jerusalem. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Revelation 22:13 (KJV)**

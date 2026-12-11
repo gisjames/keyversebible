@@ -11,7 +11,7 @@ title: "1 Peter"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **1 Peter 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter encourages believers with the hope of salvation amid suffering. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **1 Peter 2:9 (KJV)**
@@ -97,7 +97,7 @@ This chapter describes believers' identity and witness in the world. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **1 Peter 3:15 (KJV)**
@@ -140,7 +140,7 @@ This chapter addresses relationships, suffering, and Christian witness. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **1 Peter 4:8 (KJV)**
@@ -183,7 +183,7 @@ This chapter calls believers to live for God's will rather than sinful desires. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **1 Peter 5:7 (KJV)**

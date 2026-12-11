@@ -11,7 +11,7 @@ title: "1 Timothy"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **1 Timothy 1:15 (KJV)**
@@ -54,7 +54,7 @@ This chapter warns against false teaching and emphasizes the proper use of God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **1 Timothy 2:5 (KJV)**
@@ -97,7 +97,7 @@ This chapter provides instruction concerning prayer, worship, and godly conduct.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **1 Timothy 3:16 (KJV)**
@@ -140,7 +140,7 @@ This chapter outlines qualifications for church leaders. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **1 Timothy 4:12 (KJV)**
@@ -183,7 +183,7 @@ This chapter warns of future apostasy and encourages spiritual discipline. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **1 Timothy 5:8 (KJV)**
@@ -226,7 +226,7 @@ This chapter provides guidance for relationships within the church and care for 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **1 Timothy 6:10 (KJV)**

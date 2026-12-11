@@ -11,7 +11,7 @@ title: "1 Corinthians"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **1 Corinthians 1:18 (KJV)**
@@ -54,7 +54,7 @@ This chapter addresses divisions within the church and emphasizes Christ as the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **1 Corinthians 2:9 (KJV)**
@@ -97,7 +97,7 @@ This chapter contrasts human wisdom with spiritual wisdom. The key verse teaches
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **1 Corinthians 3:16 (KJV)**
@@ -140,7 +140,7 @@ This chapter rebukes spiritual immaturity and factionalism. The key verse remind
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **1 Corinthians 4:2 (KJV)**
@@ -183,7 +183,7 @@ This chapter discusses faithful stewardship in ministry. The key verse emphasize
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **1 Corinthians 5:7 (KJV)**
@@ -226,7 +226,7 @@ This chapter confronts serious sin within the church. The key verse stresses the
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **1 Corinthians 6:19 (KJV)**
@@ -269,7 +269,7 @@ This chapter addresses lawsuits among believers and sexual morality. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **1 Corinthians 7:17 (KJV)**
@@ -312,7 +312,7 @@ This chapter provides instruction regarding marriage, singleness, and contentmen
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **1 Corinthians 8:9 (KJV)**
@@ -355,7 +355,7 @@ This chapter discusses Christian liberty and responsibility. The key verse teach
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **1 Corinthians 9:24 (KJV)**
@@ -398,7 +398,7 @@ This chapter explains Paul's willingness to sacrifice personal rights for the sa
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **1 Corinthians 10:13 (KJV)**
@@ -441,7 +441,7 @@ This chapter warns against spiritual complacency and idolatry. The key verse tea
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **1 Corinthians 11:1 (KJV)**
@@ -484,7 +484,7 @@ This chapter addresses worship practices and the Lord's Supper. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **1 Corinthians 12:27 (KJV)**
@@ -527,7 +527,7 @@ This chapter teaches about spiritual gifts and the unity of the body of Christ. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **1 Corinthians 13:13 (KJV)**
@@ -570,7 +570,7 @@ This chapter celebrates the supremacy of love. The key verse teaches that love i
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **1 Corinthians 14:40 (KJV)**
@@ -613,7 +613,7 @@ This chapter provides instruction regarding orderly worship and spiritual gifts.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **1 Corinthians 15:58 (KJV)**
@@ -656,7 +656,7 @@ This chapter presents the resurrection of Christ and believers. The key verse de
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **1 Corinthians 16:14 (KJV)**

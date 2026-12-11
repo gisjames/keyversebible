@@ -11,7 +11,7 @@ Ephesians presents God's eternal plan to redeem and unite people through Jesus C
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Ephesians 1:7 (KJV)**
@@ -54,7 +54,7 @@ This chapter celebrates believers' spiritual blessings in Christ. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Ephesians 2:8 (KJV)**
@@ -97,7 +97,7 @@ This chapter explains salvation by grace and the unity of believers. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Ephesians 3:20 (KJV)**
@@ -140,7 +140,7 @@ This chapter reveals God's mystery of including Gentiles in His family. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Ephesians 4:32 (KJV)**
@@ -183,7 +183,7 @@ This chapter calls believers to unity and spiritual maturity. The key verse enco
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Ephesians 5:25 (KJV)**
@@ -226,7 +226,7 @@ This chapter teaches holy living, love, wisdom, and godly relationships. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Ephesians 6:11 (KJV)**

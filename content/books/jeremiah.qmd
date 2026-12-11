@@ -11,7 +11,7 @@ Jeremiah calls Judah to repentance while announcing both coming judgment and the
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Jeremiah 1:5 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Jeremiah's call as a prophet. The key verse emphasizes God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Jeremiah 2:13 (KJV)**
@@ -97,7 +97,7 @@ This chapter confronts Judah's spiritual adultery. The key verse highlights the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Jeremiah 3:15 (KJV)**
@@ -140,7 +140,7 @@ This chapter calls the nation to repentance despite persistent unfaithfulness. T
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Jeremiah 4:14 (KJV)**
@@ -183,7 +183,7 @@ This chapter warns of coming judgment from the north. The key verse urges genuin
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Jeremiah 5:21 (KJV)**
@@ -226,7 +226,7 @@ This chapter exposes Judah's widespread corruption. The key verse demonstrates t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Jeremiah 6:16 (KJV)**
@@ -269,7 +269,7 @@ This chapter warns of Jerusalem's impending destruction. The key verse calls God
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Jeremiah 7:23 (KJV)**
@@ -312,7 +312,7 @@ This chapter contains Jeremiah's Temple Sermon. The key verse warns against trus
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Jeremiah 8:22 (KJV)**
@@ -355,7 +355,7 @@ This chapter laments Judah's refusal to repent. The key verse highlights the peo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Jeremiah 9:23 (KJV)**
@@ -398,7 +398,7 @@ This chapter contrasts human boasting with knowing God. The key verse teaches th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Jeremiah 10:23 (KJV)**
@@ -441,7 +441,7 @@ This chapter contrasts the living God with idols. The key verse proclaims God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Jeremiah 11:8 (KJV)**
@@ -484,7 +484,7 @@ This chapter addresses Judah's violation of the covenant. The key verse emphasiz
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Jeremiah 12:5 (KJV)**
@@ -527,7 +527,7 @@ This chapter records Jeremiah's questions about God's justice. The key verse enc
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Jeremiah 13:23 (KJV)**
@@ -570,7 +570,7 @@ This chapter uses symbolic actions to illustrate Judah's pride. The key verse re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Jeremiah 14:9 (KJV)**
@@ -613,7 +613,7 @@ This chapter records prayers during a devastating drought. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Jeremiah 15:16 (KJV)**
@@ -656,7 +656,7 @@ This chapter contains God's response to Jeremiah's complaints. The key verse cal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Jeremiah 16:19 (KJV)**
@@ -699,7 +699,7 @@ This chapter portrays the severity of coming judgment. The key verse points beyo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Jeremiah 17:9 (KJV)**
@@ -742,7 +742,7 @@ This chapter contrasts trusting in humanity with trusting in God. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Jeremiah 18:6 (KJV)**
@@ -785,7 +785,7 @@ This chapter presents the potter and the clay. The key verse emphasizes God's so
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Jeremiah 19:11 (KJV)**
@@ -828,7 +828,7 @@ This chapter uses a broken vessel to symbolize Judah's coming destruction. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Jeremiah 20:9 (KJV)**
@@ -871,7 +871,7 @@ This chapter records Jeremiah's persecution and discouragement. The key verse re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Jeremiah 21:8 (KJV)**
@@ -914,7 +914,7 @@ This chapter announces Jerusalem's unavoidable judgment. The key verse calls peo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Jeremiah 22:29 (KJV)**
@@ -957,7 +957,7 @@ This chapter addresses Judah's kings and leaders. The key verse emphasizes justi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Jeremiah 23:29 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter condemns false shepherds and promises a righteous King. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Jeremiah 24:7 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter uses the vision of good and bad figs. The key verse distinguishes t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Jeremiah 25:11 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter summarizes Jeremiah's message and predicts seventy years of exile. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Jeremiah 26:13 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter records opposition to Jeremiah's preaching. The key verse highlight
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Jeremiah 27:5 (KJV)**
@@ -1172,7 +1172,7 @@ This chapter uses a yoke to symbolize Babylon's dominance. The key verse calls t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 28
+## Chapter 28 {#chapter-28}
 
 ::: {.key-verse}
 **Jeremiah 28:9 (KJV)**
@@ -1215,7 +1215,7 @@ This chapter contrasts true and false prophecy through Hananiah. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 29
+## Chapter 29 {#chapter-29}
 
 ::: {.key-verse}
 **Jeremiah 29:11 (KJV)**
@@ -1258,7 +1258,7 @@ This chapter contains Jeremiah's letter to the exiles. The key verse encourages 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 30
+## Chapter 30 {#chapter-30}
 
 ::: {.key-verse}
 **Jeremiah 30:17 (KJV)**
@@ -1301,7 +1301,7 @@ This chapter promises Israel's future restoration. The key verse points to God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 31
+## Chapter 31 {#chapter-31}
 
 ::: {.key-verse}
 **Jeremiah 31:3 (KJV)**
@@ -1344,7 +1344,7 @@ This chapter announces the New Covenant. The key verse promises God's law writte
 ::::
 
 :::: {.chapter-entry}
-## Chapter 32
+## Chapter 32 {#chapter-32}
 
 ::: {.key-verse}
 **Jeremiah 32:17 (KJV)**
@@ -1387,7 +1387,7 @@ This chapter records Jeremiah's purchase of a field during the siege. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 33
+## Chapter 33 {#chapter-33}
 
 ::: {.key-verse}
 **Jeremiah 33:3 (KJV)**
@@ -1430,7 +1430,7 @@ This chapter promises the restoration of Jerusalem and David's line. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 34
+## Chapter 34 {#chapter-34}
 
 ::: {.key-verse}
 **Jeremiah 34:15 (KJV)**
@@ -1473,7 +1473,7 @@ This chapter condemns Judah's failure to honor its covenant obligations. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 35
+## Chapter 35 {#chapter-35}
 
 ::: {.key-verse}
 **Jeremiah 35:19 (KJV)**
@@ -1516,7 +1516,7 @@ This chapter contrasts Judah's disobedience with the faithfulness of the Rechabi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 36
+## Chapter 36 {#chapter-36}
 
 ::: {.key-verse}
 **Jeremiah 36:23 (KJV)**
@@ -1559,7 +1559,7 @@ This chapter records the burning of Jeremiah's scroll. The key verse demonstrate
 ::::
 
 :::: {.chapter-entry}
-## Chapter 37
+## Chapter 37 {#chapter-37}
 
 ::: {.key-verse}
 **Jeremiah 37:17 (KJV)**
@@ -1602,7 +1602,7 @@ This chapter recounts Jeremiah's imprisonment during Jerusalem's siege. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 38
+## Chapter 38 {#chapter-38}
 
 ::: {.key-verse}
 **Jeremiah 38:6 (KJV)**
@@ -1645,7 +1645,7 @@ This chapter records Jeremiah's rescue from a cistern. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 39
+## Chapter 39 {#chapter-39}
 
 ::: {.key-verse}
 **Jeremiah 39:18 (KJV)**
@@ -1688,7 +1688,7 @@ This chapter describes Jerusalem's fall. The key verse demonstrates the fulfillm
 ::::
 
 :::: {.chapter-entry}
-## Chapter 40
+## Chapter 40 {#chapter-40}
 
 ::: {.key-verse}
 **Jeremiah 40:4 (KJV)**
@@ -1731,7 +1731,7 @@ This chapter records events following Jerusalem's destruction. The key verse rev
 ::::
 
 :::: {.chapter-entry}
-## Chapter 41
+## Chapter 41 {#chapter-41}
 
 ::: {.key-verse}
 **Jeremiah 41:17 (KJV)**
@@ -1774,7 +1774,7 @@ This chapter recounts the assassination of Gedaliah. The key verse illustrates t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 42
+## Chapter 42 {#chapter-42}
 
 ::: {.key-verse}
 **Jeremiah 42:6 (KJV)**
@@ -1817,7 +1817,7 @@ This chapter records the people's request for guidance. The key verse highlights
 ::::
 
 :::: {.chapter-entry}
-## Chapter 43
+## Chapter 43 {#chapter-43}
 
 ::: {.key-verse}
 **Jeremiah 43:7 (KJV)**
@@ -1860,7 +1860,7 @@ This chapter describes Judah's disobedient flight to Egypt. The key verse demons
 ::::
 
 :::: {.chapter-entry}
-## Chapter 44
+## Chapter 44 {#chapter-44}
 
 ::: {.key-verse}
 **Jeremiah 44:17 (KJV)**
@@ -1903,7 +1903,7 @@ This chapter rebukes continued idolatry in Egypt. The key verse reveals the pers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 45
+## Chapter 45 {#chapter-45}
 
 ::: {.key-verse}
 **Jeremiah 45:5 (KJV)**
@@ -1946,7 +1946,7 @@ This chapter offers encouragement to Baruch. The key verse teaches contentment a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 46
+## Chapter 46 {#chapter-46}
 
 ::: {.key-verse}
 **Jeremiah 46:27 (KJV)**
@@ -1989,7 +1989,7 @@ This chapter prophesies judgment against Egypt. The key verse demonstrates God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 47
+## Chapter 47 {#chapter-47}
 
 ::: {.key-verse}
 **Jeremiah 47:6 (KJV)**
@@ -2032,7 +2032,7 @@ This chapter announces judgment upon the Philistines. The key verse emphasizes t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 48
+## Chapter 48 {#chapter-48}
 
 ::: {.key-verse}
 **Jeremiah 48:10 (KJV)**
@@ -2075,7 +2075,7 @@ This chapter pronounces judgment against Moab. The key verse warns against pride
 ::::
 
 :::: {.chapter-entry}
-## Chapter 49
+## Chapter 49 {#chapter-49}
 
 ::: {.key-verse}
 **Jeremiah 49:16 (KJV)**
@@ -2118,7 +2118,7 @@ This chapter contains prophecies against several nations. The key verse demonstr
 ::::
 
 :::: {.chapter-entry}
-## Chapter 50
+## Chapter 50 {#chapter-50}
 
 ::: {.key-verse}
 **Jeremiah 50:6 (KJV)**
@@ -2161,7 +2161,7 @@ This chapter foretells Babylon's downfall. The key verse reveals God's justice a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 51
+## Chapter 51 {#chapter-51}
 
 ::: {.key-verse}
 **Jeremiah 51:10 (KJV)**
@@ -2204,7 +2204,7 @@ This chapter continues the prophecy of Babylon's destruction. The key verse assu
 ::::
 
 :::: {.chapter-entry}
-## Chapter 52
+## Chapter 52 {#chapter-52}
 
 ::: {.key-verse}
 **Jeremiah 52:31 (KJV)**

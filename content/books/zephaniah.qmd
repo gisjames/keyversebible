@@ -11,7 +11,7 @@ Zephaniah proclaims the coming Day of the Lord while promising restoration for t
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Zephaniah 1:12 (KJV)**
@@ -54,7 +54,7 @@ This chapter announces the coming Day of the Lord and judgment upon Judah's sin.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Zephaniah 2:3 (KJV)**
@@ -97,7 +97,7 @@ This chapter calls for repentance and warns surrounding nations of coming judgme
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Zephaniah 3:17 (KJV)**

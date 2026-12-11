@@ -11,7 +11,7 @@ title: "3 John"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **3 John 1:2 (KJV)**

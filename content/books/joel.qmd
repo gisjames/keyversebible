@@ -11,7 +11,7 @@ Joel uses a devastating plague to call God's people to repentance while pointing
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Joel 1:15 (KJV)**
@@ -54,7 +54,7 @@ This chapter describes a devastating locust plague and calls the nation to mourn
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Joel 2:28 (KJV)**
@@ -97,7 +97,7 @@ This chapter warns of the coming Day of the Lord while offering hope through rep
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Joel 3:14 (KJV)**

@@ -11,7 +11,7 @@ Leviticus teaches how a holy God can dwell among His covenant people through sac
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Leviticus 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces the burnt offering as an act of complete dedication to G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Leviticus 2:13 (KJV)**
@@ -97,7 +97,7 @@ This chapter describes the grain offering as an expression of gratitude and devo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Leviticus 3:17 (KJV)**
@@ -140,7 +140,7 @@ This chapter explains the fellowship (peace) offering. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Leviticus 4:35 (KJV)**
@@ -183,7 +183,7 @@ This chapter establishes procedures for sin offerings. The key verse demonstrate
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Leviticus 5:5 (KJV)**
@@ -226,7 +226,7 @@ This chapter continues instructions concerning sin and guilt offerings. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Leviticus 6:13 (KJV)**
@@ -269,7 +269,7 @@ This chapter provides further regulations for offerings and priestly duties. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Leviticus 7:37 (KJV)**
@@ -312,7 +312,7 @@ This chapter concludes the laws regarding sacrifices. The key verse underscores 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Leviticus 8:33 (KJV)**
@@ -355,7 +355,7 @@ This chapter records the consecration of Aaron and his sons as priests. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Leviticus 9:24 (KJV)**
@@ -398,7 +398,7 @@ This chapter describes the beginning of priestly service and God's acceptance of
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Leviticus 10:3 (KJV)**
@@ -441,7 +441,7 @@ This chapter records the judgment of Nadab and Abihu for unauthorized worship. T
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Leviticus 11:44 (KJV)**
@@ -484,7 +484,7 @@ This chapter establishes dietary laws distinguishing clean and unclean animals. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Leviticus 12:8 (KJV)**
@@ -527,7 +527,7 @@ This chapter provides purification regulations after childbirth. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Leviticus 13:45 (KJV)**
@@ -570,7 +570,7 @@ This chapter outlines laws concerning skin diseases and ceremonial uncleanness. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Leviticus 14:57 (KJV)**
@@ -613,7 +613,7 @@ This chapter explains the cleansing of those healed from leprosy. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Leviticus 15:31 (KJV)**
@@ -656,7 +656,7 @@ This chapter addresses bodily discharges and ceremonial purity. The key verse re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Leviticus 16:30 (KJV)**
@@ -699,7 +699,7 @@ This chapter establishes the Day of Atonement. The key verse presents the centra
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Leviticus 17:11 (KJV)**
@@ -742,7 +742,7 @@ This chapter regulates sacrifices and the sanctity of blood. The key verse teach
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Leviticus 18:22 (KJV)**
@@ -785,7 +785,7 @@ This chapter prohibits immoral sexual practices. The key verse calls God's peopl
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Leviticus 19:18 (KJV)**
@@ -828,7 +828,7 @@ This chapter applies holiness to everyday relationships and conduct. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Leviticus 20:26 (KJV)**
@@ -871,7 +871,7 @@ This chapter outlines penalties for serious sins and idolatry. The key verse emp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Leviticus 21:8 (KJV)**
@@ -914,7 +914,7 @@ This chapter sets standards for priestly holiness. The key verse highlights the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Leviticus 22:31 (KJV)**
@@ -957,7 +957,7 @@ This chapter regulates the handling of holy offerings. The key verse stresses re
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Leviticus 23:3 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter establishes Israel's sacred feasts and appointed times. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Leviticus 24:22 (KJV)**
@@ -1043,7 +1043,7 @@ This chapter addresses worship practices and justice within the community. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 25
+## Chapter 25 {#chapter-25}
 
 ::: {.key-verse}
 **Leviticus 25:10 (KJV)**
@@ -1086,7 +1086,7 @@ This chapter introduces the Sabbath Year and Year of Jubilee. The key verse teac
 ::::
 
 :::: {.chapter-entry}
-## Chapter 26
+## Chapter 26 {#chapter-26}
 
 ::: {.key-verse}
 **Leviticus 26:12 (KJV)**
@@ -1129,7 +1129,7 @@ This chapter presents blessings for obedience and consequences for disobedience.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 27
+## Chapter 27 {#chapter-27}
 
 ::: {.key-verse}
 **Leviticus 27:30 (KJV)**

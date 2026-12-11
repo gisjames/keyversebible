@@ -11,7 +11,7 @@ Malachi calls God's people back to covenant faithfulness while anticipating the 
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Malachi 1:11 (KJV)**
@@ -54,7 +54,7 @@ This chapter affirms God's love for Israel while confronting their dishonorable 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Malachi 2:16 (KJV)**
@@ -97,7 +97,7 @@ This chapter rebukes corrupt priests and addresses covenant unfaithfulness in ma
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Malachi 3:10 (KJV)**
@@ -140,7 +140,7 @@ This chapter foretells the coming messenger and calls God's people to repentance
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Malachi 4:2 (KJV)**

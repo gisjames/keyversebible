@@ -11,7 +11,7 @@ Luke portrays Jesus as the compassionate Savior for all people. The book emphasi
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Luke 1:37 (KJV)**
@@ -54,7 +54,7 @@ This chapter records the announcements of the births of John the Baptist and Jes
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Luke 2:11 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Jesus' birth, dedication, and childhood. The key verse pre
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Luke 3:16 (KJV)**
@@ -140,7 +140,7 @@ This chapter introduces John the Baptist's ministry and Jesus' baptism. The key 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Luke 4:18 (KJV)**
@@ -183,7 +183,7 @@ This chapter records Jesus' temptation and the beginning of His public ministry.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Luke 5:32 (KJV)**
@@ -226,7 +226,7 @@ This chapter contains the calling of the first disciples and miraculous healings
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Luke 6:31 (KJV)**
@@ -269,7 +269,7 @@ This chapter teaches about discipleship, love, and kingdom living. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Luke 7:47 (KJV)**
@@ -312,7 +312,7 @@ This chapter demonstrates Jesus' compassion and authority through miracles. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Luke 8:50 (KJV)**
@@ -355,7 +355,7 @@ This chapter contains parables, miracles, and demonstrations of faith. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Luke 9:23 (KJV)**
@@ -398,7 +398,7 @@ This chapter records the sending of the twelve, Peter's confession, and the Tran
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Luke 10:27 (KJV)**
@@ -441,7 +441,7 @@ This chapter contains the mission of the seventy-two, the Good Samaritan, and Ma
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Luke 11:9 (KJV)**
@@ -484,7 +484,7 @@ This chapter teaches about prayer and warns against spiritual hypocrisy. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Luke 12:34 (KJV)**
@@ -527,7 +527,7 @@ This chapter addresses fear, greed, worry, and readiness. The key verse calls be
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Luke 13:24 (KJV)**
@@ -570,7 +570,7 @@ This chapter emphasizes repentance and the growth of God's kingdom. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Luke 14:11 (KJV)**
@@ -613,7 +613,7 @@ This chapter teaches humility, hospitality, and the cost of discipleship. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Luke 15:7 (KJV)**
@@ -656,7 +656,7 @@ This chapter contains the parables of the lost sheep, lost coin, and prodigal so
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Luke 16:13 (KJV)**
@@ -699,7 +699,7 @@ This chapter addresses stewardship, wealth, and eternal priorities. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Luke 17:21 (KJV)**
@@ -742,7 +742,7 @@ This chapter teaches about forgiveness, faith, gratitude, and the coming kingdom
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Luke 18:27 (KJV)**
@@ -785,7 +785,7 @@ This chapter contains teachings on persistent prayer, humility, and salvation. T
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Luke 19:10 (KJV)**
@@ -828,7 +828,7 @@ This chapter records Zacchaeus' conversion and Jesus' triumphal entry. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Luke 20:25 (KJV)**
@@ -871,7 +871,7 @@ This chapter contains confrontations with religious leaders. The key verse highl
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Luke 21:33 (KJV)**
@@ -914,7 +914,7 @@ This chapter records the widow's offering and Jesus' teaching about future event
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Luke 22:42 (KJV)**
@@ -957,7 +957,7 @@ This chapter recounts the Last Supper, Jesus' arrest, and Peter's denial. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Luke 23:34 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter records Jesus' trial, crucifixion, and death. The key verse reveals
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Luke 24:6 (KJV)**

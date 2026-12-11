@@ -11,7 +11,7 @@ Joshua records Israel's conquest and settlement of the Promised Land, demonstrat
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Joshua 1:9 (KJV)**
@@ -54,7 +54,7 @@ This chapter commissions Joshua to lead Israel into the Promised Land. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Joshua 2:11 (KJV)**
@@ -97,7 +97,7 @@ This chapter records Rahab's protection of the spies. The key verse highlights f
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Joshua 3:5 (KJV)**
@@ -140,7 +140,7 @@ This chapter describes Israel's crossing of the Jordan River. The key verse demo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Joshua 4:24 (KJV)**
@@ -183,7 +183,7 @@ This chapter establishes memorial stones to remember God's faithfulness. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Joshua 5:14 (KJV)**
@@ -226,7 +226,7 @@ This chapter marks Israel's renewal through circumcision and Passover. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Joshua 6:20 (KJV)**
@@ -269,7 +269,7 @@ This chapter records the fall of Jericho. The key verse highlights victory throu
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Joshua 7:13 (KJV)**
@@ -312,7 +312,7 @@ This chapter recounts Achan's sin and Israel's defeat at Ai. The key verse demon
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Joshua 8:1 (KJV)**
@@ -355,7 +355,7 @@ This chapter records Israel's victory at Ai and covenant renewal. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Joshua 9:14 (KJV)**
@@ -398,7 +398,7 @@ This chapter tells of the Gibeonites' deception. The key verse illustrates the d
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Joshua 10:13 (KJV)**
@@ -441,7 +441,7 @@ This chapter records God's miraculous intervention in battle. The key verse high
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Joshua 11:15 (KJV)**
@@ -484,7 +484,7 @@ This chapter describes the defeat of northern Canaanite kings. The key verse emp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Joshua 12:24 (KJV)**
@@ -527,7 +527,7 @@ This chapter summarizes Israel's military victories. The key verse reflects God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Joshua 13:1 (KJV)**
@@ -570,7 +570,7 @@ This chapter begins the division of the land among the tribes. The key verse rem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Joshua 14:12 (KJV)**
@@ -613,7 +613,7 @@ This chapter records Caleb's request for his inheritance. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Joshua 15:19 (KJV)**
@@ -656,7 +656,7 @@ This chapter details Judah's inheritance. The key verse emphasizes the fulfillme
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Joshua 16:10 (KJV)**
@@ -699,7 +699,7 @@ This chapter records the inheritance of Ephraim. The key verse highlights God's 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Joshua 17:18 (KJV)**
@@ -742,7 +742,7 @@ This chapter details the inheritance of Manasseh. The key verse demonstrates fai
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Joshua 18:3 (KJV)**
@@ -785,7 +785,7 @@ This chapter continues the distribution of the land. The key verse challenges Is
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Joshua 19:49 (KJV)**
@@ -828,7 +828,7 @@ This chapter completes the tribal inheritances. The key verse demonstrates God's
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Joshua 20:3 (KJV)**
@@ -871,7 +871,7 @@ This chapter establishes the cities of refuge. The key verse reveals God's provi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Joshua 21:45 (KJV)**
@@ -914,7 +914,7 @@ This chapter assigns cities to the Levites. The key verse celebrates God's compl
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **Joshua 22:5 (KJV)**
@@ -957,7 +957,7 @@ This chapter records the eastern tribes' return home. The key verse emphasizes u
 ::::
 
 :::: {.chapter-entry}
-## Chapter 23
+## Chapter 23 {#chapter-23}
 
 ::: {.key-verse}
 **Joshua 23:14 (KJV)**
@@ -1000,7 +1000,7 @@ This chapter contains Joshua's farewell exhortation. The key verse calls Israel 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 24
+## Chapter 24 {#chapter-24}
 
 ::: {.key-verse}
 **Joshua 24:15 (KJV)**

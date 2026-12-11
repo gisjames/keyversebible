@@ -11,7 +11,7 @@ title: "1 John"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **1 John 1:9 (KJV)**
@@ -54,7 +54,7 @@ This chapter emphasizes fellowship with God through walking in the light. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **1 John 2:15 (KJV)**
@@ -97,7 +97,7 @@ This chapter encourages obedience, love, and faithfulness to Christ. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **1 John 3:1 (KJV)**
@@ -140,7 +140,7 @@ This chapter celebrates believers' identity as children of God. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **1 John 4:8 (KJV)**
@@ -183,7 +183,7 @@ This chapter teaches discernment and the nature of God's love. The key verse dec
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **1 John 5:13 (KJV)**

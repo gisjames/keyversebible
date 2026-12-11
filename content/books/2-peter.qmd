@@ -11,7 +11,7 @@ title: "2 Peter"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 Peter 1:21 (KJV)**
@@ -54,7 +54,7 @@ This chapter encourages spiritual growth and confidence in God's promises. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **2 Peter 2:9 (KJV)**
@@ -97,7 +97,7 @@ This chapter warns against false teachers and their destructive influence. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **2 Peter 3:9 (KJV)**

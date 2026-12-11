@@ -11,7 +11,7 @@ Ruth tells a story of loyalty, redemption, and God's providence through ordinary
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Ruth 1:16 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Naomi's loss and Ruth's decision to remain with her. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Ruth 2:12 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Ruth's providential encounter with Boaz. The key verse hig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Ruth 3:11 (KJV)**
@@ -140,7 +140,7 @@ This chapter records Ruth's appeal to Boaz as kinsman-redeemer. The key verse em
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Ruth 4:17 (KJV)**

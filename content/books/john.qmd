@@ -11,7 +11,7 @@ John presents Jesus as the eternal Son of God so that readers may believe in Him
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **John 1:1 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces Jesus as the eternal Word made flesh and records the cal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **John 2:5 (KJV)**
@@ -97,7 +97,7 @@ This chapter records Jesus' first miracle and the cleansing of the Temple. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **John 3:16 (KJV)**
@@ -140,7 +140,7 @@ This chapter contains Jesus' conversation with Nicodemus. The key verse teaches 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **John 4:24 (KJV)**
@@ -183,7 +183,7 @@ This chapter records Jesus' ministry to the Samaritan woman and many others. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **John 5:24 (KJV)**
@@ -226,7 +226,7 @@ This chapter recounts the healing at Bethesda and Jesus' claims of equality with
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **John 6:35 (KJV)**
@@ -269,7 +269,7 @@ This chapter records the feeding of the five thousand and the Bread of Life disc
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **John 7:38 (KJV)**
@@ -312,7 +312,7 @@ This chapter records growing debate concerning Jesus' identity. The key verse in
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **John 8:32 (KJV)**
@@ -355,7 +355,7 @@ This chapter records Jesus' teaching about truth, freedom, and His divine identi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **John 9:25 (KJV)**
@@ -398,7 +398,7 @@ This chapter recounts the healing of a man born blind. The key verse demonstrate
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **John 10:10 (KJV)**
@@ -441,7 +441,7 @@ This chapter presents Jesus as the Good Shepherd. The key verse emphasizes Chris
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **John 11:25 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the raising of Lazarus. The key verse declares Jesus to be 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **John 12:32 (KJV)**
@@ -527,7 +527,7 @@ This chapter marks the final public phase of Jesus' ministry. The key verse emph
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **John 13:35 (KJV)**
@@ -570,7 +570,7 @@ This chapter records Jesus washing the disciples' feet and giving a new commandm
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **John 14:6 (KJV)**
@@ -613,7 +613,7 @@ This chapter begins the Upper Room Discourse. The key verse reveals Jesus as the
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **John 15:5 (KJV)**
@@ -656,7 +656,7 @@ This chapter presents Jesus as the True Vine. The key verse emphasizes that spir
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **John 16:33 (KJV)**
@@ -699,7 +699,7 @@ This chapter prepares the disciples for Jesus' departure and the coming of the H
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **John 17:17 (KJV)**
@@ -742,7 +742,7 @@ This chapter contains Jesus' High Priestly Prayer. The key verse highlights Jesu
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **John 18:37 (KJV)**
@@ -785,7 +785,7 @@ This chapter records Jesus' arrest, trial, and Peter's denial. The key verse dem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **John 19:30 (KJV)**
@@ -828,7 +828,7 @@ This chapter recounts Jesus' crucifixion, death, and burial. The key verse decla
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **John 20:29 (KJV)**
@@ -871,7 +871,7 @@ This chapter records the resurrection appearances of Jesus. The key verse reveal
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **John 21:17 (KJV)**

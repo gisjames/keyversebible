@@ -11,7 +11,7 @@ Nahum announces the fall of Nineveh and celebrates God's justice. The book teach
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Nahum 1:7 (KJV)**
@@ -54,7 +54,7 @@ This chapter proclaims God's justice, power, and goodness. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Nahum 2:3 (KJV)**
@@ -97,7 +97,7 @@ This chapter vividly describes the fall of Nineveh. The key verse highlights the
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Nahum 3:19 (KJV)**

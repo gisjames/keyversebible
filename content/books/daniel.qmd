@@ -11,7 +11,7 @@ Daniel demonstrates God's sovereignty over earthly kingdoms through faithful ser
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Daniel 1:8 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Daniel's resolve to remain faithful in Babylon. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Daniel 2:21 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Nebuchadnezzar's dream of successive kingdoms. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Daniel 3:17 (KJV)**
@@ -140,7 +140,7 @@ This chapter records the fiery furnace and God's deliverance. The key verse demo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Daniel 4:35 (KJV)**
@@ -183,7 +183,7 @@ This chapter describes Nebuchadnezzar's humbling and restoration. The key verse 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Daniel 5:27 (KJV)**
@@ -226,7 +226,7 @@ This chapter records Belshazzar's feast and Babylon's fall. The key verse demons
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Daniel 6:10 (KJV)**
@@ -269,7 +269,7 @@ This chapter recounts Daniel in the lions' den. The key verse highlights steadfa
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Daniel 7:14 (KJV)**
@@ -312,7 +312,7 @@ This chapter contains Daniel's vision of four beasts. The key verse points to th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Daniel 8:14 (KJV)**
@@ -355,7 +355,7 @@ This chapter presents a vision of future empires and conflicts. The key verse de
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Daniel 9:24 (KJV)**
@@ -398,7 +398,7 @@ This chapter records Daniel's prayer and the prophecy of the seventy weeks. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Daniel 10:12 (KJV)**
@@ -441,7 +441,7 @@ This chapter reveals spiritual conflict behind earthly events. The key verse hig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Daniel 11:32 (KJV)**
@@ -484,7 +484,7 @@ This chapter details future kingdoms and struggles. The key verse demonstrates t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Daniel 12:3 (KJV)**

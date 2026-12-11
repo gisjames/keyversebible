@@ -11,7 +11,7 @@ Judges describes Israel's repeated cycle of sin, oppression, repentance, and del
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Judges 1:2 (KJV)**
@@ -54,7 +54,7 @@ This chapter describes Israel's incomplete conquest of Canaan. The key verse hig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Judges 2:10 (KJV)**
@@ -97,7 +97,7 @@ This chapter explains Israel's recurring cycle of sin, oppression, repentance, a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Judges 3:9 (KJV)**
@@ -140,7 +140,7 @@ This chapter introduces the first judges raised up by God. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Judges 4:9 (KJV)**
@@ -183,7 +183,7 @@ This chapter records Deborah and Barak's victory over Sisera. The key verse high
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Judges 5:31 (KJV)**
@@ -226,7 +226,7 @@ This chapter celebrates victory through the Song of Deborah. The key verse prais
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Judges 6:12 (KJV)**
@@ -269,7 +269,7 @@ This chapter recounts Gideon's call to deliver Israel. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Judges 7:2 (KJV)**
@@ -312,7 +312,7 @@ This chapter records Gideon's victory with a reduced army. The key verse demonst
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Judges 8:23 (KJV)**
@@ -355,7 +355,7 @@ This chapter concludes Gideon's leadership and reveals Israel's continuing spiri
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Judges 9:8 (KJV)**
@@ -398,7 +398,7 @@ This chapter records Abimelech's violent pursuit of power. The key verse illustr
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Judges 10:16 (KJV)**
@@ -441,7 +441,7 @@ This chapter describes Israel's renewed rebellion and suffering. The key verse r
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Judges 11:30 (KJV)**
@@ -484,7 +484,7 @@ This chapter recounts Jephthah's rise and tragic vow. The key verse emphasizes f
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Judges 12:6 (KJV)**
@@ -527,7 +527,7 @@ This chapter records conflict among the tribes and the ministry of additional ju
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Judges 13:5 (KJV)**
@@ -570,7 +570,7 @@ This chapter announces the birth of Samson. The key verse reveals God's sovereig
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Judges 14:14 (KJV)**
@@ -613,7 +613,7 @@ This chapter begins Samson's public ministry. The key verse demonstrates God's a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Judges 15:16 (KJV)**
@@ -656,7 +656,7 @@ This chapter records Samson's conflicts with the Philistines. The key verse high
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Judges 16:28 (KJV)**
@@ -699,7 +699,7 @@ This chapter recounts Samson's downfall and final victory. The key verse demonst
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **Judges 17:6 (KJV)**
@@ -742,7 +742,7 @@ This chapter introduces Micah's idolatry. The key verse reveals the spiritual co
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **Judges 18:1 (KJV)**
@@ -785,7 +785,7 @@ This chapter records the tribe of Dan's migration and idolatry. The key verse il
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **Judges 19:30 (KJV)**
@@ -828,7 +828,7 @@ This chapter recounts one of Israel's darkest moral failures. The key verse demo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **Judges 20:18 (KJV)**
@@ -871,7 +871,7 @@ This chapter records civil war against Benjamin. The key verse highlights the de
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **Judges 21:25 (KJV)**

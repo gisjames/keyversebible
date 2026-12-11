@@ -11,7 +11,7 @@ title: "1 Kings"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **1 Kings 1:30 (KJV)**
@@ -54,7 +54,7 @@ This chapter records the transition of power from David to Solomon. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **1 Kings 2:3 (KJV)**
@@ -97,7 +97,7 @@ This chapter contains David's final instructions and Solomon's consolidation of 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **1 Kings 3:9 (KJV)**
@@ -140,7 +140,7 @@ This chapter recounts Solomon's request for wisdom. The key verse demonstrates t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **1 Kings 4:29 (KJV)**
@@ -183,7 +183,7 @@ This chapter describes Solomon's administration and prosperity. The key verse hi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **1 Kings 5:5 (KJV)**
@@ -226,7 +226,7 @@ This chapter records preparations for building the Temple. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **1 Kings 6:7 (KJV)**
@@ -269,7 +269,7 @@ This chapter details the construction of the Temple. The key verse underscores G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **1 Kings 7:51 (KJV)**
@@ -312,7 +312,7 @@ This chapter describes the completion of Solomon's palace and Temple furnishings
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **1 Kings 8:27 (KJV)**
@@ -355,7 +355,7 @@ This chapter records the dedication of the Temple. The key verse celebrates God'
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **1 Kings 9:3 (KJV)**
@@ -398,7 +398,7 @@ This chapter recounts God's appearance to Solomon after the Temple's completion.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **1 Kings 10:9 (KJV)**
@@ -441,7 +441,7 @@ This chapter records the visit of the Queen of Sheba. The key verse demonstrates
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **1 Kings 11:4 (KJV)**
@@ -484,7 +484,7 @@ This chapter describes Solomon's spiritual decline through idolatry. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **1 Kings 12:16 (KJV)**
@@ -527,7 +527,7 @@ This chapter records the division of the kingdom under Rehoboam. The key verse i
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **1 Kings 13:21 (KJV)**
@@ -570,7 +570,7 @@ This chapter recounts the ministry of the man of God from Judah. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **1 Kings 14:8 (KJV)**
@@ -613,7 +613,7 @@ This chapter records judgment upon Jeroboam and Rehoboam. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **1 Kings 15:11 (KJV)**
@@ -656,7 +656,7 @@ This chapter contrasts faithful and unfaithful kings. The key verse commends Asa
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **1 Kings 16:30 (KJV)**
@@ -699,7 +699,7 @@ This chapter describes political instability and increasing wickedness in Israel
 ::::
 
 :::: {.chapter-entry}
-## Chapter 17
+## Chapter 17 {#chapter-17}
 
 ::: {.key-verse}
 **1 Kings 17:1 (KJV)**
@@ -742,7 +742,7 @@ This chapter begins Elijah's ministry. The key verse demonstrates God's power to
 ::::
 
 :::: {.chapter-entry}
-## Chapter 18
+## Chapter 18 {#chapter-18}
 
 ::: {.key-verse}
 **1 Kings 18:21 (KJV)**
@@ -785,7 +785,7 @@ This chapter records Elijah's confrontation with the prophets of Baal on Mount C
 ::::
 
 :::: {.chapter-entry}
-## Chapter 19
+## Chapter 19 {#chapter-19}
 
 ::: {.key-verse}
 **1 Kings 19:12 (KJV)**
@@ -828,7 +828,7 @@ This chapter recounts Elijah's discouragement and God's restoration of him. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 20
+## Chapter 20 {#chapter-20}
 
 ::: {.key-verse}
 **1 Kings 20:11 (KJV)**
@@ -871,7 +871,7 @@ This chapter describes God's victories over Syria through Ahab. The key verse de
 ::::
 
 :::: {.chapter-entry}
-## Chapter 21
+## Chapter 21 {#chapter-21}
 
 ::: {.key-verse}
 **1 Kings 21:25 (KJV)**
@@ -914,7 +914,7 @@ This chapter records Ahab's seizure of Naboth's vineyard. The key verse highligh
 ::::
 
 :::: {.chapter-entry}
-## Chapter 22
+## Chapter 22 {#chapter-22}
 
 ::: {.key-verse}
 **1 Kings 22:14 (KJV)**

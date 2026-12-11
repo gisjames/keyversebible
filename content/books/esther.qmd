@@ -11,7 +11,7 @@ Esther reveals God's providential protection of His people even when His name is
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Esther 1:19 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Queen Vashti's removal from her position. The key verse set
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Esther 2:17 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Esther's rise to become queen and Mordecai's discovery of 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Esther 3:8 (KJV)**
@@ -140,7 +140,7 @@ This chapter introduces Haman's plot to destroy the Jews. The key verse reveals 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Esther 4:14 (KJV)**
@@ -183,7 +183,7 @@ This chapter records Mordecai's appeal to Esther and her decision to act. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Esther 5:2 (KJV)**
@@ -226,7 +226,7 @@ This chapter recounts Esther's courageous appearance before the king and invitat
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Esther 6:3 (KJV)**
@@ -269,7 +269,7 @@ This chapter records the king's discovery of Mordecai's unrewarded loyalty. The 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Esther 7:3 (KJV)**
@@ -312,7 +312,7 @@ This chapter reveals Haman's downfall and Esther's appeal for her people. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Esther 8:16 (KJV)**
@@ -355,7 +355,7 @@ This chapter records the king's decree protecting the Jews. The key verse demons
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Esther 9:22 (KJV)**
@@ -398,7 +398,7 @@ This chapter recounts the Jews' victory over their enemies and the establishment
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Esther 10:3 (KJV)**

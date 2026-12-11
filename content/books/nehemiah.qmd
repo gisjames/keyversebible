@@ -11,7 +11,7 @@ Nehemiah recounts the rebuilding of Jerusalem's walls and the spiritual renewal 
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Nehemiah 1:4 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Nehemiah's grief and prayer concerning Jerusalem's conditio
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Nehemiah 2:18 (KJV)**
@@ -97,7 +97,7 @@ This chapter recounts Nehemiah's commission by the king and arrival in Jerusalem
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Nehemiah 3:5 (KJV)**
@@ -140,7 +140,7 @@ This chapter lists those rebuilding Jerusalem's walls. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Nehemiah 4:14 (KJV)**
@@ -183,7 +183,7 @@ This chapter records opposition to the rebuilding effort. The key verse demonstr
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Nehemiah 5:19 (KJV)**
@@ -226,7 +226,7 @@ This chapter addresses injustice among God's people. The key verse emphasizes co
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Nehemiah 6:3 (KJV)**
@@ -269,7 +269,7 @@ This chapter recounts attempts to stop Nehemiah through intimidation and decepti
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Nehemiah 7:2 (KJV)**
@@ -312,7 +312,7 @@ This chapter records the completion of the wall and the registration of the peop
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Nehemiah 8:10 (KJV)**
@@ -355,7 +355,7 @@ This chapter describes the public reading of God's Law. The key verse reveals th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Nehemiah 9:17 (KJV)**
@@ -398,7 +398,7 @@ This chapter records Israel's confession and review of God's faithfulness. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Nehemiah 10:39 (KJV)**
@@ -441,7 +441,7 @@ This chapter contains the people's covenant commitment. The key verse emphasizes
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Nehemiah 11:2 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the repopulation of Jerusalem. The key verse demonstrates w
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Nehemiah 12:43 (KJV)**
@@ -527,7 +527,7 @@ This chapter celebrates the dedication of Jerusalem's wall. The key verse highli
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Nehemiah 13:31 (KJV)**

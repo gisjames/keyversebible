@@ -11,7 +11,7 @@ Song of Solomon celebrates the beauty of covenant love and marital intimacy. The
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Song of Solomon 1:2 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces the love between the bride and bridegroom. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Song of Solomon 2:4 (KJV)**
@@ -97,7 +97,7 @@ This chapter celebrates the beauty of love and the joy of being together. The ke
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Song of Solomon 3:4 (KJV)**
@@ -140,7 +140,7 @@ This chapter describes the bride's search for her beloved and their union. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Song of Solomon 4:7 (KJV)**
@@ -183,7 +183,7 @@ This chapter contains the bridegroom's praise of the bride. The key verse highli
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Song of Solomon 5:16 (KJV)**
@@ -226,7 +226,7 @@ This chapter records separation and renewed pursuit. The key verse emphasizes ap
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Song of Solomon 6:3 (KJV)**
@@ -269,7 +269,7 @@ This chapter celebrates reconciliation and enduring affection. The key verse exp
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Song of Solomon 7:10 (KJV)**
@@ -312,7 +312,7 @@ This chapter continues the celebration of marital love and admiration. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Song of Solomon 8:7 (KJV)**

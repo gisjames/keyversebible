@@ -11,7 +11,7 @@ Zechariah encourages God's people through visions of restoration and prophecies 
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Zechariah 1:3 (KJV)**
@@ -54,7 +54,7 @@ This chapter calls the people to repentance and introduces Zechariah's night vis
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Zechariah 2:5 (KJV)**
@@ -97,7 +97,7 @@ This chapter contains the vision of Jerusalem's future expansion and protection.
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Zechariah 3:2 (KJV)**
@@ -140,7 +140,7 @@ This chapter presents Joshua the high priest being cleansed. The key verse revea
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Zechariah 4:6 (KJV)**
@@ -183,7 +183,7 @@ This chapter contains the vision of the lampstand and olive trees. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Zechariah 5:1 (KJV)**
@@ -226,7 +226,7 @@ This chapter contains visions of judgment against sin. The key verse emphasizes 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Zechariah 6:12 (KJV)**
@@ -269,7 +269,7 @@ This chapter concludes the night visions and symbolically crowns Joshua. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Zechariah 7:9 (KJV)**
@@ -312,7 +312,7 @@ This chapter answers questions about fasting. The key verse emphasizes obedience
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Zechariah 8:23 (KJV)**
@@ -355,7 +355,7 @@ This chapter promises Jerusalem's future blessing and restoration. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Zechariah 9:9 (KJV)**
@@ -398,7 +398,7 @@ This chapter foretells judgment on Israel's enemies and the coming King. The key
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Zechariah 10:1 (KJV)**
@@ -441,7 +441,7 @@ This chapter promises God's care and restoration for His people. The key verse p
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Zechariah 11:12 (KJV)**
@@ -484,7 +484,7 @@ This chapter depicts the rejection of the Good Shepherd. The key verse prophetic
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Zechariah 12:10 (KJV)**
@@ -527,7 +527,7 @@ This chapter foretells Jerusalem's future deliverance. The key verse points to a
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Zechariah 13:1 (KJV)**
@@ -570,7 +570,7 @@ This chapter promises cleansing from sin and refining of God's people. The key v
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Zechariah 14:9 (KJV)**

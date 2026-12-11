@@ -11,7 +11,7 @@ Mark presents Jesus as the suffering Servant and powerful Son of God. The book e
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Mark 1:17 (KJV)**
@@ -54,7 +54,7 @@ This chapter introduces John the Baptist, Jesus' baptism, temptation, and early 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Mark 2:17 (KJV)**
@@ -97,7 +97,7 @@ This chapter records healings and growing opposition from religious leaders. The
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Mark 3:35 (KJV)**
@@ -140,7 +140,7 @@ This chapter describes the appointment of the twelve disciples and increasing co
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Mark 4:39 (KJV)**
@@ -183,7 +183,7 @@ This chapter contains parables about the kingdom of God. The key verse teaches t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Mark 5:36 (KJV)**
@@ -226,7 +226,7 @@ This chapter records dramatic demonstrations of Jesus' power. The key verse reve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Mark 6:34 (KJV)**
@@ -269,7 +269,7 @@ This chapter recounts rejection at Nazareth, the mission of the twelve, and the 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 7
+## Chapter 7 {#chapter-7}
 
 ::: {.key-verse}
 **Mark 7:6 (KJV)**
@@ -312,7 +312,7 @@ This chapter contrasts tradition with true righteousness. The key verse teaches 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 8
+## Chapter 8 {#chapter-8}
 
 ::: {.key-verse}
 **Mark 8:36 (KJV)**
@@ -355,7 +355,7 @@ This chapter records Peter's confession and Jesus' teaching about discipleship. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 9
+## Chapter 9 {#chapter-9}
 
 ::: {.key-verse}
 **Mark 9:23 (KJV)**
@@ -398,7 +398,7 @@ This chapter includes the Transfiguration and further teaching on discipleship. 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 10
+## Chapter 10 {#chapter-10}
 
 ::: {.key-verse}
 **Mark 10:27 (KJV)**
@@ -441,7 +441,7 @@ This chapter addresses marriage, wealth, leadership, and sacrifice. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 11
+## Chapter 11 {#chapter-11}
 
 ::: {.key-verse}
 **Mark 11:24 (KJV)**
@@ -484,7 +484,7 @@ This chapter records the triumphal entry and cleansing of the Temple. The key ve
 ::::
 
 :::: {.chapter-entry}
-## Chapter 12
+## Chapter 12 {#chapter-12}
 
 ::: {.key-verse}
 **Mark 12:30 (KJV)**
@@ -527,7 +527,7 @@ This chapter contains parables and debates with religious leaders. The key verse
 ::::
 
 :::: {.chapter-entry}
-## Chapter 13
+## Chapter 13 {#chapter-13}
 
 ::: {.key-verse}
 **Mark 13:31 (KJV)**
@@ -570,7 +570,7 @@ This chapter presents Jesus' teaching about future events. The key verse emphasi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 14
+## Chapter 14 {#chapter-14}
 
 ::: {.key-verse}
 **Mark 14:38 (KJV)**
@@ -613,7 +613,7 @@ This chapter records the Last Supper, Gethsemane, and Jesus' arrest. The key ver
 ::::
 
 :::: {.chapter-entry}
-## Chapter 15
+## Chapter 15 {#chapter-15}
 
 ::: {.key-verse}
 **Mark 15:34 (KJV)**
@@ -656,7 +656,7 @@ This chapter recounts Jesus' trial, crucifixion, and burial. The key verse empha
 ::::
 
 :::: {.chapter-entry}
-## Chapter 16
+## Chapter 16 {#chapter-16}
 
 ::: {.key-verse}
 **Mark 16:15 (KJV)**

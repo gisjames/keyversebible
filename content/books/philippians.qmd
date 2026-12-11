@@ -11,7 +11,7 @@ Philippians teaches that true joy is found not in circumstances but in Christ, w
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Philippians 1:21 (KJV)**
@@ -54,7 +54,7 @@ This chapter expresses gratitude, partnership in the gospel, and confidence in G
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Philippians 2:5 (KJV)**
@@ -97,7 +97,7 @@ This chapter presents Christ's humility as the model for Christian living. The k
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Philippians 3:14 (KJV)**
@@ -140,7 +140,7 @@ This chapter warns against false confidence and emphasizes pursuing Christ above
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Philippians 4:13 (KJV)**

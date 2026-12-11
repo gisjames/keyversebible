@@ -11,7 +11,7 @@ title: "2 Thessalonians"
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **2 Thessalonians 1:7 (KJV)**
@@ -54,7 +54,7 @@ This chapter encourages believers enduring persecution and affirms God's coming 
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **2 Thessalonians 2:3 (KJV)**
@@ -97,7 +97,7 @@ This chapter clarifies events concerning the Day of the Lord and warns against d
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **2 Thessalonians 3:10 (KJV)**

@@ -11,7 +11,7 @@ Galatians passionately defends the truth that salvation comes by grace alone thr
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Galatians 1:10 (KJV)**
@@ -54,7 +54,7 @@ This chapter defends the divine origin of the gospel Paul preached. The key vers
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Galatians 2:20 (KJV)**
@@ -97,7 +97,7 @@ This chapter defends justification by faith and recounts Paul's confrontation wi
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Galatians 3:28 (KJV)**
@@ -140,7 +140,7 @@ This chapter explains that salvation comes through faith, using Abraham as the e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Galatians 4:6 (KJV)**
@@ -183,7 +183,7 @@ This chapter contrasts slavery under the law with adoption as God's children. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 5
+## Chapter 5 {#chapter-5}
 
 ::: {.key-verse}
 **Galatians 5:22 (KJV)**
@@ -226,7 +226,7 @@ This chapter calls believers to stand firm in Christian freedom. The key verse t
 ::::
 
 :::: {.chapter-entry}
-## Chapter 6
+## Chapter 6 {#chapter-6}
 
 ::: {.key-verse}
 **Galatians 6:7 (KJV)**

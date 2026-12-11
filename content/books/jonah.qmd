@@ -11,7 +11,7 @@ Jonah reveals God's compassion for all nations through the reluctant prophet's m
 :::
 
 :::: {.chapter-entry}
-## Chapter 1
+## Chapter 1 {#chapter-1}
 
 ::: {.key-verse}
 **Jonah 1:17 (KJV)**
@@ -54,7 +54,7 @@ This chapter records Jonah's attempt to flee from God's call. The key verse demo
 ::::
 
 :::: {.chapter-entry}
-## Chapter 2
+## Chapter 2 {#chapter-2}
 
 ::: {.key-verse}
 **Jonah 2:9 (KJV)**
@@ -97,7 +97,7 @@ This chapter contains Jonah's prayer from inside the great fish. The key verse e
 ::::
 
 :::: {.chapter-entry}
-## Chapter 3
+## Chapter 3 {#chapter-3}
 
 ::: {.key-verse}
 **Jonah 3:10 (KJV)**
@@ -140,7 +140,7 @@ This chapter recounts Jonah's preaching in Nineveh and the city's repentance. Th
 ::::
 
 :::: {.chapter-entry}
-## Chapter 4
+## Chapter 4 {#chapter-4}
 
 ::: {.key-verse}
 **Jonah 4:2 (KJV)**
