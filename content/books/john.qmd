@@ -51,6 +51,7 @@ Foundational Christological verse
 ### Chapter Insight
 
 This chapter introduces Jesus as the eternal Word made flesh and records the calling of the first disciples. The key verse reveals Christ's divine nature and His coming to dwell among humanity.
+
 ::::
 
 :::: {.chapter-entry}
@@ -94,6 +95,7 @@ Cana miracle instruction
 ### Chapter Insight
 
 This chapter records Jesus' first miracle and the cleansing of the Temple. The key verse demonstrates Jesus' authority and reveals His glory.
+
 ::::
 
 :::: {.chapter-entry}
@@ -137,6 +139,7 @@ Most famous verse in Christianity
 ### Chapter Insight
 
 This chapter contains Jesus' conversation with Nicodemus. The key verse teaches that eternal life comes through faith in God's Son.
+
 ::::
 
 :::: {.chapter-entry}
@@ -180,6 +183,7 @@ Foundational statement on worship
 ### Chapter Insight
 
 This chapter records Jesus' ministry to the Samaritan woman and many others. The key verse reveals Jesus as the source of living water and true worship.
+
 ::::
 
 :::: {.chapter-entry}
@@ -223,6 +227,7 @@ Assurance of salvation
 ### Chapter Insight
 
 This chapter recounts the healing at Bethesda and Jesus' claims of equality with the Father. The key verse emphasizes Jesus' authority to give life and execute judgment.
+
 ::::
 
 :::: {.chapter-entry}
@@ -266,6 +271,7 @@ First major "I Am" statement
 ### Chapter Insight
 
 This chapter records the feeding of the five thousand and the Bread of Life discourse. The key verse presents Jesus as the true bread from heaven who satisfies spiritual hunger.
+
 ::::
 
 :::: {.chapter-entry}
@@ -309,6 +315,7 @@ Holy Spirit imagery
 ### Chapter Insight
 
 This chapter records growing debate concerning Jesus' identity. The key verse invites all who thirst to come to Christ and receive living water.
+
 ::::
 
 :::: {.chapter-entry}
@@ -352,6 +359,7 @@ One of the most quoted verses in the NT
 ### Chapter Insight
 
 This chapter records Jesus' teaching about truth, freedom, and His divine identity. The key verse reveals that true freedom comes through abiding in Christ and His truth.
+
 ::::
 
 :::: {.chapter-entry}
@@ -395,6 +403,7 @@ Testimony of transformation
 ### Chapter Insight
 
 This chapter recounts the healing of a man born blind. The key verse demonstrates that Jesus is the Light of the World who brings both physical and spiritual sight.
+
 ::::
 
 :::: {.chapter-entry}
@@ -438,6 +447,7 @@ Abundant life verse
 ### Chapter Insight
 
 This chapter presents Jesus as the Good Shepherd. The key verse emphasizes Christ's sacrificial care for His sheep and His authority to give eternal life.
+
 ::::
 
 :::: {.chapter-entry}
@@ -481,6 +491,7 @@ One of Jesus' greatest declarations
 ### Chapter Insight
 
 This chapter records the raising of Lazarus. The key verse declares Jesus to be the resurrection and the life.
+
 ::::
 
 :::: {.chapter-entry}
@@ -524,6 +535,7 @@ Crucifixion and salvation
 ### Chapter Insight
 
 This chapter marks the final public phase of Jesus' ministry. The key verse emphasizes faith in Christ as the means of receiving eternal life.
+
 ::::
 
 :::: {.chapter-entry}
@@ -567,6 +579,7 @@ Love as Christian witness
 ### Chapter Insight
 
 This chapter records Jesus washing the disciples' feet and giving a new commandment. The key verse teaches that love and humble service identify Christ's followers.
+
 ::::
 
 :::: {.chapter-entry}
@@ -610,6 +623,7 @@ One of the most cited verses in the Bible
 ### Chapter Insight
 
 This chapter begins the Upper Room Discourse. The key verse reveals Jesus as the exclusive way to the Father and promises the coming of the Holy Spirit.
+
 ::::
 
 :::: {.chapter-entry}
@@ -653,6 +667,7 @@ Abiding in Christ
 ### Chapter Insight
 
 This chapter presents Jesus as the True Vine. The key verse emphasizes that spiritual fruitfulness comes only through abiding in Christ.
+
 ::::
 
 :::: {.chapter-entry}
@@ -696,6 +711,7 @@ Peace through Christ
 ### Chapter Insight
 
 This chapter prepares the disciples for Jesus' departure and the coming of the Holy Spirit. The key verse promises that sorrow will ultimately be transformed into joy through Christ's victory.
+
 ::::
 
 :::: {.chapter-entry}
@@ -739,6 +755,7 @@ High Priestly Prayer
 ### Chapter Insight
 
 This chapter contains Jesus' High Priestly Prayer. The key verse highlights Jesus' desire for unity, sanctification, and eternal fellowship for His followers.
+
 ::::
 
 :::: {.chapter-entry}
@@ -782,6 +799,7 @@ Jesus before Pilate
 ### Chapter Insight
 
 This chapter records Jesus' arrest, trial, and Peter's denial. The key verse demonstrates Christ's willing submission to the Father's redemptive plan.
+
 ::::
 
 :::: {.chapter-entry}
@@ -825,6 +843,7 @@ One of Christ's final sayings
 ### Chapter Insight
 
 This chapter recounts Jesus' crucifixion, death, and burial. The key verse declares the completion of Christ's atoning work.
+
 ::::
 
 :::: {.chapter-entry}
@@ -868,6 +887,7 @@ Faith without sight
 ### Chapter Insight
 
 This chapter records the resurrection appearances of Jesus. The key verse reveals the purpose of John's Gospel: that people may believe and have life through Christ.
+
 ::::
 
 :::: {.chapter-entry}
@@ -911,5 +931,6 @@ Restoration of Peter
 ### Chapter Insight
 
 This chapter records Jesus' appearance by the Sea of Galilee and the restoration of Peter. The key verse emphasizes love for Christ expressed through faithful service.
+
 ::::
 

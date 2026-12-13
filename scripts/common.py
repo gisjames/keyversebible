@@ -22,13 +22,19 @@ def load_data():
             "chapters": int(row[3]), "summary": str(row[4] or "").strip()
         }
     chapter_rows=[]
-    for row in cws.iter_rows(min_row=2, max_col=9, values_only=True):
+    headers = {str(cell.value or "").strip(): i for i, cell in enumerate(cws[1])}
+    def optional(row, header):
+        i = headers.get(header)
+        return str(row[i] or "").strip() if i is not None and i < len(row) else ""
+    for row in cws.iter_rows(min_row=2, values_only=True):
         if not row[0]: continue
         chapter_rows.append({
             "book": str(row[0]).strip(), "chapter": int(row[1]),
             "verse": str(row[2] or "").strip(), "identifier": str(row[3] or "").strip(),
             "why": str(row[4] or "").strip(), "insight": str(row[5] or "").strip(),
             "major_characters": str(row[6] or "").strip(), "keywords": str(row[7] or "").strip(),
-            "canonical_section": str(row[8] or "").strip()
+            "canonical_section": str(row[8] or "").strip(),
+            "expanded_insight": optional(row, "Expanded Chapter Insight"),
+            "reflection_questions": [q.strip() for q in optional(row, "Reflection Questions").splitlines() if q.strip()]
         })
     return book_rows, chapter_rows

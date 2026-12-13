@@ -51,6 +51,7 @@ Famous discipleship call
 ### Chapter Insight
 
 This chapter introduces John the Baptist, Jesus' baptism, temptation, and early ministry. The key verse presents Jesus proclaiming the arrival of God's kingdom and calling for repentance and faith.
+
 ::::
 
 :::: {.chapter-entry}
@@ -94,6 +95,7 @@ Mission of Jesus
 ### Chapter Insight
 
 This chapter records healings and growing opposition from religious leaders. The key verse emphasizes Jesus' authority to forgive sins.
+
 ::::
 
 :::: {.chapter-entry}
@@ -137,6 +139,7 @@ True family of God
 ### Chapter Insight
 
 This chapter describes the appointment of the twelve disciples and increasing conflict. The key verse highlights Jesus' establishment of a community centered on doing God's will.
+
 ::::
 
 :::: {.chapter-entry}
@@ -180,6 +183,7 @@ One of Jesus' best-known miracles
 ### Chapter Insight
 
 This chapter contains parables about the kingdom of God. The key verse teaches that spiritual fruitfulness depends on receiving God's Word.
+
 ::::
 
 :::: {.chapter-entry}
@@ -223,6 +227,7 @@ Famous encouragement
 ### Chapter Insight
 
 This chapter records dramatic demonstrations of Jesus' power. The key verse reveals Christ's authority over demons, disease, and death.
+
 ::::
 
 :::: {.chapter-entry}
@@ -266,6 +271,7 @@ Character of Jesus
 ### Chapter Insight
 
 This chapter recounts rejection at Nazareth, the mission of the twelve, and the feeding of the five thousand. The key verse emphasizes compassion and ministry despite opposition.
+
 ::::
 
 :::: {.chapter-entry}
@@ -309,6 +315,7 @@ True worship
 ### Chapter Insight
 
 This chapter contrasts tradition with true righteousness. The key verse teaches that defilement comes from the heart rather than external practices.
+
 ::::
 
 :::: {.chapter-entry}
@@ -352,6 +359,7 @@ One of the most quoted sayings of Jesus
 ### Chapter Insight
 
 This chapter records Peter's confession and Jesus' teaching about discipleship. The key verse identifies Jesus as the Messiah and calls followers to self-denial.
+
 ::::
 
 :::: {.chapter-entry}
@@ -395,6 +403,7 @@ Widely quoted faith verse
 ### Chapter Insight
 
 This chapter includes the Transfiguration and further teaching on discipleship. The key verse reveals Jesus' divine glory and the necessity of humble service.
+
 ::::
 
 :::: {.chapter-entry}
@@ -438,6 +447,7 @@ Parallel to Matthew 19
 ### Chapter Insight
 
 This chapter addresses marriage, wealth, leadership, and sacrifice. The key verse declares that Jesus came to serve and give His life as a ransom for many.
+
 ::::
 
 :::: {.chapter-entry}
@@ -481,6 +491,7 @@ Famous prayer verse
 ### Chapter Insight
 
 This chapter records the triumphal entry and cleansing of the Temple. The key verse highlights faith, prayer, and God's authority.
+
 ::::
 
 :::: {.chapter-entry}
@@ -524,6 +535,7 @@ Greatest Commandment
 ### Chapter Insight
 
 This chapter contains parables and debates with religious leaders. The key verse summarizes true devotion through love for God and neighbor.
+
 ::::
 
 :::: {.chapter-entry}
@@ -567,6 +579,7 @@ Enduring words of Christ
 ### Chapter Insight
 
 This chapter presents Jesus' teaching about future events. The key verse emphasizes watchfulness and readiness for His return.
+
 ::::
 
 :::: {.chapter-entry}
@@ -610,6 +623,7 @@ Gethsemane instruction
 ### Chapter Insight
 
 This chapter records the Last Supper, Gethsemane, and Jesus' arrest. The key verse highlights the New Covenant established through Christ's sacrifice.
+
 ::::
 
 :::: {.chapter-entry}
@@ -653,6 +667,7 @@ Crucifixion cry
 ### Chapter Insight
 
 This chapter recounts Jesus' trial, crucifixion, and burial. The key verse emphasizes Christ's sacrificial death and the centurion's recognition of His identity.
+
 ::::
 
 :::: {.chapter-entry}
@@ -696,5 +711,6 @@ Great Commission in Mark
 ### Chapter Insight
 
 This chapter records the resurrection and the commission to proclaim the gospel. The key verse celebrates Christ's victory over death and the spread of the good news.
+
 ::::
 

@@ -51,6 +51,7 @@ Opening thesis of the book
 ### Chapter Insight
 
 This chapter introduces the theme of life's futility apart from God. The key verse highlights the repetitive and unsatisfying nature of life when viewed solely from an earthly perspective.
+
 ::::
 
 :::: {.chapter-entry}
@@ -94,6 +95,7 @@ Solomon's conclusion about earthly pursuits
 ### Chapter Insight
 
 This chapter recounts Solomon's pursuit of pleasure, achievement, and wealth. The key verse reveals that earthly accomplishments alone cannot provide lasting meaning.
+
 ::::
 
 :::: {.chapter-entry}
@@ -137,6 +139,7 @@ Most famous passage in Ecclesiastes
 ### Chapter Insight
 
 This chapter reflects on God's ordering of life's seasons. The key verse establishes that every event has its appointed time under God's sovereign control.
+
 ::::
 
 :::: {.chapter-entry}
@@ -180,6 +183,7 @@ Frequently quoted at weddings and on friendship
 ### Chapter Insight
 
 This chapter examines oppression, loneliness, and the value of companionship. The key verse emphasizes the strength and support found in godly relationships.
+
 ::::
 
 :::: {.chapter-entry}
@@ -223,6 +227,7 @@ Warning about wealth
 ### Chapter Insight
 
 This chapter warns against careless worship and misplaced trust in wealth. The key verse teaches reverence before God and contentment with His gifts.
+
 ::::
 
 :::: {.chapter-entry}
@@ -266,6 +271,7 @@ Contentment theme
 ### Chapter Insight
 
 This chapter reflects on the limitations of wealth and human striving. The key verse demonstrates that possessions alone cannot satisfy the soul.
+
 ::::
 
 :::: {.chapter-entry}
@@ -309,6 +315,7 @@ Wisdom for changing circumstances
 ### Chapter Insight
 
 This chapter contrasts wisdom and folly through practical observations. The key verse emphasizes that wisdom provides strength and perspective in life's difficulties.
+
 ::::
 
 :::: {.chapter-entry}
@@ -352,6 +359,7 @@ Hope amid injustice
 ### Chapter Insight
 
 This chapter considers wisdom, authority, and the mysteries of God's providence. The key verse encourages trust in God despite limited human understanding.
+
 ::::
 
 :::: {.chapter-entry}
@@ -395,6 +403,7 @@ One of the book's most quoted verses
 ### Chapter Insight
 
 This chapter reflects on mortality and the uncertainties of life. The key verse encourages diligent living while opportunities remain.
+
 ::::
 
 :::: {.chapter-entry}
@@ -438,6 +447,7 @@ Wisdom and effectiveness
 ### Chapter Insight
 
 This chapter presents practical contrasts between wisdom and foolishness. The key verse highlights how small acts of folly can undermine great accomplishments.
+
 ::::
 
 :::: {.chapter-entry}
@@ -481,6 +491,7 @@ Faith, generosity, and risk
 ### Chapter Insight
 
 This chapter encourages generosity, diligence, and faith despite uncertainty. The key verse teaches trusting God while faithfully engaging in life's opportunities.
+
 ::::
 
 :::: {.chapter-entry}
@@ -524,5 +535,6 @@ The book's final conclusion
 ### Chapter Insight
 
 This chapter concludes with a call to remember God before old age and death. The key verse summarizes the entire book by declaring humanity's ultimate duty before God.
+
 ::::
 

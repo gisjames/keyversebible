@@ -55,6 +55,21 @@ lang: en
 
 {{ insight }}
 
+{% if expanded_insight %}
+## Expanded Chapter Study
+
+{{ expanded_insight }}
+
+{% endif %}
+{% if reflection_questions %}
+## Reflection Questions
+
+{% for question in reflection_questions %}
+{{ loop.index }}. {{ question }}
+{% endfor %}
+
+{% endif %}
+
 {% if major_characters %}
 ## Major Characters
 

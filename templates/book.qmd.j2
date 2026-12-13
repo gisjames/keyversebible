@@ -58,6 +58,21 @@ title: "{{ book }}"
 ### Chapter Insight
 
 {{ c.insight }}
+
+{% if c.expanded_insight %}
+### Expanded Chapter Study
+
+{{ c.expanded_insight }}
+
+{% endif %}
+{% if c.reflection_questions %}
+### Reflection Questions
+
+{% for question in c.reflection_questions %}
+{{ loop.index }}. {{ question }}
+{% endfor %}
+
+{% endif %}
 ::::
 
 {% endfor %}

@@ -51,6 +51,7 @@ Core gospel message
 ### Chapter Insight
 
 This chapter addresses divisions within the church and emphasizes Christ as the center of unity. The key verse highlights the power and wisdom of God revealed through the message of the cross.
+
 ::::
 
 :::: {.chapter-entry}
@@ -94,6 +95,7 @@ Frequently quoted promise
 ### Chapter Insight
 
 This chapter contrasts human wisdom with spiritual wisdom. The key verse teaches that spiritual truth is understood through the Holy Spirit.
+
 ::::
 
 :::: {.chapter-entry}
@@ -137,6 +139,7 @@ Identity of believers
 ### Chapter Insight
 
 This chapter rebukes spiritual immaturity and factionalism. The key verse reminds believers that they are God's temple and that God dwells among them.
+
 ::::
 
 :::: {.chapter-entry}
@@ -180,6 +183,7 @@ Stewardship principle
 ### Chapter Insight
 
 This chapter discusses faithful stewardship in ministry. The key verse emphasizes humility and accountability before God rather than seeking human approval.
+
 ::::
 
 :::: {.chapter-entry}
@@ -223,6 +227,7 @@ Christological significance
 ### Chapter Insight
 
 This chapter confronts serious sin within the church. The key verse stresses the necessity of holiness and discipline within the Christian community.
+
 ::::
 
 :::: {.chapter-entry}
@@ -266,6 +271,7 @@ One of Paul's most quoted teachings
 ### Chapter Insight
 
 This chapter addresses lawsuits among believers and sexual morality. The key verse teaches that believers should glorify God with their bodies because they belong to Him.
+
 ::::
 
 :::: {.chapter-entry}
@@ -309,6 +315,7 @@ Calling and contentment
 ### Chapter Insight
 
 This chapter provides instruction regarding marriage, singleness, and contentment. The key verse emphasizes faithfulness to God in whatever situation one finds oneself.
+
 ::::
 
 :::: {.chapter-entry}
@@ -352,6 +359,7 @@ Christian liberty
 ### Chapter Insight
 
 This chapter discusses Christian liberty and responsibility. The key verse teaches that love should govern the exercise of personal freedoms.
+
 ::::
 
 :::: {.chapter-entry}
@@ -395,6 +403,7 @@ Spiritual discipline
 ### Chapter Insight
 
 This chapter explains Paul's willingness to sacrifice personal rights for the sake of the gospel. The key verse emphasizes becoming all things to all people in order to lead some to Christ.
+
 ::::
 
 :::: {.chapter-entry}
@@ -438,6 +447,7 @@ One of the most memorized verses
 ### Chapter Insight
 
 This chapter warns against spiritual complacency and idolatry. The key verse teaches believers to do everything for the glory of God.
+
 ::::
 
 :::: {.chapter-entry}
@@ -481,6 +491,7 @@ Discipleship
 ### Chapter Insight
 
 This chapter addresses worship practices and the Lord's Supper. The key verse emphasizes remembering Christ's sacrifice through communion.
+
 ::::
 
 :::: {.chapter-entry}
@@ -524,6 +535,7 @@ Spiritual gifts and unity
 ### Chapter Insight
 
 This chapter teaches about spiritual gifts and the unity of the body of Christ. The key verse highlights that all believers are essential members of one body.
+
 ::::
 
 :::: {.chapter-entry}
@@ -567,6 +579,7 @@ Famous "love chapter" conclusion
 ### Chapter Insight
 
 This chapter celebrates the supremacy of love. The key verse teaches that love is the greatest Christian virtue and the foundation for all ministry.
+
 ::::
 
 :::: {.chapter-entry}
@@ -610,6 +623,7 @@ Church order
 ### Chapter Insight
 
 This chapter provides instruction regarding orderly worship and spiritual gifts. The key verse emphasizes edification and clarity within the church.
+
 ::::
 
 :::: {.chapter-entry}
@@ -653,6 +667,7 @@ Resurrection chapter climax
 ### Chapter Insight
 
 This chapter presents the resurrection of Christ and believers. The key verse declares Christ's resurrection as the foundation of Christian faith and hope.
+
 ::::
 
 :::: {.chapter-entry}
@@ -696,5 +711,6 @@ Final exhortation
 ### Chapter Insight
 
 This chapter contains final instructions, greetings, and encouragement. The key verse calls believers to remain steadfast, courageous, and strong in the Lord.
+
 ::::
 
